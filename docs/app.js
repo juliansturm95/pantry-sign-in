@@ -22,12 +22,23 @@
   // The page fetches the reader's parts itself, because some hosts don't let a background script load its own.
   const PARTS = ['vendor/ort.wasm.min.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'words.js', 'places.js', 'sheet.js', 'worker.js'];
   const get = async (f, kind) => { const r = await fetch(f); if (!r.ok) throw new Error('missing ' + f); return r[kind](); };
-  // The models are kept as text (base64), a kind of file that every host will serve.
-  const model = async name => { const t = atob(await get('model/' + name + '.txt', 'text')), b = new Uint8Array(t.length); for (let i = 0; i < b.length; i++) b[i] = t.charCodeAt(i); return b.buffer; };
-  let parts, worker = null, waiting = [], renew = () => {};
-  const fetchParts = () => parts = parts || Promise.all([Promise.all(PARTS.map(f => get(f, 'text'))), get('vendor/ort-wasm-simd.wasm', 'arrayBuffer'),
-    model('words'), model('second'), model('figures'), get('model/letters.txt', 'text'), get('lists/first.txt', 'text'), get('lists/last.txt', 'text')]).catch(e => { parts = null; throw e; });
-  const ask = m => { if (worker) worker.postMessage(m, m.gray ? [m.gray] : []); else waiting.push(m); };
+  // The worker starts with its scripts alone, which is enough to check a picture. The large models follow when there is
+  // something to read, and nothing of them stays behind here: an older iPad restarts a page that takes up too much memory.
+  let models = null; // As blobs, which the browser keeps outside of the page's own memory.
+  async function fetchModels() {
+    if (!models) {
+      const got = {};
+      for (const n of ['words', 'second', 'figures']) got[n] = await get('model/' + n + '.bin', 'blob');
+      got.wasm = await get('vendor/ort-wasm-simd.wasm', 'blob'); got.letters = await get('model/letters.txt', 'blob');
+      for (const n of ['first', 'last']) got[n] = await get('lists/' + n + '.txt', 'blob');
+      models = got;
+    }
+    const files = {};
+    for (const n in models) files[n] = await (['letters', 'first', 'last'].includes(n) ? models[n].text() : models[n].arrayBuffer());
+    return files;
+  }
+  let worker = null, leaving = null, starting = false, waiting = [], renew = () => {};
+  const ask = m => { if (worker) return worker.postMessage(m, m.gray ? [m.gray] : []); waiting.push(m); if (!leaving) startWorker(); };
 
   // The streets and house numbers around the city that a ZIP code belongs to, or common street names from everywhere.
   async function streetsFor(area) {
@@ -39,13 +50,28 @@
     return list('streets').catch(() => '1 main,park,oak');
   }
 
+  const NO_READER = 'The reader could not be loaded. Connect to the internet, then tap Start Over and try again.';
+  // Each sheet gets a fresh worker, because a worker's memory only ever grows. The old one hands over the pictures still to do.
   async function startWorker() {
-    let got;
-    try { got = await fetchParts(); } catch (e) { return trouble('The reader could not start. Connect to the internet once, then open the app again.'); }
-    const [scripts, wasm, words, second, figures, letters, first, last] = got, url = URL.createObjectURL(new Blob([scripts.join('\n;\n')], { type: 'text/javascript' }));
-    worker = new Worker(url);
+    if (worker || starting) return;
+    starting = true;
+    let scripts;
+    try { scripts = await Promise.all(PARTS.map(f => get(f, 'text'))); } catch (e) { return trouble(NO_READER); } finally { starting = false; }
+    if (!waiting.length) return;
+    const url = URL.createObjectURL(new Blob([scripts.join('\n;\n')], { type: 'text/javascript' })), mine = worker = new Worker(url);
     worker.onmessage = ({ data: m }) => {
       if (m.type === 'fail') return trouble('The reader could not start on this device. Check that its software is up to date.');
+      if (m.type === 'left') {
+        if (leaving !== mine) return;
+        mine.terminate(); leaving = null;
+        if (m.photos.length) waiting.unshift({ type: 'resume', photos: m.photos, reads: m.reads, checks: m.checks, near: m.near });
+        if (waiting.length) startWorker();
+        return;
+      }
+      if (m.type === 'need') {
+        fetchModels().then(files => { if (worker === mine) mine.postMessage({ type: 'files', files }, [files.words, files.second, files.figures, files.wasm]); }, () => trouble(NO_READER));
+        return;
+      }
       if (m.type === 'streets') { streetsFor(m.area).then(text => worker && worker.postMessage({ type: 'streets', area: m.area, text })); return; }
       const s = sheets.find(x => x.id === m.id);
       if (!s) return;
@@ -54,12 +80,11 @@
       if (m.type === 'checked') {
         if (!m.check.ok) { s.state = 'bad'; s.why = WHY[m.check.reason]; } else { frame(s, m.check.outline); s.good = !m.check.warn; if (m.check.warn) { s.warn = WHY[m.check.warn]; s.state = 'poor'; } }
       }
-      if (m.type === 'sheet') finish(s, m.sheet);
+      if (m.type === 'sheet') { finish(s, m.sheet); leaving = mine; worker = null; mine.postMessage({ type: 'leave' }); }
       draw();
     };
     worker.onerror = () => trouble('The reader stopped working. Tap Start Over and try again.');
-    worker.postMessage({ type: 'warm', files: { wasm, words, second, figures, letters, first, last } });
-    for (const m of waiting.splice(0)) ask(m);
+    for (const m of waiting.splice(0)) worker.postMessage(m, m.photos ? m.photos.map(p => p[1].data.buffer) : m.gray ? [m.gray] : []);
   }
   function trouble(text) { $('problem').textContent = text; $('problem').hidden = false; }
 
@@ -68,11 +93,37 @@
     table: 'I can’t see the whole table. Get all four corners of it in the picture.'
   };
 
+  // The device's own picture window. Large pictures can take a while to be handed over, so the screen says it is waiting,
+  // and looks for them itself in case the browser doesn't report them.
+  let picking = null, touched = false;
+  function pick(id) {
+    const input = $(id);
+    touched = true; picking = input; input.value = '';
+    if (!waitingFor().length) step('choosing');
+    $('coming').hidden = false;
+    input.click();
+    const look = () => { if (picking !== input) return; if (input.files.length) picked(input); else setTimeout(look, 500); };
+    setTimeout(look, 500);
+  }
+  function picked(input) {
+    if (picking === null && input.taken === input.files) return;
+    picking = null; input.taken = input.files; $('coming').hidden = true;
+    addFiles(input.files);
+  }
+
+  // Remembers one word, never anything from a sheet, so that the app can say so if the device had to restart it.
+  function step(word) { try { if (word) sessionStorage.setItem('step', word); else sessionStorage.removeItem('step'); } catch (e) { /* Not needed to work. */ } }
+  function sayRestart() {
+    let word = null; try { word = sessionStorage.getItem('step'); } catch (e) { return; }
+    step('');
+    if (word) trouble('The app had to restart while it was ' + (word === 'reading' ? 'reading your pictures' : 'getting your pictures') + ', and they were lost. Close other apps, then add the pictures again, one or two at a time.');
+  }
+
   async function addFiles(list) {
     const files = [...list], replace = retaking;
     retaking = null;
     if (!files.length) return;
-    datesOk = false;
+    $('problem').hidden = true; datesOk = false;
     if (replace) { ask({ type: 'drop', id: replace }); sheets = sheets.filter(s => s.id !== replace); rows = rows.filter(r => r.sheet !== replace); }
     const fresh = files.map(file => ({ id: next++, file, state: 'open', share: 0, timed: true }));
     sheets.push(...fresh);
@@ -101,6 +152,7 @@
   }
   async function keepAwake(on) {
     if (on && !began) began = Date.now();
+    if (on) step('reading'); else if (!picking) step('');
     if (!on) { began = 0; for (const s of sheets) s.timed = false; }
     try {
       if (on && !awake && navigator.wakeLock) { awake = await navigator.wakeLock.request('screen'); awake.onrelease = () => { awake = null; }; }
@@ -212,7 +264,7 @@
     if (box.hidden) return;
     box.replaceChildren(el('h2', {}, plural(sheets.length, 'picture')), waitingFor().length ? el('p', { id: 'left' }) : '', ...sheets.map((s, i) => {
       const bad = s.state === 'bad' || s.state === 'poor';
-      const redo = el('button', { onclick: () => { retaking = s.id; ($('take').hidden ? $('files') : $('camera')).click(); } }, $('take').hidden ? 'Choose Another' : 'Retake Picture');
+      const redo = el('button', { onclick: () => { retaking = s.id; pick($('take').hidden ? 'files' : 'camera'); } }, $('take').hidden ? 'Choose Another' : 'Retake Picture');
       return el('div', { className: 'sheet' }, s.thumb || el('canvas', { width: 3, height: 4 }), el('div', {},
         s.state === 'open' || s.state === 'reading' ? el('p', {}, el('strong', {}, s.good ? '✓ Good picture. Reading it…' : s.warn ? 'Reading picture ' + (i + 1) + '…' : 'Checking picture ' + (i + 1) + '…')) : null,
         s.state === 'open' || s.state === 'reading' ? el('progress', { id: 'p' + s.id, max: 1, value: s.share }) : null,
@@ -348,14 +400,19 @@
   function startOver() {
     if ($('card').open) $('card').close();
     waiting = [];
-    if (worker) { worker.terminate(); worker = null; startWorker(); }
-    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw(); renew();
+    for (const w of [worker, leaving]) if (w) w.terminate();
+    worker = leaving = null;
+    picking = null; $('coming').hidden = true; step('');
+    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw(); touched = false; renew();
   }
 
   $('take').hidden = !matchMedia('(pointer: coarse)').matches;
-  $('take').onclick = () => { retaking = null; $('camera').click(); };
-  $('choose').onclick = () => { retaking = null; $('files').click(); };
-  for (const id of ['camera', 'files']) $(id).onchange = e => { addFiles(e.target.files); e.target.value = ''; };
+  $('take').onclick = () => { retaking = null; pick('camera'); };
+  $('choose').onclick = () => { retaking = null; pick('files'); };
+  for (const id of ['camera', 'files']) {
+    $(id).addEventListener('change', () => picked($(id)));
+    $(id).addEventListener('cancel', () => { picking = null; $('coming').hidden = true; if (!waitingFor().length) step(''); });
+  }
   $('startOver').onclick = () => {
     $('card').replaceChildren(el('h2', {}, 'Clear everything?'), el('p', {}, 'All pictures and numbers on the screen will be erased.'),
       el('div', { className: 'foot' }, el('button', { onclick: () => $('card').close() }, 'Go Back'), el('button', { className: 'main', onclick: startOver }, 'Yes, Clear It')));
@@ -367,11 +424,12 @@
   addEventListener('visibilitychange', () => { if (!document.hidden && waitingFor().length) keepAwake(true); });
   addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
 
-  startWorker(); draw();
+  sayRestart(); draw();
+  addEventListener('pagehide', () => step('')); // Closed or reloaded on purpose.
   if ('serviceWorker' in navigator && isSecureContext) {
     // When a newer version has arrived in the background, switch to it, but never while there is work on the screen.
     const had = navigator.serviceWorker.controller; let newer = false;
-    renew = () => { if (newer && !sheets.length) location.reload(); };
+    renew = () => { if (newer && !sheets.length && !touched) location.reload(); };
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) { newer = true; renew(); } });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
   }

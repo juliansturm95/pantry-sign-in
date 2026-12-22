@@ -27,8 +27,9 @@
       <button id="take" class="big"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 9l-3 5H7a3 3 0 00-3 3v20a3 3 0 003 3h34a3 3 0 003-3V17a3 3 0 00-3-3h-7l-3-5z"/><circle cx="24" cy="26" r="8"/></svg>Take Picture</button>
       <button id="choose" class="big second"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="3"/><path d="M6 34l11-11 9 9 6-6 10 9"/><circle cx="33" cy="18" r="3.5"/></svg>Choose Pictures</button>
     </div>
-    <input id="camera" type="file" accept="image/*" capture="environment" hidden>
-    <input id="files" type="file" accept="image/*" multiple hidden>
+    <input id="camera" type="file" accept="image/*" capture="environment" class="away" tabindex="-1" aria-hidden="true">
+    <input id="files" type="file" accept="image/*" multiple class="away" tabindex="-1" aria-hidden="true">
+    <p id="coming" class="notice" role="status" hidden>Waiting for your pictures. Large ones can take a minute to arrive. If nothing shows up, tap the button again.</p>
     <p class="hint" id="hint">Lay the sheet flat in good light, and get the whole table in the picture. Names and addresses stay on this device, and everything is cleared when you close the app.</p>
   </section>
 
