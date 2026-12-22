@@ -310,5 +310,41 @@
     return b.pale < 0.2;
   }
 
-  return { NAMES, build, strip, figure, dateStrips, isSmudge, pickColumns };
+  // The box as photographed, straightened and with the paper evened out, but nothing rubbed away. A second look at the same writing.
+  function asIs(page, r, c, height) {
+    const { rows, cols, big, scale } = page, y0 = at(rows[r], at(cols[c], 0)), left = at(cols[c], y0) + 2, right = at(cols[c + 1], y0) - 2, mid = (left + right) / 2;
+    const rowH = at(rows[r + 1], mid) - at(rows[r], mid), h = 64, f = rowH * 1.2 / h, w = Math.max(8, Math.round((right - left) / f)), box = new Float32Array(w * h);
+    for (let x = 0; x < w; x++) {
+      const X = left + x * f, top = at(rows[r], X) - rowH * 0.1, u = Math.min(big.w - 1, Math.max(0, Math.round(X * scale)));
+      for (let y = 0; y < h; y++) box[y * w + x] = big.data[Math.min(big.h - 1, Math.max(0, Math.round((top + y * f) * scale))) * big.w + u];
+    }
+    // The paper is the brightest thing nearby, smoothed.
+    const slide = (src, n, step, count, far, pick) => {
+      const out = new Float32Array(src.length);
+      for (let i = 0; i < count; i++) for (let j = 0; j < n; j++) {
+        let v = 0, k = 0;
+        for (let d = -far; d <= far; d++) { const m = Math.min(n - 1, Math.max(0, j + d)), z = src[step === 1 ? i * n + m : m * count + i]; if (pick) { if (z > v) v = z; } else { v += z; k++; } }
+        out[step === 1 ? i * n + j : j * count + i] = pick ? v : v / k;
+      }
+      return out;
+    };
+    let paper = slide(slide(box, w, 1, h, 4, true), h, 0, w, 4, true);
+    for (let k = 0; k < 3; k++) paper = slide(slide(paper, w, 1, h, 8), h, 0, w, 8);
+    const v = box.map((b, i) => Math.min(255, b / paper[i] * 255)), dark = Float32Array.from(v).sort()[Math.floor(v.length * 0.02)];
+    let end = 60;
+    for (let i = 0; i < v.length; i++) v[i] = Math.max(0, Math.min(255, (v[i] - dark) / Math.max(20, 235 - dark) * 255));
+    for (let x = 0; x < w; x++) { let n = 0; for (let y = 0; y < h; y++) if (v[y * w + x] < 120) n++; if (n > 1) end = x; }
+    const cut = Math.min(w, end + 14), g = h / height, W = Math.max(16, Math.round(cut / g)), data = new Uint8Array(W * height);
+    for (let y = 0; y < height; y++) for (let x = 0; x < W; x++) { // Shrunk by averaging.
+      let s = 0, k = 0;
+      for (let yy = Math.floor(y * g); yy < (y + 1) * g; yy++) for (let xx = Math.floor(x * g); xx < (x + 1) * g; xx++) {
+        const a = Math.max(0, Math.min(yy + 1, (y + 1) * g) - Math.max(yy, y * g)) * Math.max(0, Math.min(xx + 1, (x + 1) * g) - Math.max(xx, x * g));
+        s += a * v[Math.min(h - 1, yy) * w + Math.min(cut - 1, xx)]; k += a;
+      }
+      data[y * W + x] = s / k;
+    }
+    return { w: W, h: height, data };
+  }
+
+  return { asIs, NAMES, build, strip, figure, dateStrips, isSmudge, pickColumns };
 });

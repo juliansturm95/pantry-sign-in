@@ -2,7 +2,7 @@
 {
   const $ = id => document.getElementById(id);
   const PRICES = { food: 100, diaper: 10 };
-  const SURE = 0.85, MAX_SIDE = 4032;
+  const SURE = 0.85, HALF_SURE = 0.5, MAX_SIDE = 4032;
   const FIELDS = [['fam', '# in FAM', 'w2'], ['diaper', 'DIPER Sz', 'w2'], ['zip', 'ZIP CODE', 'w2'], ['name', 'NAME', 'w3'], ['address', 'ADDRESS', 'w3']];
   let sheets = [], rows = [], next = 1, view = 'all', datesOk = false, retaking = null;
 
@@ -20,31 +20,43 @@
 
   /* Reading */
   // The page fetches the reader's parts itself, because some hosts don't let a background script load its own.
-  const PARTS = ['vendor/ort.wasm.min.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'sheet.js', 'worker.js'];
+  const PARTS = ['vendor/ort.wasm.min.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'words.js', 'sheet.js', 'worker.js'];
   const get = async (f, kind) => { const r = await fetch(f); if (!r.ok) throw new Error('missing ' + f); return r[kind](); };
   // The models are kept as text (base64), a kind of file that every host will serve.
   const model = async name => { const t = atob(await get('model/' + name + '.txt', 'text')), b = new Uint8Array(t.length); for (let i = 0; i < b.length; i++) b[i] = t.charCodeAt(i); return b.buffer; };
   let parts, worker = null, waiting = [];
   const fetchParts = () => parts = parts || Promise.all([Promise.all(PARTS.map(f => get(f, 'text'))), get('vendor/ort-wasm-simd.wasm', 'arrayBuffer'),
-    model('words'), model('figures'), get('model/letters.txt', 'text')]).catch(e => { parts = null; throw e; });
-  const ask = m => { if (worker) worker.postMessage(m, [m.gray]); else waiting.push(m); };
+    model('words'), model('second'), model('figures'), get('model/letters.txt', 'text'), get('lists/first.txt', 'text'), get('lists/last.txt', 'text')]).catch(e => { parts = null; throw e; });
+  const ask = m => { if (worker) worker.postMessage(m, m.gray ? [m.gray] : []); else waiting.push(m); };
+
+  // Street names of the city that a ZIP code belongs to, or common ones from everywhere.
+  async function streetsFor(area) {
+    try {
+      const line = (await get('lists/areas.txt', 'text')).split('\n').find(l => area && l.split(' ').includes(area));
+      return await get('lists/streets' + (line ? '-' + line.split(' ')[0] : '') + '.txt', 'text');
+    } catch (e) { return '1 main,park,oak'; }
+  }
 
   async function startWorker() {
     let got;
     try { got = await fetchParts(); } catch (e) { return trouble('The reader could not start. Connect to the internet once, then open the app again.'); }
-    const [scripts, wasm, words, figures, letters] = got, url = URL.createObjectURL(new Blob([scripts.join('\n;\n')], { type: 'text/javascript' }));
+    const [scripts, wasm, words, second, figures, letters, first, last] = got, url = URL.createObjectURL(new Blob([scripts.join('\n;\n')], { type: 'text/javascript' }));
     worker = new Worker(url);
     worker.onmessage = ({ data: m }) => {
       if (m.type === 'fail') return trouble('The reader could not start on this device. Check that its software is up to date.');
+      if (m.type === 'streets') { streetsFor(m.area).then(text => worker && worker.postMessage({ type: 'streets', area: m.area, text })); return; }
       const s = sheets.find(x => x.id === m.id);
       if (!s) return;
-      if (m.type === 'progress') { s.share = m.share; const p = $('p' + s.id); if (p) p.value = m.share; return; }
+      if (m.type === 'progress') { s.share = m.share; const p = $('p' + s.id); if (p) p.value = m.share; showLeft(); return; }
       if (m.type === 'error') { s.state = 'bad'; s.why = 'Something went wrong reading this picture.'; }
+      if (m.type === 'checked') {
+        if (!m.check.ok) { s.state = 'bad'; s.why = WHY[m.check.reason]; } else { frame(s, m.check.outline); s.good = !m.check.warn; if (m.check.warn) { s.warn = WHY[m.check.warn]; s.state = 'poor'; } }
+      }
       if (m.type === 'sheet') finish(s, m.sheet);
       draw();
     };
     worker.onerror = () => trouble('The reader stopped working. Tap Start Over and try again.');
-    worker.postMessage({ type: 'warm', files: { wasm, words, figures, letters } });
+    worker.postMessage({ type: 'warm', files: { wasm, words, second, figures, letters, first, last } });
     for (const m of waiting.splice(0)) ask(m);
   }
   function trouble(text) { $('problem').textContent = text; $('problem').hidden = false; }
@@ -59,8 +71,8 @@
     retaking = null;
     if (!files.length) return;
     datesOk = false;
-    if (replace) { sheets = sheets.filter(s => s.id !== replace); rows = rows.filter(r => r.sheet !== replace); }
-    const fresh = files.map(file => ({ id: next++, file, state: 'open', share: 0 }));
+    if (replace) { ask({ type: 'drop', id: replace }); sheets = sheets.filter(s => s.id !== replace); rows = rows.filter(r => r.sheet !== replace); }
+    const fresh = files.map(file => ({ id: next++, file, state: 'open', share: 0, timed: true }));
     sheets.push(...fresh);
     draw();
     for (const s of fresh) {
@@ -74,6 +86,24 @@
       s.file = null;
       draw();
     }
+  }
+
+  // Says how long is left, going by the pace so far, and asks the device not to go to sleep meanwhile.
+  let began = 0, awake = null;
+  const waitingFor = () => sheets.filter(s => s.state === 'open' || s.state === 'reading');
+  function showLeft() {
+    const p = $('left'), list = waitingFor(); if (!p) return;
+    const done = sheets.filter(s => s.timed && !list.includes(s)).length + list.reduce((t, s) => t + s.share, 0), togo = list.reduce((t, s) => t + 1 - s.share, 0);
+    const min = began && done > 0.15 ? (Date.now() - began) / done * togo / 60000 : 0;
+    p.textContent = (min ? min < 0.8 ? 'Less than a minute left. ' : 'About ' + plural(Math.ceil(min), 'minute') + ' left. ' : '') + 'Keep this screen open while it reads.';
+  }
+  async function keepAwake(on) {
+    if (on && !began) began = Date.now();
+    if (!on) { began = 0; for (const s of sheets) s.timed = false; }
+    try {
+      if (on && !awake && navigator.wakeLock) { awake = await navigator.wakeLock.request('screen'); awake.onrelease = () => { awake = null; }; }
+      else if (!on && awake) await awake.release();
+    } catch (e) { awake = null; }
   }
 
   async function openPicture(file) {
@@ -116,15 +146,16 @@
   }
 
   function finish(s, r) {
-    if (!r.ok || !r.rows.length) { s.state = 'bad'; s.why = r.ok ? 'No names were found on this sheet.' : WHY[r.reason]; return; }
-    frame(s, r.outline);
-    s.warn = r.warn ? WHY[r.warn] : null; s.state = s.warn ? 'poor' : 'done'; // A poor picture counts for nothing until someone says to use it.
+    if (!r.rows.length) { s.state = 'bad'; s.why = 'No names were found on this sheet.'; return; }
+    s.state = 'done';
     s.found = r.rows.length; s.guess = r.date; s.date = null; s.datePhoto = picture(r.datePhoto);
     for (const x of r.rows) {
       const row = { id: next++, sheet: s.id, photo: picture(x.photo), zipSteps: x.zipSteps, zip: '', unsure: {} };
       for (const k of ['fam', 'diaper', 'name', 'address']) row[k] = x[k].value;
       row.fam = Core.tidyFam(row.fam); row.diaper = Core.tidyDiaper(row.diaper);
       for (const k of ['fam', 'diaper']) if (x[k].sure < SURE) row.unsure[k] = true;
+      row.others = { name: x.name.others, address: x.address.others };
+      for (const k of ['name', 'address']) if (row[k] && x[k].sure < HALF_SURE) row.unsure[k] = true;
       rows.push(row);
     }
     readZips(); guessDates();
@@ -168,7 +199,7 @@
     const has = sheets.length > 0, busy = sheets.some(s => s.state === 'open' || s.state === 'reading'), done = sheets.filter(s => s.state === 'done');
     $('add').className = (has ? 'has ' : '') + (matchMedia('(pointer: coarse)').matches ? '' : 'one');
     $('startOver').hidden = !has;
-    drawSheets(has, done);
+    keepAwake(busy); drawSheets(has, done); showLeft();
     drawDates(!busy && done.length && !datesOk, done);
     drawResults(!busy && done.length && datesOk);
   }
@@ -177,18 +208,18 @@
     const box = $('sheets');
     box.hidden = !has || (datesOk && done.length === sheets.length);
     if (box.hidden) return;
-    box.replaceChildren(el('h2', {}, plural(sheets.length, 'picture')), ...sheets.map((s, i) => {
+    box.replaceChildren(el('h2', {}, plural(sheets.length, 'picture')), waitingFor().length ? el('p', { id: 'left' }) : '', ...sheets.map((s, i) => {
       const bad = s.state === 'bad' || s.state === 'poor';
       const redo = el('button', { onclick: () => { retaking = s.id; ($('take').hidden ? $('files') : $('camera')).click(); } }, $('take').hidden ? 'Choose Another' : 'Retake Picture');
       return el('div', { className: 'sheet' }, s.thumb || el('canvas', { width: 3, height: 4 }), el('div', {},
-        s.state === 'open' || s.state === 'reading' ? el('p', {}, el('strong', {}, 'Reading picture ' + (i + 1) + '…')) : null,
+        s.state === 'open' || s.state === 'reading' ? el('p', {}, el('strong', {}, s.good ? '✓ Good picture. Reading it…' : s.warn ? 'Reading picture ' + (i + 1) + '…' : 'Checking picture ' + (i + 1) + '…')) : null,
         s.state === 'open' || s.state === 'reading' ? el('progress', { id: 'p' + s.id, max: 1, value: s.share }) : null,
         s.state === 'done' ? el('p', { className: 'good' }, el('strong', {}, s.warn ? '✓ Using this picture' : '✓ Good picture')) : null,
         bad ? el('p', { className: 'wrong' }, el('strong', {}, s.why || s.warn)) : null,
         s.state === 'done' ? el('p', {}, plural(s.found, 'row') + ' found') : null),
       el('div', { className: 'acts' }, bad ? redo : null,
-        s.state === 'poor' ? el('button', { onclick: () => { s.state = 'done'; datesOk = false; readZips(); guessDates(); draw(); } }, 'Use It Anyway') : null,
-        bad ? el('button', { onclick: () => { sheets = sheets.filter(x => x !== s); rows = rows.filter(r => r.sheet !== s.id); draw(); } }, 'Remove') : null));
+        s.state === 'poor' ? el('button', { onclick: () => { s.state = 'reading'; s.share = 0; s.timed = true; datesOk = false; ask({ type: 'use', id: s.id }); draw(); } }, 'Use It Anyway') : null,
+        bad ? el('button', { onclick: () => { ask({ type: 'drop', id: s.id }); sheets = sheets.filter(x => x !== s); rows = rows.filter(r => r.sheet !== s.id); draw(); } }, 'Remove') : null));
     }));
   }
 
@@ -260,7 +291,8 @@
     const flags = fresh ? {} : flagsOf(r), before = { ...r, unsure: { ...r.unsure } };
     const boxes = FIELDS.map(([k, name, w]) => el('div', { className: w }, el('label', {}, name,
       el('input', { type: 'text', id: 'f-' + k, value: r[k], className: flags[k] ? 'look' : '', autocomplete: 'off', spellcheck: false,
-        inputMode: k === 'fam' || k === 'zip' ? 'numeric' : 'text', onfocus: e => e.target.select() })), flags[k] ? el('p', { className: 'why' }, flags[k]) : null));
+        inputMode: k === 'fam' || k === 'zip' ? 'numeric' : 'text', onfocus: e => e.target.select() })), flags[k] ? el('p', { className: 'why' }, flags[k]) : null,
+      !fresh && !r.kept && r.others && (r.others[k] || []).length ? el('div', { className: 'maybe' }, el('span', {}, 'Or maybe'), ...r.others[k].map(t => el('button', { type: 'button', onclick: () => { $('f-' + k).value = t; } }, t))) : null));
     const last = i === ids.length - 1;
     const save = () => {
       for (const [k] of FIELDS) r[k] = Core.clean($('f-' + k).value);
@@ -323,6 +355,7 @@
   addEventListener('dragover', e => e.preventDefault());
   addEventListener('drop', e => { e.preventDefault(); if (e.dataTransfer.files.length) addFiles(e.dataTransfer.files); });
   // A browser may keep a closed page in memory; come back to an empty one instead.
+  addEventListener('visibilitychange', () => { if (!document.hidden && waitingFor().length) keepAwake(true); });
   addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
 
   startWorker(); draw();

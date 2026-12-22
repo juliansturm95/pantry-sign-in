@@ -1,4 +1,5 @@
 This app includes:
 - ONNX Runtime Web 1.17.3, Copyright (c) Microsoft Corporation, MIT License. https://github.com/microsoft/onnxruntime
-- PP-OCR text recognition model by the PaddlePaddle authors, Apache License 2.0, trimmed to plain letters and figures. https://github.com/PaddlePaddle/PaddleOCR
+- PP-OCRv6 small and medium text recognition models by the PaddlePaddle authors, Apache License 2.0, trimmed to plain letters and figures and stored at half precision. https://github.com/PaddlePaddle/PaddleOCR
 - A small figure-reading model trained for this app on the MNIST data set.
+- Lists of common first and last names (1990 Census) and street names in large metropolitan areas (TIGER/Line 2025), from the U.S. Census Bureau.

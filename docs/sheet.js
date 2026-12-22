@@ -1,8 +1,8 @@
 // Reads one photographed sign-in sheet from start to finish.
 (function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory(require('./grid.js'), require('./cells.js'), require('./reader.js'));
-  else root.Sheet = factory(root.Grid, root.Cells, root.Reader);
-})(typeof self !== 'undefined' ? self : this, function (Grid, Cells, Reader) {
+  if (typeof module === 'object' && module.exports) module.exports = factory(require('./grid.js'), require('./cells.js'), require('./reader.js'), require('./words.js'));
+  else root.Sheet = factory(root.Grid, root.Cells, root.Reader, root.Words);
+})(typeof self !== 'undefined' ? self : this, function (Grid, Cells, Reader, Words) {
   'use strict';
   const { at } = Grid;
 
@@ -72,13 +72,45 @@
   const space = s => s.replace(/([a-z]{2})(?=[A-Z][a-z])/g, (m, a, i) => /(^|\s)(Mac|De|La|Le|Di|Du|Van)$/.test(s.slice(0, i + 2)) ? m : m + ' ')
     .replace(/^(\d+)(?=[A-Za-z]{2})(?!(st|nd|rd|th)\b)/i, '$1 ');
 
-  // engine = { reader, figure(shape) -> ten chances }. progress(share) is called as rows are read.
-  async function read(photo, engine, today, progress) {
+  const SURE = 0.8, FAIR = 0.6;
+
+  // Reads one box in stages. `quick` is the small reader and `slow` the large one, which takes about six times as long,
+  // so it is asked only when the small one is unsure. Each box can be seen cleaned up or as photographed.
+  function looker(page, r, c, [quick, slow]) {
+    const clean = Cells.strip(page, r, c, 48); if (!clean) return null;
+    const raw = Cells.asIs(page, r, c, 48), seen = [];
+    const ask = async (reader, strip) => { const q = await reader.probs(strip); seen.push({ q, strip }); return q; };
+    let stage = 0;
+    return { clean, seen, more: async () => {
+      stage++;
+      if (stage === 1) { await ask(quick, clean); await ask(quick, raw); } else await ask(slow, stage === 2 ? raw : clean);
+      return stage;
+    } };
+  }
+
+  // The words that fit every look at the box best. It asks for more looks until the answer is clear.
+  async function settle(l, plan, index) {
+    for (;;) {
+      const views = l.seen.map(x => Words.fold(x.q, index)), starts = [];
+      if (views.length > 2) for (const strip of new Set(l.seen.map(x => x.strip))) { const v = views.filter((_, i) => l.seen[i].strip === strip); if (v.length > 1) starts.push(Words.blend(v, v.map(() => 1))); }
+      const r = Words.settle([...starts, ...views], views, plan, Words.SET);
+      if (l.seen.length > 3 || r.sure >= (l.seen.length > 2 ? FAIR : SURE)) return { value: Words.tidy(r.text), sure: r.sure, others: r.others.map(Words.tidy) };
+      await l.more();
+    }
+  }
+
+  // Says quickly whether a picture is good enough, before the slow reading starts.
+  function check(photo) {
     const found = locate(photo);
     if (!found) return { ok: false, reason: brightness(photo) < 75 ? 'dark' : 'table' };
-    const { page, table, big, scale } = found, crisp = crispness(big, table, scale), light = brightness(big);
-    const out = { ok: true, warn: light < 75 ? 'dark' : crisp < BLUR ? 'blur' : null, crisp, light, outline: outline(found), rows: [] };
-    const { reader } = engine, last = table.H.length - 1;
+    const crisp = crispness(found.big, found.table, found.scale), light = brightness(found.big);
+    return { ok: true, warn: light < 75 ? 'dark' : crisp < BLUR ? 'blur' : null, crisp, light, outline: outline(found) };
+  }
+
+  // engine = { readers, figure(shape) -> ten chances, names, streets(area) }. progress(share) is called as rows are read.
+  async function read(photo, engine, today, progress) {
+    const { page, table } = locate(photo), out = { rows: [] };
+    const { readers } = engine, reader = readers[0], places = [];
 
     const jobs = [];
     for (let r = 0; r < page.nRows; r++) {
@@ -90,23 +122,37 @@
     }
     let done = 0;
     for (const { r, fam } of jobs) {
-      const row = { photo: rowPhoto(page, r) }, look = async c => { const s = Cells.strip(page, r, c, 48); return s && { s, q: await reader.probs(s) }; };
+      const row = { photo: rowPhoto(page, r) }, look = async c => { const l = looker(page, r, c, readers); if (l) await l.more(); return l; };
       for (const [c, kind, shape] of [[0, 'fam', fam], [1, 'diaper', Cells.figure(page, r, 1)]]) {
         const l = shape && await look(c);
-        row[kind] = l ? Reader.number(kind, await engine.figure(shape.data), reader.text(l.q).text, reader.digitSteps(l.q)) : { value: '', sure: 1 };
+        row[kind] = { value: '', sure: 1 };
+        if (!l) continue;
+        const chances = await engine.figure(shape.data), number = () => Reader.number(kind, chances, reader.text(l.seen[0].q).text, l.seen.map(x => reader.digitSteps(x.q)));
+        row[kind] = number();
+        while (row[kind].sure < 0.9 && l.seen.length < 4) { await l.more(); row[kind] = number(); }
       }
+      const plain = {};
       for (const [c, kind] of [[2, 'name'], [3, 'address']]) {
-        const l = await look(c), t = l ? reader.text(l.q) : { text: '', sure: 0 };
-        row[kind] = { value: l && l.s.heightShare > 0.3 ? space(t.text) : '', sure: t.sure };
+        const l = await look(c);
+        plain[kind] = l && l.clean.heightShare > 0.3 ? space(reader.text(l.seen[0].q).text) : '';
+        row[kind] = { value: plain[kind], sure: 0, others: [] };
+        if (!/[a-z0-9]{2}/i.test(plain[kind])) continue;
+        if (kind === 'name') row.name = await settle(l, engine.names, reader.index); else places.push([row, l]);
       }
       const z = await look(4);
-      row.zipSteps = z && z.s.heightShare > 0.3 ? reader.digitSteps(z.q) : null;
+      if (z && z.clean.heightShare > 0.3) { await z.more(); row.zipSteps = z.seen.map(x => reader.digitSteps(x.q)); } else row.zipSteps = null;
       // Helpers often jot column totals under the table; only a name with an address counts as a family there.
-      const below = r >= page.nRows - 1, wrote = below ? /[a-z].*[a-z].*[a-z]/i.test(row.name.value) && /[a-z0-9].*[a-z0-9].*[a-z0-9]/i.test(row.address.value)
-        : /[a-z0-9]{2}/i.test(row.name.value + row.address.value) || row.fam.value;
+      const below = r >= page.nRows - 1, wrote = below ? /[a-z].*[a-z].*[a-z]/i.test(plain.name) && /[a-z0-9].*[a-z0-9].*[a-z0-9]/i.test(plain.address)
+        : /[a-z0-9]{2}/i.test(plain.name + plain.address) || row.fam.value;
       if (wrote) out.rows.push(row);
-      if (progress) progress(++done / jobs.length);
+      if (progress) progress(++done / jobs.length * 0.7);
     }
+    // The ZIP codes say which part of the country this is, and so which street names to expect.
+    const areas = new Map();
+    for (const { value } of Reader.zips(out.rows.map(r => r.zipSteps))) if (value) areas.set(value.slice(0, 3), (areas.get(value.slice(0, 3)) || 0) + 1);
+    const main = [...areas].sort((a, b) => b[1] - a[1])[0], streets = await engine.streets(main && main[1] > 2 ? main[0] : '');
+    done = 0;
+    for (const [row, l] of places) { row.address = await settle(l, streets, reader.index); if (progress) progress(0.7 + 0.3 * ++done / places.length); }
     const strips = Cells.dateStrips(page, 48), qs = [];
     for (const s of strips) qs.push(await reader.probs(s));
     out.date = reader.date(qs, today);
@@ -125,5 +171,5 @@
   }
 
   const BLUR = 0.45;
-  return { read, locate, crispness, brightness, turn, BLUR };
+  return { read, check, locate, crispness, brightness, turn, BLUR };
 });
