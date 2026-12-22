@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pantry Sign-In Sheets</title>
+<meta name="claude:search" content="Reads photos of food pantry sign-in sheets and shows a clear summary: adults, children, diaper packages by ZIP code and total cost for each date. A person adds pictures, checks doubtful entries beside the handwriting, and sees families in alphabetical order. Nothing is stored.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pantry">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Pantry Sign-In Sheets</h1>
+  <button id="startOver" class="plain" hidden>Start Over</button>
+</header>
+
+<main>
+  <p id="problem" class="notice bad" role="alert" hidden></p>
+
+  <section id="add">
+    <p class="lead" id="intro">Take or choose pictures of the sign-in sheets. The app reads them and adds everything up.</p>
+    <div class="bigs">
+      <button id="take" class="big"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 9l-3 5H7a3 3 0 00-3 3v20a3 3 0 003 3h34a3 3 0 003-3V17a3 3 0 00-3-3h-7l-3-5z"/><circle cx="24" cy="26" r="8"/></svg>Take Picture</button>
+      <button id="choose" class="big second"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="3"/><path d="M6 34l11-11 9 9 6-6 10 9"/><circle cx="33" cy="18" r="3.5"/></svg>Choose Pictures</button>
+    </div>
+    <input id="camera" type="file" accept="image/*" capture="environment" hidden>
+    <input id="files" type="file" accept="image/*" multiple hidden>
+    <p class="hint" id="hint">Lay the sheet flat in good light, and get the whole table in the picture. Names and addresses stay on this device, and everything is cleared when you close the app.</p>
+  </section>
+
+  <section id="sheets" aria-live="polite" hidden></section>
+  <section id="dates" hidden></section>
+  <section id="results" hidden></section>
+</main>
+
+<dialog id="card"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="core.js"></script>
+<script src="ziplist.js"></script>
+<script src="reader.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

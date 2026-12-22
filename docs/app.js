@@ -1,0 +1,330 @@
+// The screens. Everything lives in memory only: closing or reloading the page clears it.
+{
+  const $ = id => document.getElementById(id);
+  const PRICES = { food: 100, diaper: 10 };
+  const SURE = 0.85, MAX_SIDE = 4032;
+  const FIELDS = [['fam', '# in FAM', 'w2'], ['diaper', 'DIPER Sz', 'w2'], ['zip', 'ZIP CODE', 'w2'], ['name', 'NAME', 'w3'], ['address', 'ADDRESS', 'w3']];
+  let sheets = [], rows = [], next = 1, view = 'all', datesOk = false, retaking = null;
+
+  // Small helper so that everything read from a sheet is placed as text, never as markup.
+  const el = (tag, props, ...kids) => {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(props || {})) {
+      if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+      else if (k in e && k !== 'list') e[k] = v; else e.setAttribute(k, v);
+    }
+    e.append(...kids.filter(k => k !== null && k !== undefined && k !== false));
+    return e;
+  };
+  const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many || one + 's');
+
+  /* Reading */
+  // The page fetches the reader's parts itself, because some hosts don't let a background script load its own.
+  const PARTS = ['vendor/ort.wasm.min.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'sheet.js', 'worker.js'];
+  const get = async (f, kind) => { const r = await fetch(f); if (!r.ok) throw new Error('missing ' + f); return r[kind](); };
+  // The models are kept as text (base64), a kind of file that every host will serve.
+  const model = async name => { const t = atob(await get('model/' + name + '.txt', 'text')), b = new Uint8Array(t.length); for (let i = 0; i < b.length; i++) b[i] = t.charCodeAt(i); return b.buffer; };
+  let parts, worker = null, waiting = [];
+  const fetchParts = () => parts = parts || Promise.all([Promise.all(PARTS.map(f => get(f, 'text'))), get('vendor/ort-wasm-simd.wasm', 'arrayBuffer'),
+    model('words'), model('figures'), get('model/letters.txt', 'text')]).catch(e => { parts = null; throw e; });
+  const ask = m => { if (worker) worker.postMessage(m, [m.gray]); else waiting.push(m); };
+
+  async function startWorker() {
+    let got;
+    try { got = await fetchParts(); } catch (e) { return trouble('The reader could not start. Connect to the internet once, then open the app again.'); }
+    const [scripts, wasm, words, figures, letters] = got, url = URL.createObjectURL(new Blob([scripts.join('\n;\n')], { type: 'text/javascript' }));
+    worker = new Worker(url);
+    worker.onmessage = ({ data: m }) => {
+      if (m.type === 'fail') return trouble('The reader could not start on this device. Check that its software is up to date.');
+      const s = sheets.find(x => x.id === m.id);
+      if (!s) return;
+      if (m.type === 'progress') { s.share = m.share; const p = $('p' + s.id); if (p) p.value = m.share; return; }
+      if (m.type === 'error') { s.state = 'bad'; s.why = 'Something went wrong reading this picture.'; }
+      if (m.type === 'sheet') finish(s, m.sheet);
+      draw();
+    };
+    worker.onerror = () => trouble('The reader stopped working. Tap Start Over and try again.');
+    worker.postMessage({ type: 'warm', files: { wasm, words, figures, letters } });
+    for (const m of waiting.splice(0)) ask(m);
+  }
+  function trouble(text) { $('problem').textContent = text; $('problem').hidden = false; }
+
+  const WHY = {
+    blur: 'This picture is too blurry to read well.', dark: 'This picture is too dark to read well.',
+    table: 'I can’t see the whole table. Get all four corners of it in the picture.'
+  };
+
+  async function addFiles(list) {
+    const files = [...list], replace = retaking;
+    retaking = null;
+    if (!files.length) return;
+    datesOk = false;
+    if (replace) { sheets = sheets.filter(s => s.id !== replace); rows = rows.filter(r => r.sheet !== replace); }
+    const fresh = files.map(file => ({ id: next++, file, state: 'open', share: 0 }));
+    sheets.push(...fresh);
+    draw();
+    for (const s of fresh) {
+      try {
+        const { gray, w, h, thumb } = await openPicture(s.file);
+        if (!sheets.includes(s)) continue;
+        s.thumb = thumb; s.state = 'reading';
+        const now = new Date();
+        ask({ type: 'read', id: s.id, w, h, gray, today: Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) });
+      } catch (e) { s.state = 'bad'; s.why = 'This file could not be opened as a picture.'; }
+      s.file = null;
+      draw();
+    }
+  }
+
+  async function openPicture(file) {
+    const url = URL.createObjectURL(file), img = new Image();
+    try {
+      await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
+      const f = Math.min(1, MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
+      const w = Math.round(img.naturalWidth * f), h = Math.round(img.naturalHeight * f);
+      const c = el('canvas', { width: w, height: h }), g = c.getContext('2d', { willReadFrequently: true });
+      g.drawImage(img, 0, 0, w, h);
+      const gray = new Uint8Array(w * h);
+      for (let y = 0; y < h; y += 512) { // In bands, to keep memory low on older devices.
+        const n = Math.min(512, h - y), d = g.getImageData(0, y, w, n).data;
+        for (let i = 0, k = y * w; i < d.length; i += 4) gray[k++] = (d[i] * 299 + d[i + 1] * 587 + d[i + 2] * 114) / 1000;
+      }
+      const t = 300 / Math.max(w, h), thumb = el('canvas', { width: Math.round(w * t), height: Math.round(h * t) });
+      thumb.getContext('2d').drawImage(c, 0, 0, thumb.width, thumb.height);
+      c.width = c.height = 0;
+      return { gray: gray.buffer, w, h, thumb };
+    } finally { URL.revokeObjectURL(url); }
+  }
+
+  function picture({ w, h, data }) {
+    const c = el('canvas', { width: w, height: h }), g = c.getContext('2d'), d = g.createImageData(w, h);
+    for (let i = 0; i < data.length; i++) { d.data[i * 4] = d.data[i * 4 + 1] = d.data[i * 4 + 2] = data[i]; d.data[i * 4 + 3] = 255; }
+    g.putImageData(d, 0, 0);
+    return c.toDataURL('image/jpeg', 0.8);
+  }
+
+  // Draws the frame that was found around the table onto the small picture.
+  function frame(s, o) {
+    const c = s.thumb, spin = p => {
+      let [x, y] = p, w = o.w, h = o.h;
+      for (let k = 0; k < o.turns; k++) { [x, y] = [y, w - 1 - x]; [w, h] = [h, w]; }
+      return [x / w * c.width, y / h * c.height];
+    };
+    const g = c.getContext('2d'), pts = o.points.map(spin);
+    g.strokeStyle = '#19a35b'; g.lineWidth = 5; g.lineJoin = 'round'; g.beginPath();
+    pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.stroke();
+  }
+
+  function finish(s, r) {
+    if (!r.ok || !r.rows.length) { s.state = 'bad'; s.why = r.ok ? 'No names were found on this sheet.' : WHY[r.reason]; return; }
+    frame(s, r.outline);
+    s.warn = r.warn ? WHY[r.warn] : null; s.state = s.warn ? 'poor' : 'done'; // A poor picture counts for nothing until someone says to use it.
+    s.found = r.rows.length; s.guess = r.date; s.date = null; s.datePhoto = picture(r.datePhoto);
+    for (const x of r.rows) {
+      const row = { id: next++, sheet: s.id, photo: picture(x.photo), zipSteps: x.zipSteps, zip: '', unsure: {} };
+      for (const k of ['fam', 'diaper', 'name', 'address']) row[k] = x[k].value;
+      row.fam = Core.tidyFam(row.fam); row.diaper = Core.tidyDiaper(row.diaper);
+      for (const k of ['fam', 'diaper']) if (x[k].sure < SURE) row.unsure[k] = true;
+      rows.push(row);
+    }
+    readZips(); guessDates();
+  }
+
+  // ZIP codes on all the sheets help one another, so they are worked out again as sheets come in.
+  function readZips() {
+    const used = rows.filter(inUse);
+    Reader.zips(used.map(r => r.zipSteps)).forEach((z, i) => {
+      const r = used[i];
+      if (r.touched) return;
+      r.zip = z.value; if (z.sure < SURE) r.unsure.zip = true; else delete r.unsure.zip;
+    });
+  }
+
+  // Sheets handed in together are usually from one day, so a clear date on one helps the others.
+  function guessDates() {
+    const with_ = sheets.filter(s => s.state === 'done' && s.guess.scores), sum = with_.length && with_[0].guess.scores.map((_, k) => with_.reduce((t, s) => t + s.guess.scores[k], 0));
+    for (const s of sheets) {
+      if (s.state !== 'done' || s.dateSet) continue;
+      s.date = s.guess.scores ? (s.guess.sure > 0.97 ? s.guess.value : s.guess.days[sum.indexOf(Math.max(...sum))]) : (with_.length ? with_[0].date : '');
+    }
+  }
+
+  /* Sums */
+  const sheetOf = r => sheets.find(s => s.id === r.sheet), dayOf = r => sheetOf(r).date, inUse = r => sheetOf(r).state === 'done';
+  const days = () => [...new Set(sheets.filter(s => s.state === 'done').map(s => s.date))].sort().reverse();
+  const group = d => ({ ...PRICES, rows: rows.filter(r => inUse(r) && dayOf(r) === d) });
+  const flagsOf = r => {
+    const f = { ...Core.family(r, PRICES).flags };
+    for (const k in r.unsure) if (!f[k]) f[k] = 'I’m not sure I read this right.';
+    if (r.kept) { delete f.name; delete f.zip; }
+    return f;
+  };
+  const doubtful = list => list.filter(r => Object.keys(flagsOf(r)).length);
+  // Doubts that could change a total come first. A ZIP code only does when diapers were given.
+  const matters = r => { const f = flagsOf(r); return !!(f.fam || f.diaper || (f.zip && Core.family(r, PRICES).diapers)); };
+
+  /* Screens */
+  function draw() {
+    const has = sheets.length > 0, busy = sheets.some(s => s.state === 'open' || s.state === 'reading'), done = sheets.filter(s => s.state === 'done');
+    $('add').className = (has ? 'has ' : '') + (matchMedia('(pointer: coarse)').matches ? '' : 'one');
+    $('startOver').hidden = !has;
+    drawSheets(has, done);
+    drawDates(!busy && done.length && !datesOk, done);
+    drawResults(!busy && done.length && datesOk);
+  }
+
+  function drawSheets(has, done) {
+    const box = $('sheets');
+    box.hidden = !has || (datesOk && done.length === sheets.length);
+    if (box.hidden) return;
+    box.replaceChildren(el('h2', {}, plural(sheets.length, 'picture')), ...sheets.map((s, i) => {
+      const bad = s.state === 'bad' || s.state === 'poor';
+      const redo = el('button', { onclick: () => { retaking = s.id; ($('take').hidden ? $('files') : $('camera')).click(); } }, $('take').hidden ? 'Choose Another' : 'Retake Picture');
+      return el('div', { className: 'sheet' }, s.thumb || el('canvas', { width: 3, height: 4 }), el('div', {},
+        s.state === 'open' || s.state === 'reading' ? el('p', {}, el('strong', {}, 'Reading picture ' + (i + 1) + '…')) : null,
+        s.state === 'open' || s.state === 'reading' ? el('progress', { id: 'p' + s.id, max: 1, value: s.share }) : null,
+        s.state === 'done' ? el('p', { className: 'good' }, el('strong', {}, s.warn ? '✓ Using this picture' : '✓ Good picture')) : null,
+        bad ? el('p', { className: 'wrong' }, el('strong', {}, s.why || s.warn)) : null,
+        s.state === 'done' ? el('p', {}, plural(s.found, 'row') + ' found') : null),
+      el('div', { className: 'acts' }, bad ? redo : null,
+        s.state === 'poor' ? el('button', { onclick: () => { s.state = 'done'; datesOk = false; readZips(); guessDates(); draw(); } }, 'Use It Anyway') : null,
+        bad ? el('button', { onclick: () => { sheets = sheets.filter(x => x !== s); rows = rows.filter(r => r.sheet !== s.id); draw(); } }, 'Remove') : null));
+    }));
+  }
+
+  let apart = false; // True when the sheets are from different days and each needs its own date.
+  function drawDates(show, done) {
+    const box = $('dates');
+    box.hidden = !show;
+    if (!show) return;
+    const one = !apart && new Set(done.map(s => s.date)).size === 1, many = done.length > 1;
+    const pic = s => el('img', { src: s.datePhoto, alt: 'The date as written on the sheet' });
+    const input = (id, value, set) => el('input', { type: 'date', id, value: value || '', onchange: e => set(e.target.value) });
+    const next = () => {
+      const miss = done.find(s => !Core.validDate(s.date || ''));
+      if (miss) { const f = $(one ? 'sameDate' : 'd' + miss.id); f.classList.add('look'); f.focus(); return; }
+      for (const s of done) s.dateSet = true;
+      datesOk = true; view = days().length > 1 ? 'all' : days()[0]; draw(); scrollTo(0, 0);
+    };
+    const yes = text => el('button', { className: 'main', id: 'datesRight', onclick: next }, text);
+    if (one) box.replaceChildren(el('h2', {}, many ? 'What date is on these sheets?' : 'What date is on this sheet?'),
+      el('p', {}, 'This is my best guess. Compare it with the handwriting and change it if it is wrong.'),
+      el('div', { className: 'one-date' }, el('label', {}, 'Date', input('sameDate', done[0].date, v => { for (const s of done) { s.date = v; s.dateSet = true; } })), yes('This Date Is Right')),
+      el('div', { className: 'date-pics' }, ...done.map(pic)),
+      many ? el('button', { onclick: () => { apart = true; draw(); } }, 'These Sheets Have Different Dates') : '');
+    else box.replaceChildren(el('h2', {}, 'What date is on each sheet?'),
+      el('p', {}, 'These are my best guesses. Compare each one with the handwriting and change any that are wrong.'),
+      ...done.map(s => el('div', { className: 'day' }, pic(s), el('label', {}, 'Date on this sheet', input('d' + s.id, s.date, v => { s.date = v; s.dateSet = true; })))),
+      el('div', { className: 'acts' }, yes('The Dates Are Right'), el('button', { onclick: () => { apart = false; for (const s of done) s.date = done[0].date; draw(); } }, 'They All Have the Same Date')));
+  }
+
+  function drawResults(show) {
+    const box = $('results');
+    box.hidden = !show;
+    if (!show) return;
+    const list = days();
+    if (view !== 'all' && !list.includes(view)) view = list.length > 1 ? 'all' : list[0];
+    const groups = (view === 'all' ? list : [view]).map(group), t = Core.totals(groups);
+    const shown = groups.flatMap(g => g.rows), doubts = doubtful(shown), first = doubts.filter(matters), check = first.length ? first : doubts, top = Math.max(1, ...t.zips.map(z => z.count));
+    const sum = (name, n, c) => el('div', { className: c || '' }, el('dt', {}, name), el('dd', {}, String(n)));
+    const cell = (r, f, k, label, text, num) => el('td', { className: (num ? 'n ' : '') + (f[k] ? 'look' : ''), 'data-l': label }, text);
+    box.replaceChildren(
+      list.length > 1 ? el('div', { className: 'tabs' }, ...[['all', 'All Dates'], ...list.map(d => [d, Core.shortDate(d)])].map(([v, n]) =>
+        el('button', { 'aria-pressed': String(view === v), onclick: () => { view = v; draw(); } }, n))) : '',
+      el('h2', {}, view === 'all' ? 'All dates together' : Core.longDate(view)),
+      check.length ? el('div', { className: 'notice go' }, el('p', {}, el('strong', {}, plural(check.length, 'row') + (check.length === 1 ? ' needs' : ' need') + ' a quick look.'), first.length ? ' The totals may change as you check them.' : ' These won’t change the totals.'),
+        el('button', { className: 'main', onclick: () => openCard(check.map(r => r.id), 0) }, 'Check Them Now')) : el('p', { className: 'good' }, el('strong', {}, '✓ Every number has been checked or read clearly.')),
+      el('dl', { className: 'sums' }, sum('Families', t.families), sum('Adults', t.adults), sum('Children', t.children), sum('Diaper packages', t.diapers), sum('Total cost', Core.money(t.cost), 'wide')),
+      el('p', { className: 'sum-line' }, plural(t.families, 'family', 'families') + ' × ' + Core.money(PRICES.food) + ' of food, plus ' + plural(t.diapers, 'diaper package') + ' × ' + Core.money(PRICES.diaper)),
+      el('h3', {}, 'Diaper packages by ZIP code'),
+      t.zips.length ? el('ul', { className: 'zips' }, ...t.zips.map(z => { const bar = el('i', {}); bar.style.width = z.count / top * 100 + '%'; return el('li', {}, el('span', {}, z.zip), bar, el('b', {}, String(z.count))); })) : el('p', {}, 'No diapers were given.'),
+      ...groups.flatMap((g, i) => [
+        el('h3', {}, view === 'all' ? 'Families on ' + Core.longDate(list[i]) : 'Families, A to Z by last name'),
+        el('p', { className: 'count' }, 'Names and addresses are the app’s best reading. Tap a family to see the handwriting and fix anything.'),
+        el('table', {}, el('thead', {}, el('tr', {}, ...['Name', 'Address', 'ZIP code'].map(h => el('th', {}, h)), ...['# in family', 'Diaper size', 'Adults', 'Children', 'Cost'].map(h => el('th', { className: 'n' }, h)))),
+          el('tbody', {}, ...[...g.rows].sort(Core.compareRows).map(r => {
+            const x = Core.family(r, PRICES), f = flagsOf(r);
+            return el('tr', { onclick: () => openCard([r.id], 0) }, el('td', { className: f.name ? 'look' : '' }, el('button', {}, Core.clean(r.name) || 'No name')),
+              cell(r, f, 'address', 'Address', Core.clean(r.address)), cell(r, f, 'zip', 'ZIP code', r.zip || '–'),
+              cell(r, f, 'fam', '# in family', r.fam || '?', 1), cell(r, f, 'diaper', 'Diaper size', r.diaper || '–', 1),
+              cell(r, f, '', 'Adults', String(x.adults), 1), cell(r, f, '', 'Children', String(x.children), 1), cell(r, f, '', 'Cost', Core.money(x.cost), 1));
+          }))),
+        el('button', { className: 'under', onclick: () => addFamily(view === 'all' ? list[i] : view) }, 'Add a Family by Hand')]),
+      el('p', { className: 'under' }, el('button', { onclick: () => { datesOk = false; draw(); $('dates').scrollIntoView(); } }, list.length > 1 ? 'Change the Dates' : 'Change the Date')));
+  }
+
+  /* Fixing one family */
+  function openCard(ids, i, fresh) {
+    const card = $('card'), r = rows.find(x => x.id === ids[i]);
+    if (!r) { if (card.open) card.close(); return draw(); }
+    const flags = fresh ? {} : flagsOf(r), before = { ...r, unsure: { ...r.unsure } };
+    const boxes = FIELDS.map(([k, name, w]) => el('div', { className: w }, el('label', {}, name,
+      el('input', { type: 'text', id: 'f-' + k, value: r[k], className: flags[k] ? 'look' : '', autocomplete: 'off', spellcheck: false,
+        inputMode: k === 'fam' || k === 'zip' ? 'numeric' : 'text', onfocus: e => e.target.select() })), flags[k] ? el('p', { className: 'why' }, flags[k]) : null));
+    const last = i === ids.length - 1;
+    const save = () => {
+      for (const [k] of FIELDS) r[k] = Core.clean($('f-' + k).value);
+      if (Core.isBlank(r)) rows = rows.filter(x => x !== r);
+      r.fam = Core.tidyFam(r.fam); r.diaper = Core.tidyDiaper(r.diaper); r.zip = Core.tidyZip(r.zip);
+      r.unsure = {}; r.touched = r.kept = true;
+      if (FIELDS.some(([k]) => r[k] !== before[k]) && !fresh) toast('Saved', () => { Object.assign(r, before, { kept: before.kept, touched: before.touched }); });
+      draw();
+    };
+    const go = e => { e.preventDefault(); save(); if (last) card.close(); else openCard(ids, i + 1); };
+    card.replaceChildren(el('form', { onsubmit: go },
+      ids.length > 1 ? el('p', { className: 'count' }, (i + 1) + ' of ' + ids.length) : null,
+      el('h2', {}, fresh ? 'Add a family' : ids.length > 1 ? 'Does this match the handwriting?' : 'Fix this family'),
+      r.photo ? el('div', { className: 'rowpic' }, el('div', {}, el('img', { src: r.photo, alt: 'This row as written on the sheet' })), el('div', { className: 'rest' }, el('img', { src: r.photo, alt: '' }))) : null,
+      el('div', { className: 'fields' }, ...boxes),
+      el('div', { className: 'foot' }, el('div', { className: 'acts' },
+        el('button', { type: 'button', className: 'danger', onclick: () => {
+          const at = rows.indexOf(r); rows.splice(at, 1);
+          if (!fresh) toast('Family removed', () => { rows.splice(at, 0, r); });
+          draw(); if (last) card.close(); else openCard(ids, i + 1);
+        } }, fresh ? 'Cancel' : 'Remove This Row'),
+        ids.length > 1 ? el('button', { type: 'button', onclick: () => card.close() }, 'Stop for Now') : fresh ? null : el('button', { type: 'button', onclick: () => card.close() }, 'Cancel')),
+      el('button', { className: 'main' }, last ? 'Save' : 'Correct, Next'))));
+    if (!card.open) card.showModal();
+    card.scrollTop = 0;
+    const first = FIELDS.find(([k]) => flags[k]);
+    if (first) $('f-' + first[0]).focus({ preventScroll: true }); else if (!fresh) card.querySelector('.main').focus({ preventScroll: true });
+  }
+
+  function addFamily(day) {
+    const r = { id: next++, sheet: sheets.find(s => s.date === day && s.state === 'done').id, name: '', address: '', zip: '', fam: '', diaper: '', unsure: {}, zipSteps: null, touched: true };
+    rows.push(r); openCard([r.id], 0, true);
+  }
+  $('card').addEventListener('close', () => { rows = rows.filter(r => !Core.isBlank(r) || r.photo); draw(); });
+
+  let timer;
+  function toast(text, undo) {
+    clearTimeout(timer);
+    $('toast').replaceChildren(el('span', {}, text), el('button', { onclick: () => { undo(); $('toast').hidden = true; draw(); } }, 'Undo'));
+    $('toast').hidden = false;
+    timer = setTimeout(() => { $('toast').hidden = true; }, 9000);
+  }
+
+  function startOver() {
+    if ($('card').open) $('card').close();
+    waiting = [];
+    if (worker) { worker.terminate(); worker = null; startWorker(); }
+    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw();
+  }
+
+  $('take').hidden = !matchMedia('(pointer: coarse)').matches;
+  $('take').onclick = () => { retaking = null; $('camera').click(); };
+  $('choose').onclick = () => { retaking = null; $('files').click(); };
+  for (const id of ['camera', 'files']) $(id).onchange = e => { addFiles(e.target.files); e.target.value = ''; };
+  $('startOver').onclick = () => {
+    $('card').replaceChildren(el('h2', {}, 'Clear everything?'), el('p', {}, 'All pictures and numbers on the screen will be erased.'),
+      el('div', { className: 'foot' }, el('button', { onclick: () => $('card').close() }, 'Go Back'), el('button', { className: 'main', onclick: startOver }, 'Yes, Clear It')));
+    $('card').showModal();
+  };
+  addEventListener('dragover', e => e.preventDefault());
+  addEventListener('drop', e => { e.preventDefault(); if (e.dataTransfer.files.length) addFiles(e.dataTransfer.files); });
+  // A browser may keep a closed page in memory; come back to an empty one instead.
+  addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
+
+  startWorker(); draw();
+  if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
