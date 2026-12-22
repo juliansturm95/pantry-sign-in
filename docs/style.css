@@ -122,3 +122,4 @@ dialog::backdrop { background: #0c1f15b0; }
 .date-pics img { width: 100%; max-width: 480px; border-radius: 8px; border: 1px solid var(--line); display: block; }
 .away { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 #coming { margin: 18px 0; }
+#version { margin: 28px 0 0; font-size: 15px; color: #5a655f; }

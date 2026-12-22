@@ -1,5 +1,7 @@
 // The screens. Everything lives in memory only: closing or reloading the page clears it.
-{
+// A function, not a bare block: Safari 16 loses the variables of a bare block once its functions are called from outside.
+(() => {
+  'use strict';
   const $ = id => document.getElementById(id);
   const PRICES = { food: 100, diaper: 10 };
   const SURE = 0.85, HALF_SURE = 0.7, MAX_SIDE = 4032;
@@ -403,7 +405,9 @@
     for (const w of [worker, leaving]) if (w) w.terminate();
     worker = leaving = null;
     picking = null; $('coming').hidden = true; step('');
-    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw(); touched = false; renew();
+    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw(); touched = false;
+    for (const id of ['sheets', 'dates', 'results', 'card', 'toast']) $(id).replaceChildren();
+    renew();
   }
 
   $('take').hidden = !matchMedia('(pointer: coarse)').matches;
@@ -424,6 +428,11 @@
   addEventListener('visibilitychange', () => { if (!document.hidden && waitingFor().length) keepAwake(true); });
   addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
 
+  // Nothing may fail silently: whoever is holding the device can read this out.
+  const fault = what => trouble('Something went wrong in the app. Please send this to the person who set it up: ' + what);
+  addEventListener('error', e => { if (e.message) fault(e.message + ' (' + e.lineno + ')'); });
+  addEventListener('unhandledrejection', e => fault(String(e.reason && e.reason.message || e.reason)));
+
   sayRestart(); draw();
   addEventListener('pagehide', () => step('')); // Closed or reloaded on purpose.
   if ('serviceWorker' in navigator && isSecureContext) {
@@ -433,4 +442,4 @@
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) { newer = true; renew(); } });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
   }
-}
+})();

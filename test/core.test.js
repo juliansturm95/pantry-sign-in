@@ -51,3 +51,8 @@ test('0, a dash or none means no diapers, and NB counts as one package', () => {
 test('dates that do not exist are refused', () => {
   assert.equal(C.validDate('2026-02-30'), false); assert.equal(C.validDate('2026-12-16'), true);
 });
+
+test('the version on the screen matches the stored copy', () => {
+  const read = f => require('fs').readFileSync(require('path').join(__dirname, '../docs/', f), 'utf8');
+  assert.equal(/Version (\d+)/.exec(read('index.html'))[1], /pantry-(\d+)/.exec(read('sw.js'))[1]);
+});
