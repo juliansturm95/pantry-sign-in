@@ -164,7 +164,7 @@
   // `streets` is a stored list, or pairs of [street, how much of it there is].
   function streetPlan(streets) {
     const street = list((typeof streets === 'string' ? parse(streets) : streets).map(([w, n]) => [w, Math.pow(n, 0.4)])); street.phrases = true;
-    const kind = list(Object.entries({ ave: 30, avenue: 4, dr: 20, drive: 5, st: 12, street: 4, rd: 10, road: 4, ln: 8, lane: 4, ct: 7, court: 3, pl: 6, place: 3, blvd: 7, way: 2, cir: 2, ter: 2, apt: 6, fl: 1, unit: 1, a: 1, b: 1, c: 1, d: 1 }));
+    const kind = list(Object.entries({ ave: 30, avenue: 4, dr: 20, drive: 5, st: 12, street: 4, rd: 10, road: 4, ln: 8, lane: 4, ct: 7, court: 3, pl: 6, place: 3, blvd: 7, way: 2, cir: 2, ter: 2, apt: 6, fl: 1, flr: 0.5, unit: 1, '1st': 0.5, '2nd': 0.5, '3rd': 0.2, a: 1, b: 1, c: 1, d: 1 }));
     const side = list(Object.entries({ n: 4, s: 4, e: 2, w: 3, north: 1, south: 1, east: 0.5, west: 0.5 }));
     return { known: 0.98, stages: { number: figures(), side, street, kind }, start: [['number', 0.97], ['street', 0.03]],
       next: { number: [['street', 0.88], ['side', 0.12]], side: [['street', 1]], street: [['kind', 1]], kind: [['kind', 1]] }, end: { number: 0.02, side: 0.01, street: 0.45, kind: 0.7 } };

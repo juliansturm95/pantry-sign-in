@@ -2,7 +2,7 @@
 {
   const $ = id => document.getElementById(id);
   const PRICES = { food: 100, diaper: 10 };
-  const SURE = 0.85, HALF_SURE = 0.5, MAX_SIDE = 4032;
+  const SURE = 0.85, HALF_SURE = 0.7, MAX_SIDE = 4032;
   const FIELDS = [['fam', '# in FAM', 'w2'], ['diaper', 'DIPER Sz', 'w2'], ['zip', 'ZIP CODE', 'w2'], ['name', 'NAME', 'w3'], ['address', 'ADDRESS', 'w3']];
   let sheets = [], rows = [], next = 1, view = 'all', datesOk = false, retaking = null;
 

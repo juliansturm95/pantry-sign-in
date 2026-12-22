@@ -1,36 +1,36 @@
-10th	ave,st	43201:0-1;43210:2-4;43212:8-9;43219:7,r-u
-11th	ave,st	43201:0-4,8-9;43210:0-2;43211:4-a;43212:8-9;43215:0-3;43219:7,r-u,w-y
-12th	ave,st	43201:0-4;43210:0-5;43211:7-c;43219:7,d-h,r-w
-13th	ave,st	43201:0-4;43211:8-b;43219:d,r-w
-14th	ave	43201:0-4;43211:8-b;43219:s-u
-15th	ave	43201:0-4;43211:9-d
-16th	ave	43201:0-4;43211:9-d;43219:e-i
-17th	ave,st	43201:0-4;43203:0-3;43205:0-5;43206:6-e;43207:e-g;43210:0-4;43211:5-e;43219:e-l,s-y
+10th	ave,st|We	43201:0-1;43210:2-4;43212:8-9;43219:7,r-u
+11th	ave,st|Ewn	43201:0-4,8-9;43210:0-2;43211:4-a;43212:8-9;43215:0-3;43219:7,r-u,w-y
+12th	ave,st|Ew	43201:0-4;43210:0-5;43211:7-c;43219:7,d-h,r-w
+13th	ave,st|E	43201:0-4;43211:8-b;43219:d,r-w
+14th	ave|E	43201:0-4;43211:8-b;43219:s-u
+15th	ave|E	43201:0-4;43211:9-d
+16th	ave|E	43201:0-4;43211:9-d;43219:e-i
+17th	ave,st|esnw	43201:0-4;43203:0-3;43205:0-5;43206:6-e;43207:e-g;43210:0-4;43211:5-e;43219:e-l,s-y
 182a		43230:z-10
-18th	st,ave	43201:0-4;43203:1-3;43205:0-6;43206:6-e,h;43207:e-h;43210:0-2;43211:8-e
-19th	ave,st	43201:2-4;43205:1-2;43207:e-m;43210:0-2;43211:8-e;43219:8-9
+18th	st,ave|Senw	43201:0-4;43203:1-3;43205:0-6;43206:6-e,h;43207:e-h;43210:0-2;43211:8-e
+19th	ave,st|eswn	43201:2-4;43205:1-2;43207:e-m;43210:0-2;43211:8-e;43219:8-9
 1o		43221:2
-1st	ave,st	43123:v-10,13-15;43201:0-5,7;43212:9-j;43215:2-3,5
-20th	st,ave	43201:2-4;43203:0-4;43205:0-2;43207:f-i;43211:5-e;43219:8-9
-21st	st,ave	43203:0-3;43205:0-2;43211:8-e;43219:8-9
-22nd	st,ave	43203:0-3;43205:1-7;43206:7-e;43211:9-f,ju;43219:8-9
+1st	ave,st|We	43123:v-10,13-15;43201:0-5,7;43212:9-j;43215:2-3,5
+20th	st,ave|ens	43201:2-4;43203:0-4;43205:0-2;43207:f-i;43211:5-e;43219:8-9
+21st	st,ave|esn	43203:0-3;43205:0-2;43211:8-e;43219:8-9
+22nd	st,ave|Sen	43203:0-3;43205:1-7;43206:7-e;43211:9-f,ju;43219:8-9
 22o		43110:20
-23rd	ave,st	43211:a-f;43219:8-9,g-i
-24th	ave	43211:a-f;43219:g-i
-25th	ave	43211:b-f;43219:f-i
+23rd	ave,st|En	43211:a-f;43219:8-9,g-i
+24th	ave|E	43211:a-f;43219:g-i
+25th	ave|E	43211:b-f;43219:f-i
 261a		43123:o
-26th	ave	43211:9-f;43219:f-i
+26th	ave|E	43211:9-f;43219:f-i
 287a		43123:20
-2nd	ave,st	43054:0;43123:x-12;43201:0-8;43212:9-e;43215:2-3;43217:1z
-3rd	ave,st	43054:0;43123:x-15;43201:0-8;43206:6-9;43207:d-j,l-m;43212:6-k;43215:0-7
-4th	st,ave	43123:x-10;43201:0-m;43202:m-q;43206:4-5,a-d;43207:d-j,o-q;43215:0-8;43219:b,d-g,r-u;43224:17-1a
-5th	ave,st	43201:0-f;43204:n-q,u;43206:4-8;43207:d-e,h-j,l-r;43212:7-l;43215:0-5,l-n;43219:9,b-1f
-6th	ave,st	43201:0-4,8-e;43212:9-f;43215:0-4,7-8;43219:q-x
-7th	ave,st	43201:0-4;43207:n-q;43212:9,c-f;43219:n-o,r-u,w-10
-8th	st,ave	43201:0-6;43206:d;43207:d-j,w-10;43212:8-9;43219:t-u
-9th	ave,st	43201:0-4,7-a;43206:5-7;43207:j-k;43210:3;43212:8-9;43215:0-2;43219:r-t
+2nd	ave,st|we	43054:0;43123:x-12;43201:0-8;43212:9-e;43215:2-3;43217:1z
+3rd	ave,st|wsen	43054:0;43123:x-15;43201:0-8;43206:6-9;43207:d-j,l-m;43212:6-k;43215:0-7
+4th	st,ave|nsew	43123:x-10;43201:0-m;43202:m-q;43206:4-5,a-d;43207:d-j,o-q;43215:0-8;43219:b,d-g,r-u;43224:17-1a
+5th	ave,st|ewsn	43201:0-f;43204:n-q,u;43206:4-8;43207:d-e,h-j,l-r;43212:7-l;43215:0-5,l-n;43219:9,b-1f
+6th	ave,st|nwe	43201:0-4,8-e;43212:9-f;43215:0-4,7-8;43219:q-x
+7th	ave,st|Ew	43201:0-4;43207:n-q;43212:9,c-f;43219:n-o,r-u,w-10
+8th	st,ave|wes	43201:0-6;43206:d;43207:d-j,w-10;43212:8-9;43219:t-u
+9th	ave,st|eswn	43201:0-4,7-a;43206:5-7;43207:j-k;43210:3;43212:8-9;43215:0-2;43219:r-t
 a	ave,st	43207:v-w;43217:i-k;43223:8
-a perham	st	43203:7-8
+a perham	st|E	43203:7-8
 aaron	dr	43228:y-10
 abba	st	43081:1o
 abberton	ct	43026:1d-1e
@@ -74,7 +74,7 @@ academy woods	dr	43230:0-2
 acadia	pl	43068:l
 acapulco	pl	43081:1i
 acarie	dr	43219:r-s,14
-access	rd	43217:25-2b
+access	rd|S	43217:25-2b
 accomodation	ave	43211:f
 acela	st	43235:23
 acevedo	ct	43235:v-1h
@@ -196,7 +196,7 @@ albrook	dr	43228:1b
 alburn	dr	43207:8-9
 alcantara	dr	43219:14
 alchester manor		43017:1
-alcott	rd	43207:0-3
+alcott	rd|Ew	43207:0-3
 alcoy	dr	43227:g-i
 alden	ave	43201:3-4
 aldengate	dr	43119:6-8
@@ -221,7 +221,7 @@ alexia	ct	43004:7
 alfie	pl	43213:1l
 alfred	ct	43221:y-z
 algean	dr	43110:1e-1g
-algonquin	ave	43204:0-4
+algonquin	ave|ns	43204:0-4
 alice	dr	43081:1n-1q
 alice rita	st	43228:0-2,12
 alicias	way	43026:18-19
@@ -451,7 +451,7 @@ arbory hill	ct	43017:2b-2c
 arbrook		43228:1i-1j
 arbury	ln,ct,way	43224:q-r,15-16
 arbutus	ave	43123:13-16
-arcadia	ave	43202:0-5;43207:2-i;43211:6-7
+arcadia	ave|E	43202:0-5;43207:2-i;43211:6-7
 arcadian	ave	43026:1k-1l
 arcaro	dr,ct	43230:a-b
 archdale	ln	43214:1b-1d
@@ -469,7 +469,7 @@ arden forest	ln	43223:j-k
 ardenlee	ct	43017:1q
 ardenrun	way	43219:j
 ardleigh	rd	43221:h-i
-ardmore	rd,way	43016:1p-1q;43209:0-3
+ardmore	rd,way|sn	43016:1p-1q;43209:0-3
 ardwell	dr	43110:1u-1v
 ardwick	rd	43220:e-i
 arendell	ct,pl	43231:t,19
@@ -540,7 +540,7 @@ ashberry village	ct,dr	43228:a-b,1i
 ashbourne	rd,pl	43209:0-3
 ashbrook	rd	43110:0-4,22-23,35-36
 ashburnham	dr	43230:c
-ashburton	rd	43213:0-7;43227:7-b
+ashburton	rd|Sn	43213:0-7;43227:7-b
 ashbury	rd	43231:o-q
 ashby	rd	43209:s-t
 ashcombe	ct	43054:1z-20
@@ -761,7 +761,7 @@ baneberry	ave,ct,dr	43235:l,1i-1j
 bangasi	rd	43081:1n-1o
 bangle	ct	43016:15-16
 bangor	ct	43235:1i,1l
-bank	st,dr	43206:6-8;43215:5;43220:m-n
+bank	st,dr|n	43206:6-8;43215:5;43220:m-n
 bankview	dr	43228:6-8
 banneker	st	43110:1f
 bannen trail	dr	43110:13-14
@@ -834,7 +834,7 @@ barstone	ct	43123:n-o
 bartfield	dr	43207:6-7
 barth	aly	43206:7-8
 barthel	ave	43227:13-14
-barthman	ave	43207:0-4
+barthman	ave|Ew	43207:0-4
 bartle	dr	43207:15
 bartles	ave	43017:25-26
 bartlett	rd,ct	43068:1s-1z
@@ -865,7 +865,7 @@ baumock burn	dr	43235:a-b
 bausch	rd	43119:1l-1r
 bauvier	st	43220:1f
 baxter	dr	43227:f-g
-bay	dr,ct	43227:15;43231:r-s
+bay	dr,ct|n	43227:15;43231:r-s
 bay brook	dr	43110:1p-1q
 bay club	cir	43228:d-g,1a
 bay forest	dr	43110:1g-1k
@@ -922,7 +922,7 @@ beaty	st	43110:0-1
 beaucroft	ct	43231:1b-1c
 beaufort	ln	43214:0-1
 beaujolais		43119:9-b
-beaumont	rd,ave	43214:0-7;43221:n-o;43224:i-k;43229:1d-1e
+beaumont	rd,ave|ew	43214:0-7;43221:n-o;43224:i-k;43229:1d-1e
 beauregard	blvd	43123:i-j
 beauty rose	ave	43081:14-15
 beautyview	ct	43214:6-7
@@ -932,7 +932,7 @@ beaver head	ct	43230:1k
 beaver lake	dr	43123:1p-1r
 beaverbrook	dr,ct	43230:4-6
 beavercreek	blvd	43068:b-c
-beck	st	43110:0;43206:1-7;43215:0
+beck	st|Ew	43110:0;43206:1-7;43215:0
 beckenham	ct	43230:1e
 becket	ave	43235:g-h
 beckley	st,ln	43017:2-3;43230:z-10
@@ -957,7 +957,7 @@ beechrun	rd	43213:1,15-16
 beechton	rd	43232:10-13
 beechtree	rd	43213:0-4,14
 beechview	dr	43085:9-b,1m-1n
-beechwold	blvd,dr	43214:0-7;43224:15
+beechwold	blvd,dr|Ew	43214:0-7;43224:15
 beechwood	rd,ave,ct	43026:1l;43213:0-1,4-8;43227:8-d
 beehive	ln	43230:17
 beeler	dr	43068:d-e
@@ -1266,7 +1266,7 @@ blaine	dr	43227:e-f
 blair	ave	43110:1f-1g
 blair house	ct	43235:d
 blairfield	dr	43214:1a-1b
-blake	ave	43202:0-2;43211:c-g;43219:g-i
+blake	ave|Ew	43202:0-2;43211:c-g;43219:g-i
 blakeford	dr	43017:0-1
 blakehope	dr	43219:t-u
 blakely	ct	43068:1u
@@ -1301,7 +1301,7 @@ blendonbrook	ln	43230:1l-1m
 blendonplace	dr	43230:1k
 blendonridge	dr	43230:1k
 blenheim	rd	43214:0-7;43224:9-a
-blenkner	st	43206:1-5;43215:0
+blenkner	st|Ew	43206:1-5;43215:0
 blessing	dr	43065:2e-2f
 blessington	ct	43017:1z
 blickling	dr	43017:1s-1t
@@ -1590,7 +1590,7 @@ brett	ln,ct	43207:l,17
 bretton	rd,pl	43211:n-o;43219:e-g
 bretton woods	dr	43231:o-u
 brevoort	rd	43214:0-5
-brewers	st	43215:0
+brewers	st|ew	43215:0
 brewster	dr	43232:1d-1e
 brewton	dr	43081:z
 brexton	pl	43212:c-d
@@ -1634,7 +1634,7 @@ brickwall		43213:1f
 brickwood	dr	43026:17-18
 bricor	dr	43110:12-14
 bride water	blvd	43235:1z-22
-bridge	st,ln	43016:1x-1y;43017:0-3
+bridge	st,ln|We	43016:1x-1y;43017:0-3
 bridge park	ave	43017:18-19
 bridge water	blvd	43235:20-21
 bridgeford	dr	43081:4-6
@@ -1672,7 +1672,7 @@ bright	rd	43016:12-1b
 bright star	ct	43228:9-a
 brightgold	ln	43110:13
 brightington	dr	43017:u-v
-brighton	rd	43202:0-3;43224:7-8,e-g
+brighton	rd|e	43202:0-3;43224:7-8,e-g
 brighton hill	ln	43016:1j-1k
 brightstone	dr	43068:5
 brightwell	ln	43230:11
@@ -1680,7 +1680,7 @@ brigids close	dr	43017:1n-1p
 brimfield	ct,rd	43229:i-k
 brimley	pl	43081:a
 brindley	pl	43230:1l
-brinker	ave	43204:0-a
+brinker	ave|Sn	43204:0-a
 brinkley	ct	43235:1k-1l
 brinkman	dr	43123:p-10
 brinkton	dr	43231:y-z
@@ -1711,7 +1711,7 @@ brixshire	dr	43026:18-1b
 brixston	dr,ct	43026:1b-1d,1i-1j
 brixton	rd	43221:m-p
 brixton park	ave	43235:1u
-broad	st,aly	43004:1j,1z-24,29-2b;43068:1t-1v,20-21,27-2c;43081:2-3;43119:1j,1l-2g;43203:f-i;43204:0,m-z;43205:4,7-f;43209:j-w;43213:w-20;43215:0-7;43222:7-g;43223:g-m;43228:z-1k
+broad	st,aly|ew	43004:1j,1z-24,29-2b;43068:1t-1v,20-21,27-2c;43081:2-3;43119:1j,1l-2g;43203:f-i;43204:0,m-z;43205:4,7-f;43209:j-w;43213:w-20;43215:0-7;43222:7-g;43223:g-m;43228:z-1k
 broad pointe	pl	43213:0
 broad stripes	ave	43119:1p-1q
 broadacre	dr	43065:2d-2e
@@ -1719,12 +1719,12 @@ broadhurst	dr	43213:17-1a
 broadland	ln	43213:0
 broadlawn	ave	43228:0-1
 broadleaf	ln,ct	43224:p,z-10
-broadleigh	rd	43209:0-4,6-a
+broadleigh	rd|Sn	43209:0-4,6-a
 broadmeadows	blvd	43214:0-6
 broadmoor	ave	43209:u-w;43213:x-y
 broadstone	cir	43004:0-1
 broadview	rd,ave,ter	43212:9-g;43230:14-1l,2c
-broadway	ave,pl	43081:0-3;43123:s-19;43214:y
+broadway	ave,pl|ew	43081:0-3;43123:s-19;43214:y
 broadwell	ct	43119:1o-1p
 broadwyn	dr	43068:20-25
 brock	st	43017:1t-1u
@@ -1897,10 +1897,10 @@ burbridge	ln	43026:k
 burcale	dr	43119:1l
 burdett	dr,ct	43232:w,1f-1g
 burgandy	ln	43232:o-p
-burgess	ave	43204:0-8
+burgess	ave|Sn	43204:0-8
 burgoyne	ct,ln	43220:k-m,1f
 burgstresser	ct	43110:23
-burgundy	pl	43068:c
+burgundy	pl|S	43068:c
 burke	cir	43054:1k-1l
 burkeshire	dr	43232:19-1a
 burkey	ave,ct	43068:f-g,23-25
@@ -1969,7 +1969,7 @@ cactus	ct	43081:1q-1r
 cadbury	dr,ct	43230:2-3
 cadell	rd	43232:y-z
 cadence	dr	43119:2d
-cadet	dr	43119:2e
+cadet	dr|ns	43119:2e
 cadillac	ct	43232:15
 cadmore	dr	43016:1j
 cadmus	dr	43228:1a-1b
@@ -1996,7 +1996,7 @@ caledonia	dr	43081:1k-1l
 calgary	dr,ct	43229:f-h,1t
 calhoon	dr,ct	43026:1d-1g
 calico	ct	43026:1c-1e;43065:i
-california	ave	43202:0-2
+california	ave|we	43202:0-2
 calimero	dr	43224:x-y
 calkin	ln	43230:4-5
 call	rd	43004:22-23
@@ -2044,8 +2044,8 @@ camp chase	dr	43204:x-y
 campbell	ave	43222:7-8;43223:8-d
 campden lakes	blvd	43016:29-2a
 campton	ct	43068:27
-campus	rd,oval,pl	43054:1s-1t,1z-23;43201:0
-campus view	blvd	43235:0-4
+campus	rd,oval,pl|W	43054:1s-1t,1z-23;43201:0
+campus view	blvd|ew	43235:0-4
 camrose	ct	43230:2
 camshire	ct	43004:0-1
 canaan	cir	43017:1t-1v
@@ -2096,7 +2096,7 @@ cantigern	dr	43235:23
 canton	ave	43207:17-18
 cantwell	ct	43068:1-2
 canvasback	ln	43215:g-i
-canyon	dr	43214:1-4
+canyon	dr|n	43214:1-4
 canyon bluff	dr	43110:v-w
 canyon cove	rd	43119:2d-2e
 canyon creek	dr	43016:1m-1o
@@ -2112,7 +2112,7 @@ cape henry	dr	43228:7-8,1m
 cape hope		43026:14
 cape lilac	ct	43026:18
 capistrano	way	43123:11
-capital	st	43205:7-9,b-c;43215:0-6;43222:7-e
+capital	st|we	43205:7-9,b-c;43215:0-6;43222:7-e
 capital park	ct	43224:t
 capitol park	ct	43224:t
 capitol view	dr,pl	43203:4-5,a
@@ -2220,20 +2220,20 @@ casado	dr	43213:1r
 cascade	ct,dr	43123:c-f;43204:d,t
 cascade creek	ct	43026:p-1h
 cascara	dr	43119:d-e
-case	rd	43017:t-y;43224:f-m,12;43235:e-i,k-13
+case	rd|W	43017:t-y;43224:f-m,12;43235:e-i,k-13
 cashel	ct	43017:24-27
 cashion	dr	43026:1c-1f
 casper	ave	43026:t-v
 caspersan	ct	43017:24
 cass creek	ct	43125:11-12
-cassady	ave,ct,pl	43207:p-s;43209:0-5,c;43219:5-r,t
+cassady	ave,ct,pl|Ns	43207:p-s;43209:0-5,c;43219:5-r,t
 cassady village	trl	43219:u
 cassey	st	43026:v-w
 cassill	st,ct	43220:i-j,18-1a
-cassingham	rd	43209:0-b
+cassingham	rd|Sn	43209:0-b
 castel	dr	43125:13-15
 castile	ln	43081:2-3
-castle	rd,ct	43068:2;43207:0-1
+castle	rd,ct|we	43068:2;43207:0-1
 castle crest	dr	43085:l-m
 castle pines	dr	43230:3-4;43235:1h-1i
 castle rock	dr	43110:1o-1p
@@ -2316,7 +2316,7 @@ center ridge	ln	43110:11
 center woods	dr	43214:5-6
 centerpoint	dr,pkwy	43123:u-y;43125:1g-1i
 centner	ln	43232:1h-1i
-central	ave	43081:0-2;43123:x-10;43222:0-2,d;43223:1-5,f-g
+central	ave|sn	43081:0-2;43123:x-10;43222:0-2,d;43223:1-5,f-g
 central college	rd	43054:1k-2c;43081:c-d,14-1m
 central park	dr,pl	43231:q-r,1m-1p
 century	dr	43211:k-o;43219:k
@@ -2340,7 +2340,7 @@ chamberlin	rd	43140:2g-2i
 chambers	rd,ave,cir	43212:7-f;43221:a;43223:o
 chambersburg	rd	43207:2-4
 champaign	dr	43004:26-28
-champion	ave	43203:1-6;43205:0-7;43206:7-e;43207:e-k,w-11
+champion	ave|Sn	43203:1-6;43205:0-7;43206:7-e;43207:e-k,w-11
 chancel	dr	43235:25
 chancellor	dr	43123:13-1d
 chancery	way	43219:3-4
@@ -2359,7 +2359,7 @@ chantilly	st	43207:x-z
 chantry	dr,ct,blvd	43220:1a-1b;43232:1j-1n
 chanwick	dr	43119:1l-1n
 chaparral	rd	43235:20-22
-chapel	st	43205:9;43215:0-6
+chapel	st|we	43205:9;43215:0-6
 chapel hill	ct	43228:3
 chapel stone	rd	43004:26-2a
 chapel way	ct	43016:1q
@@ -2403,7 +2403,7 @@ charterhouse	ct	43081:9
 chartridge	dr,ct	43110:10-11,1v
 chartwell	rd	43220:p-q
 chartwood		43004:1-2
-chase	rd,ave	43204:0-4;43214:0-6
+chase	rd,ave|ns	43204:0-4;43214:0-6
 chase mills	dr	43081:1k
 chase run		43119:1l-1m
 chaseley	ct	43081:d
@@ -2453,7 +2453,7 @@ cherokee rose	dr	43081:d,1s-1t
 cherri park	sq	43081:0
 cherrington	rd,ct	43081:0-7
 cherroy	dr	43068:1r-1s
-cherry	st,aly,rd	43081:0-1;43125:0-1,3-6;43205:7-b,d-i;43215:0-6;43222:7-8;43223:8-9;43230:4-6
+cherry	st,aly,rd|ew	43081:0-1;43125:0-1,3-6;43205:7-b,d-i;43215:0-6;43222:7-8;43223:8-9;43230:4-6
 cherry bend		43110:1t-1v
 cherry blossom	dr	43125:1e
 cherry bluff	ct	43230:1d-1e
@@ -2496,12 +2496,12 @@ cheshire commons	ct	43229:j
 cheslea green		43054:14,1e
 chesley	rd,ct	43017:w,1v-1w
 chester	rd,ave	43219:8-9;43221:o-r;43231:p-r
-chesterfield	rd,ct	43209:0-4,6-9,t-u
+chesterfield	rd,ct|Sn	43209:0-4,6-9,t-u
 chestershire	rd	43204:5-b
 chesterton	sq,ln	43229:b-e,1n-1o
 chesterview	dr,ct	43119:8,1j-1k
 chesterville	dr,ct	43110:2-4
-chestnut	st	43215:0-1
+chestnut	st|E	43215:0-1
 chestnut farms	loop	43123:f-h
 chestnut grove	dr,ct	43004:6-8,26
 chestnut oak	way	43228:p-q
@@ -2599,7 +2599,7 @@ city park	ave	43206:6-d;43207:d-e;43215:4-5
 citygate	dr	43218:n;43219:k-p
 cityview	ct	43123:f-g
 civic	pl	43123:w-y
-civic center	dr	43215:0-3
+civic center	dr|Sn	43215:0-3
 civitas	ave	43215:6-7
 clabber	rd	43207:13-15
 clacton	ct	43026:m
@@ -2647,7 +2647,7 @@ clearfield	ln	43016:1l
 clearfork	ln	43081:1c-1d
 clearhurst	dr	43229:1v-1x
 clearpiont	ct	43227:u-v
-clearview	ave	43085:0-5;43220:y-10,12-14;43221:x-y
+clearview	ave|ew	43085:0-5;43220:y-10,12-14;43221:x-y
 clearwater	dr	43232:z-13
 cleeve hill		43017:w
 cleggan	st	43110:13-14
@@ -2658,7 +2658,7 @@ clemson	st	43230:3-4
 cleophus kee	blvd	43211:f
 clermont	rd	43209:s-t;43227:u-w
 clermonte	dr	43110:1f
-cleveland	ave	43081:0-9,1y-21,25-27;43123:w-10;43201:7-c;43211:d-r;43215:0-6;43224:q-18,1e;43231:18-1q,1v-1w
+cleveland	ave|s	43081:0-9,1y-21,25-27;43123:w-10;43201:7-c;43211:d-r;43215:0-6;43224:q-18,1e;43231:18-1q,1v-1w
 cleveland innis	plz	43224:j-k
 clevelawn	pl	43224:t-u
 cliff	ct	43204:d-e
@@ -2835,7 +2835,7 @@ colhasset	ln	43220:h
 colin	ct	43229:j
 colister	dr	43016:15-16
 colleen	ct	43221:w
-college	ave,st,rd	43081:0-d;43125:0-3;43209:5-i;43210:1,g-k
+college	ave,st,rd|ew	43081:0-d;43125:0-3;43209:5-i;43210:1,g-k
 college crest	rd	43081:5-7
 college hill	dr	43221:e-g
 college park	dr	43209:g-i
@@ -2870,11 +2870,11 @@ colts gate	dr	43054:1l
 colts neck	rd	43004:m-t
 coltview	ct	43026:1b
 columbard	way	43230:1j-1k
-columbia	ave,st,pl	43026:13-15;43209:0-5;43219:6-7
+columbia	ave,st,pl|ns	43026:13-15;43209:0-5;43219:6-7
 columbian	ave	43223:1-7
 columbine	ct	43230:1g
-columbus	st,ave,dr	43109:1n-1o;43110:0-1;43123:p-x;43126:9-b;43146:b;43206:0-e,g-h;43209:q-s,w-x
-columbus airport	rd	43207:a-d
+columbus	st,ave,dr|ew	43109:1n-1o;43110:0-1;43123:p-x;43126:9-b;43146:b;43206:0-e,g-h;43209:q-s,w-x
+columbus airport	rd|S	43207:a-d
 columbus marysville	rd	43017:0-3
 columbusnewark	rd	43004:1j,1z-24,29-2b;43068:27-2b;43213:1y-20
 columbussandusky	rd	43085:5-a,1l-1n,1t-21,26;43215:0,2b;43235:21-2c
@@ -2896,7 +2896,7 @@ commonwealth	dr	43004:e-f
 commonwealth park		43209:m-o
 community	way	43026:19-1a
 community park	dr	43229:b-e
-como	ave	43202:0-6;43224:7-b
+como	ave|Ew	43202:0-6;43224:7-b
 compson	ln	43209:3-4
 compton	dr	43219:x-y
 comstock	dr	43232:1d-1e
@@ -2940,7 +2940,7 @@ convair	dr	43119:h-i
 converse	ct	43026:1k-1l
 conway	dr	43227:11-13
 coogan	pl	43016:1j-1k
-cooke	rd,way	43214:0-8,16-17;43224:8-l
+cooke	rd,way|Ew	43214:0-8,16-17;43224:8-l
 coolbrook	dr	43026:19-1c
 coolidge	ave	43228:0-1
 cooper	rd	43081:1-2,6-7,1k-1q,1w-20;43231:1r-1v
@@ -3118,7 +3118,7 @@ creekside	pkwy,dr	43137:l-p,r-1d,1k;43223:g-i
 creekside green	dr	43230:1
 creekstone	ln	43004:29-2b
 creekview	pl,ct	43068:k-l;43123:k-n
-creekway	ct,dr	43207:o-p;43230:b
+creekway	ct,dr|ns	43207:o-p;43230:b
 creekwillow	pl	43123:o-s
 creekwood	ave	43223:10
 creekwood estates	dr	43004:s-t
@@ -3269,7 +3269,7 @@ cutter	ct	43235:d-e
 cutters edge	ct	43016:23-24
 cutwater	ln	43026:19-1a
 cuyahoga	ct	43210:5-7
-cypress	ave,ln	43123:13-15;43222:0-2;43223:1-5;43230:a
+cypress	ave,ln|Sn	43123:13-15;43222:0-2;43223:1-5;43230:a
 cypress chase		43228:1h-1k
 cypress club	way	43219:y-13
 cypress creek	dr,ct	43228:m-13
@@ -3291,7 +3291,7 @@ daisy	ln	43204:t-u
 daisy trail	dr	43123:1k-1m
 daisyfield	dr	43219:h-i
 dajana	dr	43081:1o-1q
-dakar	rd	43081:1m-1p
+dakar	rd|ew	43081:1m-1p
 dakota	ave	43222:0-1;43223:1-4
 dalcross	pl	43110:1v
 dale	ave,dr	43004:0;43017:17-1d,1u-1v;43209:l-v;43213:v-x
@@ -3368,11 +3368,11 @@ david	ct,ave,rd	43017:1t-1u;43068:21;43081:0-1;43224:u
 davidson	rd,dr	43026:u-1l;43068:e-h
 davidson run	dr,ct	43026:13,1c-1d
 davington	dr	43017:29-2b
-davis	ave,rd	43026:1t-24;43207:j-k;43222:0-4
+davis	ave,rd|sn	43026:1t-24;43207:j-k;43222:0-4
 dawes	dr	43207:y
 dawn	dr,ct	43123:17-18,1j-1v;43232:10-11
 dawnlight	ave	43211:l-o
-dawson	ave	43209:0-5,a;43219:5-8,q
+dawson	ave|Sn	43209:0-5,a;43219:5-8,q
 day	ct	43081:0-1
 daylily	ct	43123:i-j
 dayspring	dr	43026:z-12
@@ -3471,7 +3471,7 @@ delno	ave	43224:b-c
 delowe	st	43123:o-p
 delport	way	43232:z
 delray	rd	43207:0-2
-delta	dr,loop	43016:1q-1t;43214:1-3,12
+delta	dr,loop|n	43016:1q-1t;43214:1-3,12
 delta marine	dr	43068:u-v
 demaret	ln	43228:f-g
 deming	ave	43202:n-r
@@ -3519,7 +3519,7 @@ descent	ct	43026:u
 deserette	ct,ln	43224:w-x
 desert	ln	43016:1i
 desert willow	dr	43004:b
-deshler	ave	43206:0-f;43227:v-12
+deshler	ave|Ew	43206:0-f;43227:v-12
 desmond	ct	43017:1l
 detroit	ave	43201:1-2
 devaney	ct	43230:z-10
@@ -3588,7 +3588,7 @@ dobbs	ave	43004:a-b
 dobson	sq	43229:e-f,1s-1t
 dockside	ct	43026:z-10
 dodd	dr	43210:f
-dodridge	st	43202:0-4
+dodridge	st|We	43202:0-4
 doe run		43223:h
 doeskin	ct	43085:24
 doewood	ct,st	43229:1p-1q
@@ -3604,7 +3604,7 @@ dolomite	dr,ct	43230:11-12,1a
 dolores	dr	43123:p-q
 domain	dr	43230:13-14
 dominick	ct	43017:1z-20
-dominion	blvd	43214:0-7
+dominion	blvd|Ew	43214:0-7
 don walter	ln	43235:d-e
 donahey	st	43235:c-d
 donahue	ct	43235:1y-1z,js
@@ -3659,7 +3659,7 @@ double eagle	dr	43081:1g
 doubletree	ave	43229:1s-1u
 douglas	st,dr	43212:e-f;43230:1
 douglasfir	dr	43004:3
-douglass	st	43205:0,8
+douglass	st|S	43205:0,8
 doulton	ct	43228:7
 dovalon	pl	43119:6
 dove	dr	43219:d-f
@@ -3692,7 +3692,7 @@ drayton park	ct	43212:h
 dresden	st	43211:k-q;43224:r-17
 dressage	trce	43004:8-9
 drew	ave	43235:g-k,1r
-drexel	ave	43207:j-k;43209:0-5;43219:6-8
+drexel	ave|ns	43207:j-k;43209:0-5;43219:6-8
 driffield	ct	43221:1c
 drifton	dr	43227:18-19
 driftwood	rd	43229:1i-1j
@@ -3724,7 +3724,7 @@ dublin arbor	ln	43017:s-v
 dublin bay	dr	43110:13-14
 dublin center	dr	43017:1t-1w
 dublin falls		43221:1c-1d,26
-dublin granville	rd	43017:11-17,19;43054:0-1,18-19,1m-1u,1y-28;43081:x-11,16-1l,1q-1r;43085:0-k,z-10;43229:5-p,s,w-y;43231:p-x;43235:n-11
+dublin granville	rd|ew	43017:11-17,19;43054:0-1,18-19,1m-1u,1y-28;43081:x-11,16-1l,1q-1r;43085:0-k,z-10;43229:5-p,s,w-y;43231:p-x;43235:n-11
 dublin industrial	ln	43016:1p-1r
 dublin park	dr	43016:1p-1y
 dublin village	dr	43017:1x-1y
@@ -3754,11 +3754,11 @@ dunbarton	rd	43230:1-4
 dunbridge	st	43224:15-16
 dunbrooke	ct	43228:16-17
 dunbury	dr	43228:5
-duncan	st	43202:0-3
+duncan	st|Ew	43202:0-3
 dunchurch	rd	43230:2-3
 dundee	ave,ct,pl	43227:f-h,14-1b
 dundrum	dr	43016:13
-dunedin	rd	43214:0-5;43224:9-b,g-i
+dunedin	rd|Ew	43214:0-5;43224:9-b,g-i
 dunfield	ln	43232:1i-1j
 dunfold	dr	43221:t
 dunford	ct,dr	43221:t
@@ -4023,7 +4023,7 @@ ellis brook	dr	43016:1k-1l
 ellis nook	dr	43054:1s
 ellison	st	43203:4
 ellsworth	ave	43206:8-f;43207:i-j
-elm	st,ave,rd	43110:0;43119:1q;43123:u-14;43125:4-9;43209:m-s;43213:5,10-11;43215:0-2;43217:0;43235:7-8
+elm	st,ave,rd|ew	43110:0;43119:1q;43123:u-14;43125:4-9;43209:m-s;43213:5,10-11;43215:0-2;43217:0;43235:7-8
 elm bluff	way	43213:1n-1o
 elm creek	dr,ct	43123:f-g,o
 elm grove	ct	43026:1k-1l
@@ -4085,7 +4085,7 @@ engadine	ave	43223:e-f
 englander	ct	43085:4
 engle	dr	43207:y
 englecrest	dr	43110:1h-1j
-engler	st	43205:7-8,c-d,g;43215:0-5
+engler	st|E	43205:7-8,c-d,g;43215:0-5
 englewood	dr	43219:m-p
 english	rd,way	43201:4;43207:n-q
 english lavender	pl	43026:18
@@ -4125,7 +4125,7 @@ esplanade	st	43221:1h-1k
 esquire	dr	43110:p,z-12
 essen	pl	43081:6
 essex	ave,rd	43201:b-d;43211:d-e;43221:e-h
-essex gate	dr,rd	43016:25-26
+essex gate	dr,rd|s	43016:25-26
 essington	dr	43017:t-v
 estate view	dr	43004:1t-1v
 estates	ln,pl	43068:0,2;43224:13-14
@@ -4144,7 +4144,7 @@ euclaire	ave	43209:5-b
 euclid	ave	43201:0-1
 eugene	ave	43123:p-r
 eulalia	ave	43224:y-z
-eureka	ave,blvd	43204:0-a;43223:a-d
+eureka	ave,blvd|sn	43204:0-a;43223:a-d
 eurogrey	ct	43004:27-28
 eva	ln	43227:h-i
 evaline	dr	43224:c-f
@@ -4163,7 +4163,7 @@ eventing	way	43026:1i-1k
 everbrook	dr	43026:1k
 everby	way	43232:t,10
 everest	way	43231:1j-1k
-everett	aly,ave	43213:0-1,5-7;43215:0-1
+everett	aly,ave|sn	43213:0-1,5-7;43215:0-1
 evergreen	ter,rd,cir	43085:4-5;43207:a-h;43228:0-6
 everle	blvd	43123:p
 everson	rd	43232:w-y,1i
@@ -4199,7 +4199,7 @@ faircrest	rd	43229:1p-1t
 fairdale	ave	43081:0-3
 fairfax	dr,rd,ave	43207:j-k;43220:q-r,14-16;43221:k-m
 fairfax loop	dr	43004:26-27
-fairfield	st,ave,pl	43110:0-1;43203:4-5;43223:2,m
+fairfield	st,ave,pl|e	43110:0-1;43203:4-5;43223:2,m
 fairford	ct	43081:4-5
 fairgarth	cir	43207:u
 fairgate	pl,ave	43206:e-g
@@ -4340,7 +4340,7 @@ ferntree	rd	43219:i-j
 fernwood	ave	43123:m-o;43212:c-g
 ferrell	pl	43204:z-10
 ferris	rd	43224:f-r
-ferris park	dr	43224:o-q
+ferris park	dr|ns	43224:o-q
 fescue	dr	43026:1j-1k
 festival	ln	43017:r-s
 ficus	dr	43085:7-8
@@ -4458,7 +4458,7 @@ forest ash	ln	43229:1k-1l
 forest birch	ln	43229:1k-1l
 forest brook	ct	43065:26
 forest cedar	ct	43229:j
-forest creek	dr	43223:9-a,m-n
+forest creek	dr|sew	43223:9-a,m-n
 forest creek circle	dr	43223:m-o
 forest edge	dr	43230:11-14
 forest elm	ln,ct	43229:j,1k-1l
@@ -4542,7 +4542,7 @@ foxtrail	cir,ct,pl	43081:2-5
 foxwood	dr	43230:3-5
 foxworth	dr,pl	43231:r-s
 fraley	dr,ct	43235:j-k,1k
-frambes	ave	43201:0-2
+frambes	ave|E	43201:0-2
 framingham	cir	43224:u-v
 framington	dr	43224:v-x
 frances	pl,ct	43201:b-f;43230:6
@@ -4554,7 +4554,7 @@ francisco	rd,ct,pl	43220:b-i,1d-1e
 francisco glen	dr	43220:1d
 francisco glenn	dr	43220:1d
 frank	rd,st,aly	43125:2-3;43207:3-4;43223:7-m
-frankfort	st,sq	43206:0-5,g-h
+frankfort	st,sq|Ew	43206:0-5,g-h
 franklin	ave,st,ln	43017:0-3;43026:1g-1i;43081:1;43085:0-4,7-8;43110:0-2;43123:14-15;43205:6-j;43209:j-p;43215:5-6;43223:o-p;43229:e-f
 franklin park		43205:0-1,e-k;43209:j-k
 frankrefugee	expy	43207:3-4
@@ -4595,7 +4595,7 @@ frisbee	dr	43224:b-d
 frisco	dr	43026:1f-1h
 friston	blvd	43026:j-k
 frobisher	ave	43017:u-v
-front	st	43123:12-14;43125:0-2;43206:6-d;43207:d-e;43215:0-6
+front	st|sn	43123:12-14;43125:0-2;43206:6-d;43207:d-e;43215:0-6
 frontenac	pl	43085:2-3
 frost	ave	43228:19-1c
 frusta	dr	43207:1c-1d
@@ -4604,7 +4604,7 @@ fullen	rd	43229:d-f
 fuller	dr	43214:1c-1d
 fullerton	dr	43232:1d-1i
 fulmar	dr	43017:24-25
-fulton	st	43205:7-k;43215:0-4;43227:a,w,y-z,11-14,17
+fulton	st|Ew	43205:7-k;43215:0-4;43227:a,w,y-z,11-14,17
 fultonham	dr	43081:1m-1n
 funston	ct,pl	43232:y-z,1b-1c
 furlong	rd	43204:a-b
@@ -4680,7 +4680,7 @@ gardenview	pl	43016:22
 gardenway	ct	43230:1e-1f
 gardner	rd	43119:g-z
 garey valley	ave	43004:a
-garfield	ave,pl	43203:0-5,7;43205:0-1
+garfield	ave,pl|ns	43203:0-5,7;43205:0-1
 garland	pl	43220:1c-1d
 garling	ave	43223:f-g,4i
 garmouth	ct	43221:1f-1g
@@ -4700,7 +4700,7 @@ gary lee	dr	43230:1-3
 garylane	dr	43017:x-y
 garywood	ave	43227:e-f
 gatehouse	dr,ln	43213:9,1g-1h;43235:6-9
-gates	st	43206:0-g
+gates	st|Ew	43206:0-g
 gateshead	way,ct	43081:3-a
 gateside	ct	43230:2
 gatestone	ln	43235:22-23
@@ -4716,7 +4716,7 @@ gault	st	43205:c-j
 gaver	ln	43223:k-l
 gavin	ln	43220:15-16
 gavinley	way	43220:n
-gay	st,rd	43123:1r-22;43146:1o-1r;43203:8-a;43215:0-6;43222:6-b
+gay	st,rd|we	43123:1r-22;43146:1o-1r;43203:8-a;43215:0-6;43222:6-b
 gayle	dr	43219:o-p,t;43230:5
 gaylord	pl	43232:k-l
 gaymon	dr	43026:1f-1g
@@ -4768,7 +4768,7 @@ gibbs	dr	43207:y
 gibbstone	dr	43204:10-12
 gibson	dr,rd,pl	43068:b;43081:0-1;43207:q-s
 gideon	ln	43219:u-w
-gift	st	43215:0-2
+gift	st|Sn	43215:0-2
 gilbert	st	43205:3-7;43206:7-e
 gilcrest	ave	43207:a-b
 gilead	ct	43119:d
@@ -4896,7 +4896,7 @@ glenton	dr	43054:1o
 glenview	blvd,ct	43081:4;43204:n-p
 glenvillage	dr	43016:1n-1p
 glenwillow	blvd	43119:1p-1q
-glenwood	ave,dr,way	43026:r;43081:0;43222:0-1;43223:0-5
+glenwood	ave,dr,way|Sn	43026:r;43081:0;43222:0-1;43223:0-5
 glenwood spring	ct	43228:18
 glenworth	ct	43119:1o-1p
 gleska	dr	43219:t-u
@@ -4937,11 +4937,11 @@ goldstone	dr	43123:1m-1o
 goldthread	ct	43026:15-16
 golf green	dr	43224:q,s
 golfview	ct,ln,pl	43119:b;43123:c-d;43235:27-28
-goodale	blvd,st	43212:7-j;43215:0-7
+goodale	blvd,st|we	43212:7-j;43215:0-7
 goodheart	ct	43054:1a-1b
 goodman	st	43123:19-1b
 goodman meadows	dr	43026:v
-goodrich	sq	43054:23-25
+goodrich	sq|sn	43054:23-25
 goose falls	dr	43002:1j;43016:1i-1j
 gorden farms	pkwy	43016:1y
 gordon	cir	43235:23
@@ -4960,7 +4960,7 @@ gosport	pl	43054:g-h
 goss	pl	43068:e
 gossamer	ct	43081:1r-1s
 gothic	ct	43230:1
-gould	rd	43209:0-6,t;43219:6-7
+gould	rd|Ns	43209:0-6,t;43219:6-7
 governor	ct	43229:i
 governors	pl	43203:0-1
 governors club	blvd	43219:10-11
@@ -5004,7 +5004,7 @@ granite falls	dr	43004:1x-1y
 granite peak	dr	43123:13
 granite pointe	dr	43213:1p-1s;43230:1o-1p
 graniteway	ln	43229:f-h
-grant	ave,st	43026:14-15,1i;43123:x-10;43201:8-f;43206:5-9;43215:0-4
+grant	ave,st|ns	43026:14-15,1i;43123:x-10;43201:8-f;43206:5-9;43215:0-4
 grant henry	dr	43054:1x
 grant park	ave	43004:28-2a
 grant run	pl	43123:1n-1p
@@ -5052,7 +5052,7 @@ greatmoor	st	43219:t-u
 grebus	rd	43207:1b-1d
 gredle	dr	43026:n-1f
 greeley	dr	43119:a-b,1l
-green	st,ave,dr	43125:1-4;43222:0-3;43228:1g-1h;43230:c
+green	st,ave,dr|sn	43125:1-4;43222:0-3;43228:1g-1h;43230:c
 green acres	dr	43081:0
 green apple	ave	43229:n-o
 green arbor	ln	43017:t-u
@@ -5116,13 +5116,13 @@ greenville	rd	43223:f-h
 greenway	ave	43203:f-h;43219:3,i-l
 greenwich	st,ln	43085:5-7,1j,1m;43123:12;43211:m-r;43224:h,n,q-t,x-10
 greenwold	ct	43235:3
-greenwood	ave,ct,rd	43201:0-3;43213:5-6,1e
+greenwood	ave,ct,rd|ew	43201:0-3;43213:5-6,1e
 grenada	rd	43207:8-9
 grenadine	way	43235:3
-grener	ave	43228:0-5
+grener	ave|Sn	43228:0-5
 grenoble	rd	43221:e-h
 grenville	dr	43231:19-1a
-gresham	rd	43204:b-d,s-t
+gresham	rd|n	43204:b-d,s-t
 grey abby	ct	43017:2a
 grey field		43004:1-2
 grey fox	dr	43230:v-w
@@ -5157,7 +5157,7 @@ grosse point	dr	43232:r-s
 groton	dr,pl	43081:0-1;43213:6-7
 grotto	ct	43235:23-24
 grouse	ct	43123:16-17
-grove	st,path,dr	43026:13;43081:0-1;43119:j;43125:4-5;43203:7;43215:3-7;43227:x-13;43230:6,b-c;43232:x-y
+grove	st,path,dr|sn	43026:13;43081:0-1;43119:j;43125:4-5;43203:7;43215:3-7;43227:x-13;43230:6,b-c;43232:x-y
 grove city	rd	43123:y-1q,1x
 grove oaks	ct	43123:l-m
 grove pointe	dr	43125:1b-1c
@@ -5169,14 +5169,14 @@ groveport east	rd	43207:w-10
 groves	rd	43232:12-1c
 groveton	way	43068:1x
 grovewood	dr	43207:b-f
-grubb	st	43215:0-2
+grubb	st|Sn	43215:0-2
 grumwell	st	43201:1
 gudrun	rd	43202:2-3
 guernsey	ave,pl	43204:1-4,t
 guffey	dr	43123:v-w
 guilder	st	43065:2c,2g-2h
 guildhall	dr	43209:j-k
-guilford	rd,ave	43221:e-k;43222:0-2;43223:3-4
+guilford	rd,ave|ns	43221:e-k;43222:0-2;43223:3-4
 guinevere	dr	43229:1t-1u
 guinness	ct	43017:1g-1h
 gulane	ct	43017:2d
@@ -5227,7 +5227,7 @@ hagan	ct	43016:1f
 hager	ct	43230:7
 hagerman	dr	43235:l-m
 hagerty	dr	43210:0-1
-hague	ave	43204:0-i,z
+hague	ave|Ns	43204:0-i,z
 haig	pt	43219:q-s
 haines	ave	43212:d-e
 halcyon	pl	43054:1d,1y-21
@@ -5264,7 +5264,7 @@ haltonia	dr	43228:9-a
 halyard	ct	43065:q,2f-2g
 hambrick	st	43228:18-19
 hamden	way,ct	43017:u-v;43228:1c-1d
-hamilton	rd,ave,ct	43026:1e-1f;43081:1-2,1n,1p-1r,1t-1v;43125:y-z,11-13,16-1n;43203:0-5;43211:f-s;43213:0-9;43219:4-6,9;43224:s-w;43227:a-i;43230:0-d,1b-1n;43232:j-10,1h
+hamilton	rd,ave,ct|sn	43026:1e-1f;43081:1-2,1n,1p-1r,1t-1v;43125:y-z,11-13,16-1n;43203:0-5;43211:f-s;43213:0-9;43219:4-6,9;43224:s-w;43227:a-i;43230:0-d,1b-1n;43232:j-10,1h
 hamilton park e	svc rd	43203:0
 hamilton square	blvd	43125:13-16
 hamler	dr	43110:1u-1v
@@ -5278,7 +5278,7 @@ hampshire	rd	43209:s-u;43221:j
 hampstead	dr,ln	43229:h-o,1n-1o
 hampsted	sq,ct	43054:1c-22
 hampsted village center	way	43054:1f-1g
-hampton	rd,ln,cors	43016:1q;43026:1n-1o;43068:0-2;43081:1m-1n;43123:g;43213:0-7;43220:1f-1g;43227:7-c;43232:r-t
+hampton	rd,ln,cors|s	43016:1q;43026:1n-1o;43068:0-2;43081:1m-1n;43123:g;43213:0-7;43220:1f-1g;43227:7-c;43232:r-t
 hampton green	pl	43016:1q
 hampton hills	ln	43054:20-21
 hampton park		43081:0-3
@@ -5323,7 +5323,7 @@ harbour mist	dr	43123:h
 harbridge	ct	43081:9-a
 hard	rd	43016:6,n-14,18;43235:6-11
 hardesty	dr,pl,ct	43204:a-b,n-p
-harding	rd,dr	43209:0-4;43228:z-11
+harding	rd,dr|sn	43209:0-4;43228:z-11
 hardman	dr	43119:1
 hardtack	ct	43230:7
 hardwell	dr	43026:1j-1k
@@ -5354,7 +5354,7 @@ harr	ct	43231:1b
 harran	ave	43235:c-d
 harriet	st	43110:1i;43125:1i-1j
 harrington	dr,ct	43229:g-i,1p
-harris	ave	43204:0-b
+harris	ave|Sn	43204:0-b
 harrisburg	pike,rd	43123:i-1o;43146:1o-2b;43223:6-i
 harrisburg georgesville	rd	43123:v-1z
 harrisburg london	rd	43146:1o-2b
@@ -5369,7 +5369,7 @@ harshaw	dr	43207:18
 harshman	dr,ct	43068:v-w,1t-1u
 harston	ave	43207:18-19
 hart	rd	43223:6-d
-hartford	st,ave,ct	43085:0-1,5-a,1l;43222:0-2
+hartford	st,ave,ct|ns	43085:0-1,5-a,1l;43222:0-2
 hartford village	blvd	43228:6-a,1h-1l
 hartfordshire	ln	43081:2-3
 hartig	dr	43123:f-h,1b
@@ -5549,12 +5549,12 @@ hemlock	st,ave	43217:i-j;43229:m-n
 hemlock edge	dr	43026:t-v
 hemlock ravine		43004:2-3
 hemmingford	dr	43110:1s-1t
-hempstead	rd,ct	43081:0-1t
+hempstead	rd,ct|Sn	43081:0-1t
 hempwood	dr	43229:d-f
 hemrich	dr	43110:22-23
 hemston	dr,ct	43230:3-5
 hemswell	ct	43227:h-i
-henderson	rd,sq	43214:0-9,h,m;43220:9-14
+henderson	rd,sq|we	43214:0-9,h,m;43220:9-14
 henderson heights	rd	43220:1d-1f
 hendrix	dr	43123:g-l
 hendron	rd,way,ln	43125:10-1h,1p
@@ -5613,7 +5613,7 @@ hibernia	dr	43232:1j-1n
 hibiscus	ct	43081:1r
 hickman	rd	43224:14-16
 hickok	dr	43085:8
-hickory	st,ln,dr	43081:3-4;43119:1s-1t;43125:5;43215:0-1;43223:e-f
+hickory	st,ln,dr|ew	43081:3-4;43119:1s-1t;43125:5;43215:0-1;43223:e-f
 hickory bluff	dr	43213:5
 hickory brook	way	43213:1m-1n
 hickory chase	way	43026:19-1a
@@ -5647,7 +5647,7 @@ hidkory brook	way	43213:1n
 hierarch	ct	43123:l
 higbee	dr	43207:8-9,11-12,1w
 higgins	pl	43016:o
-high	st	43017:0-3,1o-1p;43054:0-1;43085:5-a,1j-1n,1t-21,26;43109:t-u;43110:0-3,u-v;43119:i-k;43126:9-b;43137:1e-1z;43201:9-m;43202:n-y;43206:6-d;43207:4,d-14,19-1m,1o-1t;43210:g-l;43214:y-1j;43215:0-9,2b;43230:0-1;43235:21-2c
+high	st|Ns	43017:0-3,1o-1p;43054:0-1;43085:5-a,1j-1n,1t-21,26;43109:t-u;43110:0-3,u-v;43119:i-k;43126:9-b;43137:1e-1z;43201:9-m;43202:n-y;43206:6-d;43207:4,d-14,19-1m,1o-1t;43210:g-l;43214:y-1j;43215:0-9,2b;43230:0-1;43235:21-2c
 high arbor	dr	43119:1j-1k
 high creek	dr	43223:y-10
 high cross	blvd	43235:21-23
@@ -5666,7 +5666,7 @@ highgate	ave,dr	43085:2-5;43224:15-16
 highglade	dr	43026:1e-1f
 highgrove		43054:0
 highgrove farms		43054:0
-highland	ave,st,dr	43085:0-3,1v-1w;43110:1-2;43123:x-z;43201:7,9-g;43204:4;43214:5-7;43215:6-8;43220:7-b;43223:0-8
+highland	ave,st,dr|s	43085:0-3,1v-1w;43110:1-2;43123:x-z;43201:7,9-g;43204:4;43214:5-7;43215:6-8;43220:7-b;43223:0-8
 highland bluff	dr	43125:11-13
 highland farms		43230:1h
 highland meadows	dr,ct	43026:18-19,1e-1f
@@ -5730,7 +5730,7 @@ hiner	rd	43137:f;43146:a-k
 hines	rd	43230:6-9,v-z,19
 hingham	ln	43224:o-q
 hinkle	ave	43207:1-2,i
-hinman	ave	43207:0-5
+hinman	ave|Ew	43207:0-5
 hinsdale	ct	43085:3-4
 hinsel	dr	43232:t-u
 hirst	dr	43207:y
@@ -5798,7 +5798,7 @@ holtzman	ave	43205:3-6
 holyoke	ln	43231:1k
 holyrood	ct	43017:27-29
 holywell	dr	43017:1o-1p
-home	rd,st	43081:0-2;43123:k-s
+home	rd,st|ew	43081:0-2;43123:k-s
 home acre	dr	43229:b-e;43231:d-e,o-q
 home park	dr	43054:1p-1q
 homebridge	dr	43026:q
@@ -5830,7 +5830,7 @@ hope	ave,aly,pl	43206:6-8;43212:a-d;43223:l-m
 hopewell	st,ct	43017:20
 hopkins	ave	43223:e-j
 horizon	dr	43235:22-23
-horizons	dr	43204:10;43220:14,1e
+horizons	dr|w	43204:10;43220:14,1e
 hornsea	dr	43065:2g
 horseshoe falls	dr	43002:1f;43016:1f-1g
 horsham	dr	43123:f,r-t
@@ -5841,23 +5841,23 @@ hoskins	way	43213:3
 hospital	dr	43016:1w-24
 hoss	ln	43016:1q
 hostas	ln	43235:1h-1i
-hoster	st	43215:0-1
+hoster	st|Ew	43215:0-1
 hotchkiss	st	43123:n-p
 houchard	rd	43002:1i,1l-1n;43016:1j-1q,1w
 houston	dr	43207:u-v
 hove	rd	43221:h-i
-howard	st,rd,ave	43004:1q;43085:0-1;43201:7-a;43207:m-r
+howard	st,rd,ave|e	43004:1q;43085:0-1;43201:7-a;43207:m-r
 howell	dr,ct	43081:27-28
 howey	rd	43211:i-s;43224:s-x
 howland	dr	43230:3-5
 howth	pl	43110:1j
 hoxton	ct	43220:m-n
-hubbard	rd,ave,dr	43119:0-e,2f-2g;43215:0-3,8
+hubbard	rd,ave,dr|we	43119:0-e,2f-2g;43215:0-3,8
 hubbardton	pl	43068:t-u
 huber village	blvd	43081:0-4
 huckleberry	ct	43026:19-1a
 hudgins	ct	43228:c
-hudson	st	43202:0-5;43211:5-m;43219:u-x
+hudson	st|Ew	43202:0-5;43211:5-m;43219:u-x
 hudson bay	way	43232:n-o
 hudson reserve	way	43081:1q
 hughes	st	43203:1-2
@@ -5899,7 +5899,7 @@ hurd	rd	43207:w-y
 hurley	ct	43230:a
 hurlingham	rd	43068:1s-1t
 hurlock	ln	43119:6-8
-huron	ave	43204:0-5
+huron	ave|sn	43204:0-5
 hutchinson	st,ave	43085:1p-1q;43235:0-4
 hutchinstone	rd	43232:1j-1k
 hutchman	dr	43026:l
@@ -5971,8 +5971,8 @@ inkwell	ct	43081:e
 inlet	dr	43232:1h-1i
 inn	rd	43232:t-u
 innbrook	pl	43235:24
-innerbelt		43215:9,b;43222:8-9,b-c
-innis	ave,rd	43207:0-5,a-d;43224:j-v
+innerbelt	|W	43215:9,b;43222:8-9,b-c
+innis	ave,rd|ew	43207:0-5,a-d;43224:j-v
 innisfree	ln,ct	43017:1z-20
 innovation	dr,ct	43016:1k-1r
 insco	loop	43004:a-b
@@ -6009,7 +6009,7 @@ ironwood	dr,ct	43004:b,20-21;43123:c-e;43229:b-f,1j-1l
 iroquois	ct	43123:1o-1p
 iroquois park	pl	43230:2-3
 irvine	ct	43228:b-c
-irving	way	43214:1-2,10-11
+irving	way|w	43214:1-2,10-11
 irvington	pl	43230:8-9
 irwin	ave,ct	43123:t-13;43207:0-h
 isaac	rd	43110:1i-1l
@@ -6061,7 +6061,7 @@ jadkins	way	43081:1o-1p
 jaeger	st	43206:6-d
 jahn	dr,ct	43230:0-1
 jake	pl	43219:u-v
-james	rd,ct	43123:r-s;43209:k;43213:0-6;43219:2-a,e-f;43227:7-i,k-l;43230:0-4;43232:l-m
+james	rd,ct|sn	43123:r-s;43209:k;43213:0-6;43219:2-a,e-f;43227:7-i,k-l;43230:0-4;43232:l-m
 james bay	dr	43054:1r
 james emmett	pl	43235:1y-1z
 james l wagner memorial	hwy	43207:3
@@ -6102,11 +6102,11 @@ jefferson meadows	dr	43004:20-21
 jefferson run		43004:25-26,2e
 jeffey	dr	43026:k-m
 jeffrelyn	dr	43026:1p-1r
-jeffrey	pl	43214:0-6
+jeffrey	pl|Ew	43214:0-6
 jenera	pl	43232:14-15
 jeney	pl	43123:17-18
 jenifer	pl	43219:r
-jenkins	ave,dr	43110:23;43207:0-a
+jenkins	ave,dr|Ew	43110:23;43207:0-a
 jenmar	ct	43016:z-10
 jennette	dr	43081:26
 jennie	dr	43230:2-3
@@ -6165,7 +6165,7 @@ johnanne	st,dr	43125:1c-1e;43229:1r-1t
 johnny appleseed	ct	43231:y-10
 johnson	rd,st	43119:1n-21;43123:1c-1n;43203:2-5,e
 johnston	rd	43220:m-q
-johnstown	rd	43054:1c-1p,2m-40;43219:p-t;43230:0-1c
+johnstown	rd|Ew	43054:1c-1p,2m-40;43219:p-t;43230:0-1c
 johntimm	ct	43017:24
 joi	ave	43219:o-p
 jolliff	st	43119:1o-1q
@@ -6225,7 +6225,7 @@ kaiser	dr	43068:f-i
 kalu	pl	43081:0
 kames way	dr	43054:b
 kanard	ave	43228:1f-1h
-kanawha	ave	43214:0-5
+kanawha	ave|we	43214:0-5
 kane	dr	43207:y
 kanpur	pl	43081:0
 kantian	dr	43219:q-r
@@ -6291,14 +6291,14 @@ keller	pl	43123:k-l
 kellerman	ct	43228:d-e
 kelley	ct	43068:s
 kellingsworth	way	43017:v-w
-kellner	rd,pl,ct	43209:0-b,u-v
+kellner	rd,pl,ct|Sn	43209:0-b,u-v
 kellogg	st	43215:3
 kellsford	ct	43235:25
-kelly	aly,dr	43016:14,23-25;43215:0-2
+kelly	aly,dr|n	43016:14,23-25;43215:0-2
 kellybrook	pl	43119:2-3
 kelnor	dr	43123:15-17
 kelsey	ct	43110:1r-1s
-kelso	rd	43202:0-5,1r
+kelso	rd|Ew	43202:0-5,1r
 kelton	ave	43205:1-8;43206:4,8-e;43207:h-j
 keltonhurst	dr,ct	43004:o-p
 keltonshire	ave	43229:k-l
@@ -6359,7 +6359,7 @@ kenview	rd	43209:f-r
 kenway	ct	43220:9-a
 kenwick	rd	43209:6-i
 kenwood	ln	43220:9-a
-kenworth	rd	43214:0-3;43224:7-8,c-d,h-i
+kenworth	rd|ew	43214:0-3;43224:7-8,c-d,h-i
 kenwyn	ct	43220:8-9
 kenyon	rd	43221:v-w
 kenyon brook	dr	43085:0-1
@@ -6487,7 +6487,7 @@ kingview	dr	43026:q,1q
 kinloch castle	ct	43221:1f
 kinna	dr	43219:15
 kinnards	pl	43235:d-e
-kinnear	rd,aly	43202:0-2;43212:6-d
+kinnear	rd,aly|ew	43202:0-2;43212:6-d
 kinnear place	dr	43202:0,r
 kinneton		43228:b
 kinross	ct,ln	43017:2c-2e;43119:h
@@ -6512,7 +6512,7 @@ kirkham square	dr	43123:j-k
 kirkland	way	43231:1h-1i
 kirkley	rd	43221:d-g
 kirklington	cir	43081:1p
-kirkwall	ct	43017:1n-1o
+kirkwall	ct|ew	43017:1n-1o
 kirkwood	rd,dr	43123:1h-1i;43227:v-12
 kitchen	ct	43026:1n-1o
 kitchner	dr	43207:o-p
@@ -6544,7 +6544,7 @@ knollridge	ct	43229:i-j
 knollwood	dr	43232:c-e,1j-1k
 knotting woods	dr	43081:1g-1h
 knotty knolls	dr	43230:11,1b
-knox	st	43081:0-3
+knox	st|Sn	43081:0-3
 kodiak	dr	43110:1u-1v
 koebel	rd,ave	43207:5-h,l-o
 kohr	pl,blvd	43211:d-g;43224:x-y
@@ -6556,12 +6556,12 @@ konold	ct	43110:20-22
 kool air	way	43231:s-t
 korbel	ave	43211:7,i-j
 kornwal	dr	43232:j,1f-1h
-kossuth	st	43206:0-d,f-h
+kossuth	st|Ew	43206:0-d,f-h
 kramer	ave,st	43110:0;43212:8-a
 kramer mills	dr	43110:1x
 kreber	ave	43204:o-p
 kresge	dr	43232:1c-1d
-krieger	st,ct	43228:f-h,1e-1h
+krieger	st,ct|s	43228:f-h,1e-1h
 krier	dr	43017:1n-1q
 kriggsby	blvd	43026:18-1a
 kristie falls		43221:19,1c-1d
@@ -6595,7 +6595,7 @@ ladue	dr	43065:l-m
 lady jane	ave	43026:1c
 ladykirk	dr	43004:22
 ladywell	ct	43085:23
-lafayette	st,dr,pl	43081:1;43212:i;43213:17-18;43215:0-1;43220:e-g,i
+lafayette	st,dr,pl|we	43081:1;43212:i;43213:17-18;43215:0-1;43220:e-g,i
 lafferre	ln	43026:1p-1q
 laforge	st	43228:d
 lagoon	ln	43026:y-11
@@ -6603,7 +6603,7 @@ lagrange	dr	43110:1u-1v
 laguna	dr	43232:10-12
 laidbrook	pl	43054:2b-2c
 laird	ave	43068:1v-1x
-lake	ct,aly	43205:1;43231:s
+lake	ct,aly|N	43205:1;43231:s
 lake albert	way	43123:z-10
 lake bluff	dr,ct	43235:1-2,29-2a
 lake bridge	ln	43026:o-q,1i
@@ -6646,7 +6646,7 @@ lakeshore	dr	43235:7-9
 lakeside	cir,xing	43016:1l-1m;43026:1v;43081:1-3;43085:d,1u-1v;43232:18-19
 lakestone	cir	43026:10-12
 laketree	ct	43081:9-a
-lakeview	dr,ave,xing	43026:1l-1m;43110:w-11,1r-1w;43123:5-7,1q-1r;43125:4,14;43202:0-3;43224:g-i
+lakeview	dr,ave,xing|ew	43026:1l-1m;43110:w-11,1r-1w;43123:5-7,1q-1r;43125:4,14;43202:0-3;43224:g-i
 lakeview plaza	blvd	43085:5-7
 lakeway	ct	43081:8-9
 lakewell	ct	43119:1l
@@ -6690,7 +6690,7 @@ landsburn	dr	43231:q-r
 landsbury	ct	43017:1o-1p
 landsview	dr	43119:1l-1m
 landview	dr	43016:1c-1e
-lane	ave,rd	43201:0-4;43210:0-2,6-7;43220:h-t;43221:3-q
+lane	ave,rd|We	43201:0-4;43210:0-2,6-7;43220:h-t;43221:3-q
 lane woods	dr,ct	43221:l-p,u
 lanercost	rd,way	43068:1s;43220:19-1a
 lanes end	st	43220:19
@@ -6782,7 +6782,7 @@ lawrence	dr,ave,rd	43068:1;43081:0-1;43207:8-c;43228:0-5
 lawson	dr,ct	43081:5-7,27
 laylon	dr	43229:h-i
 lazar	rd	43123:r-u
-lazelle	st,rd	43035:1;43081:2-8,c-e,h;43206:4-9;43215:0-4;43235:0-2;43240:0-1,4-8
+lazelle	st,rd|sn	43035:1;43081:2-8,c-e,h;43206:4-9;43215:0-4;43235:0-2;43240:0-1,4-8
 lazelle woods	dr	43081:27-28
 le anne marie	cir	43235:c-d
 le marie	ct,pl	43224:4,17-18
@@ -6934,7 +6934,7 @@ linabary	ave	43081:0-1
 linbaugh	rd	43123:o-p
 linbrook	blvd,ct	43235:d-e,1w-1y
 linchmere	ln	43017:1t
-lincoln	ave,st,rd	43081:0-1;43085:0-1;43123:z-10,12-14;43126:a;43212:a-g;43214:0-6;43215:0-1;43229:6-b;43230:2
+lincoln	ave,st,rd|ew	43081:0-1;43085:0-1;43123:z-10,12-14;43126:a;43212:a-g;43214:0-6;43215:0-1;43229:6-b;43230:2
 lincoln center	blvd	43016:1j-1k
 lincoln park	ct	43228:14-16
 lincolnshire	rd	43230:0-5
@@ -6964,7 +6964,7 @@ linkbury	ln	43221:t
 linkfield	dr	43085:8-9
 linkhorn	dr	43123:f-g
 linkous	ct	43026:1d
-links	blvd,cir	43026:10-11,1j-1k
+links	blvd,cir|E	43026:10-11,1j-1k
 linkton	dr	43065:h-i
 linn	dr	43123:1k
 linncrest	dr	43081:6-8
@@ -7011,7 +7011,7 @@ littler	ln	43228:x-y
 liv moor	dr,ct	43227:g,v-10
 live oak	pl	43221:u,y
 liverpool	pl,ct	43081:7-9;43229:n
-livingston	ave,ct	43068:1p-22;43205:6-i,m;43209:i-u;43215:0-5;43227:e,m,u-1f;43232:1f-1p
+livingston	ave,ct|E	43068:1p-22;43205:6-i,m;43209:i-u;43215:0-5;43227:e,m,u-1f;43232:1f-1p
 lizzie	ln	43213:8
 llanfair	ct	43221:16-17
 llewellyn	ave,rd	43081:1-2;43207:3-5;43230:18,1h-1i
@@ -7037,7 +7037,7 @@ lockmere	ct	43068:i-j
 locksley	rd	43123:p
 lockwin	ave	43201:6-7
 lockwood	rd	43227:a-c
-locust	st	43207:j-m;43215:0-1
+locust	st|ew	43207:j-m;43215:0-1
 locust hill	ln	43017:1f-1h
 locust post	ln	43230:1e-1g
 loden	ct	43004:28-29
@@ -7069,7 +7069,7 @@ lone prairie	dr	43065:h-i
 lone spruce	rd	43219:n,w-y
 lone tree	dr	43065:29-2a
 lonerise	ln	43026:1l-1m
-long	st,rd	43110:1o-1t,1w-1x,1z-2r;43203:3,7-i;43215:0-6;43219:j
+long	st,rd|Ew	43110:1o-1t,1w-1x,1z-2r;43203:3,7-i;43215:0-6;43219:j
 long branch	pl	43228:1k
 long spur	dr	43068:f-g
 longbenton	way	43017:1c-1e
@@ -7091,7 +7091,7 @@ longshore	st,loop	43017:19,1t-1v
 longspur	dr	43228:n,v-w
 longstreth park	pl	43230:x
 longton	dr	43221:12
-longview	ave,dr,ct	43017:0-1;43026:1f-1g;43202:0-6;43224:7-9;43235:9
+longview	ave,dr,ct|Ew	43017:0-1;43026:1f-1g;43202:0-6;43224:7-9;43235:9
 longwood	ave,dr	43026:1p;43123:j-k;43223:h-i
 longworth	dr	43119:1h-1j
 lonsdale	rd,pl	43232:e-j,1i
@@ -7149,7 +7149,7 @@ lucks	rd	43068:f-i
 luckstone	dr	43017:27-28
 lucky charm	dr	43119:1n-1o
 ludington	rd	43227:19-1b
-ludlow	st	43215:0-4
+ludlow	st|Ns	43215:0-4
 ludwig	dr	43230:8-9
 luke	ct	43081:1-2
 lukens	rd	43123:r-1g
@@ -7180,7 +7180,7 @@ lyndley	ct	43026:r
 lynette	pl	43081:0
 lyngail	ct	43230:2-3
 lynmouth	dr	43081:1h
-lynn	st,cir	43123:17;43215:0-2
+lynn	st,cir|Ew	43123:17;43215:0-2
 lynn gay	cir	43065:k
 lynnbrook	ct	43146:g-i
 lynnfield	dr	43081:6-8
@@ -7244,7 +7244,7 @@ mahoning	ct	43210:4-5
 maidens larne	dr	43221:12-13
 maidstone	dr	43230:13-14
 maier	pl	43215:3-7
-main	st	43026:x-15;43054:0-2;43068:1q-2a;43081:0-c;43123:p-t,1n;43125:0-9;43146:0,1o;43205:6-k,m;43209:l-v,1b-1c;43213:m,v-1j,1n-1q,ni;43215:0-6
+main	st|Ew	43026:x-15;43054:0-2;43068:1q-2a;43081:0-c;43123:p-t,1n;43125:0-9;43146:0,1o;43205:6-k,m;43209:l-v,1b-1c;43213:m,v-1j,1n-1q,ni;43215:0-6
 mainsail	dr	43081:1-4
 maisch	st	43004:8,2e-2f
 maize	rd,ct	43224:8,v-1a;43229:c-d,1a-1c
@@ -7270,7 +7270,7 @@ mallcreek	ct	43223:w-x
 mallet	pl	43230:4-5
 mallow	ln	43123:i-j
 malloy	ln	43004:1-2
-mallway	dr	43221:j-l
+mallway	dr|ns	43221:j-l
 malo	dr	43207:0-2
 malone	dr	43068:1s-1t
 malton	ln	43085:26
@@ -7388,7 +7388,7 @@ market	aly,st	43054:1-3;43203:8-f
 marketing	pl	43125:17-18
 markham	rd	43207:t-v
 markhaven	dr,ct	43235:29-2a
-markison	ave	43207:0-c
+markison	ave|Ew	43207:0-c
 markland	st	43235:e-f
 markridge	ln	43231:13-1o
 marks	ct	43054:1e-1f
@@ -7476,7 +7476,7 @@ maxton	pl	43085:1p
 maxview	pl	43232:e-f
 maxwell	pl	43228:1i-1j
 maxwelton	ct	43235:1w
-may	aly,ave,ct	43206:6-9;43215:0;43235:r
+may	aly,ave,ct|ns	43206:6-9;43215:0;43235:r
 may apple	ct	43016:17-18
 maybank	ct	43230:2
 maybrook	st	43235:1v-1x,ik
@@ -7488,7 +7488,7 @@ mayfair park	pl	43213:w-x
 mayfield	pl	43209:9
 mayflower	blvd,cir	43123:j-l;43213:3-4,14-17
 mayme moore	pl	43203:7
-maynard	ave,pl	43054:1y;43202:0-5;43211:7-f;43219:g-i
+maynard	ave,pl|Ew	43054:1y;43202:0-5;43211:7-f;43219:g-i
 maynooth	dr	43017:22-23
 mayo	ct	43235:h-i
 maystar	way	43026:15-16
@@ -7621,7 +7621,7 @@ meadowlark	ln,ct,psge	43068:l-m,25-27;43110:1h;43146:1v-1w;43214:0-3
 meadowlawn	dr	43219:h-i
 meadowleigh	way	43230:14-15
 meadowridge	ct	43123:1m
-meadows	blvd,dr,way	43026:1q-1r;43110:2-3;43123:1h,1j,1l-1n,1p;43229:8-9,1i-1n
+meadows	blvd,dr,way|Ns	43026:1q-1r;43110:2-3;43123:1h,1j,1l-1n,1p;43229:8-9,1i-1n
 meadowsglen	dr,ct	43017:u,1n-1o
 meadowshire	ct	43017:u-v
 meadowside	ct	43230:3
@@ -7712,7 +7712,7 @@ meridian	rd,ct	43232:m,v-x
 meriline	ave	43207:2-i
 merino	ct	43016:1v
 merit	dr	43026:1a
-merkle	rd	43209:0-4
+merkle	rd|Sn	43209:0-4
 merlin	dr	43081:0
 merrick	rd	43212:g-h
 merrifield	pl	43220:1a-1c
@@ -7796,13 +7796,13 @@ milford	ave	43202:4-6;43211:n-p;43224:e-i
 military	dr,ct	43119:7-a,2c
 militia	ln	43230:1f-1g
 milk	st	43230:d
-mill	st,dr,rd	43017:0,1f-1g;43123:y;43215:0-1;43230:0-5
+mill	st,dr,rd|sn	43017:0,1f-1g;43123:y;43215:0-1;43230:0-5
 mill bench	ct	43016:23-24
 mill bridge	dr	43026:1m-1n
 mill meadow	dr	43026:x
 mill run	dr	43026:v-10
 mill stream	dr	43026:10-12
-millay		43215:0
+millay	|W	43215:0
 millbank	rd	43229:1l-1m
 millbourne	dr	43230:1p-1q
 millbrae	rd	43235:1t-1v,a6
@@ -7870,7 +7870,7 @@ misty cove	ln	43231:1q-1r
 misty hollow	ln	43228:7-8
 misty oak	pl	43230:0-1
 misty pine	ct	43123:c
-mithoff	st	43206:0-9,d-e
+mithoff	st|e	43206:0-9,d-e
 mitzi	dr	43209:p-r
 mix	ave	43228:1-5
 mobile	dr	43220:18-19
@@ -7885,7 +7885,7 @@ mohawk	st,ave	43081:2-3;43206:4-9
 mohican	way,dr,ave	43081:5-7;43110:2-3;43224:9-b
 mohr	ave	43125:1-2
 mojave	st	43017:1z-20
-moler	st,rd	43207:0-7,a-l
+moler	st,rd|Ew	43207:0-7,a-l
 moliana	ct	43016:28-29
 molland		43054:13
 molly	ln	43026:14;43207:d
@@ -7900,7 +7900,7 @@ monfort	ave	43232:1i
 monitor	dr	43232:s,1i-1j
 monmouth	ct,dr	43219:o,v-x;43232:19-1a
 monna	ct	43081:1f-1g
-monroe	ave,ln	43081:1-2;43203:0-4;43205:0-5
+monroe	ave,ln|Sn	43081:1-2;43203:0-4;43205:0-5
 monsarrat	dr	43017:2-3
 montague	ct	43220:m-q
 montaine	ave	43232:1i
@@ -7942,7 +7942,7 @@ moray	ct	43017:1m
 morehampton	ct	43068:1u-1v
 morehead	rd	43137:1z-22
 morel	way	43026:1p
-moreland	cir,dr	43123:i-16;43209:r-u;43220:g-h,1a-1c
+moreland	cir,dr|e	43123:i-16;43209:r-u;43220:g-h,1a-1c
 morgan	rd,ln,ct	43054:1j-1k;43125:1j;43230:3
 morganwood	sq	43026:1m-1o
 morning	st,dr,ave	43026:1g-1i;43085:4-b,1i-1j;43212:c-e;43214:1g-1j
@@ -7951,7 +7951,7 @@ morning light	ct	43123:1c-1d
 morning view	ln	43026:l-n
 morningside	dr,st	43004:c;43202:v-w
 morningstar	dr	43119:1k-1l
-morrill	ave	43207:0-6
+morrill	ave|Ew	43207:0-6
 morris	ave,rd	43026:23-2j;43213:19-1a;43219:6-7
 morrisey	pl	43016:1r
 morrison	rd,ave	43205:1-4;43213:1-4;43230:3-b
@@ -7972,7 +7972,7 @@ mossrock	dr	43026:19-1a
 mossy creek	dr	43002:1j;43016:1j
 mott	rd	43068:f
 motts place	rd,ct	43110:z-10,1x-1z
-mound	st	43110:0;43204:n-w;43205:7-i;43209:l-w;43215:0-5;43223:7-m,u;43227:v-y,12-18
+mound	st|ew	43110:0;43204:n-w;43205:7-i;43209:l-w;43215:0-5;43223:7-m,u;43227:v-y,12-18
 moundcrest	st	43232:q-s
 moundview	rd,pl,ave	43026:13;43123:1p-1r;43207:c-d
 mountain laurel	rd	43026:18-19
@@ -8026,7 +8026,7 @@ murnane	st	43081:0-2
 murphy	way	43235:m
 murphys pond	rd	43110:1o-1p
 murray	cir,ave	43016:1l-1m;43204:4-o;43219:8
-murray hill	rd	43228:0-6
+murray hill	rd|Sn	43228:0-6
 murrayfield	dr	43085:21-22
 murrell	ave	43212:c-d
 musket	way	43228:1a-1c
@@ -8047,14 +8047,14 @@ nadine	pl	43081:0
 nadine park	dr	43026:1a-1d
 nadler	rd	43016:1l
 nafzger	dr	43230:15-17
-naghten	st	43215:1-5
+naghten	st|E	43215:1-5
 naiche	rd,ct	43213:3,1j-1k
 nancy	ln	43227:c-d
 nanticoke		43219:p
 nantucket	ave	43235:a-d
 naomi	ct	43125:4
 naples	pl	43081:3-4
-napoleon	ave,ct	43213:0-7,z-10
+napoleon	ave,ct|Sn	43213:0-7,z-10
 narrgansett	st	43081:2
 narrowleaf	dr	43004:26-2a
 nasby	dr	43119:1o-1q
@@ -8068,7 +8068,7 @@ natalie rose	way	43235:1k-1l
 natchez	dr	43209:o
 nathan	dr,ct	43204:b-c,w-x
 nathaniel	blvd	43232:r-t,1a
-nationwide	blvd	43215:0-6;43228:0-4
+nationwide	blvd|we	43215:0-6;43228:0-4
 natural trail	dr	43054:18-19
 nature	dr	43123:g-h
 natureview	ln	43017:1m-1n
@@ -8090,14 +8090,14 @@ needle point	ct	43065:2f-2g
 needles	dr	43054:1y
 needletail	rd	43230:1p-1r
 needlewood	ln	43068:1-2
-neff	ave,rd	43123:11-1f;43207:0-1
+neff	ave,rd|we	43123:11-1f;43207:0-1
 negley	rd,ct	43232:y-z,1g-1h
 neil	ave	43201:5,9-g,k-n;43202:n-v;43210:f-l;43215:2-9
 neilston	st	43215:1-4
 neilston crossing	dr	43081:29-2b
 neiswander	sq	43054:19
 nells	way	43137:3-4
-nelson	rd	43205:0-f;43206:f;43219:0-a
+nelson	rd|ns	43205:0-f;43206:f;43219:0-a
 nelsonia	pl	43213:1i-1j
 neruda	ave	43215:2-3
 nestling	dr	43229:f-h
@@ -8111,7 +8111,7 @@ new albany farms	rd	43054:0
 new albany links	dr	43054:1w-23
 new bond	st	43219:13-14
 new dawn	ln,ct	43228:a-b,1i
-new england	ave	43085:0-3
+new england	ave|we	43085:0-3
 new haven	dr	43220:14-1e
 new jersey	ct	43068:r-s
 new london	dr	43231:p,1r
@@ -8172,7 +8172,7 @@ noam	ct	43232:10-11
 nob hill	dr,ct	43230:0-8
 nobadeer	trl	43068:1v-1w
 nobility	dr	43231:1c
-noble	st	43215:0-5
+noble	st|Ew	43215:0-5
 noble run	way	43229:j
 nobleshire	rd	43229:k-l
 nocturne	rd	43068:a-c,1w-1y
@@ -8201,8 +8201,8 @@ normanton	dr	43054:1z-20
 norn	st	43016:1l
 norris	dr	43224:7-e
 norshire	ct	43016:1r
-north	st,dr,ct	43004:1-3;43017:0;43026:14-1g;43068:1u-1v;43081:0-1,b-c;43085:0-5;43119:1s-1t;43126:9-a;43202:0-1;43204:w-y;43213:1m-1n;43219:w-x;43229:1v;43230:0-1,1m
-north broadway	st	43202:7-8;43214:0-8,b;43220:7-b;43221:8-b;43224:6-j
+north	st,dr,ct|ew	43004:1-3;43017:0;43026:14-1g;43068:1u-1v;43081:0-1,b-c;43085:0-5;43119:1s-1t;43126:9-a;43202:0-1;43204:w-y;43213:1m-1n;43219:w-x;43229:1v;43230:0-1,1m
+north broadway	st|Ew	43202:7-8;43214:0-8,b;43220:7-b;43221:8-b;43224:6-j
 north virginia	ln	43081:0
 north virginia lee	rd	43209:3-4
 northam	rd	43221:e-m
@@ -8242,7 +8242,7 @@ northway	dr	43235:29
 northwest	blvd,pkwy,ct	43026:1a-1c,1f;43212:7-k;43221:k-x
 northwind	ct	43235:25
 northwold	rd	43231:p-r
-northwood	ave,cir	43054:b,g;43201:0-4
+northwood	ave,cir|ew	43054:b,g;43201:0-4
 northwoods	dr,blvd,ct	43235:0-3,2a
 norton	rd,ln,ave	43119:a-u;43123:s-1k;43212:b-d;43213:18-1a;43228:0-m,1i
 norton crossing	st	43054:1x-1y
@@ -8251,7 +8251,7 @@ norwalk	rd	43207:x-y
 norway	ln,dr	43081:c;43221:9-a
 norway glen	ave	43230:1p-1q
 norwell	dr,ct	43220:c-d,17-19
-norwich	ave,st	43026:1f-1h;43201:0-4
+norwich	ave,st|ew	43026:1f-1h;43201:0-4
 norwood	st,dr	43123:1x-1y;43224:s-10
 norworth	rd	43004:25
 nothgate	ct	43081:3
@@ -8278,13 +8278,13 @@ o brien	rd	43228:h-i,m-o
 o connell	ct	43017:1l
 o donnell	ct	43228:z-10
 o harra	rd	43119:1r-1z
-oak	st,rd,trce	43110:0;43125:1;43205:6-i;43215:1-6;43217:0;43230:1m;43235:1-2,7-8
+oak	st,rd,trce|e	43110:0;43125:1;43205:6-i;43215:1-6;43217:0;43230:1m;43235:1-2,7-8
 oak bay	dr	43119:9-b
 oak bend	blvd	43110:w-y,1v
 oak bend commons	way	43110:1t-1u
 oak bluff	ct	43081:b-c
 oak breeze	dr	43207:3-4,16
-oak brook	dr,pl	43068:c-d,23-24;43228:6
+oak brook	dr,pl|sw	43068:c-d,23-24;43228:6
 oak creek	pl	43230:0-1
 oak forest	dr	43123:r-t
 oak gale	ln	43228:5-6
@@ -8304,7 +8304,7 @@ oak village	dr	43207:3-5
 oak wood	ct	43016:17
 oakbourne	dr	43235:d-f
 oakbridge	ln	43016:12-13
-oakbrook	dr	43068:24
+oakbrook	dr|N	43068:24
 oakbury	ct	43026:17
 oakcreek	dr	43229:1v-1w
 oakcrest	rd	43232:x-z
@@ -8316,10 +8316,10 @@ oakford	st	43068:2
 oakgrove	ct	43229:i
 oakhill	rd	43220:g
 oakhurst	dr,ln	43123:1q-1s;43235:24
-oakland	ave	43081:0;43201:0-3;43202:2-5;43212:b-d
+oakland	ave|ew	43081:0;43201:0-3;43202:2-5;43212:b-d
 oakland park	ave,ct	43214:0-6;43224:6-k,n,u
 oaklawn	st,ct	43123:i-j;43224:r-10
-oakley	ave	43204:0-7
+oakley	ave|Sn	43204:0-7
 oakmeadows	dr	43085:21-22
 oakmont	dr	43232:1j-1l
 oakmount	rd	43221:l
@@ -8349,10 +8349,10 @@ october ridge	dr,ct	43223:e-m
 odessa	ln	43017:2-3
 officenter	pl	43230:5
 officeview	pl	43068:k
-ogden	ave	43204:0-8
+ogden	ave|Sn	43204:0-8
 ogden woods	blvd	43054:0,1o,22-25
 oglethorpe		43228:6-7
-ohio	ave,st,dr	43123:i-j,r-s;43203:0-6;43205:0-7;43206:7-e;43207:10-11
+ohio	ave,st,dr|Sn	43123:i-j,r-s;43203:0-6;43205:0-7;43206:7-e;43207:10-11
 ohio center	way	43215:0,3
 ohlen	ave	43211:d-e
 oisin	ct	43016:1r-1s
@@ -8361,7 +8361,7 @@ okatie	dr	43119:9-a
 okeechobee	ct	43123:16-17
 okell	rd	43224:18-19
 oklahoma	ave	43230:0-1
-old wilson bridge	rd	43085:0-2
+old wilson bridge	rd|We	43085:0-2
 oldbridge	dr	43220:1c-1d
 oldbury	pl	43068:6-7
 olde bailey	way	43213:1a-1b
@@ -8436,7 +8436,7 @@ orange house	ln	43219:y
 orange tree	ct	43004:7-8
 orangeberry	dr,rd	43026:1s-1t;43123:16-19
 orangeburg	dr,ct	43228:7,1b
-orchard	ln,pl,dr	43081:0-1;43085:0-1;43123:12-14;43125:1f,1p;43207:15-18;43214:0-3;43230:0-1
+orchard	ln,pl,dr|w	43081:0-1;43085:0-1;43123:12-14;43125:1f,1p;43207:15-18;43214:0-3;43230:0-1
 orchard crest	ct	43016:10-14
 orchard end		43125:1f
 orchard glen	ct	43228:7-8
@@ -8479,11 +8479,11 @@ oswin	dr	43219:q
 ottawa	ave,pl,dr	43017:1q;43081:2-4;43229:o
 otter	ct,ln	43016:l-m;43123:f-g
 otter creek	ct	43235:2
-otterbein	ave	43081:0-6
+otterbein	ave|Sn	43081:0-6
 ottis	ct	43204:r
 outer	st	43026:11-12
 outerbelt	st	43213:0-4
-oval	dr,st	43017:16-17;43210:0-2
+oval	dr,st|ns	43017:16-17;43210:0-2
 overbridge	dr	43026:v
 overbrook	dr,svc rd,pl	43214:0-7;43224:8-a
 overcup	dr	43004:29
@@ -8511,7 +8511,7 @@ oxley	rd	43212:8-e;43228:0-3
 oyster bay	way	43119:1l-1m
 ozem gardner	way	43081:5-7
 pace	dr	43207:0-1
-pacemont	rd	43202:0-3
+pacemont	rd|We	43202:0-3
 pacific	ct	43085:a-b
 packard	dr	43026:16-18
 pacos	ct	43065:29
@@ -8562,8 +8562,8 @@ parade	pl	43119:7-8
 paradise	ave	43026:v-x
 paragon	dr	43228:z-12
 parchment	dr	43081:1m-1n
-paris	blvd,ct,pl	43068:c;43081:w-11,1n-1p
-park	st,rd,dr	43026:13-14,1l-1m;43081:0-5,7-8;43085:0-8,d-f;43110:0-1;43123:u-12;43204:10-14;43209:0-3,5-8;43215:3-8;43220:14;43222:0-1;43223:1-3,d;43224:n-o;43230:7,b-c;43235:0-2
+paris	blvd,ct,pl|s	43068:c;43081:w-11,1n-1p
+park	st,rd,dr|wen	43026:13-14,1l-1m;43081:0-5,7-8;43085:0-8,d-f;43110:0-1;43123:u-12;43204:10-14;43209:0-3,5-8;43215:3-8;43220:14;43222:0-1;43223:1-3,d;43224:n-o;43230:7,b-c;43235:0-2
 park city	ct	43230:16
 park club	dr	43081:e-f
 park crescent	dr	43232:n-q
@@ -8612,10 +8612,10 @@ parksedge	ct	43068:22-23
 parkshire	dr	43229:1i-1k
 parkside	rd,ct,xing	43016:1k-1m;43026:13-14;43204:s-y
 parksley	ct	43204:x
-parkview	ave,dr,blvd	43016:1p;43081:0-1;43110:1z;43123:n-o,v-w;43202:2-4;43209:0-5;43219:7-b;43229:c
+parkview	ave,dr,blvd|ns	43016:1p;43081:0-1;43110:1z;43123:n-o,v-w;43202:2-4;43209:0-5;43219:7-b;43229:c
 parkviewlake	dr	43207:15-16
 parkville	ct,st	43229:l-m,1i-1l
-parkway	dr,ln	43026:y-16;43212:9-c;43221:l-m,o
+parkway	dr,ln|sn	43026:y-16;43212:9-c;43221:l-m,o
 parkway centre	dr	43123:15-17
 parkway village	dr	43123:17
 parkwest	dr	43228:11-15
@@ -8652,7 +8652,7 @@ patricia ann	ln	43081:5-6
 patrick	ave	43231:q-s
 patrick henry	ave	43207:p-s
 patriot	blvd	43219:x-z
-patterson	ave,rd	43026:24-2h;43202:0-2
+patterson	ave,rd|ew	43026:24-2h;43202:0-2
 patterson pines	trl	43004:20-21
 patti	dr,ct	43081:1-2
 patton	ave	43219:g
@@ -8687,7 +8687,7 @@ peany	ln	43110:z-10,1x
 pear tree	ct,way	43123:1m-1o;43230:1c-1d
 pearce	ln	43110:1x-1y
 peardale	rd	43229:g-h,1r-1s
-pearl	st	43201:9,b-c,e-o;43202:m-q;43206:4,6-d;43207:g-h;43215:0-9
+pearl	st|Ns	43201:9,b-c,e-o;43202:m-q;43206:4,6-d;43207:g-h;43215:0-9
 pearson	way,ct	43026:o,1i,1k
 pearway	ln	43228:b
 peat moss	dr	43235:3
@@ -8826,7 +8826,7 @@ pine ridge	ct	43054:24
 pine rise	ct	43231:1n
 pine siskin	dr	43230:12
 pine trace	ct	43228:6
-pine tree	st,ln	43068:l-m;43229:h,1l
+pine tree	st,ln|w	43068:l-m;43229:h,1l
 pine valley	rd	43219:u-x
 pine view	rd	43081:9-a
 pine way	dr	43085:8
@@ -8914,7 +8914,7 @@ pleasantview	dr	43004:0-1
 pleasentwoods	ct	43230:1c
 plesenton	dr	43085:1r-1u
 plover	ct	43228:n
-plum	st,rdg	43081:0-3;43204:n-o;43213:8-b
+plum	st,rdg|we	43081:0-3;43204:n-o;43213:8-b
 plum creek	dr	43219:w-x,10
 plum orchard	dr	43213:1k-1l
 plumb	st	43137:0-1
@@ -8963,7 +8963,7 @@ pontius	rd	43125:1o-2c
 pony	pl	43026:m
 poolbeg	st	43110:1i-1j
 poolside	dr	43224:s-t
-poplar	st,ave,dr	43204:e;43207:0-m;43215:0,2
+poplar	st,ave,dr|w	43204:e;43207:0-m;43215:0,2
 poplar bend	dr	43204:12-13
 poplar creek	ct	43004:c
 poplar ridge	dr	43081:1n-1o
@@ -9003,7 +9003,7 @@ powder horn	pl	43110:2-3
 powder mill	ln	43228:3-5
 powder ridge	rd	43123:12
 powderhorn	ln	43081:1b-1c
-powell	ave,cir,st	43109:t-u;43204:0-5;43209:l-s;43213:14-16
+powell	ave,cir,st|sn	43109:t-u;43204:0-5;43209:l-s;43213:14-16
 powers ridge	dr	43004:24-25
 powhatan	ave	43204:0-3,5-7
 prairie	rd	43119:6-8
@@ -9024,7 +9024,7 @@ preferred	pl	43026:1f-1g
 premier	dr	43207:8-9
 prentis house	ct	43235:c-d
 prentiss school	pl	43110:1q-1r
-prescott	st	43215:0-1
+prescott	st|We	43215:0-1
 preservation	ave,ln	43054:16-17;43230:4-5
 preserve	blvd	43054:19,1j-1o
 preserve crossing	blvd	43230:10-14
@@ -9052,7 +9052,7 @@ prince of wales	dr	43230:1-4
 prince william	ln	43081:8-9
 princess	pl	43231:1j-1k
 princess diana	ct	43026:1c-1d
-princeton	ave,ln	43125:1f-1h;43222:0-2;43223:1-5
+princeton	ave,ln|sn	43125:1f-1h;43222:0-2;43223:1-5
 princeville	ct	43004:1x-1y
 prior	pl	43068:1v-1y
 priory	ct	43224:p-q
@@ -9063,7 +9063,7 @@ privilege	dr	43026:1l-1n
 proclaim	way	43119:3-4
 proclamation	way,ct	43207:q-s,10-11
 proctor	dr	43209:s
-professional	pkwy,plz	43125:16-18;43220:g
+professional	pkwy,plz|n	43125:16-18;43220:g
 profile	ln	43026:1a-1b
 progress	ave	43207:h-k
 promenade	ave	43123:16-17
@@ -9179,7 +9179,7 @@ ramblehurst	rd,ct	43221:12-13,1i
 ramblewood	ave,ct	43235:f-l,1j-1k
 rameys crossing	dr,ct	43004:28-2a
 rameys run	ct	43004:b
-ramlow	aly	43202:0-1
+ramlow	aly|Ew	43202:0-1
 ramonford	ct	43081:5
 rampart	rd	43207:1f-1h
 ramsdell	dr	43231:y,17-19
@@ -9327,7 +9327,7 @@ reins	way	43110:1r-1s
 reis	ave	43224:t-x
 reliance	st	43085:22-24
 remi	dr	43004:a
-remington	rd	43209:0-a
+remington	rd|Sn	43209:0-a
 remington ridge	rd	43232:j,t-v
 remsen	dr	43110:1x
 renaa	ave	43119:2d-2e
@@ -9369,7 +9369,7 @@ reymond	rd,ct	43220:d-e,18
 reynard	rd	43232:t-v
 reynolds	ave,dr,ln	43026:15-1b;43201:4-8;43209:3-4
 reynolds crossing	dr	43068:1y-21
-reynoldsburg new albany	rd	43004:0-x;43054:u-1b;43068:1
+reynoldsburg new albany	rd|n	43004:0-x;43054:u-1b;43068:1
 reynoldswood	dr	43068:28-29
 rhapsody	dr	43016:26-28
 rheims	way	43123:1c-1e
@@ -9379,11 +9379,11 @@ rhoda	ave	43212:g-i
 riat run	rd	43123:t-u
 ricardo	dr	43119:1l-1m
 rice	ave	43230:a-c
-rich	st	43068:21-22;43205:1,3,8-j;43215:0-6;43222:5,7-9,b-e;43223:9-e
+rich	st|ew	43068:21-22;43205:1,3,8-j;43215:0-6;43222:5,7-9,b-e;43223:9-e
 richard	ave,ct	43085:7;43123:x-14
 richard ross	rd	43123:1p-1q
 richards	rd	43214:0-6
-richardson	ave,rd	43125:a,1q,1t-2e;43204:0-a
+richardson	ave,rd|sn	43125:a,1q,1t-2e;43204:0-a
 richens	dr	43017:24-25
 richert	ct	43081:0-1
 richey	ln	43213:1g
@@ -9463,7 +9463,7 @@ rittenhouse	sq	43220:h,1f
 rittenour	ct	43004:p
 riva	pl	43230:b
 riva ridge	blvd,ct	43230:7-c
-river	dr,st,trce	43004:22-23;43081:5-7;43123:3-6,r-s;43222:6-e;43230:0-1
+river	dr,st,trce|w	43004:22-23;43081:5-7;43123:3-6,r-s;43222:6-e;43230:0-1
 river avon	cir	43221:y-z
 river crossing	dr	43026:12
 river forest	rd	43017:1f-1j
@@ -9491,7 +9491,7 @@ rivercliff	rd	43223:s-u
 rivercreek bay	way	43232:11-14
 rivercrest	dr	43223:z
 riverdale	sq,rd	43232:i-j,l-10
-riverglen	dr	43085:0-3
+riverglen	dr|We	43085:0-3
 riverhill	rd	43221:h-l
 riverlane	ct	43221:10
 rivermill	dr	43220:v
@@ -9502,14 +9502,14 @@ riverrock	dr	43228:1b-1c
 rivers edge	dr,way	43230:1-2;43235:24-25
 rivers end	rd	43230:2-3
 rivers gate	way	43221:u
-riverside	dr	43016:1v,1x-29;43017:1j-1x;43065:29-2d;43202:w-x;43212:g-i;43214:1g-1j;43215:m;43220:12-1h;43221:i-11,1g-1h
+riverside	dr|n	43016:1v,1x-29;43017:1j-1x;43065:29-2d;43202:w-x;43212:g-i;43214:1g-1j;43215:m;43220:12-1h;43221:i-11,1g-1h
 riverside glen	ct	43017:1v-1w
 riverside green	dr	43017:w-1p
 riverstone	dr	43228:1q-1s
 riverton	rd,ct	43232:e,1l-1n
 rivertop	ln	43220:s
 rivervail	dr,ct	43221:z-11,1i
-riverview	dr,st,cir	43017:0-2;43123:1r-1s;43202:4-8,v-w;43221:11-14
+riverview	dr,st,cir|sn	43017:0-2;43123:1r-1s;43202:4-8,v-w;43221:11-14
 riverview park	dr	43214:0-2
 riverwatch	ln	43221:x,11-12
 riverway	ct	43054:17
@@ -9607,7 +9607,7 @@ rondel	rd	43231:q-r
 ronnie	ln,way	43123:m;43207:7-9;43223:6-8
 ronson	ave,way	43230:7-8
 rookery	ct	43054:1n
-roosevelt	ave,ct	43209:0-g,r-t
+roosevelt	ave,ct|Sn	43209:0-g,r-t
 root	st	43207:1c-1e
 rosaberry run		43081:28-2a
 rosalie	cir	43235:l
@@ -9697,7 +9697,7 @@ royal crest	ct	43235:t
 royal dublin	dr,ct	43016:1j-1k,1t
 royal elm	dr	43004:29-2a
 royal farm		43004:0-1
-royal forest	blvd	43214:0-7
+royal forest	blvd|Ew	43214:0-7
 royal glen	ln	43123:11-12
 royal hill	dr	43223:y-z
 royal meadow	ln	43123:n-o
@@ -9708,7 +9708,7 @@ royal tern	xing	43230:1q-1s
 royalton	dr	43119:1r-1t
 royalwood	dr	43017:t-u
 roycroft	ct	43017:21
-roys	ave	43204:0-a
+roys	ave|Sn	43204:0-a
 royston	dr	43204:d-e,13
 rubble	ln	43026:1i-1j
 ruby	ave	43227:7-9
@@ -9750,7 +9750,7 @@ rushka	ct	43081:0
 rushmore	dr	43220:10-13
 rushwood	dr	43017:1l-1m
 ruskin	ave,dr	43068:8-a;43219:l-m
-russell	st,pt	43026:1a;43081:3-4;43215:0
+russell	st,pt|ew	43026:1a;43081:3-4;43215:0
 russell fork	dr	43002:1j;43016:1j
 rustic	pl	43214:1-2
 rustic bridge	rd	43214:19-1c
@@ -9867,7 +9867,7 @@ sandrock	ave	43068:8-a
 sandston	rd	43220:l-m
 sandstone	loop	43081:1,d
 sandstrom	dr	43235:n-o,26
-sandusky	st	43123:r-s;43215:1-3
+sandusky	st|s	43123:r-s;43215:1-3
 sandwich	ct	43016:1a
 sandy lake	dr	43123:i-k
 sandy lane	rd	43224:16-1a
@@ -9906,7 +9906,7 @@ saratoga	ave,ct	43068:20-22
 sarazen	ct	43228:g-h
 sarbury	dr,ct	43016:m,26
 sari lynn	ct	43026:k-l
-sarwil	dr	43110:1-4
+sarwil	dr|N	43110:1-4
 sassafras	way,rd,ct	43081:1-2;43123:14-15;43229:1e-1f
 satinwood	dr	43229:1i-1o
 satterbury	ct	43016:m-n
@@ -9991,9 +9991,9 @@ schoolway	dr,ct	43016:24-25;43026:1l-1m
 schooner	ct	43221:11-12
 schott	rd	43081:25-2b
 schreiner	st	43085:1u-1v
-schreyer	pl	43214:0-7
+schreyer	pl|Ew	43214:0-7
 schrive	dr	43026:j
-schrock	rd,ct	43081:0-7,e-j,q;43085:0-5,n;43229:4-p,1v-1w
+schrock	rd,ct|We	43081:0-7,e-j,q;43085:0-5,n;43229:4-p,1v-1w
 schrock hill	ct	43229:1v-1w
 schryver	rd	43207:0-2
 schultz	ave	43222:0-2
@@ -10096,7 +10096,7 @@ sefton park	dr	43235:24-25
 seigman	ave	43213:14-16
 seiler	ct	43223:d-e
 selbourne	ct	43016:k-l
-selby	blvd,ct	43085:0-6,1j-1k
+selby	blvd,ct|sne	43085:0-6,1j-1k
 seldon	dr	43081:1n
 selina	aly	43215:1
 selkirk	rd	43227:d-g
@@ -10290,7 +10290,7 @@ shoal creek	ln	43026:w-y
 shoemaker	ave	43201:6-b
 shook	rd	43125:1p,1t;43137:1o-1q,1t-1v;43217:1p,1t-1x
 shoppers	ln	43228:14-18
-shore	dr,blvd	43229:6-7;43231:s-1h;43232:n-p
+shore	dr,blvd|e	43229:6-7;43231:s-1h;43232:n-p
 shore line	ln	43221:p
 shoreham	rd	43220:l-m
 shorehill	ln	43235:1x-1y
@@ -10302,7 +10302,7 @@ shortcreek	rd	43026:l
 shortleaf	ln	43123:16
 shotgun	dr	43110:1h-1i
 shoupmill	dr,ln	43230:16-19
-shove	ct	43231:s
+shove	ct|E	43231:s
 showcase	dr	43212:e
 showy	ct	43081:1r
 shreven	dr	43081:1n-1o
@@ -10373,7 +10373,7 @@ sinclair	rd	43229:1c-1o
 singing hills	ln	43235:8-9
 singleton	dr	43026:1c-1g
 singletree	dr	43229:1t-1u
-sinsbury	dr	43085:1-6
+sinsbury	dr|n	43085:1-6
 sinsidee	ct	43228:1c
 sioux	ct,dr	43081:4-5;43123:h
 sipeston	ln	43081:1h-1i
@@ -10387,7 +10387,7 @@ sixpenny	cir	43016:19
 skarlocken green		43054:21-25
 skelton	ln,ct	43004:q-r,2a-2b
 skerrydoon	ln	43004:22
-skidmore	st	43215:0-2
+skidmore	st|Sn	43215:0-2
 skimmer	ln	43230:13,1r-1s
 skinner	ave	43230:9-a
 skipping stone	dr	43054:1r-1s
@@ -10489,9 +10489,9 @@ soramill	ln	43085:8-9
 sorrel	ct	43123:l
 sorrelwood	ct	43068:20
 sorren	ct	43230:16
-souder	ave,rd	43054:1y;43222:0-4;43223:3-4,6-7
-south	st,ln,ave	43068:20-21;43085:0-4;43125:0-2;43204:x-y;43206:4-5;43212:8-9;43219:w;43230:1m
-southampton	ave	43204:0-3,5
+souder	ave,rd|Sn	43054:1y;43222:0-4;43223:3-4,6-7
+south	st,ln,ave|we	43068:20-21;43085:0-4;43125:0-2;43204:x-y;43206:4-5;43212:8-9;43219:w;43230:1m
+southampton	ave|ns	43204:0-3,5
 southard	dr	43207:1-3,q
 southbend	dr	43110:1f-1g
 southbluff	dr	43081:6-7
@@ -10503,7 +10503,7 @@ southern grove	dr	43123:1e-1f
 southfield	dr,rd	43054:20-21;43207:c-y
 southfield village	dr	43123:r-t
 southgate	dr	43207:0-3
-southington	ave	43085:0-3
+southington	ave|We	43085:0-3
 southland mall		43207:0-1
 southminster	rd	43221:1e-1g
 southpark	dr,pl	43123:j-z;43230:16-18
@@ -10553,7 +10553,7 @@ splitrock	rd	43221:t-v
 spohn	dr	43081:1j-1k
 sportsman	dr	43123:n-o
 spotted tail	ct	43017:1o-1p
-spring	rd,st,ct	43017:2-3;43081:0-9;43203:6-a;43215:0-7
+spring	rd,st,ct|sewn	43017:2-3;43081:0-9;43203:6-a;43215:0-7
 spring beauty	ct	43230:1g
 spring bloom	dr	43110:1w-1x
 spring branch	dr	43123:y-z
@@ -10633,7 +10633,7 @@ st francis	ln	43213:19-1a
 st helena	st	43221:1g
 st jacques	st	43085:2
 st james	ct	43220:g-h
-st james lutheran	ln	43228:d
+st james lutheran	ln|W	43228:d
 st johns	ct,pl	43202:u;43230:2-4
 st joseph	ave	43204:q-s
 st jude	ave	43204:a-b
@@ -10661,7 +10661,7 @@ st will	st	43221:1g
 staci	ln	43224:p-q
 stadium	dr	43202:t-u
 staffington	dr	43081:8-9
-stafford	ave,pl	43085:0-5;43209:o-p
+stafford	ave,pl|Ew	43085:0-5;43209:o-p
 staffordshire	rd	43229:g-i
 stag	pl	43230:6-7
 stagecoach	ct	43065:h
@@ -10685,13 +10685,13 @@ stanley	ave	43206:4-c
 stanley steamer	pkwy	43016:1j
 stannage	pass	43054:13
 stannage close		43054:14-15
-stanton	ave	43085:0-1;43214:0-6
+stanton	ave|Ew	43085:0-1;43214:0-6
 stanwick	ct	43016:23-24
 stanwix	ct	43223:d-e
-stanwood	rd	43209:0-5
+stanwood	rd|Ns	43209:0-5
 stapleford	dr	43230:13
 stapleton	dr	43054:7,1x-1z
-star	rd	43212:e-k;43221:k-v
+star	rd|N	43212:e-k;43221:k-v
 star check	dr	43217:1y
 star spangled	pl	43119:5-6
 starbridge	ct	43235:j-k
@@ -10706,9 +10706,9 @@ starkeys	ct	43017:1z
 starleaf	ln	43235:m-n
 starling	st	43215:0-2
 starmont	ct	43016:24
-starr	ave	43201:0-1,4-a
+starr	ave|Ew	43201:0-1,4-a
 starrett	rd,ct	43214:3,18-1a
-state	st	43081:0-9;43215:0-6;43222:7-e
+state	st|wsne	43081:0-9;43215:0-6;43222:7-e
 state rte 104		43123:o-p,r-1a,1c-1t;43137:1u-24;43146:20;43207:3-4;43223:l-s,y
 state rte 16		43004:1j,1z-24,29-2b;43068:1t-1v,27-2b;43209:n-w;43213:w-20
 state rte 161		43016:28;43017:0-3,11-17,19;43054:29-2c;43064:22-28;43081:x-y,10-11;43085:0-k,z-10;43229:5-p,s;43231:p-x;43235:n-11
@@ -10748,7 +10748,7 @@ stemwood	dr	43228:h-i
 stenten	st	43085:1u-1v
 stenton	ln	43230:1k-1l
 stephanie	ct,pl	43123:14-15;43232:f-g,1m
-stephen	dr,st	43123:y-z;43204:7-9,v-y
+stephen	dr,st|sw	43123:y-z;43204:7-9,v-y
 sterling	ave,ln	43219:6-7,9-a,m-n,u-w
 sterling glen	dr	43081:1-2
 sterling oaks		43123:p-q
@@ -10759,7 +10759,7 @@ stetson	rd	43232:i-j
 stevenlane	blvd	43232:c-d
 stevens	ave	43222:0-2
 stevenson	ave	43085:4-5
-stewart	ave,pl	43206:0,2-b;43214:19
+stewart	ave,pl|e	43206:0,2-b;43214:19
 stewart hollow	dr,ct	43026:n-o,1n
 stiles	ave	43228:1a-1c
 stillbreeze	ct	43230:1c-1d
@@ -11038,7 +11038,7 @@ sutton place	rd	43068:9
 suwanee	rd	43224:s-v
 suzanne	way	43004:9
 swallowfield	st	43207:14-16
-swan	st,dr	43123:o-p;43212:7;43215:0
+swan	st,dr|W	43123:o-p;43212:7;43215:0
 swansea	rd	43221:m-s
 swansford	dr	43016:j-k
 swanson	ave	43230:a-c
@@ -11073,14 +11073,14 @@ swisher creek crossing	ct	43054:s
 switchback	trl	43228:19
 switchgrass	ct	43026:z-10
 switzer	ave	43219:s-v
-sycamore	st,trce,pl	43026:o-s;43123:1n;43126:9-b;43206:0-e,g-h;43215:0-2;43230:6
+sycamore	st,trce,pl|Ew	43026:o-s;43123:1n;43126:9-b;43206:0-e,g-h;43215:0-2;43230:6
 sycamore knolls	dr	43219:w-x
 sycamore mill	dr	43230:6
 sycamore ridge	way,blvd	43017:1v;43230:3
 sycamore turn	ln	43213:6-7
 sycamore woods	ln	43230:1-4
 sydney glen	ct	43054:f-g
-sylvan	ave	43204:0-7,w
+sylvan	ave|ns	43204:0-7,w
 sylvia	dr	43016:1l-1m
 symington	ave	43204:o-q
 symmes	ct	43123:l
@@ -11211,7 +11211,7 @@ tera alta	rd	43207:d-f
 teresa	sq	43207:17
 ternstedt	ln	43228:4
 terra	dr	43228:v-w
-terrace	ave,dr,ln	43204:0-8;43211:d;43212:f
+terrace	ave,dr,ln|Sn	43204:0-8;43211:d;43212:f
 terrace park	dr	43235:c-d
 terrace view	ct	43068:21
 terran	way	43219:k
@@ -11295,7 +11295,7 @@ thyme	pl	43213:1j
 tiara	ave	43207:r-s
 tibbermore	ct	43017:2c
 tibet	rd	43202:0-5;43211:7-8
-ticonderoga	dr	43081:0-1
+ticonderoga	dr|We	43081:0-1
 tiehack	ct	43235:d-e
 tiffany	dr,ct	43068:a-b;43209:f
 tiffin	st	43205:f-g
@@ -11362,7 +11362,7 @@ tolbert	ave	43123:18-1a
 toll	ln	43213:1m
 tollcross	dr	43026:w
 tomahawk	trl	43068:1x-20
-tompkins	st	43202:0-5;43211:d
+tompkins	st|Ew	43202:0-5;43211:d
 toms trace	ct	43026:r-s
 tonbridge	st	43085:1s-1t
 tonda	ln	43123:k-l
@@ -11379,7 +11379,7 @@ torchwood	loop,dr	43229:i-k,1g-1h
 tornes	rd	43213:4
 toronado	st	43207:j-k
 toronto	st	43203:b-c
-torrence	rd	43214:0-5
+torrence	rd|Ew	43214:0-5
 torrey hill	dr	43228:9-b
 torreys	pl	43065:j-k
 torrington	st	43026:x-z
@@ -11396,7 +11396,7 @@ toweron	ln	43235:23-24
 towers	ct	43227:w-y
 towhee	dr	43230:13-14
 towler	dr	43004:7
-town	st,rd	43213:0;43215:0-6;43222:7-d;43223:e;43230:0-1
+town	st,rd|we	43213:0;43215:0-6;43222:7-d;43223:e;43230:0-1
 town and country	rd	43213:10-11
 town center	blvd	43219:10-11
 town hill	dr	43110:1h-1j
@@ -11496,7 +11496,7 @@ trimble	ln	43123:m-n
 trimmer	ln	43119:3
 trina	way	43209:h-i
 trindel	way	43231:16-18
-trine	st	43110:0-3
+trine	st|Ns	43110:0-3
 trinity marsh		43228:3-5
 triple crown	ct,ln	43221:1g-1h
 triplett	sq	43054:1l-1n
@@ -11524,7 +11524,7 @@ tuckahoe	ln,ct	43016:1n;43054:1o
 tuckaway	ct	43228:k
 tucker	dr	43085:1-6
 tudor	ln,rd	43026:x-z;43209:q-s
-tulane	rd,dr	43202:0-5;43211:7-8
+tulane	rd,dr|Ew	43202:0-5;43211:7-8
 tulip hill	rd	43235:1n-1o
 tuliptree	ave	43229:l-m
 tuller	st,rd,pkwy	43017:r,12-18;43201:k-m
@@ -11633,7 +11633,7 @@ upper green	cir	43212:d-e
 upper metro	pl	43017:1e-1g
 upper mt	row	43054:1e-1f
 upperridge	dr,ct	43110:u,10-1x
-upton	rd	43232:t-u,1f
+upton	rd|e	43232:t-u,1f
 upwoods	dr	43228:7-8
 ural	ave	43213:13-15
 urana	ave	43224:9-d
@@ -11779,7 +11779,7 @@ villamere	dr	43213:0-1
 villas	dr	43017:1i-1j
 vincent	ct	43081:9-a
 vincent george	dr	43110:1q-1r
-vine	st	43081:0-2;43123:r-s,11;43215:0-2
+vine	st|ns	43081:0-2;43123:r-s,11;43215:0-2
 vineshire	dr,ln	43227:12,14-17
 vinewood	dr,ct	43229:b-e,1h-1i
 vining	dr	43229:l-o
@@ -11801,7 +11801,7 @@ viotis	dr	43228:0
 virginia	ave,cir,ln	43081:0,5-6;43207:k-18;43212:a-g;43213:4-5,13-15;43215:2
 virginia city	ln	43016:1i,1q
 virginia lane	ct	43081:6
-virginialee	rd	43209:0-4
+virginialee	rd|sn	43209:0-4
 visconti	dr	43123:k-l
 vision	dr	43219:0,y
 vision center	ct	43227:x-y
@@ -11816,7 +11816,7 @@ voit	cir	43123:m
 volney	ave	43228:0
 volunteer	ct	43068:r-12
 voyager	dr	43125:4
-vue	dr	43016:1j
+vue	dr|W	43016:1j
 vulcan	ave	43228:1b-1e
 w	ave	43207:a
 wabash	ct	43232:m-w
@@ -11831,7 +11831,7 @@ wadkins	dr	43123:1d-1e
 wadley	ct	43110:1h
 wadsworth	dr,ct	43232:k-n,u
 wager	st	43206:6-d;43207:d-f,n-o
-waggoner	rd	43004:0,6-17;43068:0-f
+waggoner	rd|n	43004:0,6-17;43068:0-f
 waggoner chase	blvd	43004:25-26
 waggoner grove	blvd	43004:26
 waggoner run	dr	43004:26-28
@@ -11873,7 +11873,7 @@ walkath	dr	43227:e-f,13
 walker	rd	43026:i-19
 walker springs	dr	43004:b-c
 walkerview	dr	43026:t-13
-wall	st	43017:1j-1m;43201:8-9,c,e;43202:o,x;43206:6-a;43207:e-f,i;43215:0-9
+wall	st|sn	43017:1j-1m;43201:8-9,c,e;43202:o,x;43206:6-a;43207:e-f,i;43215:0-9
 wallasey	dr	43081:c-d
 wallbury	ct	43228:1g
 wallcrest	blvd	43231:p-u
@@ -11883,7 +11883,7 @@ wallingford	ave	43231:u-v
 wallington	dr	43026:18,1b-1d
 wallsend	ct	43017:24
 walmar	dr	43224:w-12
-walnut	st,dr	43004:2;43054:1u-2a;43081:0-12,14-1u,1z-20;43110:8-a,23-24;43123:s;43125:1-3;43205:h-j;43215:0,2-5;43217:0-1;43222:7-9;43230:0-2;43232:y;43235:7-9
+walnut	st,dr|ew	43004:2;43054:1u-2a;43081:0-12,14-1u,1z-20;43110:8-a,23-24;43123:s;43125:1-3;43205:h-j;43215:0,2-5;43217:0-1;43222:7-9;43230:0-2;43232:y;43235:7-9
 walnut cliffs	dr	43213:3-4
 walnut creek	dr	43224:r,y-12
 walnut crossing	dr	43125:13-14
@@ -11923,12 +11923,12 @@ warner park	dr	43081:1k-1l
 warner ridge	rd	43081:1j-1k
 warner springs	dr	43081:1m
 warner view	ln	43081:1i-1k
-warren	ave,st	43204:0-9;43215:0-2
+warren	ave,st|sn	43204:0-9;43215:0-2
 warriner	way	43110:1t-1v
 warrington	way	43235:25-26
 warwick	ave	43068:20-22
 washburn	st	43213:z-14
-washington	ave,st,blvd	43110:0-i,1j;43201:8-a;43206:5-d;43207:d-k;43215:0-6,a
+washington	ave,st,blvd|Sn	43110:0-i,1j;43201:8-a;43206:5-d;43207:d-k;43215:0-6,a
 washington square	ct	43081:4
 water	st	43068:d-e;43110:0
 water crest	ln	43209:k-m
@@ -11942,7 +11942,7 @@ waterford pointe	cir	43228:a-d
 waterfront	ln	43004:1y-1z
 watergate	ct	43221:x-y
 watergrass hill	dr	43221:y-10
-waterloo	st	43110:0-8
+waterloo	st|We	43110:0-8
 waterman	ave	43215:6-7
 watermark	dr	43215:g-j
 waterpoint	dr	43221:x-y
@@ -11960,10 +11960,10 @@ watervale	dr	43016:1g-1h
 waterview	dr,ct	43004:b;43026:1m-1o
 watkins	rd	43207:a-y;43232:w-10
 watling	rd	43230:2-3
-watt	rd	43230:z-1j
+watt	rd|n	43230:z-1j
 watten	ln	43081:7-8
 waveland	dr	43230:d-e
-waverly	st,ct	43213:0-1,4-7;43227:0,7-c,w-x
+waverly	st,ct|Sn	43213:0-1,4-7;43227:0,7-c,w-x
 wavetree	ct	43235:25
 waybaugh	dr	43230:6-7
 waybourn	rd	43220:16-17
@@ -11972,7 +11972,7 @@ waycross	st	43207:i
 wayfaring	dr,ct	43068:k-l,25-26
 wayland	dr	43207:d-e
 waymont	rd	43229:j-l
-wayne	ave,st	43026:12-17;43204:0-8
+wayne	ave,st|Sn	43026:12-17;43204:0-8
 wealthy	ln	43016:1p-1q,1v
 weather stone	ln	43235:g-i
 weatherburn	pl	43085:1o
@@ -11980,7 +11980,7 @@ weatherby	loop	43110:1k
 weatherford	ln	43230:1a
 weathersfield	dr	43085:9-a
 weaver	ct	43026:14-18
-weber	rd	43202:0-5;43211:6-h
+weber	rd|Ew	43202:0-5;43211:6-h
 webster	dr	43232:v-w
 webster canyon	ct	43229:m,r
 webster park	ave	43214:0-4
@@ -11992,11 +11992,11 @@ weeping willow	blvd,ct	43004:b;43207:p-q,10-11
 weibel	ct	43224:11-12
 weiler	ave	43207:c-i
 weirton	dr,ct	43207:f,t-v
-weisheimer	rd	43214:0-7
+weisheimer	rd|we	43214:0-7
 weiskopf	dr	43228:f-g
 weisner	pl	43054:c-d
 welbourne	pl	43054:1i
-welch	ave,pl	43201:f;43207:0-7
+welch	ave,pl|Ew	43201:f;43207:0-7
 welcome	pl	43209:b,m
 weldon	ave	43224:7-h
 well fleet	dr	43231:1r
@@ -12047,7 +12047,7 @@ wespot	dr	43203:3
 wessel	dr	43235:g-h
 wessex	ct	43232:t-v
 wesson	dr	43232:t,z-10
-west	st,dr,rd	43068:c-d;43081:0-3;43110:0;43123:o;43125:1-4;43215:2;43228:0;43235:27
+west	st,dr,rd|ns	43068:c-d;43081:0-3;43110:0;43123:o;43125:1-4;43215:2;43228:0;43235:27
 westaire	ct	43232:u-v
 westbank	dr	43119:1l-1n
 westbay	dr	43231:y-z
@@ -12085,7 +12085,7 @@ westerville run	dr	43230:1a-1c
 westerville woods	dr,ct	43231:w-z,1a
 westfield	dr	43223:g-k
 westford	pl	43219:o
-westgate	ave	43204:0-6
+westgate	ave|Sn	43204:0-6
 westgrove	dr	43228:1h-1i
 westham	way	43026:p-q
 westhaven	st	43228:0,9-a
@@ -12102,7 +12102,7 @@ westmeath	dr	43221:1d
 westmills	dr	43204:v-w
 westminster	dr	43221:e-f
 westmont	blvd	43221:o-r
-westmoor	ave,ct,pl	43204:0-2,4-5,t-u
+westmoor	ave,ct,pl|ns	43204:0-2,4-5,t-u
 westmoreland	ct	43220:d
 weston	cir,pl,ct	43016:1s-1u,1z;43214:10-11
 weston manor		43054:13
@@ -12138,14 +12138,14 @@ wexford green	blvd	43228:a-d
 wexford park	dr	43228:1n-1p
 wexford woods	dr	43016:1q
 wexler	rd	43016:1k-1l
-weyant	ave,st	43081:0-1;43213:0-7;43227:0,7-9,b-e
+weyant	ave,st|Sn	43081:0-1;43213:0-7;43227:0,7-9,b-e
 weybridge	rd	43220:a-e,1b-1c
 weyburn	rd,ct	43232:n-q,x-z
 weydon	rd	43085:2-3
 weymouth	ln	43228:2-4
 wharf	way	43125:1b-1c
 wharton	ave	43223:4-6
-wheatland	ave	43204:0-8
+wheatland	ave|Sn	43204:0-8
 wheaton	ct	43235:3
 whenham	ct	43068:1q-1r
 whetsel	ct	43068:1-2
@@ -12195,7 +12195,7 @@ whitechapel	ct	43229:n,1w
 whitegate	ct	43016:1g
 whitehall	dr	43213:3-5
 whitehaven	dr	43119:1l-1n
-whitehead	rd,st	43081:0;43204:n-w;43223:k-m
+whitehead	rd,st|s	43081:0;43204:n-w;43223:k-m
 whitehurst	way	43219:r
 whitepine ridge	ct	43068:24-25
 whitespire	dr	43230:1p-1q
@@ -12211,7 +12211,7 @@ whitney	ave,ln	43081:b-c;43085:3-6
 whitney woods	ct	43213:1o
 whitneyway	dr	43085:24-25
 whitson	dr	43230:4-5
-whittier	st	43206:0-i;43215:1-5
+whittier	st|Ew	43206:0-i;43215:1-5
 whittington	dr	43125:19-1a
 whitworth	way	43228:10-11
 whyte house	ln	43054:1e-1f
@@ -12265,7 +12265,7 @@ willington	dr	43017:w-x
 willis	rd	43016:n-o
 williwaw	st	43085:25
 willoughby	st	43235:1h-1j
-willow	st,ct	43081:5-6;43206:0-1;43215:0
+willow	st,ct|ew	43081:5-6;43206:0-1;43215:0
 willow bend	ln	43204:7
 willow bloom	dr	43110:1w-1x
 willow bluff	dr	43235:9-a
@@ -12315,8 +12315,8 @@ wilmore	dr	43209:d-f
 wilmot	ct	43081:7
 wilshire	dr	43221:h-m
 wilshire village	ct	43085:c
-wilson	ave,rd,dr	43085:0-2;43110:1n-1p;43204:0-g;43205:0-7;43206:8-e;43207:e-j,n-s,x-y;43223:8-9;43228:0-5,g-p,12
-wilson bridge	rd	43085:0-5;43235:5-a
+wilson	ave,rd,dr|ns	43085:0-2;43110:1n-1p;43204:0-g;43205:0-7;43206:8-e;43207:e-j,n-s,x-y;43223:8-9;43228:0-5,g-p,12
+wilson bridge	rd|We	43085:0-5;43235:5-a
 wilson woods	dr	43204:y-z
 wilton	dr,pl	43227:e-h,15-16
 wilton house	ct	43054:1o
@@ -12399,7 +12399,7 @@ wingate	rd	43232:1a-1b
 wingfield	st	43231:18-19
 wingfoot	ct	43123:1q
 wings livery	rd	43017:20-22
-winmar	pl	43081:6-7
+winmar	pl|wse	43081:6-7
 winnard	dr,ct	43213:4-5,1p-1q
 winnebago	st	43123:1o-1p
 winner	ave	43203:0-3
@@ -12515,8 +12515,8 @@ woodmoor	st	43229:1o
 woodmore hollow	dr	43110:w-x
 woodnell	ave	43219:b-d
 woodridge	dr	43213:1j-1k
-woodrow	ave	43207:0-8,a-c
-woodruff	ave	43201:0-2;43210:0-2
+woodrow	ave|E	43207:0-8,a-c
+woodruff	ave|we	43201:0-2;43210:0-2
 woods	ln,pl,cres	43054:t;43123:q-s;43235:7-8,28
 woods end	ct	43119:1v-1w
 woods mill	dr	43026:w-y
@@ -12538,7 +12538,7 @@ woodsview	dr,way,xing	43016:1k;43026:1n-1q;43110:2-3
 woodthrush	way,dr	43081:1s-1t;43229:1c
 woodtown	dr	43230:9-a
 woodtree	ct	43230:2-4
-woodvale	ct	43081:10-11,1i-1j
+woodvale	ct|nw	43081:10-11,1i-1j
 woodview	ct,rd,pl	43068:h,1w-1x;43081:4-5;43220:x-y
 woodville	ct,dr	43230:15-19,1h-1i
 woodward	ave	43219:j-n
@@ -12625,7 +12625,7 @@ wyton	ct	43227:h-i
 xavier	st	43230:3-4
 xebec	dr	43110:1j-1l
 yagger bay	dr	43026:l-o
-yale	ave	43222:0-2;43223:2-4
+yale	ave|Sn	43222:0-2;43223:2-4
 yankee	rd	43026:1b-1c
 yankee doodle	dr	43068:s-t
 yantis	dr	43054:1a-1e
@@ -12636,7 +12636,7 @@ yates	ave,dr	43123:o-r;43207:e-f
 yates point	ct	43065:2f-2g
 yeager	ave	43228:1j
 yeardley	trl	43209:f-g
-yearling	rd,cir	43213:0-9,16-17;43219:5-6;43227:9-e
+yearling	rd,cir|Sn	43213:0-9,16-17;43219:5-6;43227:9-e
 yehlshire	dr	43119:1-3
 yellow pine	ave	43229:l-m
 yellow wood	dr	43016:17-18
@@ -12664,7 +12664,7 @@ yorkshire vill	ln	43232:1h
 yorktown	rd	43232:d-f
 yosemite	dr	43085:b,24
 youn kin	pkwy	43207:6-8
-young	st,rd	43123:1p-24;43215:0-1
+young	st,rd|ns	43123:1p-24;43215:0-1
 youngland	dr	43228:b,1q-1s
 youngs	dr	43231:p-q
 youngs grove	dr	43231:p-s

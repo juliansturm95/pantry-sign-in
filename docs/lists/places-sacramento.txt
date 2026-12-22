@@ -1,10 +1,10 @@
-10th	st,ave	95626:24;95673:1o-1r,1x-23;95811:2-8,h-j;95814:0,3-g;95817:u-z;95818:8-c,f-t;95820:18-1e,1h-1i
+10th	st,ave|n	95626:24;95673:1o-1r,1x-23;95811:2-8,h-j;95814:0,3-g;95817:u-z;95818:8-c,f-t;95820:18-1e,1h-1i
 11th	ave,st	95811:3,h-j;95814:2-b,e-g;95817:t-w,12,14-17;95818:a-m,o-t,x;95820:18-1s
-12th	st,ave	95811:1-5,h-j;95814:1-b,e-g;95817:s-t,v-17;95818:f-g,j-m,q-r;95820:v,12,18-1e,1h-1i,1m-1o;95822:12
+12th	st,ave|n	95811:1-5,h-j;95814:1-b,e-g;95817:s-t,v-17;95818:f-g,j-m,q-r;95820:v,12,18-1e,1h-1i,1m-1o;95822:12
 13th	st,ave	95811:h-j;95814:2-b,e-g;95818:f-m,o-r,x-z;95820:s-t,12,14,16-1e,1h-1o;95822:b-d,1m-1o;95831:1p-1y
 14th	st,ave	95673:1s-1u,20-23;95811:1,g-j;95814:1-b,e-g;95818:k-t;95820:r-s,w,12-25;95822:b-c,1m-1p;95826:26-2a;95831:1p-1u
 15th	st,ave	95811:h-j;95814:1-g,i;95818:k-o;95820:r-s,12,14-1i,1m-1p;95822:k-n,20-21
-16th	st,ave	95626:21,24-2f;95673:1k-1w,20-23;95811:0-7,h-j;95814:1-h;95818:k-r,v;95820:r-12,14-17,1b-1c,1o-1p;95822:k-n,1y
+16th	st,ave|n	95626:21,24-2f;95673:1k-1w,20-23;95811:0-7,h-j;95814:1-h;95818:k-r,v;95820:r-12,14-17,1b-1c,1o-1p;95822:k-n,1y
 17th	st,ave	95811:0,4,6-j;95814:0,3,9-d;95818:k-m,o-11;95820:r-s,10-13,1b-1c,1g-1i,1m-1n,21-27,ps;95822:d,1z-20
 18th	st,ave	95673:1s-1z,22-23;95811:0,4-j;95814:0-1,3,9,r;95818:0,k-s,z-11;95820:o-p,r-t,10-11,14-18,1g-1i,1m-1n,1r-1y,23-27;95822:k-m,21-23;95826:27-28;95832:24-26
 19th	st,ave	95811:2-j;95814:1,b-e,h,n-o;95818:k-o,r-u,w-11;95820:p-12,1g-1p,1u;95822:l-n,21-23;95826:27-28;95832:24-26
@@ -19,7 +19,7 @@
 27th	st,ave	95816:1-a,c-j;95818:k-m,o-u;95820:w-10,1h,1j-1o,1r;95822:b-c,e,o,1p-1r,1u-1y
 28th	st,ave	95626:24-27;95652:1v;95660:1v-24;95816:0-j;95818:k-l,o-r;95820:y-z,13-1c,1f-1j,1q,27;95822:b,o-p;95824:1k-1n;95843:24-27
 29th	st,ave	95816:1-m;95817:k-m;95820:q-v;95822:1y-23
-2nd	st,ave,pkwy	95621:2d;95624:2h-2n;95630:2;95632:1-7;95639:2z;95641:1-5;95660:1d-1e;95673:1k-23;95690:b-c;95811:h-i;95814:9-c,e-f,h-i;95817:t-18,1a,1c,1e-1r;95818:b-t;95823:1y
+2nd	st,ave,pkwy|w	95621:2d;95624:2h-2n;95630:2;95632:1-7;95639:2z;95641:1-5;95660:1d-1e;95673:1k-23;95690:b-c;95811:h-i;95814:9-c,e-f,h-i;95817:t-18,1a,1c,1e-1r;95818:b-t;95823:1y
 30th	st	95660:1v-23;95816:2-j;95817:k,r-t;95820:11-12;95822:1t-1v
 31st	st	95817:t-y;95818:x-y
 32nd	st,ave	95660:1m-23;95816:2-4,c-h,j;95817:m-z;95820:11-18,1a;95822:e-g,n,p,22-23;95824:r-w,11-13,1e,25-28;95843:24
@@ -42,7 +42,7 @@
 47th	ave,st	95819:6-j;95820:11-17,1a-1c;95822:e,l,o-t;95823:1m,1s-1w,c7,cb;95824:o,t-13,15-1m;95831:c-d
 48th	st,ave	95817:k-p;95819:6-j,m;95820:17-1j;95822:e,k-l,o-p,1r;95823:11-14,1f-1m;95828:1p-1q,26-28
 49th	st,ave	95817:m-t;95819:0,8-d,f-j,1c;95820:18-19,1d-1j;95822:o-p;95823:12-15;95824:1k
-4th	ave,st,pkwy	95630:4;95632:1-7;95639:2z;95641:0-2;95673:1k-1q,1t-23;95690:b;95811:i-j;95814:3,a,c-f,h-i;95817:u-18,1n-1q,1t-1w;95818:4-b,g-t;95823:1y
+4th	ave,st,pkwy|w	95630:4;95632:1-7;95639:2z;95641:0-2;95673:1k-1q,1t-23;95690:b;95811:i-j;95814:3,a,c-f,h-i;95817:u-18,1n-1q,1t-1w;95818:4-b,g-t;95823:1y
 50th	st,ave	95652:19-1a;95817:m-o,s-t;95819:0,5-9,d,f-j;95820:v-w,y-11,13-15;95822:k-s;95823:1b-1e,1k-1l,1u-1v;95828:22-27
 51st	st,ave	95817:k-q;95819:0-3,6-j;95820:14-16;95822:k-s;95823:w-10,1e,1u-1v;95828:23-27
 52nd	st,ave	95817:m-q;95819:0-1,6-9,d-g,i-j;95820:y-1b;95822:n-s;95823:u-11,1f-1h,1v;95828:23-26
@@ -53,7 +53,7 @@
 57th	st,ave	95817:k-t;95819:6-e;95820:x-11,13-17,1h-1j;95822:l-r
 58th	st,ave	95817:k-t;95819:a-e;95820:u-1j;95831:b-d
 59th	st,ave	95817:i-t;95819:h,j;95820:x-z,18,1e-1j;95822:g-i;95824:1k-1m
-5th	st,ave,pkwy	95632:1-6;95639:2z-30;95641:0-4,9;95673:1t-1z;95811:2-7,i-j;95814:8-h;95817:u-12;95818:5-8,h-t;95823:1x-1z;95838:1c-1d
+5th	st,ave,pkwy|n	95632:1-6;95639:2z-30;95641:0-4,9;95673:1t-1z;95811:2-7,i-j;95814:8-h;95817:u-12;95818:5-8,h-t;95823:1x-1z;95838:1c-1d
 60th	st,ave	95817:m-o,r-s;95819:c-e;95820:u-w,10-1b,1e-1j,1n;95822:e-j,l;95824:1n
 61st	st	95817:i,k-t;95819:c-e;95820:u-12,15-1j;95824:1k-1o
 62nd	st,ave	95817:k;95819:c-e;95820:u-1j;95822:l-m;95824:1k-1m
@@ -65,7 +65,7 @@
 67th	st,ave	95820:y,13-1b;95822:h-k,m-n,q-s;95824:1m-1n
 68th	ave,st	95822:e-o;95824:1m-1n;95828:26-28
 69th	st,ave	95819:h;95820:13-1b;95822:e-h,o-s,w-x;95824:k,1m-1y
-6th	st,ave,pkwy	95632:1-6;95639:2z;95641:5,8;95673:1k-1x,20-24;95811:h-j;95814:8-a,c,g-i,n-o;95817:u-12,15;95818:5-a,k-u;95820:18-1d,1h;95823:1y-1z
+6th	st,ave,pkwy|w	95632:1-6;95639:2z;95641:5,8;95673:1k-1x,20-24;95811:h-j;95814:8-a,c,g-i,n-o;95817:u-12,15;95818:5-a,k-u;95820:18-1d,1h;95823:1y-1z
 70th	st	95820:1h-1j
 71st	st,ave	95820:13-1j;95824:1k-1o;95832:f-j
 73rd	st	95820:13-1j
@@ -82,7 +82,7 @@
 88th	st	95828:1k-1q
 8th	st,ave	95626:26-28;95639:2z;95673:1v-23;95811:h-j;95814:4-g,j,n;95817:u,w,z-10,12-17;95818:7-p;95820:18-1s
 9th	ave,st	95626:b,24-27;95673:1w-1z;95811:h-j;95814:5-h;95817:u-12;95818:8-a,f-t,6p;95820:19-1i,1l-1m,1r,1t-1v
-a	st,pkwy	95632:0-8,b;95641:2-3;95652:y;95660:y-12;95690:c;95811:c-f,h;95814:c-h;95819:15-18,1a-1e;95823:18-1b
+a	st,pkwy|wn	95632:0-8,b;95641:2-3;95652:y;95660:y-12;95690:c;95811:c-f,h;95814:c-h;95819:15-18,1a-1e;95823:18-1b
 aaron	way	95822:l
 abaline	way	95823:24-25
 abbey	rd,cir	95757:22-23;95826:13-14
@@ -241,7 +241,7 @@ aizenberg	cir	95624:2l-2m
 akins	ct	95843:1c
 akron	way	95822:f-g
 aksarben	dr	95662:2h-2q
-al	ct,way	95825:k;95838:0
+al	ct,way|we	95825:k;95838:0
 alabama	rd,ave,dr	95632:3k-3r;95638:3d-3e,3g-3j;95742:j-k,3h
 alabaster	dr	95758:2m
 alabaster point	way	95630:2
@@ -281,7 +281,7 @@ alcantar	cir	95834:1-7
 alcedo	cir	95823:20-22
 alcosta	way	95827:2m
 alcott	dr	95820:1c-1j,1y
-aldea	way,dr	95626:2d
+aldea	dr,way	95626:2d
 aldeburgh	cir	95834:1-4
 alden	ln,way	95621:1v;95828:21
 alder	ave,st	95828:1l-23,27-2h;95829:1n,2h-2i;95838:12-13
@@ -372,7 +372,7 @@ almonda	st	95662:2e
 almondwillow	way	95624:2j-2k
 almondwood	ave	95610:23
 almora	ave	95838:8
-aloha	ln,dr	95610:25
+aloha	dr,ln	95610:25
 alondra	ct	95610:25
 alorn	ln	95608:1m
 alpen rose	way	95632:3-4
@@ -512,7 +512,7 @@ ancho	way	95626:2c
 anchor	dr,cir	95628:1w;95641:h-i
 anchor bay	way	95758:1i-1m
 anchor bend	pl	95835:0
-and t	aly	95811:4
+and t	aly|S	95811:4
 andalusia	dr	95833:b-c
 andalusian	dr	95829:29-2a
 andante	dr	95621:28-2a
@@ -573,7 +573,7 @@ anta		95624:0-1
 antares	way,ct	95630:i;95662:1q
 ante up	ln	95632:3p
 antell	ave	95835:g
-antelope	rd,st	95610:23-29;95621:1s-22;95626:4-6;95660:z-11,14-15;95842:1l-1m;95843:0,z,11-1c,1e,1g,1l
+antelope	rd,st|n	95610:23-29;95621:1s-22;95626:4-6;95660:z-11,14-15;95842:1l-1m;95843:0,z,11-1c,1e,1g,1l
 antelope hills	dr	95843:24-25
 antelope north	rd	95842:1k-1l;95843:1d-1m,1u-2f
 antelope park	way	95843:18-19
@@ -648,7 +648,7 @@ aragon	way,ct	95626:4;95742:14-15
 aramon	dr	95670:n-s
 arapaho	way	95843:w-x
 ararat	ct	95831:0
-arbardee	ln,dr	95628:1c-1h
+arbardee	dr,ln	95628:1c-1h
 arboga	way	95831:1u-1v
 arboleda	dr	95624:0;95628:1c-1d
 arbon	ct	95624:2n
@@ -752,7 +752,7 @@ arrabida	ct	95757:2q
 arrington	dr	95670:30-31
 arrow	pt	95838:1d
 arrowbrook	ave	95835:f
-arrowhead	dr,ave	95673:a-b
+arrowhead	ave,dr	95673:a-b
 arrowood	ct	95842:18
 arrowrock	rd	95838:1-3
 arrowroot	cir	95843:2c-2d
@@ -763,7 +763,7 @@ arroyo seco	ln	95660:z-11
 arroyo vista	dr	95823:27-2b
 arroyo willow	dr	95829:20
 art	pkwy	95823:18
-artesia	ave,rd	95626:1-2
+artesia	rd,ave	95626:1-2
 artesian	ct	95829:29
 arthur	way	95821:w
 arthur hills	ct	95829:2r
@@ -780,7 +780,7 @@ arya	way	95608:x
 asbury	ct	95842:1n
 ascada	ct	95630:6
 ascolano	ave	95628:2b-2c
-ascot	ave	95673:1-5,b-l,4r;95838:a-b,g
+ascot	ave|w	95673:1-5,b-l,4r;95838:a-b,g
 ash	rd	95628:20-21
 ash creek	ct	95630:1
 ash hill	ct	95662:2f-2h
@@ -967,7 +967,7 @@ azteca	way,ct	95757:2p
 azure	ct	95864:19
 azurite	way	95833:h-j
 azusa	st	95833:9-b
-b	st,pkwy	95632:2,4-7;95641:2-3;95690:c;95811:4-e,h;95814:4,f-h;95816:r-t,v-w;95819:15-1i;95823:1a-1b
+b	st,pkwy|n	95632:2,4-7;95641:2-3;95690:c;95811:4-e,h;95814:4,f-h;95816:r-t,v-w;95819:15-1i;95823:1a-1b
 b and c	aly	95816:p
 babcock	way	95835:q
 babes	ct	95829:2u
@@ -1079,7 +1079,7 @@ banton	cir	95624:2e-2f
 bantry	ct	95829:29
 banyon tree	ct	95624:2c
 baptist	ct	95660:15
-bar	ln	95693:2p
+bar	ln|S	95693:2p
 bar du	ln	95829:24-2m
 bar harbour	ct	95758:1n
 barandas	dr	95833:l-n
@@ -1181,7 +1181,7 @@ baurer	cir	95630:1-2
 bausell	st	95821:z-10
 baveno	way	95757:1u
 baxter	ave,st,way	95662:2f;95815:1
-bay	dr,ln,ct	95815:0-2;95831:0,24
+bay	dr,ln,ct|wes	95815:0-2;95831:0,24
 bay head	ct	95758:2k
 bay heights	dr,ct	95632:7-8
 bay hill	way	95662:1s
@@ -1202,7 +1202,7 @@ bayless	way	95835:n-o
 bayline	cir	95630:1
 baymore	way	95621:2a
 bayoak	way	95621:21
-bayou	rd,way,ct	95831:0;95835:y-12,1a-1b;95837:1e-1g,1m
+bayou	rd,way,ct|n	95831:0;95835:y-12,1a-1b;95837:1e-1g,1m
 baypoint	way	95624:2m-2n
 bayport	pl	95758:10
 baytown	way	95828:2e
@@ -1213,7 +1213,7 @@ baywood	way,dr	95864:17
 baywood oaks	way	95843:2f
 bazley	way	95655:12
 be lazy	ct	95628:1f-1g
-beach	dr,pl	95641:h;95831:9-a;95835:0
+beach	dr,pl|Sn	95641:h;95831:9-a;95835:0
 beach haven	ct	95758:2k
 beach pine	way	95829:22
 beach river	pl	95757:1l
@@ -1357,7 +1357,7 @@ ben lomond	dr	95821:w-y
 benbow	st	95822:21
 benbrook	ln	95662:1l
 bench	ct	95662:1k
-bend	dr	95835:h-k
+bend	dr|N	95835:h-k
 bendel	pl	95624:2k
 bender	ct	95820:1v-1w
 bendit	ct	95823:0
@@ -1471,7 +1471,7 @@ bibbs	dr	95824:1q-1r
 bicentennial	cir	95826:0-3
 bicker	cir	95630:e
 biddeford	cir	95655:1,31-32
-bidwell	st,way	95630:1-h,l-n,p-t;95818:h-l
+bidwell	st,way|e	95630:1-h,l-n,p-t;95818:h-l
 bierston	st	95621:23-25
 big arrow	ct	95621:1x
 big bear	ct	95662:1s
@@ -1621,7 +1621,7 @@ blair	st,ave	95639:0,3-4,9-a;95822:d-f
 blake	rd	95693:39-3h
 blakemore	ct	95624:2h
 blakepoint	way	95843:2d
-blakeslee	way,dr	95630:1
+blakeslee	dr,way	95630:1
 blanchard	ct	95628:1e
 blanche dell	dr	95824:1t
 blanchette	way	95670:z
@@ -1754,7 +1754,7 @@ bold ruler	dr,way	95628:2g
 bolden	ln	95841:15
 bolero	dr	95660:22-23
 boli	ct	95630:1
-bolin	way,st	95673:1s
+bolin	st,way	95673:1s
 bolinas	ct	95823:0
 bolivar	ave	95660:10-12
 bollenbacher	ave	95838:16-1b
@@ -1928,7 +1928,7 @@ branford	ct	95827:2n
 brangus	ct	95624:2x
 branigan lake	way	95742:14
 braninburg	ct	95608:1i
-brannan island	rd	95641:1-9,b-c
+brannan island	rd|w	95641:1-9,b-c
 brannan island mhp		95641:3
 branson	ct	95843:28
 brantford	way	95621:1q
@@ -1959,7 +1959,7 @@ breeds hill	ct	95621:1p-1q
 breeland	ct	95835:0
 breeze way	pl	95835:0
 breezewood	ct	95662:1s
-breezy meadow	dr	95834:g-i
+breezy meadow	dr|ns	95834:g-i
 breland	ct	95823:0
 bremen	dr	95621:1p-1t
 bremner	way	95841:1e
@@ -2008,7 +2008,7 @@ brickwell	way	95608:d
 brickyard	dr	95831:6
 bridal veil	ct	95843:1c
 bridalsmith	dr	95828:2f-2g;95829:2h
-bridge	st,rd	95628:12-14;95630:2-6;95670:k,34-35;95690:c;95841:15-16
+bridge	st,rd|s	95628:12-14;95630:2-6;95670:k,34-35;95690:c;95841:15-16
 bridge bay	dr	95831:24
 bridge creek	dr,ln	95608:1i;95833:g-j
 bridge house	ln	95683:21
@@ -2114,7 +2114,7 @@ bronholly	pl	95843:1i
 bronwood	way	95670:2x
 bronx	way	95829:2b
 bronze oak	ct	95758:1w
-brook	ct,way	95628:1u;95758:1i-1l
+brook	ct,way|e	95628:1u;95758:1i-1l
 brook dale	dr	95621:22
 brook park	ln	95841:1g,1j
 brook valley	way	95742:39
@@ -2315,7 +2315,7 @@ byington	way	95670:2z
 byrd	dr	95670:n
 byrne	ct	95630:e
 byron	rd	95825:l-m
-c	st,pkwy	95632:0-2,4-c,e;95641:1-3;95662:0;95673:c-j,1m;95690:c-k;95811:c-k;95814:b-g,j;95816:l-s,u-13;95819:13-1j;95823:18-19,1b
+c	st,pkwy|wn	95632:0-2,4-c,e;95641:1-3;95662:0;95673:c-j,1m;95690:c-k;95811:c-k;95814:b-g,j;95816:l-s,u-13;95819:13-1j;95823:18-19,1b
 c st	aly	95814:e
 c st d st	aly	95814:e
 caballero	ln,dr	95662:24-25,2i;95843:z
@@ -2439,7 +2439,7 @@ cambrian	ct	95864:6
 cambric	ct	95843:2d
 cambridge	st,pl	95815:l-n;95842:1d
 cambrie	way	95757:1x,2o
-camden	dr,cir,way	95608:1c;95621:1n-1o;95624:2d-2f,2h-2j
+camden	dr,cir,way|wns	95608:1c;95621:1n-1o;95624:2d-2f,2h-2j
 camden lake	way	95624:2i-2k
 camel rock	way	95610:1z-20
 camelback	ct	95662:2b
@@ -2458,7 +2458,7 @@ cameron ranch	dr	95608:1a-1d
 camie	ct	95624:2n
 camilla	ct	95757:2d-2e
 camille	ct	95842:1e
-camino	ave	95815:0;95833:1-m,o-p,u,z-10
+camino	ave|W	95815:0;95833:1-m,o-p,u,z-10
 camino de luna	dr	95683:1t
 camino del lago	dr	95683:1q-1u
 camino del rey	st	95831:20-21
@@ -2548,7 +2548,7 @@ cantor park	way	95624:2n
 cantova	way	95683:21,42-43
 cantwell	dr	95624:2b-2c
 canvasback	ln	95621:1o
-canyon	dr,ct	95628:14,27;95662:2n
+canyon	dr,ct|s	95628:14,27;95662:2n
 canyon brook	way	95624:2d
 canyon creek	way	95632:6-7;95758:1r-1t
 canyon falls	dr	95630:2-3
@@ -2685,7 +2685,7 @@ carr	way	95632:6
 carradale	way	95829:2j
 carrcroft	dr	95758:2l
 carreta	ln	95683:2,1x
-carriage	dr,ln	95621:1y-25,le,lg;95628:29
+carriage	dr,ln|e	95621:1y-25,le,lg;95628:29
 carriage oaks	way	95843:2a-2c
 carriage path	way	95811:e;95814:e
 carrick	ct	95610:2b
@@ -2702,7 +2702,7 @@ carrotwood	ct	95823:0
 carrousel	ln	95822:e
 carrwood	st,ct	95662:1u-1v
 carsington	way	95829:29
-carson	way,ct	95630:1;95670:38-3b;95821:p-s
+carson	way,ct|sn	95630:1;95670:38-3b;95821:p-s
 carson hill	pl	95670:k
 carstairs	ct	95630:6
 carta	ct	95825:o
@@ -3011,7 +3011,7 @@ charring	ln	95608:10
 chart	ct	95831:0
 charters	ct	95670:w
 charwood	ln	95621:1p-1q
-chase	dr,ct	95632:0,9;95670:i-o;95828:2e
+chase	dr,ct|w	95632:0,9;95670:i-o;95828:2e
 chassella	way	95670:p-r
 chastain	st	95662:1o-1v
 chateau	ct	95828:23
@@ -3173,7 +3173,7 @@ ciric	way	95833:b-c
 ciro	ct	95621:1w-1x
 cirrus	way	95827:2s
 cisco	cir	95819:1h
-cismont	ct,cir	95823:0
+cismont	cir,ct	95823:0
 citadel	way	95826:2a-2c
 citation	way	95837:1m
 citrine	way,cir	95834:1,l-m
@@ -3323,7 +3323,7 @@ coachman	way	95621:1x-1y
 coaldale	ct	95758:1l
 coan	ln	95662:2h
 coarse gold	pl	95670:i
-coast	ln	95758:2n
+coast	ln|S	95758:2n
 coast oak	way	95610:2a
 coastal	ct	95831:0
 cobalt	way	95621:1w-20
@@ -3410,7 +3410,7 @@ colonel	rd	95608:1j
 colonial	way	95817:13-14
 colonnade	way	95626:k-n,25
 colonsay	way	95829:2j-2k
-colony	rd,way	95610:24;95632:36-3b;95693:2p-2y,34-35
+colony	rd,way|n	95610:24;95632:36-3b;95693:2p-2y,34-35
 colony hill	ln	95693:39-3a
 colorado	st	95608:v
 colson	way,ct	95632:9
@@ -3425,7 +3425,7 @@ colwin	way	95624:2m
 comanche	way	95843:10-11
 comet	ct	95827:y
 comfort	ct	95608:1o
-commerce	way,cir	95815:1-5;95834:u-18;95835:1b,1h
+commerce	way,cir|E	95815:1-5;95834:u-18;95835:1b,1h
 commercial	way	95818:i
 commodore	ln,ct	95838:0
 commons	dr	95825:6-e
@@ -3490,7 +3490,7 @@ conzelman	way	95757:1c
 cook	ave	95610:23-24
 cook riolo	rd	95843:26-2g
 cookingham	way	95838:2
-cookson	way,ct	95628:1t
+cookson	ct,way	95628:1t
 cool	ct	95821:18
 cool fountain	ct	95833:0
 cool river	ct	95831:0
@@ -3561,7 +3561,7 @@ cordova glen	ct	95827:2s
 cordovan mobile home	ests	95827:0
 core	rd	95757:1d-1g
 corfu	dr	95624:2t-2w
-coriander	ct,way	95831:0,6
+coriander	way,ct	95831:0,6
 corinne	dr	95662:2f
 corino	way	95742:39-3a
 corinthian	cir	95826:2k
@@ -3662,9 +3662,9 @@ coulter	ct	95843:w
 coulterville	ct	95670:38
 count		95827:0
 countess		95827:0-1
-country	dr,way,ln	95608:p;95621:1n-1q;95827:2t-2u;95828:2a;95831:0-2;95843:10-16
+country	dr,way,ln|ns	95608:p;95621:1n-1q;95827:2t-2u;95828:2a;95831:0-2;95843:10-16
 country acres	ln	95828:2c
-country club	ln	95821:x-11
+country club	ln|we	95821:x-11
 country cove	ct	95610:25
 country creek	dr	95662:2e-2g
 country falls	ln	95757:2o-2p
@@ -3700,7 +3700,7 @@ courville	ct	95628:1n
 cousteau	ct	95758:1n
 couts	way	95630:1
 coval	ct	95630:1
-cove	way,dr,ct	95831:0,8,25
+cove	way,dr,ct|wse	95831:0,8,25
 coven hills	pl	95843:2b
 coventry	cir,dr,ct	95621:1w;95630:3-4
 coverdale	ct	95630:m
@@ -3924,7 +3924,7 @@ current	rd	95693:3l-3m
 curry	ct	95821:v
 curry creek	dr	95758:2k
 curtin	ct	95757:2s
-curtis	dr,way	95818:o-10
+curtis	dr,way|we	95818:o-10
 curtiss	ct	95632:2
 curve wood	way	95841:1d
 curved bridge	rd	95673:b,1v-1w
@@ -3954,7 +3954,7 @@ cypresswood	way	95670:31-32
 cyrina	ct	95628:1e
 cyrus	ln	95608:13
 cyrus river	ct	95670:32
-d	st,pkwy	95632:4-7;95641:5;95811:a-b,h-k;95814:8-h;95815:8;95816:l-s,u-w,z-12;95819:13-1e,1h-1j;95823:1b-1c
+d	st,pkwy|n	95632:4-7;95641:5;95811:a-b,h-k;95814:8-h;95815:8;95816:l-s,u-w,z-12;95819:13-1e,1h-1j;95823:1b-1c
 d o mills	ct	95670:j
 d popovich	ct	95835:0
 d st e st	aly	95814:e
@@ -4227,7 +4227,7 @@ delahye	cir	95828:2d-2e
 delair	way	95758:2k
 delane	dr	95632:8-9
 delaney	dr	95843:24-26
-delano	st	95626:1-6
+delano	st|w	95626:1-6
 delavan	cir	95742:3a
 delaware	ave	95608:12-13
 delbrook	ln	95608:1l
@@ -4674,7 +4674,7 @@ dynamic	way	95757:2v
 dynasty	way	95624:2p;95835:1e-1f
 dyrell	way	95630:1
 dysart	way	95630:i
-e	st	95632:1-2,4-6;95660:s-10;95673:1-5,9-q;95811:h-k;95814:7-h;95816:l-u;95819:13-14,16-18,1e-1f,1h-1j
+e	st|w	95632:1-2,4-6;95660:s-10;95673:1-5,9-q;95811:h-k;95814:7-h;95816:l-u;95819:13-14,16-18,1e-1f,1h-1j
 e13		95615:p,3u-3v;95632:29-2u;95690:9-a,e,h,m,2p,3r-3z,43;95757:w-1z
 e2		95624:j-l,23-24,28-2v;95670:m-o;95742:p-10,14;95830:20
 e9		95615:3b-3c
@@ -4762,7 +4762,7 @@ edensbury	ct	95758:2l
 edenwood	ct	95828:26
 edeva	way	95624:2q
 edgar	ln	95608:x
-edge	dr	95821:11
+edge	dr|N	95821:11
 edgecliff	ct	95610:2c
 edgehill	ln	95608:u-v,1v
 edgemar	ct	95835:0
@@ -4812,7 +4812,7 @@ el bolsillo	way	95822:j
 el burlon	cir	95670:o-p
 el cabo	ct	95621:1t
 el cajon	way	95826:2i
-el camino	ave	95608:1b-1l;95815:0-j;95821:k-1a;95825:p;95833:1-m,o-p,s,u-10
+el camino	ave|w	95608:1b-1l;95815:0-j;95821:k-1a;95825:p;95833:1-m,o-p,s,u-10
 el campo	way	95660:1l-1m
 el canto	cir	95670:m
 el capitan	ct	95628:28
@@ -4898,7 +4898,7 @@ elberon	way	95758:2k-2l
 elbert	way	95842:1f-1g
 elbo	ct	95624:2g
 elby	ln	95817:10-11
-elder	st,ct	95673:20;95823:1s
+elder	st,ct|s	95673:20;95823:1s
 elder creek	rd	95824:1o-2a;95828:23-24,27,2a-2h;95829:2h-2w
 elder glen	way	95824:27
 elderberry	ln,cir	95630:b;95864:15
@@ -4947,7 +4947,7 @@ elk view	way	95742:3a-3b
 elk wood	ct	95624:2t
 elkart	way	95834:z
 elkhart	st	95835:1j
-elkhorn	blvd	95660:q-17;95673:1-q,16,1v;95835:a,d-k,p-q,12-1d;95837:1s-20;95842:17-18,1f-1i
+elkhorn	blvd|w	95660:q-17;95673:1-q,16,1v;95835:a,d-k,p-q,12-1d;95837:1s-20;95842:17-18,1f-1i
 elkhorn manor	dr	95673:1r
 elkins	cir,ct	95630:1;95758:2j
 elkmont	way	95624:2i-2j
@@ -4974,7 +4974,7 @@ ellison	dr	95670:l
 ellsmere	way	95757:2p
 ellsworth	cir	95628:1v,1x-1y
 ellwood	ave	95822:t-x
-elm	ave,st	95632:0-3,5-7,2r-2s;95662:2d-2n;95838:12-13
+elm	ave,st|w	95632:0-3,5-7,2r-2s;95662:2d-2n;95838:12-13
 elm glen	pl	95757:1j
 elm tree	ln	95662:1x
 elmanto	dr	95670:k-n
@@ -5004,7 +5004,7 @@ elton	ct	95826:0
 elude	ct	95842:1d
 elva	way	95821:16
 elvas	ave	95819:y-1v
-elverta	rd	95626:1-q,u-13,1l;95836:b,e-f,k-n,u-13;95843:q-t,z-10,15-19,qm
+elverta	rd|w	95626:1-q,u-13,1l;95836:b,e-f,k-n,u-13;95843:q-t,z-10,15-19,qm
 elverta meadows	ct	95626:3
 elverta rail	way	95673:20-23
 elvesta meadows	ct	95626:3
@@ -5026,9 +5026,9 @@ emerald cove	ln	95758:2m-2n
 emerald creek	ct	95824:0
 emerald crest	dr	95624:2k
 emerald fell	ct	95843:1f
-emerald grove	ct,dr	95624:2s
+emerald grove	dr,ct	95624:2s
 emerald lake	ln	95758:o-p
-emerald oak	dr	95624:2o-2q;95632:1-3
+emerald oak	dr|s	95624:2o-2q;95632:1-3
 emerald park	dr	95624:2h,2n-2q
 emerald vista	dr	95624:2k-2n;95632:8-9
 emerson	rd,st	95626:4-5;95820:1c-1j
@@ -5275,7 +5275,7 @@ fallon	ln	95819:0-1
 fallon place	ct	95673:a
 fallon woods	way	95673:a-b
 fallow	dr	95823:17
-falls	dr	95630:1-2
+falls	dr|N	95630:1-2
 fallwater	ln	95608:m-o
 fallwind	cir	95831:0
 fallwood	way	95621:21
@@ -5588,7 +5588,7 @@ forestlake	dr	95670:l-m
 forestwood	dr	95842:1j-1k
 forget me not	ct	95610:28
 forgetmenot	ct	95610:28
-fork	way	95630:1
+fork	way|S	95630:1
 forked creek	way	95758:2h
 forman	way	95828:1x-1y
 forney	way	95816:v-z
@@ -5675,7 +5675,7 @@ framton	ct	95829:2k
 fran	ct	95632:5
 fran barker	ave	95838:6-7
 francesca	st	95758:1d-1k
-francine	st,dr	95824:1p
+francine	dr,st	95824:1p
 francis	way,ct	95608:1c-1d;95630:9-a;95822:18-1a
 franciscan	way	95823:27-29
 franco	ln	95821:m
@@ -5719,7 +5719,7 @@ freeport	blvd	95818:p-10;95822:11-23;95832:20-2a
 freese	ct	95630:1
 freesia	dr	95624:2f
 freestone	way	95742:11
-freeway	blvd,cir	95834:z-16;95841:19-1a
+freeway	blvd,cir|N	95834:z-16;95841:19-1a
 freida maria	ct	95608:16
 freitag	way	95758:16-1a
 fremantle	ct	95828:2d
@@ -5747,7 +5747,7 @@ fritzi	ct	95628:1k
 frizell	ave	95842:16-18
 frogs leap	ct	95833:0
 frogview	ct	95757:1j-1k
-front	st	95673:1v-23;95814:9-c,q;95818:k-m,o,r
+front	st|w	95673:1v-23;95814:9-c,q;95818:k-m,o,r
 frontier	way	95608:1k-1m
 froom	cir	95827:2r-2s
 frosses	ct	95828:2f
@@ -5916,7 +5916,7 @@ gena	ct	95608:1q
 gene	ave	95838:18-19
 gene mcknight	ct	95835:0
 generations	dr,ct	95758:2h-2j
-genero	ct,way	95843:1b
+genero	way,ct	95843:1b
 genesee	ct	95608:c
 geneva	pl	95825:i,q
 geneva pointe	dr	95624:2a
@@ -6031,7 +6031,7 @@ glascow	dr	95660:15-16
 glass slipper	way	95621:1y-1z
 glassboro	way	95842:17-1l
 glastris	way	95758:2g
-glen	way	95758:1e
+glen	way|S	95758:1e
 glen alder	way	95826:2h-2i
 glen alta	way	95610:28-29
 glen arbor	way	95610:27
@@ -6300,7 +6300,7 @@ grandview	dr	95630:7
 grange	ct	95823:0
 granger	ave	95838:6-7
 grangers dairy	dr	95831:1q-1s
-granite	ave,cir,way	95630:1,4;95662:22-29;95821:n-q
+granite	ave,cir,way|n	95630:1,4;95662:22-29;95821:n-q
 granite bar	way	95670:k-l
 granite creek	ln	95630:1
 granite falls	ct	95624:2l
@@ -6309,7 +6309,7 @@ granite lake	ct	95630:1
 granite park	ln	95758:p-u
 granite peak	ct	95829:2i
 granitewood	dr	95630:6
-grant	ave,ln,ct	95608:1g-1i,1l-1y;95630:1;95822:d
+grant	ave,ln,ct|n	95608:1g-1i,1l-1y;95630:1;95822:d
 grant line	rd	95624:1y-24,28-3h;95683:1v-1x;95742:y,10,16
 grant park	dr	95608:y-z
 grantham	ct	95630:0-1
@@ -6362,7 +6362,7 @@ great valley	dr	95843:1j-1l
 grebe	ct	95757:n
 greco	ct	95829:2j
 greeley	way	95608:1h
-green	rd,st,ct	95608:15;95693:2m,2t-3d;95815:m-o
+green	rd,st,ct|n	95608:15;95693:2m,2t-3d;95815:m-o
 green ash	ct	95610:1u-1v
 green bay	way	95826:r
 green blossom	ct	95670:m
@@ -6480,7 +6480,7 @@ grove	ave,st	95624:2h-2k;95690:3w-3y;95815:m-u
 grove hill	way	95828:21
 grovehill	way	95828:21
 groveland	way	95843:w-x
-grover	ct,st,ln	95608:14
+grover	ln,st,ct	95608:14
 grovesnor	ct	95864:5
 grovetree	way	95624:2h
 grumman	way	95628:2i
@@ -6523,7 +6523,7 @@ gwinhurst	cir	95828:2a
 gyan	way	95828:25
 gypsy star	way	95829:2a-2b
 h	st,pkwy	95632:4,8;95641:1-5;95811:h-k;95814:6-g;95816:l-12;95819:13-1r;95823:1c-1e
-haack	way,ct	95758:10-15
+haack	way,ct|e	95758:10-15
 haase	dr	95628:1b
 haast	ct	95828:29
 habitat	way	95742:3e-3f
@@ -6579,7 +6579,7 @@ halsey	pl	95835:0
 halsted	ave	95608:1h-1i
 halter	ct	95821:10
 halton	ct	95632:a
-halverson	rd,dr,ct	95624:2f-2g;95630:g
+halverson	dr,rd,ct	95624:2f-2g;95630:g
 halyard	way	95758:v-x
 hamatani	ct	95758:2i
 hamberbee	ct	95842:21
@@ -6596,7 +6596,7 @@ hamlin	dr	95660:22-23
 hammersmith	ln	95628:2f
 hammond	ct	95621:1j;95630:f
 hampshire	dr	95821:u-v
-hampton	rd,ln,ct	95610:26;95628:2j;95864:9-b
+hampton	rd,ln,ct|w	95610:26;95628:2j;95864:9-b
 hampton cove	way	95823:1w-1x
 hampton falls	way	95835:1g-1i
 hampton hill	ct	95828:2e
@@ -6629,7 +6629,7 @@ hanzell	ct	95829:28
 happy	way,ln,cir	95632:9;95823:x-z;95827:11-16
 hapton	ct	95630:g
 harber	ct	95864:1
-harbor	dr,ct	95641:h,4g;95831:0
+harbor	dr,ct|we	95641:h,4g;95831:0
 harbor cove	way	95835:t-v
 harbor house	way,ct	95624:22-2c
 harbor light	way	95831:20
@@ -6729,7 +6729,7 @@ haussmann	st	95758:2j
 havatani	ct	95758:2i
 havelock	st	95628:1d
 havelok	st	95628:1d-1e
-haven	dr,ct	95660:1k;95831:0
+haven	dr,ct|S	95660:1k;95831:0
 haven glen	pl	95821:11
 havenford	way	95829:22
 havenhurst	dr	95831:1v-1y
@@ -6871,7 +6871,7 @@ henderson	way	95608:12-13;95630:1
 hendon	way	95758:22-25
 henley	way	95826:2k-2l
 henna	ct	95834:0
-hennessy	ct,dr	95828:20
+hennessy	dr,ct	95828:20
 henning	dr	95621:1x
 henrietta	dr	95822:22-23
 henry	st,way,ct	95630:6;95819:1a
@@ -6880,7 +6880,7 @@ henshaw	ct	95832:0
 hepburn	way	95843:24
 heppner	ct	95624:2e
 hepworth	way	95632:9
-hera	way,st	95621:21
+hera	st,way	95621:21
 herald	rd	95632:3o-3r;95638:3g,3j-3o
 herbal	way	95835:1l
 herbert	way	95821:r-s
@@ -6978,10 +6978,10 @@ highwood	way	95662:28-2a
 hildden falls	dr	95630:k-l
 hildebrand	cir	95630:5-a
 hildenbrand	cir	95630:6-8
-hill	st,ct,way	95610:20-21;95628:4,14-16;95632:b;95838:8
+hill	st,ct,way|nwe	95610:20-21;95628:4,14-16;95632:b;95838:8
 hill creek	ct	95843:1h
 hill shade	ct	95621:1m
-hillard	way,st	95822:1e-1f
+hillard	st,way	95822:1e-1f
 hillbrae	dr	95842:1l
 hillcrest	ln,way,ave	95608:l-m;95628:1b;95821:10-15
 hilldale	rd	95864:q-s
@@ -7071,7 +7071,7 @@ holly glen	way	95757:1r-1s,2o
 holly grove	ct	95826:14
 holly hock	ct	95621:22
 holly jill	way	95823:2a-2b
-holly oak	st,ct	95610:29-2a
+holly oak	ct,st	95610:29-2a
 holly spring		95621:1q
 holly springs	ct	95621:1q
 hollyann	dr,ct	95630:0-1
@@ -7236,7 +7236,7 @@ ichabod	ct	95828:2e
 idaho	dr	95823:1c-1e
 idaho mine	ct	95670:k
 idle	way	95628:1z
-idle wild	way,st	95831:21
+idle wild	st,way	95831:21
 idlewood	ln	95821:r
 idria	ct	95842:20
 idzorek	st	95838:k
@@ -7345,7 +7345,7 @@ isador	ln	95835:1f
 isaiah	ln	95835:11
 ishi	cir	95833:0-1
 iskenderun	ave	95834:10-11
-island	ct,way	95758:x-10;95831:22-23
+island	ct,way|ew	95758:x-10;95831:22-23
 island creek	way	95835:u
 island oak	ave	95834:i
 island view	ct	95690:3w
@@ -7372,7 +7372,7 @@ ivoryron	way	95655:2z-30
 ivy	st	95838:x-13
 ivy creek	dr	95828:2d
 ivy hill	way	95843:26-27
-ivy hollow	ct,ln	95624:2u
+ivy hollow	ln,ct	95624:2u
 ivy league	cir	95662:2j
 ivy spring	ct	95758:1o
 ivy vine	way	95833:n
@@ -7852,7 +7852,7 @@ kiana	ln	95835:1
 kiawah	ct	95758:2b
 kibbie lake	way	95742:3g
 kidder	way	95630:b
-kiefer	blvd	95683:3h-3r;95742:3g;95826:2c-2m;95827:2n-2u,2x;95830:35
+kiefer	blvd|n	95683:3h-3r;95742:3g;95826:2c-2m;95827:2n-2u,2x;95830:35
 kiekebusch	ct	95608:10
 kiernan	dr	95608:1q-1r
 kies	way	95842:1n-1o
@@ -7991,7 +7991,7 @@ knightview	ct	95829:2p
 knightwood	way	95670:o-p
 knisley	ct	95621:22
 knob fork	ct	95630:1
-knoll	dr,ave,st	95624:2f;95628:1i-1j;95815:o
+knoll	dr,ave,st|ew	95624:2f;95628:1i-1j;95815:o
 knoll top	ct	95608:14
 knollcrest	ct	95608:1q
 knollwood	ct	95821:13
@@ -8114,7 +8114,7 @@ la junta	dr	95662:1u-1v
 la leeta	ct	95864:7
 la leita	cir	95864:7
 la lima	way	95833:m-n
-la loma	dr	95670:k-s
+la loma	dr|w	95670:k-s
 la luna	ct	95621:20
 la madera	way	95843:u-w
 la maison	cir	95829:2i-2j
@@ -8200,7 +8200,7 @@ lago di coma	way	95628:1b
 lagomarsino	way	95819:1-5
 lagoon	ct	95829:22
 lagrange	ct	95624:2j
-laguna	blvd,way,ct	95638:3g-3i;95758:n-2a,2j-2k;95823:1c-1e;95864:11-12
+laguna	blvd,way,ct|ewn	95638:3g-3i;95758:n-2a,2j-2k;95823:1c-1e;95864:11-12
 laguna beach	way	95843:24-25
 laguna bluffs	ct	95758:0
 laguna breeze	way	95758:1m
@@ -8244,7 +8244,7 @@ lahina	ct	95628:1c
 lahoma	ct	95841:1i
 lahontan	ct	95829:26
 laird	ct	95822:20
-lake	dr	95608:1b;95758:2l
+lake	dr|we	95608:1b;95758:2l
 lake canyon	ave	95632:3,7-9
 lake cove	ln	95621:1w
 lake crest	way	95822:1n
@@ -8311,13 +8311,13 @@ lancelot	dr	95842:1j-1l
 lancer	ln	95828:22
 lancraft	dr	95823:2b
 land	ave	95815:p-t
-land park	dr	95818:p-10;95822:12-1o;95831:1p-23
+land park	dr|Sw	95818:p-10;95822:12-1o;95831:1p-23
 land star	way	95758:2g
 land view	ct	95822:0
-landaker	ct,ln	95662:1k
+landaker	ln,ct	95662:1k
 landau	ct	95833:0
 lander	ct	95823:0
-landing	way	95831:a
+landing	way|E	95831:a
 landing point	way	95823:1o
 landis	ave,ln	95608:1m-1x
 landmark	pl	95843:28
@@ -8522,7 +8522,7 @@ leidesdorff	st	95630:1-5,7-b
 leighton	way	95655:1,2z-30
 leilane	ct	95828:29
 leineke	ln	95610:24
-leisure	ln	95673:23;95815:5-8
+leisure	ln|s	95673:23;95815:5-8
 leisure oak	ln	95624:2h-2i
 leitch	ave	95815:3-4
 leitrim	ct	95621:1t
@@ -8592,7 +8592,7 @@ letty	ct	95833:0
 leue	ave	95662:1y,2g
 levagin	ct	95842:23
 levant	ct	95758:2i
-levee	rd	95626:0,1b-1k,1n-28,2f-2j;95670:t;95673:1k-1m,1t-27;95690:c,e;95834:1b;95835:1c-1s
+levee	rd|E	95626:0,1b-1k,1n-28,2f-2j;95670:t;95673:1k-1m,1t-27;95690:c,e;95834:1b;95835:1c-1s
 leven	ct	95630:a,i
 levendi	ln	95821:15
 leverett	ct	95842:1a
@@ -8610,7 +8610,7 @@ lewiston	way	95828:1x
 lewitt	dr	95670:j
 lewrosa	way	95835:1i
 lexia	ct	95670:x
-lexington	dr,st,xing	95630:1-5;95815:n-q;95842:1a
+lexington	dr,st,xing|sn	95630:1-5;95815:n-q;95842:1a
 lexington crossing	ln	95842:1a
 lexus	way	95828:28
 leyden	st	95626:29
@@ -8669,7 +8669,7 @@ limited	ct	95823:0
 limnos	ct	95758:18
 limoges	walk	95834:t
 lin oak	way	95610:29
-lincoln	ave,way	95608:1n-22;95632:1-b,3w-3y;95818:10
+lincoln	ave,way|sn	95608:1n-22;95632:1-b,3w-3y;95818:10
 lincoln creek	cir	95608:1x
 lincoln hills	way	95608:1n
 lincoln oaks	dr	95628:1v-1y
@@ -8835,7 +8835,7 @@ lompoc	ct	95621:1y
 london	ct,st	95662:2c-2d;95822:e-f
 londonderry	dr	95827:r-s
 lone hill	ct	95628:18
-lone oak	rd,dr	95610:23
+lone oak	dr,rd	95610:23
 lone pine	dr	95683:20
 lone ridge	ct	95843:y-z
 lone spur	dr	95630:2-4
@@ -8875,7 +8875,7 @@ lonon	ct	95662:2c-2d
 lonsdale	dr	95822:1k-1m
 lookout	ct	95831:0
 loomis	cir	95630:6-7
-loop	blvd	95843:10,13
+loop	blvd|N	95843:10,13
 loorz	ct	95823:0
 lopez	ct	95829:26
 lopis	ct	95828:0
@@ -9033,7 +9033,7 @@ lyonia	dr,way	95632:7-a;95662:1x
 lyra	st	95827:z-10
 lytle	st	95832:24-25
 lyton	way,dr	95624:2a
-m	st	95673:1-8;95816:w-x,z-12;95819:13-1p
+m	st|w	95673:1-8;95816:w-x,z-12;95819:13-1p
 mabel	st	95838:w-y
 mabel rose	way	95843:1j
 mabry	dr	95835:l-v
@@ -9042,7 +9042,7 @@ mac finley	way	95828:23
 macabee	ln	95757:2r
 macarlen	way	95815:a
 macarthur	st	95838:0-9
-macaulay	cir,dr	95608:c
+macaulay	dr,cir	95608:c
 macbride	ct	95670:30
 maccan	ct	95832:0
 mace	st	95824:1p
@@ -9104,7 +9104,7 @@ magnolia	ave,st	95615:1;95628:25-26;95828:0-1
 magnolia hill	way	95624:2e-2f
 magnum	ct	95626:l
 magos	rd	95693:2l-2n
-magpie	ln	95660:10,1d
+magpie	ln|sn	95660:10,1d
 maguitte	ct	95835:v
 mahaffey	ct	95630:g
 mahala	dr	95608:1q
@@ -9156,7 +9156,7 @@ malt	ct	95828:24
 malta island	st	95834:15-16
 malton	way	95632:a
 malva rosa	way	95829:22-23
-malvasia	way,dr	95670:2x
+malvasia	dr,way	95670:2x
 mame	ct	95621:1p
 mamie jennings	way	95838:z
 mammoth	way	95834:h-j
@@ -9204,7 +9204,7 @@ manning	st	95815:n-o
 mannington	st	95758:2e-2g
 mannock	ct	95630:1
 manon	way	95823:24-25
-manor	dr,ct	95822:m-n;95864:o
+manor	dr,ct|ns	95822:m-n;95864:o
 manorcrest	way	95832:24-25
 manorside	dr	95832:24-26
 manseau	dr	95630:1
@@ -9331,7 +9331,7 @@ mark	st,ln	95624:1z,2l
 mark hopkins	ct	95818:0
 mark river	ct	95831:0
 mark twain	ave	95820:1m
-market	blvd,st,ct	95630:1-3;95632:2;95690:3x;95834:6-h,j,15-16
+market	blvd,st,ct|ns	95630:1-3;95632:2;95690:3x;95834:6-h,j,15-16
 marketta	ct	95624:2g
 markfield	way	95829:2m
 markham	way	95818:b-m
@@ -9421,7 +9421,7 @@ mas amilos	way	95835:x-y
 mascot	ave	95820:1c-1f;95824:1l-1n
 mashie	ct	95683:22
 mason	ln,way	95608:14;95670:o;95821:15-17
-masonry	ave,way	95823:19
+masonry	way,ave	95823:19
 massie	ct	95823:0,25
 mast	ct	95831:0
 masters	st	95758:22-28
@@ -9432,7 +9432,7 @@ matador	way	95826:2l
 match	ct	95829:2v
 mateo	ct	95673:1p
 matheny	way	95621:1s
-mather	blvd,dr	95655:1-5,18-19,2w-2y;95670:31
+mather	blvd,dr|n	95655:1-5,18-19,2w-2y;95670:31
 mather field	rd	95670:t-z,14;95827:v
 matherden	ct	95630:7
 matheson	way	95864:q-s
@@ -9611,7 +9611,7 @@ meadowood	way	95628:1b
 meadowridge	ct	95628:27
 meadowriver	way	95610:26
 meadowrock	way	95630:2
-meadows	pl	95822:t
+meadows	pl|sn	95822:t
 meadowspring	dr	95758:2g-2i
 meadowstone	dr,ct	95823:0,24
 meadowsweet	way	95624:2i
@@ -9939,7 +9939,7 @@ mohamed oaks	ct	95841:1b
 mohawk	way	95628:2f-2g
 mohican	way	95843:26-27
 mojave	dr	95826:2i
-molakini	ct,way	95628:1f
+molakini	way,ct	95628:1f
 molina	ct	95742:3i
 molinero	ct	95758:2i
 molitor	ct	95673:22
@@ -10005,7 +10005,7 @@ montevina	dr	95829:27-2a
 montez	ct	95621:1s
 montfort	rd	95638:3p-3u
 montgomery	way	95817:u-w;95818:o-t
-monticello	ave,ct	95621:1x;95673:1
+monticello	ave,ct|w	95621:1x;95673:1
 montiflora	ct	95624:2f
 montilla	cir	95835:0-2
 montmagny	ct	95630:4
@@ -10187,7 +10187,7 @@ munslow	way	95829:29
 munson	way	95823:20
 muo brody	ct	95835:0
 murata	ave	95823:0-1
-murchison	cir,way	95608:v-w
+murchison	way,cir	95608:v-w
 murdock	way	95608:1y-1z
 muricatia	dr	95662:1x
 murieta	way,dr,pkwy	95683:1y-22;95822:j-n
@@ -10264,10 +10264,10 @@ natchez	ct	95683:43
 nathan	ct	95835:0
 nathaniel	ave	95632:5-6
 nathrop	way	95670:w
-national	dr	95834:8-h
+national	dr|w	95834:8-h
 native dancer	ln	95624:2k
 native oak	ln	95825:n-o
-natoma	st,ave,way	95628:12-16;95630:0-e,g,i,31,3u-3v,6y;95833:u-w;95838:10-13
+natoma	st,ave,way|e	95628:12-16;95630:0-e,g,i,31,3u-3v,6y;95833:u-w;95838:10-13
 natoma station	dr	95630:1-2,4-5
 natomas	blvd	95835:1a-1d,1k,1r-1s
 natomas central	dr	95834:11-19
@@ -10329,8 +10329,8 @@ nestlenook	cir	95655:1,30
 nestling	cir	95757:2q-2r
 netherbury	ct	95757:22
 nettle	ct	95610:29
-neuburger	ct,ln	95662:2j
-neutra	way,ct	95758:o-q
+neuburger	ln,ct	95662:2j
+neutra	way,ct|we	95758:o-q
 nevar	ct	95683:44
 nevers	way	95757:2u
 neville	way	95632:9
@@ -10408,12 +10408,12 @@ nicanor	ct	95757:2v
 nicasio	ln	95818:q
 nice	ct	95842:22
 nicholas	st	95828:1z
-nichols	ave,cir,ln	95630:8-9;95820:14-18;95828:1r
+nichols	ave,cir,ln|we	95630:8-9;95820:14-18;95828:1r
 nichora	way	95608:1k
 nick	way	95757:2t-2v
 nickels	way	95864:1a
 nickens	ct	95662:2d-2g
-nicklaus	pl,ln	95608:13
+nicklaus	ln,pl	95608:13
 nickles	way	95864:1a
 nickman	way	95835:1h-1i
 nicole	ln	95758:2n
@@ -10565,7 +10565,7 @@ o malley	ave	95652:1h-1i
 o neil	way	95822:h-l
 o neill	ct	95630:1
 oahu	dr	95628:29-2a
-oak	ave,ln,ct	95608:1n-1p;95610:1v,1x,27-2c,2j;95624:2r;95628:1g;95630:1v-1x,2n-2p;95632:1-3;95662:2d-2n;95673:7-a;95831:24-25
+oak	ave,ln,ct|s	95608:1n-1p;95610:1v,1x,27-2c,2j;95624:2r;95628:1g;95630:1v-1x,2n-2p;95632:1-3;95662:2d-2n;95673:7-a;95831:24-25
 oak acorn	ct	95621:1s
 oak avenue	pkwy	95630:3-7,a,2n-2p
 oak bay	cir	95831:25-26
@@ -10715,7 +10715,7 @@ ogden nash	way	95842:1o-1p
 ogilby	way	95608:1i
 oglethorpe	way	95624:2s-2t
 ohana	pl	95662:1x
-ohio	ln	95660:10-1a
+ohio	ln|sn	95660:10-1a
 ohio river	dr	95670:l
 ojai	ct	95842:20
 okeefe	ct	95835:0
@@ -10925,7 +10925,7 @@ pace	ct	95826:t
 pacer	ct	95624:2k
 pacheco	way	95610:1t-1v
 pacheco pass	way	95624:2h
-pacific	ave,st,ct	95670:2z;95818:10;95820:o,11-16
+pacific	ave,st,ct|we	95670:2z;95818:10;95820:o,11-16
 pacific beach	ct	95828:26
 pacific dunes	ct	95829:26
 pacific grove	ct	95828:2b
@@ -10974,7 +10974,7 @@ palermo	ct	95828:0
 palestine	ln	95608:y
 palin	ave	95632:1-4
 palisade	way	95628:24
-palladay	rd	95626:29-2i
+palladay	rd|n	95626:29-2i
 palladio	pkwy	95630:2-4
 pallazzo	way	95757:1r-1v
 palm	ave,dr,st	95608:1n-1u;95628:1v-21;95652:v-w;95838:0;95841:1c-1m;95842:4,14-1b
@@ -11048,7 +11048,7 @@ parfait	dr	95826:2k
 pargo	pl	95670:n
 paris	st	95621:1q
 parish	way,ct	95621:1z-20;95822:1i
-park	dr,rd,ave	95608:y;95610:23-24;95624:2m-2n;95628:15-17,27;95630:1;95632:1-3;95816:x-z;95821:17-1a;95822:12-13;95827:2o-2r;95828:0;95835:o-p,t-x;95838:8;95841:z-16
+park	dr,rd,ave|nes	95608:y;95610:23-24;95624:2m-2n;95628:15-17,27;95630:1;95632:1-3;95816:x-z;95821:17-1a;95822:12-13;95827:2o-2r;95828:0;95835:o-p,t-x;95838:8;95841:z-16
 park brook	ct	95822:0
 park center	dr	95825:0
 park circle	ln	95608:13
@@ -11478,7 +11478,7 @@ pinot blanc	ct	95624:2m
 pinot gold	pl	95624:2r
 pinot noir	way	95829:28
 pintado	ct	95628:1x
-pintail	cir,way,ln	95621:1o-24;95630:a;95757:q-x
+pintail	cir,way,ln|we	95621:1o-24;95630:a;95757:q-x
 pinto	ct	95843:2a
 pinto ranch	ct	95624:2s
 pinto trail	dr	95632:a-b
@@ -11527,7 +11527,7 @@ plater	ct	95823:23
 platina	ct	95842:1l
 platinum	ct	95670:t
 plato	way	95742:39
-platte	way	95835:t
+platte	way|N	95835:t
 platte river	ct	95670:34
 playa	way	95670:n
 playa del rey	dr	95683:1q-1r
@@ -11565,7 +11565,7 @@ pocono	ct	95628:16
 poesia	ct	95758:1v
 poett	pl	95621:0
 poinsettia	dr,ct	95829:22-23;95838:0
-point	way,ln	95660:15;95831:1p-1s
+point	way,ln|Nw	95660:15;95831:1p-1s
 point arena	ct	95828:2a
 point east	dr	95742:34-35
 point lobo	ct	95758:17
@@ -11621,7 +11621,7 @@ ponzi	ct	95670:y
 poole	dr	95827:t
 pop becker	st	95835:1k
 pope	ave	95821:q-10
-poplar	blvd,ln,ave	95621:24-25;95632:3-5;95660:1f-1j
+poplar	blvd,ave,ln	95621:24-25;95632:3-5;95660:1f-1j
 poplar hollow	way	95624:2i
 poplarhollow	ln	95624:2i
 poppleton	way	95608:14-15
@@ -11635,7 +11635,7 @@ poppyseed	ln	95624:2c-2d
 poquita	st	95815:s
 porcello	walk	95823:26
 poros	ct	95758:18
-port	dr	95826:x-13;95831:25
+port	dr|Se	95826:x-13;95831:25
 port ashton	ct	95632:9
 port gibson	ct	95621:1r
 port haywood	way	95823:2e-2f
@@ -11818,7 +11818,7 @@ pyramid	way	95821:m,q
 pyranees	ct	95624:2e
 pyrites	way,ct	95670:34-37
 pyxis	cir	95742:3a-3b
-q	st	95660:s-z,1y;95673:1-r;95811:2,4-k;95814:2-3,7-9,b,f,k;95816:l-u;95819:1a,1c,1f-1g,1i,1v
+q	st|w	95660:s-z,1y;95673:1-r;95811:2,4-k;95814:2-3,7-9,b,f,k;95816:l-u;95819:1a,1c,1f-1g,1i,1v
 quad	ct	95628:1b
 quadra	ave,ct	95673:2-3
 quail	rd	95628:1z-21
@@ -11926,7 +11926,7 @@ raffinato	way	95624:2d
 ragtime	cir	95670:2x
 rahere	ct	95842:1g
 rail	ct	95820:0
-railroad	ave,st,dr	95624:2o-2p;95690:3y-3z;95815:j-k;95820:13-16;95826:14,16-19
+railroad	ave,st,dr|ew	95624:2o-2p;95690:3y-3z;95815:j-k;95820:13-16;95826:14,16-19
 railway	cir	95670:m
 raimer	way	95608:e,1i
 rain meadow	ln	95621:1r
@@ -11969,7 +11969,7 @@ ramsey	dr	95660:12-17
 ramsgate	way	95670:u-x
 ramwood	way,ct	95662:29
 ranaldo falls	way	95624:2o
-ranch	rd,ave,dr	95610:22-23,2a-2b;95632:9;95662:2b-2c,2g;95825:1-7
+ranch	rd,ave,dr|e	95610:22-23,2a-2b;95632:9;95662:2b-2c,2g;95825:1-7
 ranch hand	way	95621:1t
 ranch house	way	95621:1w-1x
 ranch park	way	95624:2m
@@ -12038,7 +12038,7 @@ ravenswood	ln	95608:1f-1l
 ravensworth	way	95843:25
 ravenwood	ave	95821:17-1a
 ravina	ct	95628:28
-ravine	cir,ln	95628:1f,2k;95670:3-4
+ravine	cir,ln|ns	95628:1f,2k;95670:3-4
 ravine creek	way	95758:1i-1k
 ravine view	ln	95628:1g
 rawhide	way,ln	95693:2e,3i;95826:2i-2j
@@ -12186,7 +12186,7 @@ renpoint	way	95630:g
 rensselaer	way	95826:2a
 renton	way	95828:25-28
 renwick	ave	95758:o-q,u,w-14
-representative	way,ln	95828:1v-1w
+representative	ln,way	95828:1v-1w
 republic	ct	95660:14
 requa	way	95823:1r-1s
 rescue	ct	95841:1f
@@ -12387,7 +12387,7 @@ rivage	cir,way	95624:2o;95630:1-6,8,a,c-i
 rivallo	way	95829:2a
 rivara	cir	95864:b
 rivendell	ln	95628:2f
-river	rd,dr,way	94571:5f,5j;95615:30-3j,3l-3n,3u-3v;95628:13;95630:9-a;95639:2x-2z;95641:4,46-4j;95680:3d-3h,3y;95690:2o,2u,3g-45,47-49;95832:c-h,2b-2n,2q-2s,2u,2w;95833:r-12;95864:16
+river	rd,dr,way|w	94571:5f,5j;95615:30-3j,3l-3n,3u-3v;95628:13;95630:9-a;95639:2x-2z;95641:4,46-4j;95680:3d-3h,3y;95690:2o,2u,3g-45,47-49;95832:c-h,2b-2n,2q-2s,2u,2w;95833:r-12;95864:16
 river acres	dr	95831:2
 river bank		95608:0,m,1n
 river bend	cir,ct	95630:b;95818:3-4
@@ -12548,7 +12548,7 @@ rockmont	cir	95835:0-4
 rockport	cir,way	95621:1p;95630:4-5
 rockrose	ct	95834:0
 rockwall	pl	95624:2p
-rockwell	rd,dr	95660:1h-1i
+rockwell	dr,rd	95660:1h-1i
 rockwood	dr	95864:i-m
 rocky	ln	95662:2l
 rocky bend	dr	95833:g-h
@@ -12843,10 +12843,10 @@ sable river	ct	95670:33
 sabo	dr	95820:1s
 sabre	ct	95835:0
 sabrina	ln	95758:2n
-sac mhp		95815:0-1
+sac mhp	|N	95815:0-1
 saca	ln	95608:1b
 sachi	way	95823:22
-sacramento	st,fwy	95628:28-29;95632:2y,38-39;95823:28;95824:1o
+sacramento	st,fwy|s	95628:28-29;95632:2y,38-39;95823:28;95824:1o
 sacramento inn	way	95815:e,g
 saddle	ct,ln	95628:1h;95630:2;95632:1-2
 saddle creek	dr	95829:2t-2w
@@ -12988,7 +12988,7 @@ san pablo	dr	95610:17-1r
 san pacific	ct	95673:22
 san paulo	cir	95624:2m
 san pedro	way	95624:2f
-san rafael	ct,way	95817:u-v
+san rafael	way,ct	95817:u-v
 san ramon	way	95864:7-a
 san remo	way	95823:29
 san rogue	ct	95823:0
@@ -13056,12 +13056,12 @@ sandylee	way	95828:1u-1v
 sandywood	ct	95608:1h
 sanford	st	95628:1c
 sangamon	way,st	95608:14-15,1s
-sangria	ct,way	95624:2f
+sangria	way,ct	95624:2f
 sanicle	way	95628:1f
 sannam	way	95828:2a
 santa ana	ave	95838:4-7,9,c-g,1e
 santa anita	dr	95825:n
-santa barbara	st,ct	95816:a-b
+santa barbara	ct,st	95816:a-b
 santa buena	way	95818:s-y
 santa catarina	way	95610:1r-1s
 santa clara	way	95817:r
@@ -13139,7 +13139,7 @@ saverien	dr	95864:7-9
 savin	pl	95624:2l
 savings	pl	95828:1t,1w
 savoie	way	95835:1b
-savona	dr	95829:2r-2t
+savona	dr|W	95829:2r-2t
 savonna	ct	95757:2q
 savoy	ave	95673:2-3
 sawberry	ct	95829:2l
@@ -13331,7 +13331,7 @@ serena	ct	95608:1c
 serenade	ln	95828:2a
 serenata	way,ct	95835:o-q
 serene lake	pl	95835:0
-serenity	dr,ln	95662:2j;95823:1w-1z
+serenity	dr,ln|e	95662:2j;95823:1w-1z
 sereno		95683:1t
 sergio	way	95829:26
 serio	way	95758:2c-2e
@@ -13495,7 +13495,7 @@ sheringham	ct	95630:7
 sherington	way	95835:k-l
 sherlock	way	95608:1c;95610:16
 sherman	way,ln	95693:2o-2r;95817:11-15
-sherman island	rd	94571:11-1f,5e-5f
+sherman island	rd|W	94571:11-1f,5e-5f
 sherman island cross	rd	94571:5e-5f,5j
 sherman island east le	rd	94571:q,4r-5l
 sherman island east levee	rd	94571:q,4r-5o
@@ -13531,7 +13531,7 @@ shoemaker	way	95610:2c
 shoofly	ct	95624:2b
 shoonover	dr	95626:29
 shop	st	95690:1,3y
-shore	dr,cir	95655:1,19;95831:25
+shore	dr,cir|ew	95655:1,19;95831:25
 shore breeze	dr	95831:8-9
 shore pine	ct	95624:2e-2f
 shorebird	dr,ct,way	95757:n-o;95833:0,m-n
@@ -13630,7 +13630,7 @@ silver crest	ave,cir	95673:4;95821:15-16
 silver crown	ct	95624:2d
 silver cypress	ct	95632:1
 silver dollar	ln	95693:35
-silver eagle	rd	95834:4-5;95838:0-3
+silver eagle	rd|w	95834:4-5;95838:0-3
 silver glen	way	95673:1y
 silver harbor	way	95624:2l
 silver hawk	way,ct	95758:1s-1t
@@ -13656,7 +13656,7 @@ silver sage	ct	95843:z
 silver sea	way	95829:2h
 silver shadow	cir	95823:1n
 silver sky	ct	95673:5
-silver springs	ct,ln	95621:1u
+silver springs	ln,ct	95621:1u
 silver spruce	ct	95632:1
 silver spur	ct,way	95630:2;95841:12-13
 silver strand	way	95841:1h-1i
@@ -13700,7 +13700,7 @@ simons	st,ct	95632:6-7;95758:2b
 simotas	ct	95820:0
 simpson	ct	95828:1z
 simpson ranch	ct	95693:3h-3k
-sims	rd,way	95628:1f;95758:z-14
+sims	rd,way|n	95628:1f;95758:z-14
 sinbad	ct	95828:26
 singer	ln	95630:1-2
 singh	ln	95673:2
@@ -13832,7 +13832,7 @@ soaring hawk	ln	95833:1-4
 soaring oaks	dr	95758:2l-2o
 soave	ct	95670:33
 sobrante	way	95670:q
-socap	walk	95811:h;95814:h
+socap	walk|we	95811:h;95814:h
 socorro	way	95833:a-b
 socrates	way	95742:39
 soda	way	95834:x-z
@@ -13863,7 +13863,7 @@ somis	way	95828:1s
 sommersworth	dr	95621:1v-1w
 sommerville	way	95628:1w
 sonata	dr	95670:n-o
-sondiesa	way,ct	95758:u-y
+sondiesa	way,ct|w	95758:u-y
 song sparrow	way	95758:22-23
 songbird	ct	95823:0
 sonia	ave	95662:2d
@@ -13905,7 +13905,7 @@ southdale	ct	95632:8
 southeast	pkwy	95823:1d-1e
 southern pine	ln	95842:21-22
 southfields	cir	95828:2a-2b
-southgate	rd,dr	95815:0-7;95823:20
+southgate	rd,dr|e	95815:0-7;95823:20
 southglen	ct	95758:1e
 southgrove	dr,rd	95610:1k-1m
 southland	way,ct	95828:25
@@ -13964,7 +13964,7 @@ spilman	ave	95819:1h-1m
 spilsby	ct	95829:2k
 spinaker	way	95831:3
 spindrift	ln	95662:1k
-spindrifter	ln,way	95758:14-16
+spindrifter	way,ln	95758:14-16
 spinel	cir	95834:0-1
 spinnaker	way	95831:3-4
 spinner point	ct	95831:0
@@ -14059,8 +14059,8 @@ st claire	way	95621:1k-1l
 st dixier	ct	95842:1e
 st edgewood	ct	95662:1t
 st edwards	way	95758:1f
-st f st	aly	95814:e
-st folsom blvd	aly	95816:e
+st f st	aly|E	95814:e
+st folsom blvd	aly|N	95816:e
 st francis	dr	95821:n-p
 st george	dr	95821:z
 st gregory	way	95624:2g
@@ -14083,7 +14083,7 @@ st marks	way	95864:l-n
 st martin	ct	95864:18
 st mathews	dr	95821:w-y
 st moritz	ct	95842:1g
-st o st	aly	95814:c
+st o st	aly|N	95814:c
 st patrick	ct	95621:1w
 st peter	ct	95823:0
 st philomena	way	95610:22-23
@@ -14091,11 +14091,11 @@ st raphael	ct	95758:15
 st ruben	ct	95608:l
 st simons	ct	95758:2b
 st story	ct	95842:23
-st t st	aly	95819:14-15,17
+st t st	aly|S	95819:14-15,17
 st thomas	dr	95628:1c-1d
 st tropez	way	95842:22-23
-st viaduct	st	95814:0
-st x st	aly	95817:v
+st viaduct	st|N	95814:0
+st x st	aly|W	95817:v
 stableford	way	95683:22
 stablegate	rd	95693:2k-2r
 stabler	ct	95828:25
@@ -14103,7 +14103,7 @@ staccato	st	95823:2e
 stacey hills	dr	95610:29
 stacia	way	95822:l-m
 stacy	ave	95823:1m-1w
-stadium	ln	95834:6-8
+stadium	ln|W	95834:6-8
 stafford	st,way	95630:3-7;95821:s
 staffordshire	ct	95624:2d
 stage line	ct	95628:2j
@@ -14135,7 +14135,7 @@ stanton	ct,cir	95608:u;95630:1
 stanwell	way	95624:2i
 stanwood	way	95831:20-21
 staplehurst	way	95624:2g
-star	way,ct,rd	95628:1b;95662:2c;95864:u
+star	way,ct,rd|n	95628:1b;95662:2c;95864:u
 star bird	ct	95758:1t
 star bottle	ct	95670:38
 star bright	ct	95843:2d
@@ -14265,7 +14265,7 @@ stockdale	st	95822:21
 stocker	way	95828:1y-1z
 stockman	cir	95630:j-m
 stockmen	way	95757:2u
-stockton	blvd	95624:2b-2h,2j-2p,2u-2y;95632:3e-3p;95757:2h,2o-2p,2s-2v,2x-31;95758:2c-2g,2j-2m,2q-2r,2w;95816:g-j;95817:k-t;95820:u-1j;95823:8,1s-2c;95824:1k-1r;95828:28,2a
+stockton	blvd|we	95624:2b-2h,2j-2p,2u-2y;95632:3e-3p;95757:2h,2o-2p,2s-2v,2x-31;95758:2c-2g,2j-2m,2q-2r,2w;95816:g-j;95817:k-t;95820:u-1j;95823:8,1s-2c;95824:1k-1r;95828:28,2a
 stoddard	ln,st	95610:1r,23;95822:e
 stoecker	way,ct	95757:2u-2v
 stoffer	way	95662:1p
@@ -14447,7 +14447,7 @@ summit brook	ct	95624:2d
 summit lakes	way,ct	95632:6-7
 summit mine	ct	95670:k
 summit view	ln	95628:1d
-sumner	way,ln	95608:14-15
+sumner	ln,way	95608:14-15
 sumo	ct	95828:0
 sumter	dr	95628:21
 sun	ave	95610:23-2a
@@ -14509,7 +14509,7 @@ sundale	way,dr	95628:1o;95670:m
 sundance	dr,ln	95624:2b;95662:29
 sunday	dr	95660:1p
 sunderland	way,ct	95630:7;95757:2q
-sundown	dr,ct	95608:1v;95823:1w-1z
+sundown	dr,ct|n	95608:1v;95823:1w-1z
 sundowner	ct	95828:27
 sundrift	ln	95828:24
 sundrift marina mhp		95641:0
@@ -14626,12 +14626,12 @@ sutcliffe	cir	95630:1
 sutherland	way	95758:1y-20
 sutley	cir	95835:1-4
 sutro	ct	95621:1x
-sutter	ave,st,walk	95608:1k-20;95630:2-c;95816:d
+sutter	ave,st,walk|ew	95608:1k-20;95630:2-c;95816:d
 sutter buttes	way	95828:2b-2c
 sutter creek	way	95843:2d
 sutter hill	ln	95608:11
 sutter island	rd	95615:3b-3c,3i,3l,3o-3v,41-43,46-4f
-sutter island cross	rd	95615:7-a,3o
+sutter island cross	rd|W	95615:7-a,3o
 sutter oak	ct	95842:1k-1y
 sutter slough bridge	rd	95615:3b-3c
 sutters fort	way	95670:35
@@ -14809,7 +14809,7 @@ tarleton	dr	95842:19
 tarmac	way,ct	95628:2i
 tarmigan	dr	95843:13
 tarocco	way	95610:1x
-taron	dr	95757:a,p-q,2o-2u
+taron	dr|We	95757:a,p-q,2o-2u
 tarpan	ct	95757:1e
 tarragon	ct	95831:0
 tarro	way	95608:z-10
@@ -14862,7 +14862,7 @@ teekay	way	95832:23-25
 tegan	rd	95758:19-1k
 tegea	way	95624:2e-2f
 teichert	ave	95819:1e-1f
-tejon	way,ave	95673:2
+tejon	ave,way	95673:2
 telegraph	ave	95662:22-25
 telesco	way	95608:1e-1o
 television	cir	95814:0
@@ -15024,7 +15024,7 @@ tierra oaks	ln	95608:o
 tierra verde	way	95828:25
 tierra vista	way	95843:1h
 tierra wood	way	95828:23-28
-tiffany	way,ln	95628:1c;95827:o-r
+tiffany	way,ln|e	95628:1c;95827:o-r
 tiffany west	way	95827:r-s
 tiger	aly	95817:v
 tigerlily	ct	95624:2b
@@ -15191,7 +15191,7 @@ trammel	way	95632:6;95823:2c
 tramonti	ct	95835:0
 tranquil	ln	95632:8
 tranquil glen	ct	95829:2v
-tranquility	dr	95823:1w-1z
+tranquility	dr|n	95823:1w-1z
 transition	way	95758:25
 trap rock	way	95835:t-u
 trapani	way,ct	95757:2r
@@ -15262,7 +15262,7 @@ trimble	way	95825:j-l
 trimmer	way	95828:2b-2c
 trimotor	ct	95628:1h
 trinidad	dr,ct	95683:6,44-45
-trinity	ln,ct	95628:2b;95820:1c
+trinity	ln,ct|e	95628:2b;95820:1c
 trinity cathedral	ln	95816:q
 trinity river	dr	95670:33-34
 trio	ln	95817:y
@@ -15390,13 +15390,13 @@ twin trails	dr	95843:2c-2d
 twin wood	way	95621:1r-1s
 twinberry	way	95624:2f-2g
 twining	way	95621:1u-1v
-twitchell island	rd	94571:i-s;95641:f-h,o
+twitchell island	rd|W	94571:i-s;95641:f-h,o
 two harbors	dr,ct	95624:2o-2p
 two rivers	dr,ct	95833:0,v-w
 tyee	ave	95841:1q
 tyler	st	95690:3x;95841:1c-1f;95842:1h-1j
 tyler island	rd	95641:4g,4m;95690:5a
-tyler island bridge	rd	95641:6-7
+tyler island bridge	rd|W	95641:6-7
 tyler river	ct	95670:2s-32
 tyndall	ct	95823:0
 tyndrum	ln	95630:j
@@ -15408,7 +15408,7 @@ tyrolean	way	95821:n-p
 tyrone	way	95608:15-17
 tysley	way	95670:w
 tywood	ct	95827:2q
-u	st	95673:1-r;95817:s,u-y,11-1i,1m-1n;95818:1,3-5,8-s;95842:1k-1l;95843:r-x,1d-1l
+u	st|w	95673:1-r;95817:s,u-y,11-1i,1m-1n;95818:1,3-5,8-s;95842:1k-1l;95843:r-x,1d-1l
 u and v	aly	95818:i
 u st v st	aly	95818:q
 uccello	way	95835:1-4
@@ -15461,7 +15461,7 @@ valdez	ave	95828:2a-2b
 vale	dr	95608:1f-1g
 valencia	way	95825:v
 valenda	ct	95757:1s,2m
-valensin	rd	95632:2x-3c
+valensin	rd|n	95632:2x-3c
 valensin ranch	rd	95632:38-3a
 valentine	ct	95632:6-7
 valeriana	ave	95621:1y-20,26
@@ -15469,7 +15469,7 @@ valerie	way,ct	95841:1j
 valewood	ct	95662:2a
 valgrande	way	95757:2q-2r
 valhalla	dr	95608:1g-1k
-valiant	way,st	95608:14-15
+valiant	st,way	95608:14-15
 valim	way	95831:5-6
 valine	ct	95831:0
 valko	ave	95822:m
@@ -15481,7 +15481,7 @@ vallecitos	way	95828:23-26
 vallejo	way,dr	95662:2l-2n;95818:2-k
 vallero	way	95683:43
 valletta	way	95820:1c-1m
-valley	dr,rd,st	95624:2h-2i;95628:29;95821:o-p
+valley	dr,rd,st|e	95624:2h-2i;95628:29;95821:o-p
 valley brook	ave	95831:c-d,22
 valley crest	ct	95823:0
 valley falls	pl	95630:0-1
@@ -15550,7 +15550,7 @@ vardon	ave	95822:n
 varese	ct	95757:2r
 varietal	ct	95829:2m
 vario	ct	95828:0
-varney	st,ave	95828:2c
+varney	ave,st	95828:2c
 varnum	way	95660:1t
 varsity	ct	95841:19
 vasconcelos	ct	95833:0
@@ -15734,7 +15734,7 @@ visage	cir	95628:2h
 visalia	way	95828:28-2a
 visconti	ct	95757:2r
 viscount	way	95621:1t-1u
-vista	ave,way	95824:1k-1r;95831:24
+vista	ave,way|w	95824:1k-1r;95831:24
 vista alegre	ct	95831:0
 vista brook	dr	95624:2c-2d
 vista campo	way	95758:2h
@@ -15780,7 +15780,7 @@ vosburg	st	95826:14
 vosspark	way	95835:g-h
 vought	dr	95628:1g
 vougue	ct	95826:y
-voula	rd,ln	95693:2g-2r
+voula	ln,rd	95693:2g-2r
 vowell	st	95838:15
 voyager	way	95621:22
 vulcan	dr	95864:17
@@ -15819,8 +15819,8 @@ waldo	rd	95632:3f-3j
 waldorf	ct	95828:1u
 waldron	st	95628:1i-1j
 walerga	rd	95660:1p-1v,20-23;95842:1j-1o,1w-23,25;95843:1j,24-2d
-wales	dr,way	95630:2-8;95758:2m-2n
-walker landing	rd	95690:2-8
+wales	dr,way|s	95630:2-8;95758:2m-2n
+walker landing	rd|W	95690:2-8
 walkerville	rd	95638:3d-3e
 walking stick	ct	95621:1n
 wall	st	95841:1g-1h
@@ -15924,7 +15924,7 @@ watrous	ave	95842:15-16
 watsam	ln	95821:s
 watseka	way	95835:1c
 watson	way,st	95610:23-26;95821:p-r;95864:o
-watt	ave	95652:1j;95660:a,15,19-23;95821:p-13,15-17;95825:h-o;95826:y,14-15,1h-1j;95828:1s,1u-1v;95829:y,1c-1e,1k-1z;95843:24-29,2c-2f;95864:0,3-g
+watt	ave|s	95652:1j;95660:a,15,19-23;95821:p-13,15-17;95825:h-o;95826:y,14-15,1h-1j;95828:1s,1u-1v;95829:y,1c-1e,1k-1z;95843:24-29,2c-2f;95864:0,3-g
 waunita	way	95838:2
 wausau	way	95826:2k
 wavecrest	way	95831:1w-1y
@@ -16113,7 +16113,7 @@ white pine	way	95624:2p
 white plains	ct	95621:28,2c
 white rain	way	95742:3a
 white river	ln	95842:21-22
-white rock	rd	95630:3x;95670:2t-33,3f-3h;95742:33-3a,3f-3h,3p
+white rock	rd|s	95630:3x;95670:2t-33,3f-3h;95742:33-3a,3f-3h,3p
 white rose	ct	95828:2f
 white sage	st	95834:19
 white sands	way	95828:2a
@@ -16156,7 +16156,7 @@ whittney	ave	95811:c
 whitworth	ct	95630:7
 whiznan	st	95821:12-13
 whyse	ln	95690:d
-whyte	ave,way	95621:1v-21;95678:4
+whyte	ave,way|w	95621:1v-21;95678:4
 wicker	way	95632:7
 wickersham	ct	95624:2g
 wickford	way	95655:17
@@ -16169,7 +16169,7 @@ wiese	way	95833:s-v
 wigan	ct	95670:w
 wightman	ave	95628:2a
 wigmore	ct	95624:2i
-wigwam	dr,way	95662:1s
+wigwam	way,dr	95662:1s
 wilbur	way	95828:24-26
 wild	way	95608:16
 wild cherry	ct	95757:2o
@@ -16249,7 +16249,7 @@ willow park	ct	95608:1g
 willow point	way	95831:25
 willow pond	cir	95624:2l
 willow rock	way	95841:1d-1e
-willow tree	way,ct,ln	95608:1e;95621:2b;95641:4
+willow tree	way,ln,ct|nw	95608:1e;95621:2b;95641:4
 willow vale	way	95758:1d-1f
 willow vista	ct	95843:2e
 willow water	pl	95670:36
@@ -16298,7 +16298,7 @@ wimbley	ct	95624:2i
 winafred	st	95825:l
 winamac	dr	95835:1c-1e
 winchester	way,ct	95630:1;95670:t-u
-wind	way,ct	95610:25;95823:0
+wind	way,ct|w	95610:25;95823:0
 wind creek	dr	95838:1c-1d
 wind flower	way	95843:2b
 wind river	ct	95670:34
@@ -16332,7 +16332,7 @@ windmill	way	95608:1l-1m
 windmill oaks	pl	95843:2a
 windorah	way	95662:1q
 windrift	ln	95758:2l-2m
-windrim	ct,way	95758:o-q
+windrim	ct,way|we	95758:o-q
 windrose	pl	95843:13
 windrunner	ln	95758:2m
 windshire	ln	95662:2f
@@ -16358,7 +16358,7 @@ winery	pl	95827:2q
 winewood	cir	95758:2m
 winfield	way	95841:1g-1h
 winfin	way	95608:y
-wing	dr,ct	95758:0,2b-2f
+wing	dr,ct|W	95758:0,2b-2f
 wingate	dr	95608:11-12
 winged foot	dr	95829:2r-2s
 wingfield	way	95608:j-k
@@ -16375,7 +16375,7 @@ winn	dr	95632:7
 winnetica	ct	95842:1m-2d
 winnett	way	95823:21-22
 winnie	st	95690:3w
-winning	way	95823:u-z
+winning	way|s	95823:u-z
 winningham	ct	95758:2l
 winnipeg	st	95815:n
 winoco	ct	95823:0
@@ -16414,12 +16414,12 @@ wissemann	dr	95826:r-v
 wisteria	ln	95608:13
 witchinghour	ct	95621:1z
 withers	ct	95630:c
-withington	ave	95673:1-3
+withington	ave|w	95673:1-3
 withrow	ct	95628:28
 witmer	dr	95630:1
 witt	way,ct	95757:1m-1n
 wittenham	way	95662:1q-1s
-witter	way	95834:x-15
+witter	way|W	95834:x-15
 wittkop	way	95825:n-p
 wixford	way	95864:8
 wolcot	ct	95630:1
@@ -16431,7 +16431,7 @@ wolfgram	way	95828:1x
 wollaston	way	95624:2j-2k
 wonder	st	95610:26-29
 wonner	way	95621:1y-1z
-wood	ct	95670:2v
+wood	ct|W	95670:2v
 wood bridge	way	95670:2w
 wood duck	ln	95621:22-25
 wood estate	ct	95628:17
@@ -16440,7 +16440,7 @@ wood gate	way	95841:1d
 wood lily	way,dr	95757:2g-2h
 wood mill	pl	95843:29
 wood sorrel	way	95843:1g-1h
-wood violet	cir,way	95822:q-r
+wood violet	way,cir	95822:q-r
 woodacre	ct	95608:h
 woodard	ln	95630:1
 woodberry	way	95670:r

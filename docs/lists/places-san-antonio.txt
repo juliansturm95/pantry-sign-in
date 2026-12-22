@@ -1,40 +1,40 @@
-10th	st	78112:1-3;78215:0-4
-11th	st	78112:1-2,6;78235:7,r
+10th	st|w	78112:1-3;78215:0-4
+11th	st|we	78112:1-2,6;78235:7,r
 12th	st	78215:1-2,b
 13th	st	78215:1-3
-1604		78073:3o-3u,3x;78252:3k;78264:n,t-v
-18th	st	78201:g-h;78207:1-5,8-i
-19th	st	78201:g;78207:1-m
-1st	ave,st,vw	78069:27-2a;78112:1-5;78148:0,k-l;78150:j;78216:j-k;78217:16-18
-20th	st	78207:1-c,w
-21st	st	78207:1-l,n;78226:p
-22nd	st	78201:g;78207:1-f
-23rd	st	78201:g;78207:1-f
-24th	st	78201:g;78207:1-g
-25th	st	78207:1-8;78228:9-c
-26th	st	78207:7-a;78228:a-j;78237:2-9,f-g
-2790		78069:2h-2j
-27th	st	78226:t-w;78228:5-e;78237:1-6,8
-28th	st	78226:t-w;78228:5,7-e;78237:1-7
-29th	st	78228:a-e;78237:1-6
-2nd	st,ave	78069:27-29;78112:1-5;78148:0-8,l;78216:j-k;78221:k-l
-30th	st	78237:1-8
-34th	st	78228:4-b;78237:1-9,c,i-r
-35th	st	78237:2,7-e
-36th	st	78228:9-q;78237:1-q
-37th	st	78237:1-a
-38th	st	78228:8-d;78237:2-a
-39th	st	78237:1-a
-3rd	st,ave	78002:2q-2s;78069:25-28,5g;78109:0-2;78112:1-3,4p-4v;78148:0,l-m;78150:j;78205:1-4
-40th	st	78237:1-a
-41st	st	78237:3-b
-42nd	st	78237:3-5,7-8
-4th	st,ave,aly	78002:2q-2s;78069:27-28,2a;78109:0-2;78112:1-6;78148:0;78150:7-a;78205:1-5;78215:5-6;78221:l
-5th	st,ave	78002:2p-2t;78069:24-28,2a;78109:1-2,5;78112:3-8;78148:0;78221:l;78235:s
-6th	st	78002:2q;78054:2r-2s;78069:1z-2a;78109:1-2;78215:2-5;78221:49-4a,4j
-7th	st	78002:2p-2r,31;78069:27-29;78109:1-6,2c;78112:1-2;78221:48
+1604	|Ws	78073:3o-3u,3x;78252:3k;78264:n,t-v
+18th	st|Sn	78201:g-h;78207:1-5,8-i
+19th	st|Sn	78201:g;78207:1-m
+1st	ave,st,vw|nsw	78069:27-2a;78112:1-5;78148:0,k-l;78150:j;78216:j-k;78217:16-18
+20th	st|Ns	78207:1-c,w
+21st	st|sn	78207:1-l,n;78226:p
+22nd	st|N	78201:g;78207:1-f
+23rd	st|N	78201:g;78207:1-f
+24th	st|Ns	78201:g;78207:1-g
+25th	st|Ns	78207:1-8;78228:9-c
+26th	st|Ns	78207:7-a;78228:a-j;78237:2-9,f-g
+2790	|S	78069:2h-2j
+27th	st|ns	78226:t-w;78228:5-e;78237:1-6,8
+28th	st|sn	78226:t-w;78228:5,7-e;78237:1-7
+29th	st|sn	78228:a-e;78237:1-6
+2nd	st,ave|sew	78069:27-29;78112:1-5;78148:0-8,l;78216:j-k;78221:k-l
+30th	st|S	78237:1-8
+34th	st|Sn	78228:4-b;78237:1-9,c,i-r
+35th	st|S	78237:2,7-e
+36th	st|Ns	78228:9-q;78237:1-q
+37th	st|S	78237:1-a
+38th	st|Ns	78228:8-d;78237:2-a
+39th	st|sn	78237:1-a
+3rd	st,ave|wse	78002:2q-2s;78069:25-28,5g;78109:0-2;78112:1-3,4p-4v;78148:0,l-m;78150:j;78205:1-4
+40th	st|Sn	78237:1-a
+41st	st|S	78237:3-b
+42nd	st|S	78237:3-5,7-8
+4th	st,ave,aly|sewn	78002:2q-2s;78069:27-28,2a;78109:0-2;78112:1-6;78148:0;78150:7-a;78205:1-5;78215:5-6;78221:l
+5th	st,ave|senw	78002:2p-2t;78069:24-28,2a;78109:1-2,5;78112:3-8;78148:0;78221:l;78235:s
+6th	st|e	78002:2q;78054:2r-2s;78069:1z-2a;78109:1-2;78215:2-5;78221:49-4a,4j
+7th	st|ew	78002:2p-2r,31;78069:27-29;78109:1-6,2c;78112:1-2;78221:48
 7th tee	cir,vis	78221:a-c,3e
-8th	st	78069:28-2a;78109:2c-2f;78112:1-3,y;78215:1-5
+8th	st|ew	78069:28-2a;78109:2c-2f;78112:1-3,y;78215:1-5
 91st	st	78214:b-c
 93rd	st	78214:b-c
 94th	st	78214:c
@@ -43,7 +43,7 @@
 97th	st	78214:b-c
 98th	st	78214:b-c
 99th	st	78214:b-c
-9th	st	78069:25-2a,5f-5h;78112:0-3;78215:1-4
+9th	st|ew	78069:25-2a,5f-5h;78112:0-3;78215:1-4
 a	st	78109:2-3;78148:5;78150:2-3;78207:1;78215:1-a;78227:28;78237:1;78238:1k
 aa	st	78148:a
 aaron	pl	78221:1-9,c-e
@@ -55,9 +55,9 @@ abbey falls		78249:1x,3e
 abbey garden		78249:3f
 abbey park		78249:1x,3e-3g
 abbeytown	st	78238:1m
-abbot	rd	78152:3a
+abbot	rd|S	78152:3a
 abbotsbury		78148:c
-abbott	rd,rdg,cv	78101:8-9;78152:1-8,h-1m,1o,3a,3p
+abbott	rd,rdg,cv|n	78101:8-9;78152:1-8,h-1m,1o,3a,3p
 abbotts	pointe	78254:27-28
 abbottswood	st	78249:3a
 abby wood		78257:0
@@ -78,7 +78,7 @@ acacia hill		78244:19-1b
 acacia woods		78249:1a
 academic	ct	78204:5
 academic post		78250:29-2b
-academy	st	78226:1-5
+academy	st|W	78226:1-5
 academy oak		78247:43-44
 acadian	dr	78245:2o-2q
 acanthus		78260:6p
@@ -90,9 +90,9 @@ accors	ave	78112:15-19
 ace	pl	78204:1
 acequia	pass	78214:m,o;78237:1f
 achilles	dr	78245:42-44
-ackard	pl	78221:1-4,7;78224:e-f
+ackard	pl|ew	78221:1-4,7;78224:e-f
 ackerman	rd	78219:b-19
-acme	rd	78237:1-e
+acme	rd|Sn	78237:1-e
 acorn	st,cv	78207:1;78258:5w
 acorn bend		78250:23
 acorn creek	dr	78251:17
@@ -119,7 +119,7 @@ adamston	dr	78220:i
 addax	dr	78213:1-3
 addersley	dr	78254:2o-2q
 addingham		78253:3a
-addison	st,rdg	78254:2f-2j;78264:7-a,6e-6h
+addison	st,rdg|swn	78254:2f-2j;78264:7-a,6e-6h
 adelaide	st	78204:1
 adelaide oaks		78249:1-2
 adele	st	78210:1-k;78228:1
@@ -168,10 +168,10 @@ afterglow vale		78252:26
 afterlight		78245:g
 afton	st	78237:1-4,f
 afton canyon		78109:2f
-afton oaks	blvd	78232:6
+afton oaks	blvd|ew	78232:6
 agan	ln	78221:2k
 aganier	ave	78212:1-j,p,14-18
-agarita	ave	78201:9-d,f;78212:1-3,5-6,8
+agarita	ave|We	78201:9-d,f;78212:1-3,5-6,8
 agatha	st	78207:d
 agave		78264:67
 agena	dr	78219:p
@@ -218,7 +218,7 @@ alabaster		78148:1
 alameda	cir,rdg	78212:1-5;78230:40
 alametos		78201:9-i;78212:5-8
 alamito creek		78254:3i
-alamo	st,pkwy,plz	78204:f-k;78205:1-9,e;78210:a-e;78215:5-m;78253:x-1w
+alamo	st,pkwy,plz|sn	78204:f-k;78205:1-9,e;78210:a-e;78215:5-m;78253:x-1w
 alamo blanco	st	78233:38-3b
 alamo creek	cir	78230:v
 alamo derby		78154:4k
@@ -299,7 +299,7 @@ allende	dr	78237:8-n
 allenhurst	st,dr	78227:1
 allensworth		78209:1-2
 allentown	st	78238:18
-allerton		78109:22
+allerton	|N	78109:22
 alley at golden crown	dr	78223:0
 allin oaks		78148:1
 alling	st	78215:1
@@ -376,7 +376,7 @@ amapola	st	78211:1-3
 amarillo	ave	78225:1-3
 amaya		78237:1-4
 ambassador	ln,row	78219:b-d;78257:0-1
-amber	st,vis,crst	78221:1-d;78245:2p;78249:3v;78250:2k;78254:3c-3e;78261:q
+amber	st,vis,crst|we	78221:1-d;78245:2p;78249:3v;78250:2k;78254:3c-3e;78261:q
 amber breeze		78245:2p-2s
 amber chase		78245:12-13
 amber coral		78245:2t
@@ -399,7 +399,7 @@ amber rose		78253:1m-1q
 amber sky		78260:79
 amber star		78253:4
 amber tree		78254:3a
-amber valley	st,dr	78227:1
+amber valley	dr,st	78227:1
 amberdale oak		78249:3-4
 amberg	path	78023:2q-2s
 ambergris	cv	78223:1v
@@ -433,7 +433,7 @@ amigo dream		78253:14
 amires	pl	78237:1-4
 amistad	blvd	78148:1-6;78233:19-1a
 amity	rd	78210:1,o-q
-amnon	dr	78213:k,11
+amnon	dr|sn	78213:k,11
 amor	ln	78207:1-3
 amorosa	way	78261:19-1b
 amos pollard		78253:16-1a
@@ -494,7 +494,7 @@ angel fire	dr	78015:82
 angel path	dr	78240:2w
 angel sergio		78253:1h
 angel trumpet		78259:13-14
-angel valley	st,dr	78227:2e-2g
+angel valley	dr,st	78227:2e-2g
 angela	st,walk	78207:1-4,8-a
 angeles	dr	78201:1-5,b-d
 angelina parke		78254:2b-2e
@@ -519,7 +519,7 @@ annarose	ln	78211:u-w
 anne lewis	dr	78216:1-2
 annie	ave,st	78212:1-2,15,18
 annuziata		78253:3u-3v
-ansley	st,blvd,pl	78221:1-7,2e;78224:5,e-f,i-m,o-p
+ansley	st,blvd,pl|We	78221:1-7,2e;78224:5,e-f,i-m,o-p
 ansley bend	dr	78251:2e-2g
 anson	rd	78002:3z-41
 anson jones		78223:17
@@ -534,7 +534,7 @@ anthurium		78253:1h
 antietam	dr	78239:2i
 antigua		78259:y-10
 antioch	dr	78213:1s
-antique oak	st,dr	78233:24
+antique oak	dr,st	78233:24
 antique rose		78244:r
 antler	dr,cir	78213:2-6;78232:1
 antler canyon		78252:1i
@@ -556,7 +556,7 @@ anza	st	78223:t
 anza run		78015:27
 apache	trl,st,rdg	78109:1z;78207:1;78255:2g-2h
 apache bend		78109:2c-2d
-apache bluff		78023:3b;78221:3b-3c
+apache bluff	|We	78023:3b;78221:3b-3c
 apache canyon		78252:1m,35
 apache creek	rd	78260:75-78
 apache plume		78258:v
@@ -722,7 +722,7 @@ arrow point	ct	78227:4
 arrow spring		78258:d
 arrow stone		78258:c-d
 arrow tree		78258:6t
-arrowhead	dr,trl,path	78223:1;78228:1,1c,1f-1i;78245:a-b
+arrowhead	dr,trl,path|we	78223:1;78228:1,1c,1f-1i;78245:a-b
 arrowhead pool		78254:29
 arrowood		78233:3y-3z
 arrowwood bend		78261:10-13
@@ -735,7 +735,7 @@ arroyo hondo		78023:2e,2h-2j
 arroyo moss	st	78232:48
 arroyo oak	dr	78247:y
 arroyo verde		78253:3c
-arsenal	st	78204:1-4
+arsenal	st|Ew	78204:1-4
 art	dr	78201:1;78213:1
 arteago		78237:1-4
 artemis	dr,path	78218:2-6;78245:j-k
@@ -777,7 +777,7 @@ ashbury bluff		78245:9
 ashbury crk		78245:2v-2x
 ashbury lodge		78247:4q-4s
 ashbury oaks		78247:4q-4r
-ashby	pl,pt,cir	78201:b-j,p-s;78212:1-a;78228:t-y;78233:1t,34;78234:1d
+ashby	pl,pt,cir|We	78201:b-j,p-s;78212:1-a;78228:t-y;78233:1t,34;78234:1d
 ashcroft	ave,pt	78209:1-4;78254:3f
 ashdale	rd	78227:1y
 ashe juniper		78261:6y
@@ -793,7 +793,7 @@ ashland	dr	78218:1-3
 ashland cliff		78261:z-10
 ashleaf pecan		78261:12-14
 ashleaf wells		78261:y-z
-ashley	rd,pl,cir	78214:b-k,m,o,2f-2h;78221:1-a;78232:h;78247:3e-3g
+ashley	rd,pl,cir|E	78214:b-k,m,o,2f-2h;78221:1-a;78232:h;78247:3e-3g
 ashley greens		78257:0
 ashley manor		78247:4d
 ashley oaks	dr	78247:3s
@@ -875,7 +875,7 @@ aucuba bnd		78260:7
 aucuba fls		78260:7
 auditorium	cir	78205:1
 audrey alene	dr	78216:1-2
-audubon	dr	78212:1-5
+audubon	dr|Sn	78212:1-5
 audubon park		78109:2h
 aue	rd	78257:6w-72
 augsberg		78256:1u
@@ -965,7 +965,7 @@ averhoff	cv	78253:3d-3e
 avery	rd,way	78233:1y-26;78261:18-1d,de
 aviara garden		78251:2o
 aviara golf		78251:2o-2p
-aviation	blvd	78148:1-7
+aviation	blvd|ew	78148:1-7
 avignon		78258:58
 avila	dr,rdg	78239:1v-1w;78255:6j
 avionics	cir	78226:3
@@ -982,7 +982,7 @@ ayrshire	dr	78217:1c-1e
 azalea	sq,st	78209:1-2;78218:1z-21
 azalea breeze		78259:13-14
 azalea fern		78253:1h
-aztec	ln,aly,st	78108:3b-3d;78207:1-2
+aztec	ln,st,aly	78108:3b-3d;78207:1-2
 aztec mission		78261:w
 aztec village		78245:2s
 azucena	st	78237:1-4
@@ -992,7 +992,7 @@ azul sky	ct	78109:2f
 azure oak		78258:5f
 azurite	trl	78222:1j
 azzalie	ln	78218:2
-b	st	78109:1-2;78150:3-4;78207:1;78209:p-q,t-11,98;78215:4-d,g-q;78235:28;78242:2e;78243:2
+b	st|n	78109:1-2;78150:3-4;78207:1;78209:p-q,t-11,98;78215:4-d,g-q;78235:28;78242:2e;78243:2
 babbling brook		78232:3m-3n
 babcock	rd	78201:1-f;78228:d-e;78229:e-s;78240:7,1i-1s,3n-3x,4b-4c;78249:1s-1w,3e-3m,3q-48;78255:4a-4d,53,5d-5e,5m,5t,5w,61-62
 babe ruth	st	78240:29-2b
@@ -1019,7 +1019,7 @@ badillo		78211:1
 badland beacon		78109:1b-1f
 baecke	st	78211:1-3
 baer	trl	78238:1q
-baetz	blvd	78221:1-b;78224:e
+baetz	blvd|We	78221:1-b;78224:e
 baffin	dr	78222:1k
 baffin oaks		78254:32-33
 baffin peak		78245:18
@@ -1103,7 +1103,7 @@ bar j		78253:w-18
 bar x	trl	78023:2w-33
 bar z rnch		78245:9-b
 baraeswood	st	78233:35-36
-barbados	pl,st	78227:l-m,t
+barbados	st,pl	78227:l-m,t
 barbara	dr	78216:0-3
 barbara bend		78148:1
 barbe	st	78204:1;78210:1-6
@@ -1250,9 +1250,9 @@ bayhead	dr	78220:1d-1e
 bayhill	cv	78258:q
 bayhill den		78245:2y-2z
 bayliss	st,pt	78233:16-18;78252:2d
-baylor	st	78204:1-7
+baylor	st|We	78204:1-7
 bayonne	dr	78228:1d-1e
-bayou	dr,st	78245:d
+bayou	st,dr	78245:d
 bayou bend		78239:1n-1o
 bayport	dr	78239:1v
 bayside	ct	78257:0
@@ -1332,7 +1332,7 @@ beckwood		78259:y-14
 becky renee	ave	78201:1-6
 beconsfield	st	78216:f
 bedazzled		78245:33
-bedford	ave	78226:1-5
+bedford	ave|W	78226:1-5
 bedford bay		78239:0
 bedford creek		78254:23-24
 bedford oaks		78254:0
@@ -1351,7 +1351,7 @@ beechnut oak		78223:25-26
 beechnut park	dr	78240:27
 beechwood	ln,ave	78148:1-2;78216:1-2
 beeswax hill		78109:2v
-beethoven	ave,st	78210:1-2
+beethoven	st,ave	78210:1-2
 beewood	st	78233:41
 before dawn		78248:3y
 begonia	cir	78217:3x-3z
@@ -1435,7 +1435,7 @@ benbrook		78250:24-26
 bench oaks		78254:33
 benchmark	way	78213:2y
 benchwood	cir	78248:0
-bend		78250:2o
+bend	|S	78250:2o
 bendell		78250:2l-2m
 bender	dr	78229:1w
 bending	crst,trl,dr	78224:31;78239:2l-2q;78247:1d-1e,43-44
@@ -1544,7 +1544,7 @@ beulah	st	78220:1-3
 beverly	dr,rd	78201:1;78209:2-4;78228:2-4
 beverly ann	st	78224:e-f
 beverly hills	dr	78023:33-37
-beverly mae	dr	78229:1,1b-1e,1y-20
+beverly mae	dr|we	78229:1,1b-1e,1y-20
 bexar	dr,rd,xing	78069:2p-2r,5g-5i;78112:1-2;78228:2-6;78232:f
 bexar bowling		78109:25-2b;78124:1y,49-4c
 bexley	trl	78259:19
@@ -1555,7 +1555,7 @@ bible	st	78220:h-m
 bicentennial	st	78219:1k-1o
 bickley	st	78221:2-3
 bienville	dr	78233:1k-1l
-biering	rd,ln,ave	78210:1;78249:31-35
+biering	ln,rd,st	78210:1;78249:31-35
 biering peak		78247:s-t
 bierstadt mt		78023:4z-50
 big		78023:3d-3f;78221:3d-3f
@@ -1570,13 +1570,13 @@ big cypress		78261:77-78
 big elk	dr	78245:36
 big elm	ln	78253:e-f
 big falls		78112:1b
-big fawn	st,dr	78242:1f
+big fawn	dr,st	78242:1f
 big foot	st	78204:1-5;78225:7-9
 big geronimo	st	78254:2j-2w
 big horn	dr	78228:s-u
 big horn bend		78253:14-15
 big john	st	78224:p-q
-big knife	st,dr	78242:2e
+big knife	dr,st	78242:2e
 big lake		78245:c-d
 big leaf	rd	78264:1
 big leaf maple		78227:23
@@ -1656,7 +1656,7 @@ bitterblue	ln	78218:0
 bitterlake		78245:d
 bitternut woods	st	78249:3y-3z,42-43
 bitterroot		78023:3o-3q
-bitters	rd	78212:41;78216:1-j,3z-42;78217:p-u;78232:3,7;78248:e-k,n,t
+bitters	rd|we	78212:41;78216:1-j,3z-42;78217:p-u;78232:3,7;78248:e-k,n,t
 bitterwood	dr	78109:17
 black bass		78224:k-l
 black bear		78253:1r
@@ -1753,7 +1753,7 @@ blue	ln	78230:2z
 blue ash	dr	78218:1w-1x
 blue astor	dr	78245:8
 blue beech		78112:1c
-blue bonnet	st,blvd	78202:1-6;78209:1-3;78223:3e
+blue bonnet	st,blvd,ln	78202:1-6;78209:1-3;78223:3e
 blue breeze		78112:4n-4r
 blue creek	st	78232:4d-4e
 blue crest	ln	78232:c-i;78247:i-j
@@ -1798,7 +1798,7 @@ bluebird song		78253:3
 bluebonnet	dr	78023:52-54
 bluebonnet bay		78218:21-22
 bluebottle		78260:7z-80
-bluefield	st,dr	78230:u-w
+bluefield	dr,st	78230:u-w
 bluegrass creek		78253:4
 bluegrass pond		78254:2x-2y
 bluegrass run		78240:1w-1x
@@ -1906,7 +1906,7 @@ bogle	st	78207:1-2
 bogue	ave	78228:1-4
 bohill	st,dr	78217:1a-1c
 bois darc	st	78245:3b-3f
-boise hills	ln,dr	78250:2g
+boise hills	dr,ln	78250:2g
 boland bnd		78254:2w
 bold forbes	cir	78015:2e;78245:32-34
 bold ruler	st	78248:3y
@@ -1935,7 +1935,7 @@ bonita springs		78258:v
 bonito park	dr	78249:25
 bonn mountain	st	78260:7o-7x
 bonnell	dr	78223:1-3
-bonner	ave	78214:1-6,a,x
+bonner	ave|Ew	78214:1-6,a,x
 bonnet	ln	78263:c-g,2a
 bonnie butler		78221:2h
 bonny	brg	78240:2n
@@ -1965,7 +1965,7 @@ border trail	dr	78240:1p
 bordoy	st	78225:1-4
 boreas		78148:2f
 borg	ln	78240:1l-1n
-borgfeld	dr,rd	78260:1-o
+borgfeld	dr,rd|Ew	78260:1-o
 boris	st	78214:1-3
 borja		78232:4a
 borregas	rd	78112:21,4h-4r,4t-4u
@@ -1983,7 +1983,7 @@ boswell	st	78214:1-4
 bottle brush		78261:74
 bottomless lake		78222:z
 botts	ln	78217:2e-2f
-boudet	pl,st	78203:1
+boudet	st,pl	78203:1
 boughwood	ct	78250:29
 boulder	dr	78148:8;78220:1-2
 boulder canyon		78260:a
@@ -1999,7 +1999,7 @@ boundbrook		78254:0
 bounty	dr	78245:2x
 bourbon		78240:1m
 boutry	hts	78254:2e
-boutwell	st,dr	78230:2o
+boutwell	dr,st	78230:2o
 bouvardia		78253:3k-3l,3n
 bovis	ct	78233:26
 bow heights	dr	78230:3p-3q
@@ -2011,7 +2011,7 @@ bowen	dr	78250:2i-2n
 bowen br		78254:2h-2j
 bowens crossing	st	78250:25-2d,2f
 bowhill glen		78233:40
-bowie	st,cir	78148:4-7;78205:0-8;78253:1t-1v
+bowie	st,cir|s	78148:4-7;78205:0-8;78253:1t-1v
 bowie ml		78253:3d
 bowies knl		78154:2w
 bowies knoll		78154:2w
@@ -2037,7 +2037,7 @@ boxwood bnd		78254:2n
 boxwood creek		78254:25,3g
 boyd bay		78221:37-39
 boyd bunker		78221:8
-boyer	ave,st	78210:1-2
+boyer	ave,st|we	78210:1-2
 boyle	rd	78235:2b
 braburn	st	78221:2g-2h
 braches park		78240:0
@@ -2087,7 +2087,7 @@ branch hollow	dr	78148:2c-2f
 branch oak	way	78230:2-3,k
 branch post		78245:2w-2x
 branch spring		78258:b
-branch valley	dr,st	78242:1m
+branch valley	st,dr	78242:1m
 branchfield		78254:0
 branching bay		78259:1a-1b
 branching elm		78244:22
@@ -2106,7 +2106,7 @@ branding depot		78254:34-35
 branding field		78240:2h
 branding iron	st	78247:47-48
 branding tr	dr	78244:23
-brandon	dr	78209:0-1
+brandon	dr|ew	78209:0-1
 brandon oaks		78253:3a
 brandon willow		78216:8
 brandon yates	cir	78217:z
@@ -2146,7 +2146,7 @@ bravo valley	st,dr	78227:2e-2g
 brays forest		78217:3t-3v
 brayton	pl	78257:0
 brazoria park		78254:26-27
-brazos	st	78201:g-k;78204:l-r,t-u;78207:2-k
+brazos	st|sn	78201:g-k;78204:l-r,t-u;78207:2-k
 brazos bay		78259:61
 brazos bend		78245:11-13
 brazos moon		78255:6q
@@ -2160,7 +2160,7 @@ breeden	st	78212:1-s,u-16;78216:1w
 breeds hill	dr	78245:2x
 brees	blvd	78209:0-4
 breesport	st	78216:3-4
-breeze	st,rdg	78253:7;78258:6b-6l;78260:1
+breeze	st,rdg|s	78253:7;78258:6b-6l;78260:1
 breeze hollow		78250:1z-20
 breeze oak		78255:6o-6y
 breeze valley	dr	78242:23
@@ -2174,7 +2174,7 @@ brenda	dr,ln	78109:2;78240:1l-1n
 brenda elaine	st	78221:e-f
 brendell	st	78228:d-g,j
 brenden	dr	78222:15-19
-brenhaven	ave,st	78210:1
+brenhaven	st,ave	78210:1
 brenner	ave	78237:1-3
 brent	ter	78223:1;78233:3c
 brentcove		78254:0
@@ -2350,7 +2350,7 @@ broadmeadow		78240:1o-1r
 broadmoor	dr	78212:1-2
 broadmoor bend		78251:2i
 broadripple	st	78230:2o-2p
-broadview	dr	78228:1-a
+broadview	dr|We	78228:1-a
 broadway		78205:1-4;78208:17-18,1a-1c,1e-1i;78209:r-2c;78215:5-d,f-q;78217:2d-2x
 broadwick		78239:26-27
 broadwood	st	78249:3a
@@ -2365,7 +2365,7 @@ broken arrow	rd	78109:25
 broken bough	ln	78231:1-2
 broken elm		78259:62
 broken feather		78233:1p
-broken lance	st,dr	78242:1l
+broken lance	dr,st	78242:1l
 broken oak	st	78232:j-l
 broken tree	st	78247:3x
 bromley	pl	78217:3z
@@ -2425,7 +2425,7 @@ brown oak	st	78233:24
 brown wl		78254:2j-2k
 browning	dr	78260:c
 browning bluff		78245:11-12
-brownleaf	st,dr	78227:7-b,1q-1y;78264:3-e,6r-6v
+brownleaf	st,dr|s	78227:7-b,1q-1y;78264:3-e,6r-6v
 brownstone	st	78233:3d-3f
 broxton	dr	78240:2j-2k
 bruce welkin		78006:0
@@ -2449,7 +2449,7 @@ bryker	dr	78209:1
 bryn mawr	dr	78209:0-4
 bubbling brook		78260:7c
 bubbling creek		78259:5y-5z
-buchanan	blvd	78221:1-8
+buchanan	blvd|We	78221:1-8
 bucher	ln	78232:4s
 buchsbaum	way	78254:44
 buck	rd	78002:4c-4d;78209:1
@@ -2530,7 +2530,7 @@ bunyan	st,dr	78247:y-z
 bur oak	path,way	78223:14,26
 burbank	loop,st	78204:1-6
 burbank hill		78256:62
-burcham	ave	78214:1;78221:1-5
+burcham	ave|We	78214:1;78221:1-5
 burd	ave	78211:1-3
 burdick	dr	78227:1
 burgandy		78240:1m,2g-2h
@@ -2633,7 +2633,7 @@ buzz aldrin	dr	78219:p-11
 bylthe	ave	78223:1-4
 bynum	ave	78211:0-9
 bypass	trl,pt	78244:1k-1l;78247:44
-byrd	blvd	78148:1-a
+byrd	blvd|we	78148:1-a
 byrnes	dr	78209:3-8
 byron	st	78247:z
 byron nelson		78257:0
@@ -2711,7 +2711,7 @@ cala levane		78253:3s-3t
 caladium	dr	78213:1-3
 calais	way,dr	78224:j;78249:1
 calamity	way	78254:43
-calaveras	st	78201:g-r,v;78207:1-f,l-o,r
+calaveras	st|ns	78201:g-r,v;78207:1-f,l-o,r
 calcutta	ln	78260:c
 calder		78205:1
 calderwood	st	78249:1p
@@ -2731,7 +2731,7 @@ calico spring		78258:b
 calistoga	st	78228:1h-1j
 caliza	dr,ter,cv	78006:35,5p,6w-6y;78259:t,10
 caliza blf		78006:32-34
-callaghan	rd,ave	78210:0-4;78227:1-m;78228:1-6,b-1q;78229:1r-27;78230:28-2n;78238:11-12
+callaghan	rd,ave|s	78210:0-4;78227:1-m;78228:1-6,b-1q;78229:1r-27;78230:28-2n;78238:11-12
 callarmen	rd	78218:16-17
 callaway		78260:6z-70
 callaway run		78015:7d-7e
@@ -2759,7 +2759,7 @@ camberly	vw	78109:n-o;78244:n
 camberwell	dr	78254:2d
 cambie	ct	78233:1z
 camborne		78250:2k
-cambray	dr	78229:17-1f
+cambray	dr|w	78229:17-1f
 cambria	way	78251:x-y;78258:j
 cambridge	oval,dr	78209:8-a;78218:1r-1s
 cambridge blue		78260:i
@@ -2810,7 +2810,7 @@ campo viejo		78006:2x
 campobello	dr	78218:2a
 campstool	rd	78239:1o
 campton farms		78250:2n-2o
-campus	dr	78247:1s-1t
+campus	dr|E	78247:1s-1t
 campus meadow	dr	78109:1v
 campus meadows		78109:1v
 campus park		78242:1n
@@ -2833,7 +2833,7 @@ canasta		78261:6d
 canavan	ave	78221:1-5
 canaveral	dr	78217:v-w
 candelaria		78023:1-4
-candida	pl,st	78232:3p-3q
+candida	st,pl	78232:3p-3q
 candle bend		78250:27
 candle bluff	dr	78244:11-12
 candle crown	ct	78244:12
@@ -2892,7 +2892,7 @@ canonero		78248:44
 canopus bow		78252:21-22
 canopy bend		78154:2g,2i,2k-2l
 cant stop		78202:1-2
-canteen	st,dr	78227:j-k
+canteen	dr,st	78227:j-k
 canteen creek	dr	78247:4a
 canter		78254:30-31
 canter gait		78231:1
@@ -2961,7 +2961,7 @@ cape coral		78259:5r-5v
 cape meadow	dr	78109:1v-1w,29
 cape meadows		78109:1v-1w
 cape primrose		78245:33-34
-cape valley	dr,st	78227:2e-2g
+cape valley	st,dr	78227:2e-2g
 capehart	st	78237:1-4
 capella ridge		78260:j
 caper	st,ln	78232:f
@@ -3007,7 +3007,7 @@ cardita		78259:y,9g
 cardova		78237:1-5
 carefree	ln,ct	78251:0;78257:0
 carelin	dr	78233:1f
-cargo		78216:9
+cargo	|W	78216:9
 caribbean		78260:a
 caribou	st	78238:21
 caribu creek		78244:1w-1x
@@ -3073,7 +3073,7 @@ carrizo spring		78251:1k
 carrol	st	78225:5
 carroll	ave	78225:1-6
 carruthers oak		78261:y-10
-carson	cv	78208:1-l;78215:1;78253:3c-3e
+carson	cv|Ew	78208:1-l;78215:1;78253:3c-3e
 carson hill	dr	78251:3-4
 carson spgs		78255:2t
 carswell	st,ave	78226:6;78236:f-n;78241:5-6
@@ -3141,14 +3141,14 @@ cassiano	rd,st	78112:3y-3z,41-48,4c-4f,4h-4i,4l;78204:1-3;78223:2w-38,3j-3l
 cassin	ln	78211:1a-1d
 cassowary hill		78247:u
 castanet	dr,st	78230:r
-castano	ave	78209:1-8
+castano	ave|e	78209:1-8
 castellani		78258:56-57
 castello	way	78259:m-p
 castello canyon		78254:2t-2z
 castelluccio		78253:3t
 castile de oro		78239:1w
 castillo	ave	78210:1-3
-castle	vw,way,ln	78109:3;78213:1-3;78217:3z;78218:1b-1p,1s-1t;78242:1h
+castle	vw,way,ln|ew	78109:3;78213:1-3;78217:3z;78218:1b-1p,1s-1t;78242:1h
 castle arch		78254:20
 castle arms	dr	78218:1c
 castle bell	dr	78218:1b
@@ -3329,7 +3329,7 @@ cenizo	rd,pass	78252:2b-2c;78264:k,u-v
 cenizo field		78023:2x
 cenote	dr	78254:27
 centennial	blvd	78211:f-j
-center	rd,st	78202:2-8,a-i;78205:2;78223:0,38,3a,3c,3e
+center	rd,st|N	78202:2-8,a-i;78205:2;78223:0,38,3a,3c,3e
 center oak woods	st	78249:17
 center park	blvd	78218:1a-1d
 center point	rd	78233:34
@@ -3374,11 +3374,11 @@ cerro verde	dr	78224:2l
 cerro vista	st	78233:1e-1i
 cervantes	dr	78228:1h-1j
 cesar		78252:1u-1x,3i
-cesar chavez	blvd	78210:c-e
-cesar e chavez	blvd	78237:1k-1n
+cesar chavez	blvd|E	78210:c-e
+cesar e chavez	blvd|W	78237:1k-1n
 cessna		78245:3s-3u
 cetera	way	78109:1w-1x
-cevallos	st	78204:1-5
+cevallos	st|We	78204:1-5
 cezanne		78258:6
 chaco canyon		78245:35
 chadbourne	st	78232:3y-40
@@ -3402,7 +3402,7 @@ chambers	rd,cv	78229:25-28;78253:3d-3e
 chambers ranch		78245:6
 chambord		78257:0
 chaminade	dr	78224:2i
-chamita	dr,st	78211:u-w
+chamita	st,dr	78211:u-w
 chamomile		78245:6-8
 champion	way,trl	78258:0
 champion coach		78254:23
@@ -3446,7 +3446,7 @@ charger	cir	78221:2b
 charing cross	ln	78227:1
 chariot	trl	78073:15-19;78245:2t;78254:2s-2t
 charismatic		78245:33-36
-charles	rd	78209:1-5;78217:0
+charles	rd|sn	78209:1-5;78217:0
 charles conrad	dr	78219:s-11
 charles field		78238:1t-1u
 charles williams	pl	78220:19
@@ -3493,7 +3493,7 @@ chaucer hill		78256:5z-62
 chaucerwood	ct	78249:1u
 chaumont		78257:0
 chauncey	dr	78216:6
-chavaneaux	rd	78214:d-h,l-n;78221:0-c,s;78224:9-o,s
+chavaneaux	rd|ew	78214:d-h,l-n;78221:0-c,s;78224:9-o,s
 chavez	cir,path	78233:3o;78254:2g
 checarlords port	dr	78239:1x
 checkrein	st	78240:1q
@@ -3515,7 +3515,7 @@ cherished bend		78254:24-25
 cherisse	dr	78109:2c-2d
 cherokee	cv,ln,rdg	78109:2d;78232:1;78253:x-z
 cherokee hunt		78251:n
-cherry	st,rdg	78202:1-b;78203:1-8;78210:9-f,p-u;78230:v-y,24
+cherry	st,rdg|sn	78202:1-b;78203:1-8;78210:9-f,p-u;78230:v-y,24
 cherry bark		78230:1
 cherry blossom	st	78247:3d
 cherry canyon		78023:3r
@@ -3534,7 +3534,7 @@ cherrybrook	st	78238:20-21
 cherryleaf	st	78238:1u-1w
 cherrywest	cir	78240:1q-1s
 cherrywood	ln	78233:2-3
-cheryl	dr	78228:1-a
+cheryl	dr|Ew	78228:1-a
 cheryl dianne	cir	78257:23-24
 cheryl meadow	dr	78109:28-29
 cheryl meadows		78109:28-29
@@ -3571,7 +3571,7 @@ cheviot	hts	78254:2e
 chevy chase	dr	78209:1-c
 chevy oak		78247:3u
 chevy park	st	78209:3
-cheyenne	ave,st,pass	78207:1-2;78254:2b-2c
+cheyenne	st,ave,pass	78207:1-2;78254:2b-2c
 cheyenne bluff		78109:2d-2e
 cheyenne creek		78258:9
 cheyenne star		78253:z
@@ -3637,7 +3637,7 @@ chloe	dr,hts	78109:q-13;78253:3
 choate	dr	78217:1
 choctaw	trl	78260:77-7a
 choctaw pass	st	78260:79-7c
-christi		78023:2n
+christi	|E	78023:2n
 christian	dr	78222:o-u
 christina	path	78247:1i-1j
 christine	dr	78223:1-2
@@ -3651,7 +3651,7 @@ chulan pass	dr	78255:2g-2h
 chulie	dr	78216:7-c
 chulita	st	78237:18
 chuoke		78148:1
-chupaderas	st	78207:1-c
+chupaderas	st|Sn	78207:1-c
 church	vw	78152:b-f
 church oak		78233:23-24
 church view	dr	78152:b-f
@@ -3662,7 +3662,7 @@ churing	dr	78245:b-e
 churubusco	dr	78239:1f-1j
 chuska	way	78256:5b
 cibola forest		78233:1u-1v
-cibolo	st,trl,vis	78124:1f;78148:8-e;78207:1-9,f-g,n-q;78261:6d,6g-6m,72-76;78266:6m-6r
+cibolo	st,trl,vis|sn	78124:1f;78148:8-e;78207:1-9,f-g,n-q;78261:6d,6g-6m,72-76;78266:6m-6r
 cibolo bend		78124:4q-4s
 cibolo canyon		78261:m,x,10,14,16-17,1j,1l
 cibolo canyons	st	78261:14-15
@@ -3870,13 +3870,13 @@ clover creek		78245:1-8,2x
 clover hill		78217:3x-3y
 clover ridge	st	78248:4b
 cloverbend	st	78238:1u-1w
-cloverbrook	dr,st	78245:a
+cloverbrook	st,dr	78245:a
 cloverdale		78250:2n-2o
 cloverfield	ln	78227:1z-20
 cloverleaf	ave	78209:1-5
 cloverwood	st	78249:1p
 clovis	pl,ct	78023:4q-4s;78221:1-d;78233:1u-1v
-clower	st	78201:9-o;78212:4-8
+clower	st|w	78201:9-o;78212:4-8
 club	dr	78201:1-5
 club meadow	dr	78109:2a
 club oaks	st	78249:1r-1s
@@ -3939,7 +3939,7 @@ cogburn	ave	78249:3j-3k
 cohan	way	78253:3u-3v
 coin	st	78204:1
 cojak	cir	78015:5r,89
-coker	loop,ln	78216:8-9,34-3a;78219:19-1a
+coker	loop,ln|ewn	78216:8-9,34-3a;78219:19-1a
 colbert ferry		78253:3m
 colby	st	78237:1
 colchester		78254:2d-2e,2i
@@ -3992,7 +3992,7 @@ colonnade	blvd	78230:2q
 colonneh	trl	78218:16-17
 colony	dr	78230:u-12
 colony creek		78240:1q
-colorado	st,aly,cv	78201:g-j;78207:1-f;78253:u
+colorado	st,aly,cv|Ns	78201:g-j;78207:1-f;78253:u
 colorado king		78248:44
 colorado parke		78254:3p-3q
 colorodo bend		78245:l-m
@@ -4017,7 +4017,7 @@ colwell	rd	78002:2t,2v-2w
 colwick	st	78216:3c-3d
 colwyn	pass	78216:2-7
 colzona	rd	78219:a-c
-comal	st,cv	78201:f-g;78207:1-e;78212:g-j;78264:h-i
+comal	st,cv|sn	78201:f-g;78207:1-e;78212:g-j;78264:h-i
 comal springs		78253:w
 comanche	pass,trl	78109:27-2b;78245:35-36
 comanche bluff		78023:4t
@@ -4030,7 +4030,7 @@ cometa	st	78207:1
 comfort	dr	78228:1
 cominsky park		78250:2r
 command post	st	78233:3g
-commerce	st,pkwy	78002:2t-2w;78054:2u;78203:h-t;78205:1-g;78207:4-15,1e;78218:1f;78219:11-12,15,18;78220:u-10;78227:1s-1x,21-2n,2q-37;78228:1w;78237:16-1r
+commerce	st,pkwy|We	78002:2t-2w;78054:2u;78203:h-t;78205:1-g;78207:4-15,1e;78218:1f;78219:11-12,15,18;78220:u-10;78227:1s-1x,21-2n,2q-37;78228:1w;78237:16-1r
 commercial	ave	78211:3-b;78221:c-18;78225:1-2
 common law		78109:2o-2q
 como	st	78220:3-5
@@ -4044,7 +4044,7 @@ conbes	dr	78216:2q-2r
 concan	st	78251:p-q
 conception	ct	78225:1-2
 concerto	dr	78266:21-22
-concho	cv,st,way	78109:22;78207:1;78253:v
+concho	cv,st,way|s	78109:22;78207:1;78253:v
 concho stream		78258:4
 concio	st,dr	78227:0-4
 concord	pl,rdg	78201:1-4;78228:1e
@@ -4055,7 +4055,7 @@ conde	dr	78224:2l
 condor	pass	78023:34-36
 cone hill	dr	78245:2v
 conestoga		78238:1v-1w
-coney	ave,st	78223:1-2
+coney	st,ave	78223:1-2
 congo	ln	78227:1i
 congress	ave	78214:1-5
 congressional	blvd	78244:1u-1y
@@ -4077,7 +4077,7 @@ consuelo		78228:0-3
 contadora		78258:6-7
 contessa	dr	78216:2j-2l,2n
 continental	ave	78228:1-4
-contour	dr,pl	78023:3z-41;78212:1-a,e-f;78264:6h-6j
+contour	dr,pl|Ew	78023:3z-41;78212:1-a,e-f;78264:6h-6j
 convent	st	78205:1-3
 convention	way	78205:6
 converse	rd	78148:9,3c-3h;78233:3h
@@ -4093,8 +4093,8 @@ cool creek	dr	78238:20
 cool forest		78239:28
 cool meadow		78250:2e
 cool ridge	cir	78006:2j
-cool sands	st,dr	78233:25
-cool valley	dr,st	78242:1j
+cool sands	dr,st	78233:25
+cool valley	st,dr	78242:1j
 coolbrook		78250:2n-2o
 coolspring	dr	78254:26-27
 coolway	dr	78232:1-2
@@ -4226,7 +4226,7 @@ cornwall	dr	78216:1
 corona	ave,rdg	78209:1-7;78244:27
 coronado	blvd,ave,rdg	78148:4-9,d;78237:1-4;78260:b,75-77
 coronado bluff		78260:73-75
-coronet	st,ln	78216:2-3,6-7
+coronet	ln,st	78216:2-3,6-7
 corporate woods	dr	78259:4x,4z,51-57
 corpus	cv	78242:2i
 corpus christi	hwy,rd	78112:3h-41,4e-51,54;78223:1z-2i,2l-3c
@@ -4287,13 +4287,13 @@ cougar run		78258:d
 cougar village		78242:1r-1w
 couger	cir	78221:2b
 coulee	cv	78266:1h
-coulter	dr,st,ln	78101:3a;78232:1
+coulter	dr,ln,st|n	78101:3a;78232:1
 count fleet		78248:44
 count turf		78248:44
 counterpoint		78245:48
 countess		78073:17-1b
 countess adria	st	78238:1u
-country	rdg,ln,trl	78209:1-5;78216:a-c,3j-3n;78240:2v;78247:4c;78249:1d;78260:6
+country	rdg,ln,trl|e	78209:1-5;78216:a-c,3j-3n;78240:2v;78247:4c;78249:1d;78260:6
 country bluff		78240:2v-2w
 country breeze		78240:1v,2w
 country canyon		78252:33-37
@@ -4337,7 +4337,7 @@ county sights		78245:2z-30
 course view	dr	78221:3e-3i
 court	cir	78209:0
 courtenay	ln	78257:0
-courtland	pl	78212:1-5
+courtland	pl|ew	78212:1-5
 courtside	cir	78216:0
 courtview		78214:1
 courtyard		78239:1u
@@ -4378,7 +4378,7 @@ cozy valley	dr	78242:23
 crab orchard		78240:1o-1r
 craddick	cv	78254:3f
 cradlewood	st	78233:3x-3y
-craig	pl	78201:9-k,n-p;78212:1-8;78228:q-r
+craig	pl|We	78201:9-k,n-p;78212:1-8;78228:q-r
 craigmont	ln	78213:2-6
 craigs gate		78015:2i
 crainwood	st	78233:41
@@ -4481,7 +4481,7 @@ crested rock	dr	78217:1b
 crested walk	dr	78231:l
 crestfield	st,dr	78227:4-9
 cresthill	rd	78220:1-8
-crestline	dr	78201:1-4;78228:1-8
+crestline	dr|We	78201:1-4;78228:1-8
 crestmont	dr	78217:z
 creston	st,ct,loop	78233:aa;78251:38;78254:22
 creston bend		78233:0,3t
@@ -4502,17 +4502,17 @@ crestwood hill	dr	78244:1b-1g
 creswell	dr	78220:1-5
 cretian isle		78148:2d
 cricket	pl	78109:2t
-crickett	dr	78226:2-5
+crickett	dr|ns	78226:2-5
 crimson beauty		78260:74
 crimson stable		78247:v-y
 crimson star		78261:10-13
 crinum lily	dr	78109:2c-2d
-crippen	st,ave	78233:1-3
+crippen	ave,st	78233:1-3
 cripple creek	st	78209:w
 criswell creek		78251:2o-2q
 crittendon	ave,st	78211:1-b
 crocket	way	78253:3g-3j
-crockett	st,dr	78148:4-7;78202:4-n;78205:1-3
+crockett	st,dr|Ew	78148:4-7;78202:4-n;78205:1-3
 croesus	ave	78213:1-2
 croft trace	ln	78212:6-g
 crofton	ave	78210:1
@@ -4563,7 +4563,7 @@ crossing oaks		78253:c-d
 crossland	rd	78264:3,6m-6p
 crosspoint		78217:z
 crossprairie		78258:54-57
-crossroads	blvd	78201:0-4;78251:a,f
+crossroads	blvd|n	78201:0-4;78251:a,f
 crosstimber		78258:54-57
 crossway	dr	78219:1g-1h
 crosswell	st	78218:1v
@@ -4614,7 +4614,7 @@ crystal oak		78258:5f-5g
 crystal plain		78233:32-33
 crystal ridge	dr	78259:52
 crystal spring		78258:a-b
-crystal valley	st,dr	78242:1j
+crystal valley	dr,st	78242:1j
 crystal water		78112:6d
 cub	cir,lndg,path	78238:r;78251:8-9
 cub falls		78251:2v
@@ -4633,7 +4633,7 @@ cullin	ave	78221:6-d
 cullum	way	78253:o
 cullum park		78253:k-m
 culpepper	st	78203:1
-cumberland	rd,blvd	78204:1-6
+cumberland	blvd,rd	78204:1-6
 cumbre	dr	78237:k,t-u
 cuney	way	78210:6-7
 cunningham	ave	78215:1-2
@@ -4660,7 +4660,7 @@ cuyahoga	cir	78260:78-7c
 cylburn park		78109:2p
 cynthia	dr	78148:1
 cynthia linn	st	78223:1e-1h
-cypress	st,trl,walk	78212:1-9;78240:1q,27-28;78255:72;78256:1-6
+cypress	st,trl,walk|we	78212:1-9;78240:1q,27-28;78255:72;78256:1-6
 cypress barn		78154:37-39
 cypress bend	st	78247:1m-1n
 cypress cape		78259:10
@@ -4794,7 +4794,7 @@ dartford	ln	78257:0
 dartmoor	st,dr	78227:1-3
 dartmouth	st	78237:1-3,b-e
 darwin	dr	78228:k-t
-dasa leo	st,dr	78210:t
+dasa leo	dr,st	78210:t
 dashiell	st	78203:1-2
 dashing creek	st	78247:1j
 dashmoor creek		78244:1v-1x
@@ -4870,7 +4870,7 @@ deadwood	rdg	78109:27-28
 deaf smith	st	78238:1q
 dean	st,cir	78212:1-2;78234:1j
 dean martin		78240:1m
-dean pannill	dr	78229:16-17
+dean pannill	dr|ew	78229:16-17
 dearborn	dr	78228:1-2
 debbie	dr	78222:1b
 deborah	dr	78109:3
@@ -4898,9 +4898,9 @@ deer	crst,ln,pt	78240:24-26;78248:4c-4j;78253:p-r
 deer blind		78245:2l
 deer bluff		78240:25
 deer country		78253:5-6
-deer creek	ln,st	78230:x
+deer creek	st,ln	78230:x
 deer creek run		78254:2a-2b,2r
-deer cross	ln	78260:1-7
+deer cross	ln|e	78260:1-7
 deer elk	crst	78258:5c
 deer falls	dr	78249:3p
 deer forest		78239:29
@@ -5048,14 +5048,14 @@ devlin	pt	78240:2a
 devon	st	78223:10-13
 devon wood		78257:0
 devonshire	dr	78209:1-4
-devoto	ave,st	78210:4-9;78223:9,b-e
+devoto	st,ave	78210:4-9;78223:9,b-e
 devout	st	78247:40-41,4b
 dew	rdg,dr	78015:2f;78239:1s
 dew drop	ln	78109:1n-1o
 dew wood		78015:2f
 dewberry	path	78006:2n-2o,82;78212:1-3
 dewberry field		78023:33
-dewey	pl,pt	78212:1-7;78251:l-n
+dewey	pl,pt|ew	78212:1-7;78251:l-n
 dewhurst	rd	78213:7-8,20
 dewitt	st,cv,way	78204:1-6;78223:13,3c-3j;78253:3d-3f
 dewitt curve		78253:3e
@@ -5092,7 +5092,7 @@ dickens	trl	78253:3d
 dickey	ave,st	78204:1
 dickinson	dr	78228:0-9
 dickman	rd	78234:4-n,r-u,z
-dickson	ave	78214:1-5
+dickson	ave|ew	78214:1-5
 did corpus christi	rd	78112:1v-1z
 diego	ln	78210:1;78253:1o-1t
 diego garcia		78227:1h-1i
@@ -5129,9 +5129,9 @@ diversey	dr	78109:12-17
 divide mt		78223:2u
 dividend	dr	78219:16-18
 divine breeze		78251:2t
-division	ave	78214:1-6;78225:7-e
+division	ave|e	78214:1-6;78225:7-e
 dixie lee		78264:6w-74
-dixon	rd,st	78069:8,a,21-2j,5f-5l;78073:23
+dixon	rd,st|Wsn	78069:8,a,21-2j,5f-5l;78073:23
 dixon plain	dr	78245:t
 dixon ridge	dr	78239:2b-2c
 dixon wood		78245:2t-2u
@@ -5198,7 +5198,7 @@ doral	crst,ct	78260:c,70-71
 dorchester	pl	78209:0
 dorie	st	78220:1-6
 doris	dr	78148:1-2
-dorothy	pl,st	78210:1
+dorothy	st,pl	78210:1
 dorothy louise	dr	78229:1w-1z
 dorris	st	78207:1-2
 dorset	dr	78216:1y-28
@@ -5275,7 +5275,7 @@ dreiss	st	78203:1,4-5;78210:6-a
 dresden	dr	78213:1-5;78216:1
 drew	ave	78220:1
 drew gap		78255:6s-6u
-drexel	ave	78210:1-c,h-l
+drexel	ave|Ew	78210:1-c,h-l
 drexel run		78247:4e-4f
 drifting sky		78244:1u
 driftwind	dr	78239:2-4
@@ -5335,7 +5335,7 @@ dulce meadows		78252:1y-20
 dulcinea	dr	78260:7
 dull knife	trl,way	78239:2q-2r;78255:74-7b
 dulles		78251:i
-dullnig	ct	78223:1-2,9
+dullnig	ct|Ew	78223:1-2,9
 dullye		78204:1
 duluth	dr	78224:j
 dumaine		78240:2e-2f
@@ -5344,7 +5344,7 @@ dumbarton	dr	78223:21-26
 dumont	dr	78227:1
 dumoulin	ave	78210:1-2
 dunaff	st	78219:1
-dunaway	st,dr	78211:2g
+dunaway	dr,st	78211:2g
 dunbar		78207:1-2
 duncan	dr	78226:1,4-6;78241:4
 dundalk		78251:38
@@ -5366,7 +5366,7 @@ dunwoodie	dr	78219:7-8
 dupont		78264:b-f
 duquesne	dr	78229:19-1b
 durand oak		78230:2
-durango	blvd,way	78204:1-4;78205:5;78206:c;78207:2,4-5,9,b-x,z-11;78210:2-3,5-c;78237:16-1n;78245:36-37
+durango	blvd,way|We	78204:1-4;78205:5;78206:c;78207:2,4-5,9,b-x,z-11;78210:2-3,5-c;78237:16-1n;78245:36-37
 durango creek	dr	78247:4k
 durango eagle		78245:34
 durango run		78245:d-e
@@ -5451,7 +5451,7 @@ easley	st	78234:6,f,h,m
 east	dr,ave	78112:1;78201:p-q
 eastbrook farm		78239:25-26
 easterling		78251:1j-1l
-eastern	st	78216:2c-2d;78226:1-6;78241:5
+eastern	st|sn	78216:2c-2d;78226:1-6;78241:5
 eastern clouds		78109:1u
 eastern island		78253:3n
 eastern phoebe		78253:4
@@ -5501,7 +5501,7 @@ echo willow	dr	78250:2b,oj
 echo wind	st	78250:27-28
 echoing oaks		78255:2f
 eckhert	rd	78238:1y-21;78240:1j,1l,1n,22-2b
-ecksminster	st,dr	78216:3e-3f
+ecksminster	dr,st	78216:3e-3f
 eclipse	st,ln	78219:1i
 ecstacy	ln	78260:3-4
 ed white	st	78219:1e
@@ -5531,13 +5531,13 @@ edgemont	st,dr	78217:40;78247:41-43
 edgemoor	st	78220:1f
 edgevale	dr	78229:1-4
 edgewater		78260:0
-edgewood	pl	78209:1-2
+edgewood	pl|ew	78209:1-2
 edie adams	dr	78240:1k
 edinborough		78238:1p-1s
 edinburg	st	78210:1
 edison	dr,crst	78201:9-n;78212:8;78245:t-x
 edith		78109:3
-edmonds	st	78214:1-5
+edmonds	st|Ew	78214:1-5
 edna	ave	78220:2-4
 edris	dr,st	78224:c,e-f
 edsel	pkwy	78209:1-6
@@ -5563,7 +5563,7 @@ el chamizal		78261:13-14
 el charro	st	78233:3k-3l,3p
 el conejo		78264:6e-6f
 el domingo	st	78233:3h
-el fledo	ct,pl	78210:1
+el fledo	pl,ct	78210:1
 el gusto	st	78233:1c-1d
 el jardin	rd	78237:k-q
 el largo	st	78233:1h
@@ -5580,7 +5580,7 @@ el palacio	st	78233:3i
 el paso	st	78204:0-2;78207:3-5,7-11;78237:12,14-1i
 el popo		78252:1u-1w
 el portal	dr	78232:3-6
-el prado	dr	78212:0-8
+el prado	dr|we	78212:0-8
 el presidio	st	78233:1c-1d
 el pueblo peak		78023:2e
 el rancho	way	78209:1-2
@@ -5635,7 +5635,7 @@ elk hollow	st	78247:4j
 elk lake	dr	78244:1l-1m
 elk mountain		78245:36-37
 elk park		78249:33
-elk runner	dr,st	78242:2e
+elk runner	st,dr	78242:2e
 elk tr	dr	78244:1y-1z,27
 elk valley		78249:1o
 elkgrove	ct	78260:4
@@ -5660,7 +5660,7 @@ elliott	st	78225:1-2
 ellis	aly	78202:2
 ellis bean		78204:1
 ellis park		78259:t-v
-ellison	dr	78245:4-f,h-l;78251:1,4-e,g,l,p,x,z-10
+ellison	dr|Sn	78245:4-f,h-l;78251:1,4-e,g,l,p,x,z-10
 ellor	dr	78228:1-6
 ellwood	st	78209:1-3
 elm	st,dr,trl	78109:1;78202:2-6;78205:1,3-4;78230:k-l,u-v,38;78239:24,2f;78244:20-21
@@ -5673,7 +5673,7 @@ elm glade		78251:2a
 elm glen		78250:2n
 elm grove		78261:7r-7s
 elm hill	st	78230:y
-elm hollow	ln,st	78230:y-z
+elm hollow	st,ln	78230:y-z
 elm jct		78249:3m
 elm knoll	st	78230:y-z
 elm leaf	ln	78154:1
@@ -5689,23 +5689,23 @@ elmbank		78244:1y
 elmbrook		78258:55-56
 elmcourt	st	78209:0
 elmcroft		78247:13
-elmendorf	st	78201:f-x;78207:1-g
+elmendorf	st|Ns	78201:f-x;78207:1-g
 elmendorf lavernia	rd	78112:2b-2c;78223:2m-31
 elmendorflavernia		78223:2l
 elmer	blvd	78227:1s-1w
 elmfield	pl	78254:2o
 elmhurst	ave	78209:1-5
-elmira	st	78205:1-2;78212:1-f
+elmira	st|Ew	78205:1-2;78212:1-f
 elmo	st,ave	78225:1-5
 elmora	st	78237:4
 elmscourt		78230:39-3a
 elmstone	dr	78254:2o
-elmview	pl	78209:1-2
+elmview	pl|ew	78209:1-2
 elmwood	crst,dr	78212:4-8;78233:1u-1x
 elounda		78245:3v-3w
 elser	ave	78241:5
 elsie	ave	78204:1-2
-elsmere	pl	78201:9-f;78212:1-8
+elsmere	pl|We	78201:9-f;78212:1-8
 elson	ave	78228:1-2
 elswood mist		78251:1d
 elsworthy	st	78248:j
@@ -5741,7 +5741,7 @@ emerald sky	dr	78254:2e-2g
 emerald spring		78250:2h
 emerald stone		78254:2g
 emerald sun		78245:2s-2t
-emerson	ave	78226:1-4
+emerson	ave|W	78226:1-4
 emil	st	78219:19-1d
 emilie	st	78221:1,4
 emilio guerra	st	78214:m
@@ -5868,7 +5868,7 @@ ent	cir	78236:b
 enterprise		78249:1d-1e
 entex	ln	78228:8
 entiempo		78261:6d
-entrance	rd	78216:30
+entrance	rd|N	78216:30
 epcot		78260:2
 epler	dr	78228:1
 epsilon		78249:1l
@@ -5879,7 +5879,7 @@ equinox hill		78252:24
 ergill	ln	78227:1i
 erica		78109:5
 erickson bluff		78247:1f-1g
-ericson	st,dr	78245:a
+ericson	dr,st	78245:a
 ericson bluff		78247:1f-1g
 erie	ave	78212:7-8;78215:5-6
 erin	blvd	78217:1a-1b
@@ -5890,7 +5890,7 @@ erna	dr	78109:5
 ernie kovac		78240:1z
 ernst	rd	78069:1x,1z,5s-5v,5x,bc
 eross	st	78202:1-3
-errol	dr,st	78216:1-6
+errol	st,dr	78216:1-6
 errol flynn	dr	78240:1l
 erskine	pl	78201:1-2;78228:4
 erstein valley		78154:3f
@@ -5917,7 +5917,7 @@ espadrille run		78109:2k-2l
 espana		78245:2j
 espanola	dr	78023:2d-2e
 espinosa	st	78225:1-5;78252:3k-3l
-esplanade	st,dr	78233:3k-3l
+esplanade	dr,st	78233:3k-3l
 esquire		78257:0
 ess	rd	78002:3w,42-4e
 essen forest		78023:3l-3n
@@ -5950,7 +5950,7 @@ ethel	ct	78209:1
 eton	pl	78249:18
 eton green	cir,dr	78257:0
 eucalyptus	st	78245:3b-3f
-euclid	ave	78212:1-e
+euclid	ave|Ew	78212:1-e
 eufaula		78006:74
 eugene sasser		78260:1-3
 eulalee	dr	78220:16-17
@@ -5959,9 +5959,9 @@ eureka	dr	78223:1-2
 eva jane	dr	78261:x-z
 eva jo	st	78220:1-3
 evan cypress		78253:38
-evandale	st,dr	78227:1-2
+evandale	dr,st	78227:1-2
 evangeline		78258:6c-6f
-evans	rd,ave	78073:4g-4l;78154:2g,43-4v;78209:1-9;78258:8-f,h,k-l;78259:l-1e,23;78261:16,1e,1j;78266:1e-1f,1k-2g,4j-4o,4u
+evans	rd,ave|ens	78073:4g-4l;78154:2g,43-4v;78209:1-9;78258:8-f,h,k-l;78259:l-1e,23;78261:16,1e,1j;78266:1e-1f,1k-2g,4j-4o,4u
 evans oak	ln	78260:1-4
 evanston	ct	78260:75
 evanswood	st	78233:3t-3u
@@ -5982,7 +5982,7 @@ eventide	dr	78209:7-9
 evercrest	ln	78239:1v-1w
 everest	st	78209:3-9
 everett	loop	78109:19-1e
-evergreen	st,ct	78212:1-8
+evergreen	st,ct|ew	78212:1-8
 evers	rd	78228:1c-1f;78238:1e-1v;78240:1n-1o,1t,1w
 everstone creek		78251:19-1a
 evert	st	78240:2a
@@ -6021,11 +6021,11 @@ fahrenthold	cir	78257:71
 fair	ave,cv	78223:1-h;78249:37
 fair bend		78250:28
 fair hollow	dr	78249:35-36
-fair oaks	pkwy,pl	78015:1z-2i;78209:1-2
+fair oaks	pkwy,pl|we	78015:1z-2i;78209:1-2
 fair ridge	dr	78228:1h-1i
-fair valley	dr,st	78227:1
+fair valley	st,dr	78227:1
 fairacres	way	78233:3l-3o
-fairbanks	ave,st	78210:1
+fairbanks	st,ave	78210:1
 fairbrook	st,dr	78242:1n
 fairburn	st	78228:l-p
 fairchild	st	78236:1-9,p
@@ -6048,7 +6048,7 @@ fairland	st	78230:2j
 fairlawn	dr	78223:1p-23
 fairlee		78217:3y
 fairlong	trl	78254:2v-2y
-fairmeade	st,dr	78242:1n
+fairmeade	dr,st	78242:1n
 fairmeadows	st	78211:t-10
 fairmont		78204:1-3
 fairoak	xing	78231:3w
@@ -6079,7 +6079,7 @@ fairway vista	dr	78015:89-8d
 fairwayglen		78217:3x
 fairwayhill		78217:3y
 fairways basin		78217:3y
-fairwood	st,dr	78242:1n
+fairwood	dr,st	78242:1n
 faith	dr,way	78228:0-5;78240:1z
 faith rnch		78245:a
 faithcrest		78253:3c-3d
@@ -6135,7 +6135,7 @@ family tree	dr	78222:15-16
 fan flower		78261:75
 fancy saddle		78247:4k-4l
 fannin post		78240:0
-fantasia	st,dr	78216:1-4
+fantasia	dr,st	78216:1-4
 far niente		78258:i-j
 far reaches	ln	78023:2x-2y
 far west	dr	78233:21,3h
@@ -6258,7 +6258,7 @@ ferris creek		78254:0
 ferrysage	dr	78244:1n-1p
 ferson	loop	78236:1-5
 fess parker	dr	78254:2d
-fest	rd,st	78204:1-4;78264:y-13
+fest	rd,st|we	78204:1-4;78264:y-13
 fetlock		78148:1
 ff	st	78148:k-l
 fiat	dr	78218:1o-1p
@@ -6343,7 +6343,7 @@ fitch	st,ave	78211:9-m;78214:4-8
 fite	aly,st	78207:3
 fitzhugh	rd	78252:2h-2i
 five brooks		78023:3m-3n
-five forks	st,dr	78245:2j-2q
+five forks	dr,st	78245:2j-2q
 five iron		78221:34-35
 five oaks	dr	78209:1-3
 five palms	dr	78242:1l,1u,1z-23,2a-2k
@@ -6364,7 +6364,7 @@ flaming	rdg	78109:1w
 flaming arrow		78258:6z-70
 flaming creek		78217:46
 flaming forest	st	78250:20
-flaming oak	dr,st	78227:1u
+flaming oak	st,dr	78227:1u
 flaming run		78023:2n-2o
 flaming star		78249:3b
 flamingo	st	78209:i-l
@@ -6416,7 +6416,7 @@ floral way	dr	78247:r-t
 florence	aly,st	78202:1,9;78257:0
 florencia	ave	78228:0-3
 florencia villa		78015:78-7c
-flores	st,rd	78112:f-1a,5r-5v,60,7q;78114:5t;78201:f;78204:1-10;78205:1-7;78212:7-13,1q-1u;78214:11-1u;78221:1v-2g,38-3e,3p-3r,47-4a,4c-4q,4t,4w,4y-50,52,58-5k
+flores	st,rd|Sn	78112:f-1a,5r-5v,60,7q;78114:5t;78201:f;78204:1-10;78205:1-7;78212:7-13,1q-1u;78214:11-1u;78221:1v-2g,38-3e,3p-3r,47-4a,4c-4q,4t,4w,4y-50,52,58-5k
 flores luna	rd	78108:34-35
 florianne		78253:3j-3l
 florida	st	78210:1-a,c
@@ -6448,9 +6448,9 @@ flynn	dr	78228:1n
 fm 1303		78112:5r-5v,60,7q;78114:5t
 fm 1346		78101:2p-35;78152:1p-1t,38-45;78220:1h-26;78263:26-2n
 fm 143		78252:2v
-fm 1516		78109:1-b,h-u,z,12-15,19-1m,1q-1z,22-23,2f,2j;78263:1,3-d,f-u,22
+fm 1516	|sn	78109:1-b,h-u,z,12-15,19-1m,1q-1z,22-23,2f,2j;78263:1,3-d,f-u,22
 fm 1517		78240:22-2b
-fm 1518		78101:v-x;78108:2t-2w,2y-30,35-38,3c-3e;78109:1q,23-25;78148:3a-3c;78152:1-17,1g-1p;78154:1w-1x,1z,22-2o,2t,2w-2x,2z-36,39,3b;78223:3w-3x,47-49;78263:3h,3j-3o,3s
+fm 1518	|es	78101:v-x;78108:2t-2w,2y-30,35-38,3c-3e;78109:1q,23-25;78148:3a-3c;78152:1-17,1g-1p;78154:1w-1x,1z,22-2o,2t,2w-2x,2z-36,39,3b;78223:3w-3x,47-49;78263:3h,3j-3o,3s
 fm 1535		78213:e-m;78231:n-q,2d,3c,3n-3q,3s-3z,41-4g,4j-4m,4o;78257:4s,56-5d
 fm 1560		78023:2d-2j,2y-3g,3i-3k,3m-3w,3z;78254:21-33
 fm 1628		78101:1j-1s,1x-22;78263:1s-1x,1z,21-22
@@ -6462,16 +6462,16 @@ fm 2536		78242:1e-1s,28-29;78252:1s-2h,mn
 fm 2537		78221:1-e
 fm 2538		78124:r-s,u-v,y,11-16,19-1j,1l-1z
 fm 2696		78213:22-29,2b;78216:1y-2e,38-44;78232:45-51,6l;78248:45-4d,4x;78258:52-6b,6d-7a,7c-7w;78260:41,5p-5s,5y-6d,6f-6i,6l,6p,6r-6s,6y-6z,74,76-8c
-fm 2790		78002:3b;78039:39,3d,3j,3m,3q-3t;78052:38-39,3x-3y,45-46,4a-4d,4g-4u;78059:4m;78069:t,2a-2k,2n-37,3b-3c,3h,54,5d-5k;78073:53,56-57,5a,5d
+fm 2790	|swn	78002:3b;78039:39,3d,3j,3m,3q-3t;78052:38-39,3x-3y,45-46,4a-4d,4g-4u;78059:4m;78069:t,2a-2k,2n-37,3b-3c,3h,54,5d-5k;78073:53,56-57,5a,5d
 fm 327		78112:1z-2c
 fm 3351		78015:76-7o,7q,7s-84,87,89,8d
 fm 3432		78101:37-3h;78222:1e-1t;78263:1o,1u-36
-fm 3465		78101:1b-1l,1n-1t
+fm 3465	|ns	78101:1b-1l,1n-1t
 fm 3487		78251:20-2l
 fm 3499		78221:5g-5j
 fm 3499 access	rd	78221:5i
 fm 3502		78109:1-4
-fm 471		78238:1i-1k,1o,1q-1t,1z-20;78250:27;78251:21-29,2b,2f-2q,2t-2y,3q;78253:2q-2t,30-3n,3p-4d;78254:3j-3k
+fm 471	|w	78238:1i-1k,1o,1q-1t,1z-20;78250:27;78251:21-29,2b,2f-2q,2t-2y,3q;78253:2q-2t,30-3n,3p-4d;78254:3j-3k
 fm 476		78069:5l
 fm 518		78112:1x
 fm 78		78108:2y-2z;78109:28-2b,2d-2k,2m-2n;78148:2k-2z;78219:19-1m;78244:1l-1r,1t-1v,1x-20,23-27,2g-2h
@@ -6495,7 +6495,7 @@ foothill pine		78259:5s-5v
 foothills court	st	78249:3v-3w
 forage	rd,ave	78234:a-d,14
 forbach	dr	78154:3e
-forcke	st,ave	78210:1-2
+forcke	ave,st	78210:1-2
 ford	rd	78101:33-38
 fordham	ave	78228:1-3,5
 forefront		78254:35
@@ -6517,7 +6517,7 @@ forest cliff		78253:3r
 forest corner	rd	78233:34-36
 forest country	st	78232:47
 forest creek	st	78230:13
-forest crest	st	78240:1n-1p,1w-1y
+forest crest	st|n	78240:1n-1p,1w-1y
 forest crown		78233:33-34
 forest dawn	rd	78233:29
 forest deer	ct	78233:37
@@ -6587,11 +6587,11 @@ forest way	st	78240:1u,1x-1y
 forest wood	st	78240:1p
 forever amber		78260:7a
 forge	dr	78230:x-y
-fork	dr,ln	78250:2e-2g;78255:6e-6h;78263:2d-2e
+fork	dr,ln|Sn	78250:2e-2g;78255:6e-6h;78263:2d-2e
 fork bend hill		78261:6t,72
 fork creek		78245:2v-2w
 fork tree		78233:5
-formosa	blvd	78221:1-c
+formosa	blvd|We	78221:1-c
 forrest	trl,ave,st	78148:1-3;78204:1-3;78245:c
 forrest hill	dr	78209:2-4
 forrest oak	dr	78217:2i-2m
@@ -6611,7 +6611,7 @@ fort concho		78245:6
 fort davis	trl	78245:2v
 fort donelson	dr	78245:i-l
 fort hancock		78245:3k
-fort henry	dr,st	78245:i
+fort henry	st,dr	78245:i
 fort laramie		78239:1m-1o
 fort leaton		78254:3c-3d
 fort maddin	st	78233:1q-1r
@@ -6651,7 +6651,7 @@ fossil ranch		78023:2k
 fossil rock		78261:13
 fossil valley		78245:2t-2u
 fossil wood		78261:16
-foster	rd,ave	78219:1-h;78220:1-s;78222:v-2o,2y;78223:2n,2p-3a;78236:s,12;78244:f-g,i,l-q,u,10,12,14-1m
+foster	rd,ave|sn	78219:1-h;78220:1-s;78222:v-2o,2y;78223:2n,2p-3a;78236:s,12;78244:f-g,i,l-q,u,10,12,14-1m
 foster fields		78109:1u-1w
 foster meadows		78222:s,x-10
 foster mill	dr	78222:1p
@@ -6714,12 +6714,12 @@ foylyn	st	78214:1
 fran fran	st	78207:1
 frances jean	dr	78223:1
 francis drake		78239:j
-franciscan	ave	78204:1-4
+franciscan	ave|ew	78204:1-4
 francisco	way	78109:2v-2z
 frank	st,ter	78208:3,5-a;78260:7v
 frank borman	dr	78219:1e
 frank hoffman	rd	78069:5h;78073:4z,53-5f
-frank luke	dr	78226:2-4,6
+frank luke	dr|ns	78226:2-4,6
 frank madla	rd	78023:4t-4w,4y-50,55,5d
 franklin	st	78209:1,1q
 franklin park		78259:63
@@ -6749,7 +6749,7 @@ freesia spring		78253:1h
 freestone	st	78222:15
 freiling	dr	78213:1-6
 frelon	st	78225:1-4
-french	pl,ct,cir	78023:2n-2o;78201:b-k,p-r;78212:0-a,l;78228:p-q,s-w
+french	pl,ct,cir|We	78023:2n-2o;78201:b-k,p-r;78212:0-a,l;78228:p-q,s-w
 french meadow	st	78250:1a
 french oaks		78023:3s-3v
 french park		78023:3r-3x
@@ -6768,7 +6768,7 @@ friesenhahn	ct,st	78247:1h-1i;78263:1x-1y
 fringe breeze		78261:11
 fringetree woods	st	78249:1a
 fringewood		78254:0
-frio	st	78207:1-c
+frio	st|ns	78207:1-c
 frio city	rd	78052:3r-4a,4c;78207:1-c,m;78226:d-m,o
 frio creek		78245:35
 frio eagle		78245:e
@@ -6793,9 +6793,9 @@ frua	ln	78257:1v
 fruitwood	st	78238:1t
 fuchsia	vw	78245:2q-2r
 fuego del sol		78260:8-9
-fuente	st,aly	78210:1
+fuente	aly,st	78210:1
 fuller	ln	78237:5
-fulton	ave,ct	78201:9-g;78212:4-8
+fulton	ave,ct|n	78201:9-g;78212:4-8
 fulwood	trl	78239:1t-2o
 funny cide		78245:32
 funston	pl	78209:1-6
@@ -6807,7 +6807,7 @@ furr	dr	78201:1-5
 future	dr	78213:1-5
 fx ball	dr	78112:4t-4u
 g	st	78109:1;78148:0;78210:1-3;78220:4-7,9-a
-gable	rd,pt	78152:7-g,o,41,44-4h,4l-4p;78251:5-6
+gable	rd,pt|ne	78152:7-g,o,41,44-4h,4l-4p;78251:5-6
 gable oaks		78253:3c-3e
 gable village	dr	78231:3p-3q
 gablewood		78249:1r
@@ -6850,7 +6850,7 @@ galleria	dr	78257:0
 galleria fair		78232:1
 gallery	rdg,cir,ct	78209:0;78250:1z-22;78258:1
 gallery cliff	dr	78249:1r
-gallery oak	st,dr	78227:1u
+gallery oak	dr,st	78227:1u
 gallery sun	dr	78244:14
 gallery view	st	78249:3a
 gallery wells		78261:11
@@ -6876,7 +6876,7 @@ ganahl	ct	78216:c-d
 gander park		78109:22-24
 ganton	ln	78260:c
 gantry	ct	78251:2q
-gap	dr	78239:1n-1o;78253:3k
+gap	dr|N	78239:1n-1o;78253:3k
 garcia	st	78203:2,5,7
 garden	trce,path,way	78209:0;78234:12,14;78239:28;78254:2o;78260:1,6v
 garden brook		78245:2e-2f
@@ -6894,7 +6894,7 @@ garden shoot		78154:3c
 garden valley	st,dr	78227:1
 gardendale		78229:15-16;78240:17-1a
 gardenia	pass	78253:3i-3j
-gardenview	dr	78213:1-2
+gardenview	dr|s	78213:1-2
 gardenwood	st	78233:1m
 gardina	st	78201:1-e
 gardner	rd,cir	78230:2k;78234:z,1c;78263:1x-2d,2n
@@ -6945,7 +6945,7 @@ gayle	ave	78223:1-3,12-13
 gaylord	dr	78224:2y-37
 gaynor	st	78204:1-3,5-6;78225:7-9
 gaytan	dr	78254:2k-2m
-gaywood	st,dr	78217:3r
+gaywood	dr,st	78217:3r
 gazania bluff		78260:6q
 gazania field		78260:6
 gazania hill		78260:9-a
@@ -6980,7 +6980,7 @@ gene cernan	dr	78219:2,1e
 general bragg	st	78245:c-d
 general hudnell	dr	78226:o,s
 general krueger	blvd	78213:1-5
-general mcmullen	dr	78226:i-p,s;78228:5-d;78237:1-d,g-h
+general mcmullen	dr|Sn	78226:i-p,s;78228:5-d;78237:1-d,g-h
 general store	st	78238:1u
 geneseo	rd	78209:1-5
 genesis	trl	78252:1v-1w
@@ -7016,7 +7016,7 @@ george obrien		78260:7q-7t,lp
 georges farm		78244:1b-1c
 georgetown	dr	78233:1o
 georgian oaks		78230:3h
-gerald	ave	78211:a-x;78214:1-4;78221:1-7
+gerald	ave|We	78211:a-x;78214:1-4;78221:1-7
 gerald ohara		78221:2h
 geraldine	st	78224:2i
 geranium	path	78218:1z-20;78253:1n-1r
@@ -7031,12 +7031,12 @@ gerth ranch		78254:3w-3x
 gertrudas		78023:3y
 gertrudis		78023:3x
 gettysburg	rd	78228:1-5
-gevers	st	78202:1-f;78203:1-8;78210:9-10;78223:11-1a,1d
+gevers	st|Sn	78202:1-f;78203:1-8;78210:9-10;78223:11-1a,1d
 geyser peak		78253:3m
 ghent	dr	78217:3y
 ghia	ln	78257:1v
 ghost dancers		78245:j
-ghost hawk	st,dr	78242:1h-1j
+ghost hawk	dr,st	78242:1h-1j
 ghostbridge		78023:3b-3d
 gibbens	st	78224:p-r
 gibbs	st	78202:1-2,a-f
@@ -7054,7 +7054,7 @@ gilder		78233:1s
 gill	rd,brg	78213:4-5;78254:2h-2i
 gillcross	way	78250:2k-2n
 gillespie	st	78212:1-2,4-a,h-j
-gillette	blvd,rd	78112:37,5b-5g;78221:1-6,h;78224:7-h
+gillette	blvd,rd|e	78112:37,5b-5g;78221:1-6,h;78224:7-h
 gillingham	dr	78235:o
 gillis	dr	78240:1k-1m
 gillmore	ave	78226:1-4
@@ -7083,7 +7083,7 @@ glacier lake		78222:x-z
 glacier sun	dr	78244:1l-1o
 glad	dr	78223:1-3
 glade	xing	78258:b
-glade valley	dr,st	78242:1o
+glade valley	st,dr	78242:1o
 gladeview		78250:2n
 gladiator	ln	78260:74
 gladiola	ln	78213:1-5
@@ -7162,17 +7162,17 @@ glendora	ave	78218:1w-20
 glenfield	dr	78227:1y
 glengarden	dr	78224:27-28
 glenmore	ave	78201:1-3
-glenn	ave	78204:1-5;78225:6-9
+glenn	ave|ew	78204:1-5;78225:6-9
 glenney	st	78249:21
 glenoak	dr	78220:1-4
 glenover		78217:17
 glenrock	dr	78240:14
-glenrose	rd	78260:78-7k
+glenrose	rd|S	78260:78-7k
 glentower	dr	78213:1-2
-glenview	dr	78201:1-4;78228:1-4
+glenview	dr|we	78201:1-4;78228:1-4
 glenwick	st	78228:1
 glenwood	ct	78210:1-3
-glidden	st,dr	78249:3q-3s
+glidden	dr,st	78249:3q-3s
 glider	ave	78227:26-2a
 globe	ave	78228:1-4
 globe willow		78261:z-10
@@ -7205,7 +7205,7 @@ gold stage	rd	78254:2l-2n
 gold yarrow		78260:73-75
 goldcrest mill		78239:2v-2w
 goldcrest run		78260:62-6o
-golden	ave,walk,vw	78148:1;78211:u-y;78227:3-4;78239:2f;78249:3k
+golden	ave,walk,vw|w	78148:1;78211:u-y;78227:3-4;78239:2f;78249:3k
 golden bear		78248:d-e
 golden bend		78250:2o
 golden brook		78250:2h
@@ -7236,7 +7236,7 @@ goldfinch	trl,way	78253:44-45;78255:76-78
 goldgap fox		78245:h-i
 goldhurst	ln	78251:u
 goldleaf	dr	78219:5
-goldsboro	st,dr	78230:v-w
+goldsboro	dr,st	78230:v-w
 goldsmith	st	78203:s
 goldstar	dr	78218:2c
 goldstone	dr	78254:2w
@@ -7296,7 +7296,7 @@ graf	rd	78214:2i-2j;78223:2e,2g-2h
 graford	rdg	78015:2i
 graham	rd,walk,ave	78204:1;78207:2;78209:4,s-u;78234:s,u-z;78247:4p-4q
 grail quest		78258:5l-5o
-gramercy	pl,crst	78201:9-f,h-n;78212:1-8;78228:o-q;78254:23
+gramercy	pl,crst|We	78201:9-f,h-n;78212:1-8;78228:o-q;78254:23
 gran	hts	78259:12-14
 gran cima		78258:5e
 gran mesa		78259:52-57
@@ -7320,7 +7320,7 @@ grand haven		78239:2z-31
 grand jean	st	78204:1-9
 grand lake		78244:1j
 grand meadow		78239:2u
-grand oak	dr,st	78232:1
+grand oak	st,dr	78232:1
 grand park		78239:2t-2w
 grand river	dr	78221:a
 grand spg		78112:6c-6h
@@ -7392,9 +7392,9 @@ gray whales		78109:q
 gray wing	dr,st	78231:3w-3x
 grayling	ln	78259:6h,6k
 grayoak forest		78248:45-47
-grayson	st,way,cv	78208:6-f;78212:1-4;78215:1-5;78232:p-q;78234:6;78253:1l-1m
+grayson	st,way,cv|ew	78208:6-f;78212:1-4;78215:1-5;78232:p-q;78234:6;78253:1l-1m
 grayson curve		78253:1l-1m
-graytown	rd	78109:h,j-l,p-s,v-10,14-1c,1s-1u,1w-1x,2y,36;78152:1-9,b-c,f-l,p;78154:1e-1f,1i,1k-1m,1t
+graytown	rd|n	78109:h,j-l,p-s,v-10,14-1c,1s-1u,1w-1x,2y,36;78152:1-9,b-c,f-l,p;78154:1e-1f,1i,1k-1m,1t
 graywood		78258:d
 great	rdg	78248:j
 great basin	dr	78251:2p-2r
@@ -7437,13 +7437,13 @@ green gate		78264:c-g
 green glade	st	78213:11
 green glen	dr	78255:20-28
 green grant		78154:2h
-green grass	st,dr	78223:1i
+green grass	dr,st	78223:1i
 green grove	dr,st	78223:1f-1k
 green heights	dr	78223:30
 green hill	dr	78023:5d-5i
 green hollow	st,dr	78223:2z-30
-green house	st,dr	78223:1k
-green hurst	st,dr	78223:30
+green house	dr,st	78223:1k
+green hurst	dr,st	78223:30
 green jameson		78253:1d
 green knoll		78258:50-5a
 green lake	st,dr	78223:2w-31
@@ -7453,8 +7453,8 @@ green maze	ln	78023:4m
 green meadow	blvd	78213:1-5,h
 green meadows		78109:1-2
 green mesa		78245:2p
-green mist	st,dr	78223:1i
-green mountain	rd	78247:4r-4u,4w;78261:1o-1p;78266:1o-1s
+green mist	dr,st	78223:1i
+green mountain	rd|w	78247:4r-4u,4w;78261:1o-1p;78266:1o-1s
 green nook	dr,st	78223:2y-30
 green oak	pl	78221:20
 green oaks woods		78249:42
@@ -7468,9 +7468,9 @@ green spring	dr	78247:w-11
 green tee		78154:2h-2j
 green thread	st	78240:2f
 green thumb	dr	78233:1s
-green timber	dr,st	78223:2y
+green timber	st,dr	78223:2y
 green top	dr	78233:1r-1t
-green trail	st,dr	78223:2z
+green trail	dr,st	78223:2z
 green valley		78219:6-a
 green vista	st,dr	78223:2y
 green willow woods	st	78249:1a
@@ -7498,8 +7498,8 @@ greenside	st	78228:1j
 greenstone		78249:3o-3p
 greensview	ln	78217:3n
 greenthread	dr	78240:2f
-greentree	st,dr	78230:2q
-greenway	ave	78226:1-2
+greentree	dr,st	78230:2q
+greenway	ave|W	78226:1-2
 greenwich	blvd	78209:1-6,d
 greenwood	rd,st	78002:3r-43;78214:16,18-1e
 greenwood oak		78254:38
@@ -7519,7 +7519,7 @@ grey horse run		78260:7c
 grey knoll	dr	78230:2b
 grey oak	dr	78213:9-e
 grey park	dr	78249:33
-grey wolf	st,dr	78242:2e
+grey wolf	dr,st	78242:2e
 greycliff	dr	78233:1-4
 greyfriars	ln	78257:0
 greyrock	dr	78228:1g-1m
@@ -7532,7 +7532,7 @@ griffin ridge	dr	78247:3u
 griffith run		78109:2i-2l,2n
 griggs	ave,pt	78228:1-5;78237:0;78254:0
 grimchester		78109:28-2a
-grimes	st	78202:1-b,f;78203:1-6
+grimes	st|Ns	78202:1-b,f;78203:1-6
 grimesland		78254:2j
 grissom	rd,pass,cir	78238:1i-1k,1o,1q-1t,1z-20;78250:27;78251:12,14-15,21-2d,2f-2k
 grissom branch		78251:11
@@ -7550,7 +7550,7 @@ groff	ave	78228:7,c;78237:1-6,c
 grogans mill	dr	78248:0
 groos	ave,st	78223:1,6-c
 grosbeak	pass	78253:4a
-grosenbacher	rd	78245:4,d-1f,1h,3f-3k;78253:1-4
+grosenbacher	rd|nw	78245:4,d-1f,1h,3f-3k;78253:1-4
 grosmont	ct	78239:1l
 gross	ln	78039:41-4b
 grosvenor	blvd	78221:1-e
@@ -7574,12 +7574,12 @@ guadalajara	dr	78233:19-1c
 guadalupe	st	78204:1-2;78207:2-w
 guadalupe ybarra		78207:a-b
 guanajuato	st	78237:1-4
-guenther	st	78204:1-3;78210:4-8
+guenther	st|Ew	78204:1-3;78210:4-8
 guernsey	st	78247:45
 guerra	aly	78207:1-3
-gugert	st,ave	78204:1
+gugert	ave,st	78204:1
 guilbeau	rd,st	78204:1-3;78250:24-2m
-guilford	dr,ct,cv	78148:2f;78217:1-3;78245:h
+guilford	dr,ct,cv|ns	78148:2f;78217:1-3;78245:h
 guilford forge		78148:0-2
 guillotine		78073:67-6a
 guinevere	dr	78218:1e-1f
@@ -7587,7 +7587,7 @@ gulf	st	78202:1-a
 gulf shore	blvd	78244:1y-1z
 gulf station		78023:38-39
 gulf stream		78239:1t
-gulfdale	st,dr	78216:2w-30
+gulfdale	dr,st	78216:2w-30
 gulfmart	st	78217:j-k
 gull lake		78245:2i
 gully hill		78253:x
@@ -7596,7 +7596,7 @@ gunlock	cv,trl	78239:1o;78245:35
 gunlock creek		78244:1v
 gunn	rd	78233:3g
 gunsel	trl	78245:30-31
-gunsmoke	st,dr	78227:n-u
+gunsmoke	dr,st	78227:n-u
 gunter	ave	78254:41,4a
 gunter bay		78245:m
 gunter grove		78231:3d
@@ -7623,8 +7623,8 @@ hachita blanco		78023:4e-4f
 hacienda	dr	78233:1e-1h
 hacienda acres		78245:2m
 hacienda trail	dr	78232:3r
-hackamore	ln,st	78227:j-q
-hackberry	st,loop	78202:2-d;78203:1-8,a;78205:1;78208:e,g-i;78210:9-w;78223:w-1b;78264:6m-6q
+hackamore	st,ln	78227:j-q
+hackberry	st,loop|Sn	78202:2-d;78203:1-8,a;78205:1;78208:e,g-i;78210:9-w;78223:w-1b;78264:6m-6q
 hackberry pond		78244:1p
 hackelberg	rd	78002:2r-33
 hackley	st,dr	78207:1
@@ -7633,7 +7633,7 @@ hadbury	ln	78248:h
 hadley run		78233:3w
 haecker fields		78124:3y;78152:3y-3z
 haeli park		78255:6r
-hafer	ave	78214:1-3
+hafer	ave|Ew	78214:1-3
 hagauer	dr	78222:1j
 hagenbuch hill		78109:2l
 haggin	st	78210:1-8
@@ -7668,7 +7668,7 @@ ham	dr	78239:1w-1x
 hama wheel	trl	78254:46
 hambledon	dr	78250:2h
 hamer ranch		78254:2d-2j
-hamilton	ave	78201:g-j;78207:1-i
+hamilton	ave|ns	78201:g-j;78207:1-i
 hamilton pool		78245:i
 hamilton wolfe	rd	78229:19-1j;78240:1k
 hamlen park	dr	78249:31
@@ -7676,7 +7676,7 @@ hamlin crk		78254:3d-3e
 hammond	ave	78210:1-c,i
 hampshire	ave	78210:4
 hampstead	st	78220:18
-hampton	ave,st,way	78210:b;78220:4-5,8-a;78249:1-4
+hampton	st,ave,way	78210:b;78220:4-5,8-a;78249:1-4
 hampton dale		78249:3p
 hampton hill		78154:2j
 hampton hills		78154:2j
@@ -7701,7 +7701,7 @@ hansen greens		78260:8
 hansford	st	78210:1-6
 hansons forest		78154:37
 hanzi	dr	78223:20-22
-happiness	ln,st	78219:1f-1j
+happiness	st,ln	78219:1f-1j
 happy	trl,vw	78231:1-6;78260:8
 happy cedar		78023:3j
 happy hollow	dr	78232:4p-4t
@@ -7718,14 +7718,14 @@ hard tack	trl	78245:7
 hardee	rd,pass,walk	78234:1-2,t-u;78253:k,3a
 hardeman	st	78203:1
 hardesty		78250:20-22
-harding	blvd,pl	78203:1-4;78214:1-3;78221:1-f
+harding	blvd,pl|We	78203:1-4;78214:1-3;78221:1-f
 hardwick	rd	78264:6w-6z
 hardy	rd	73112:1k;78112:e,z-14,16-1l,2p,6x,6z-76,cz;78264:w-z
 hardy oak	blvd	78258:55-59,5n,60-61,63,6d-6f,6i-6j;78260:6l,6n
 hardy run		78015:7h-7i
 harefield	st,dr	78228:1h-1l
 harkavy	dr	78213:20
-harlan	ave	78211:8-f;78214:1-8
+harlan	ave|We	78211:8-f;78214:1-8
 harleyhill		78250:2p
 harlow	dr,st	78218:1z-23;78236:n
 harmon	dr	78209:1-4
@@ -7740,7 +7740,7 @@ harper fields		78244:1v-1w
 harper oaks		78259:5m
 harper valley	st	78233:28
 harpers bend		78217:19-1b
-harpers ferry	st,dr	78245:i-l
+harpers ferry	dr,st	78245:i-l
 harpers ford	st	78247:1r
 harriet	dr	78216:1-3
 harriett	dr	78216:0
@@ -7753,7 +7753,7 @@ harrison	ave	78209:1-5
 harrow	dr	78227:1-2
 harry	rd,dr	78223:1u-25;78224:l
 harry wurzbach	rd	78209:5-v,12-18;78218:w-11,14
-hart	ave,crst,path	78214:1-6;78249:1o,3c,3e-3f
+hart	ave,crst,path|ew	78214:1-6;78249:1o,3c,3e-3f
 hart cliff		78249:3f-3h
 hart field		78249:1n-1o
 hart glen		78249:1p
@@ -7783,7 +7783,7 @@ harvest ranch		78244:1o
 harvest star		78258:d
 harvest time	st	78245:2u
 harvest wood		78258:b
-harwell	dr	78220:m,23
+harwell	dr|S	78220:m,23
 harwood	dr	78213:1-2
 hasbrook	st	78217:2j-2l
 haskin	dr	78209:1-f,j-o
@@ -7793,14 +7793,14 @@ hatcher	ave	78223:1-3
 hatchet pass	dr	78245:34-37
 hatchmere	ct	78109:27
 hatfield	dr	78227:4-5
-hathaway	dr	78209:2-5
+hathaway	dr|we	78209:2-5
 hatt	ln	78209:1
 hatton	st	78237:t-w
 hatwig fields		78109:12
 hauck	dr	78219:11
 haufler	st	78247:3x
 haus ridge	st	78248:a-f
-hausman	rd,way	78154:2x;78249:1j-2b,2z-3g,3i;78429:2a
+hausman	rd,way|Ws	78154:2x;78249:1j-2b,2z-3g,3i;78429:2a
 havana	dr	78228:1-4
 havasu hills	rd	78256:5d
 havelock	st	78254:2j-2k
@@ -7850,7 +7850,7 @@ hayes	st	78207:1;78239:1q
 hayloft	ln	78245:9-c
 hayloft glen		78233:40
 haymarket	st	78217:18
-haynes	ave,st	78210:1
+haynes	st,ave	78210:1
 hays	st,pt	78202:1-2,4-m;78250:2m
 hays hill		78256:23-25
 hays parc	rd	78109:2g
@@ -7911,7 +7911,7 @@ hedwig	st	78219:1-2
 heflin	ct	78210:1
 heidelberg	st	78233:2m-2p
 heidi	st	78247:u
-heights	blvd,dr,way	78218:1-2;78230:13,3p;78260:6r-6t
+heights	blvd,dr,way|n	78218:1-2;78230:13,3p;78260:6r-6t
 heights hall		78230:3q
 heights hill	dr	78230:13
 heights lane	dr	78230:3q
@@ -7920,7 +7920,7 @@ heights valley		78109:28-2c
 heights view	dr	78230:13-14
 heiman	st	78205:1
 heimer	rd	78232:1-7,43-4f
-hein	rd	78220:c-e,15-18
+hein	rd|n	78220:c-e,15-18
 helena	st	78204:1-5
 helios	hts	78109:2t
 helios rise		78252:24
@@ -7963,9 +7963,9 @@ herlinda	dr	78228:x
 herman holw		78254:2i-2k
 herman j	ln	78002:4q-4v
 hermes	dr	78154:43
-hermine	blvd	78201:7-i;78212:1-6
-hermitage	ct	78223:1-4
-hermosa	dr	78201:9-o;78212:1-5;78245:2i
+hermine	blvd|W	78201:7-i;78212:1-6
+hermitage	ct|ew	78223:1-4
+hermosa	dr|We	78201:9-o;78212:1-5;78245:2i
 hermosa hill		78256:26-28
 hermosa valley		78002:51
 heron flats		78109:1x
@@ -8033,7 +8033,7 @@ hidden hollow		78239:1r
 hidden iron	st,cir	78250:1n,2o-2p
 hidden lake	st	78222:1l-1m
 hidden ledge		78250:2p
-hidden meadow	ln,dr	78230:2c
+hidden meadow	dr,ln	78230:2c
 hidden mist	st,cir	78250:1n,2o
 hidden nest	dr	78112:1a
 hidden oak	trl	78233:22
@@ -8060,7 +8060,7 @@ hideout ranch		78261:6q
 higbee ml		78247:1o-1r
 higdon	rd	78223:1a-1n
 higgins	rd,pt	78216:d;78217:3t-3v,3y,40-41,46
-high	cres,st	78210:1-2;78257:0
+high	cres,st|we	78210:1-2;78257:0
 high basin		78228:1g-1h
 high bluff	rd	78023:5f-5l
 high br		78254:2h-2i
@@ -8090,7 +8090,7 @@ highcrest	dr	78224:34-35
 highfield	st	78238:1n-1o
 highgate	dr,rd	78148:8-9;78257:0
 highgrove	ln	78258:5f
-highland	blvd,trl,vw	78148:2b;78210:1-j;78260:7j-7k;78261:u,w-y
+highland	blvd,trl,vw|ew	78148:2b;78210:1-j;78260:7j-7k;78261:u,w-y
 highland bluff	dr	78233:1w
 highland creek		78245:2p-2q
 highland dawn		78254:2g-2h
@@ -8101,7 +8101,7 @@ highland hill		78260:4
 highland knoll		78260:8
 highland lake	dr	78244:21
 highland mist	ln	78251:i
-highland oaks	dr,st	78227:b
+highland oaks	st,dr	78227:b
 highland park		78250:24-27
 highland peak	dr	78233:43
 highland pond		78254:27
@@ -8116,8 +8116,8 @@ highview	dr	78228:1-3
 highway	dr	78219:1-3
 highwinds		78258:j
 hikers hollow		78109:29
-hilary	st,dr	78210:1
-hildebrand	ave	78201:9-k;78209:a-l;78212:1-9
+hilary	dr,st	78210:1
+hildebrand	ave|We	78201:9-k;78209:a-l;78212:1-9
 hildebrand access	rd	78212:6
 hildebrandt	rd	78222:2d-2s
 hildebrant	rd	78222:2f
@@ -8137,7 +8137,7 @@ hill trails	st	78250:28-29
 hillbrook	rd,dr	78108:0,2v-2z
 hillbrook park		78259:5l-5n
 hillburn	dr	78242:1e-1j
-hillcrest	dr	78148:1;78201:q,s-x;78228:1-r
+hillcrest	dr|w	78148:1;78201:q,s-x;78228:1-r
 hillcroft		78250:24-25
 hilldale	pt	78261:y-z
 hillglen	way	78253:14-16
@@ -8150,10 +8150,10 @@ hillpoint		78217:2z-30
 hillrise	dr	78227:1
 hillrose	st,ct	78207:1-2
 hills	ln	78251:37-38
-hills village	dr	78249:3v-3y
+hills village	dr|N	78249:3v-3y
 hillsboro	dr	78217:2n-2p
 hillsdale	loop,dr	78227:1;78249:30-33
-hillside	dr,vw	78023:52,54-59;78212:1-5,9;78233:42-43;78249:3u,4e;78250:2o;78258:5
+hillside	dr,vw|e	78023:52,54-59;78212:1-5,9;78233:42-43;78249:3u,4e;78250:2o;78258:5
 hillside bluff		78233:1w
 hillside peak		78233:1w
 hillside ridge	dr	78233:42-43
@@ -8200,7 +8200,7 @@ hollenbeck	ave	78211:1-3
 hollering	pass	78154:33,36,38,3b
 hollering vine		78154:2g-2j,2l-2m,33-36,38-3a
 hollimon	pkwy	78253:2-3,6,8
-hollow	trl,rdg	78023:31;78154:3b;78227:l;78240:28-29;78253:1-3;78259:w,3i-3k
+hollow	trl,rdg|n	78023:31;78154:3b;78227:l;78240:28-29;78253:1-3;78259:w,3i-3k
 hollow bend	dr	78250:28,2o
 hollow brook		78253:5
 hollow cave		78253:3k-3l
@@ -8219,14 +8219,14 @@ holly cedar		78023:3j
 holly dale	dr	78250:1y
 holly forest		78154:36
 holly meadow		78244:1s
-holly mountain	st,dr	78250:1y
+holly mountain	dr,st	78250:1y
 holly star		78023:2k-2l
 hollyberry	ln	78214:1
 hollyhill	dr	78222:o-u
 hollyhock	rd	78240:1h-1t
 hollyridge	dr	78228:18-1b
 hollyspring	dr	78220:1a
-hollywood	ave	78201:c-g;78212:1-8
+hollywood	ave|We	78201:c-g;78212:1-8
 holm	rd	78242:1y-22
 holm oaks	dr	78249:3b
 holman	dr	78228:1
@@ -8292,7 +8292,7 @@ horizon oaks		78244:20
 horizon peak		78233:1y-1z
 horizon star		78252:1z-20
 hormel	dr	78219:h-j
-horn	rd,blvd	78240:1t,24-2z
+horn	blvd,rd	78240:1t,24-2z
 horn run		78245:6-a
 horned lark		78253:44
 hornet creek	dr	78247:4k
@@ -8314,7 +8314,7 @@ horse whip	dr	78240:20
 horsemint		78247:10
 horserace		78251:2n
 horseshoe	trl,pass	78148:8-9;78221:5d-5e;78254:2p
-horseshoe bend	dr	78228:11-19,1j-1l
+horseshoe bend	dr|wes	78228:11-19,1j-1l
 horseshoe canyon		78258:0
 hortencia	ave	78228:7-d;78237:1-6
 horton	pl	78214:0-1,19-1a
@@ -8327,7 +8327,7 @@ hotchkiss		78217:1
 hough		78101:6-g
 hounds rise	st	78248:h
 house mountain	rd	78255:6w
-houston	st,dr	78148:3;78202:e-u,13;78205:1-d;78207:4-9,c-15;78219:u-12,16,1e-1f;78220:13-1i
+houston	st,dr|ew	78148:3;78202:e-u,13;78205:1-d;78207:4-9,c-15;78219:u-12,16,1e-1f;78220:13-1i
 hovingham		78257:1y-22
 howard	st	78212:1-7,a-d,f-12,16-1h
 howards bull		78015:7z
@@ -8335,7 +8335,7 @@ howerton	dr	78223:1-3
 howle	ave	78223:1
 howling wolf		78261:v-w
 hub	ave	78220:1-4
-hubbard	ave,st	78209:1-2
+hubbard	st,ave	78209:1-2
 hubbard hl		78254:2h-2i
 hudson	st	78202:1-7
 hudson hollow		78254:2b-2f
@@ -8345,10 +8345,10 @@ huebner bluff		78248:4g
 huebner oaks		78230:32-33
 huebner park		78248:o-p
 huerta	st	78207:1-3
-huff	ave	78214:1-4
+huff	ave|Ew	78214:1-4
 hughes	ave	78225:1-2
 hugo	cir	78224:2j
-huisache	ave,way,cv	78023:3o-3s;78201:0,9-n;78212:1-7,c;78228:o-s;78253:3d
+huisache	ave,way,cv|We	78023:3o-3s;78201:0,9-n;78212:1-7,c;78228:o-s;78253:3d
 huisache daisy		78245:38
 huisache field		78023:2u
 huizar	rd	78214:1
@@ -8363,13 +8363,13 @@ humphreys	ave	78209:1-2
 hundred oaks	dr	78217:11
 hunnicut	dr	78219:18
 hunstock	ave	78210:1-3,5-8
-hunt	ln,xing	78227:l-z;78245:1-2,4-5,9,d,h-k;78251:c-i,l-x
+hunt	ln,xing|n	78227:l-z;78245:1-2,4-5,9,d,h-k;78251:c-i,l-x
 hunt est		78253:3c
 hunter	blvd,hts	78154:2w-2x;78224:c-l,s
 hunter hill		78217:3w-3y
 hunter ivy		78253:38
 hunter oaks	st	78233:25-26,32-33
-hunters	cir,trl,rdg	78023:2v-35;78230:x-13,3l-3o
+hunters	cir,trl,rdg|n	78023:2v-35;78230:x-13,3l-3o
 hunters arrow	st	78230:3l
 hunters bay		78230:10
 hunters bluff		78250:2f-2g
@@ -8450,12 +8450,12 @@ huntwick	ln	78230:y-z
 huntwood	cir	78249:21
 hurley	dr	78238:1i
 huron	st	78211:4-m;78225:1
-hutchins	pl	78221:1-f;78224:g-n,q-s
+hutchins	pl|We	78221:1-f;78224:g-n,q-s
 huth	dr	78222:x-z
 hutton lake		78261:1n
 huxley	dr	78218:1
-hwy 181		78221:4o,4v-4z;78223:3o,3r-3t,3v-3x,3z-41,44-4a
-hwy 281		78221:37,3y,45,49,4b-4d,4h,5c-5l
+hwy 181	|S	78221:4o,4v-4z;78223:3o,3r-3t,3v-3x,3z-41,44-4a
+hwy 281	|S	78221:37,3y,45,49,4b-4d,4h,5c-5l
 hwy 87		78222:1r-1t;78263:1u-1x,1z
 hwy 90		78227:b,1e-1u;78237:1-b
 hyacinth	trce,ln	78015:29-2a;78260:3
@@ -8477,7 +8477,7 @@ i x l	dr	78253:18,3o-3q
 i- 10		78204:f;78220:11;78257:6j,6m-6n
 i- 35		78002:4a-4w,53;78052:4v-56;78073:34-36,39,3c-3m,3q-4b;78204:f;78211:1c-1m,1o-1s,2a-2i,2k-2t;78218:16;78224:1t-29;78225:5-8,18-1b;78233:3k-3n
 i- 37		78112:53-59,5j-5m,5v;78223:2n,2v-2y
-i10		78006:74-75,7a,7c-7k,7m-7n,7u,7w,81-82,88;78257:4r,5g-5h,5k,5n,5p-5q,5s-5t,5v,5x-5z,61-62,64-66,69,6f-6h,6j-6q,6s-6u,6y-71,73
+i10	|W	78006:74-75,7a,7c-7k,7m-7n,7u,7w,81-82,88;78257:4r,5g-5h,5k,5n,5p-5q,5s-5t,5v,5x-5z,61-62,64-66,69,6f-6h,6j-6q,6s-6u,6y-71,73
 iceberg		78238:1y
 icicle	trl	78254:28
 icicle bench		78254:33
@@ -8528,7 +8528,7 @@ indian canyon		78252:33-36
 indian caves	dr	78023:34
 indian cliff		78260:78-7a
 indian creek	st	78230:2c
-indian desert	dr,st	78242:1h-1j
+indian desert	st,dr	78242:1h-1j
 indian forge		78223:1
 indian hills	ln	78006:2b-2e
 indian hollow		78261:t
@@ -8558,7 +8558,7 @@ indigo bend		78230:3c
 indigo creek		78239:30-31
 indigo forest		78239:1r-1s
 indigo lake		78245:2i
-industrial	vw	78226:3;78238:1b-1e,1n
+industrial	vw|n	78226:3;78238:1b-1e,1n
 industrial center		78217:16-17
 industrial park	rd	78226:1-4
 industry	dr	78217:31
@@ -8606,7 +8606,7 @@ inwood crown		78248:0
 inwood elms		78248:0
 inwood forest	st	78230:11
 inwood fork		78248:0
-inwood heights	dr	78248:0
+inwood heights	dr|s	78248:0
 inwood knoll		78248:0
 inwood manor		78248:0
 inwood mist		78248:0
@@ -8705,7 +8705,7 @@ ivy leaf		78154:1v-1x
 ivy misty		78154:1t
 ivy moon		78154:1x
 ivy mountain		78154:1u-1w
-ivy oak	st,ct	78231:s
+ivy oak	ct,st	78231:s
 ivy plain	dr	78245:2o-2p
 ivy post		78154:3c
 ivy ridge	ln	78224:u
@@ -8762,7 +8762,7 @@ janda susan	rd	78209:29
 jandre	pl	78213:2t
 jane ellen	dr	78237:t-w
 jane grove		78253:4b
-janet gale	st,dr	78221:e-f
+janet gale	dr,st	78221:e-f
 janet lee	dr	78230:2y-35
 janice	ln,dr	78109:2-7
 janice gail	dr	78224:d
@@ -8824,13 +8824,13 @@ jess gardens		78232:3u
 jessamine	st	78209:6
 jesse	st	78237:1-4
 jesse bowman		78253:18-1a
-jesus	aly,st	78207:1
+jesus	st,aly	78207:1
 jesusita		78237:o
 jetlyn	dr	78249:1-2
-jett	rd	78264:q-16,50-5b,5d-5p,5r,5t-5u,60-61
+jett	rd|sw	78264:q-16,50-5b,5d-5p,5r,5t-5u,60-61
 jetty	dr	78239:1s
 jewel curve		78266:1i-1k
-jewell	st	78226:1-2
+jewell	st|W	78226:1-2
 jewett	st	78237:1-d
 jiggitty	dr	78254:2j-2k
 jim	st	78208:1-3
@@ -8884,20 +8884,20 @@ john young	dr	78219:1e
 johnathan	ave	78223:1
 johnny reb	dr	78240:2j-2k
 johns farm		78228:1j
-johnson	st	78069:2c-2d;78204:1-3
+johnson	st|ew	78069:2c-2d;78204:1-3
 johnson grass	dr	78251:q-s
 johnston	cir	78234:1i,1k
 johnstown	dr	78253:c
 joiner		78238:1h,1m
 jole	cv	78239:2k
-jolie	ct,cv	78239:2k;78240:1o-1q
+jolie	ct,cv|ews	78239:2k;78240:1o-1q
 jolie blossom		78247:k
 joliet	ave	78209:1-3
 joline	ln	78218:1t
 jolly	rd	78101:37,3a,3d,3f;78112:3a,3c
 jon ann		78201:1
 jon boat	way	78006:2q-2r
-jones	ave	78215:1-4
+jones	ave|Ew	78215:1-4
 jones falls	dr	78244:1l
 jones maltsberger	rd	78209:7,1v-21;78212:7,21;78216:20-2t,34-3d;78232:3v,40;78247:3d-4t
 jonesfall		78244:1l
@@ -8909,8 +8909,8 @@ jordans wood	cir	78248:0
 jorwoods	dr	78250:2k-2l
 jose	ln	78227:1i
 joseph phelps		78253:3n-3o
-josephine	st	78208:6-9;78212:0-3;78215:1-6
-josephine tobin	dr	78201:1-6
+josephine	st|ew	78208:6-9;78212:0-3;78215:1-6
+josephine tobin	dr|Sn	78201:1-6
 joshua	pt,way	78251:1b-1c;78258:3
 joshua batton	cir	78217:z
 joshua tree		78109:2f
@@ -8966,7 +8966,7 @@ justice	ln,way	78109:2n-2p;78226:7-b
 justin	ter,cv,pt	78240:1j;78251:9-a,1e
 justinian	ln	78257:0
 justino	trl	78244:21
-justo	st,ln	78227:1i
+justo	ln,st	78227:1i
 k	st	78069:59-5a,5d-5g;78220:2-5,x
 kachina mask		78223:1
 kaepa	ct	78218:1f,1i-1j,1m-1o
@@ -9031,7 +9031,7 @@ keller	st,rd	78039:3a-3r,45;78204:1-4
 kellers	pt	78230:3a
 kellis	ave	78223:1-j
 kelly	rd,dr	78002:2t-2u,2w-3n;78214:1-3;78236:e,m-o
-kelly west	cir	78245:1
+kelly west	cir|We	78245:1
 kellyfield bay		78253:49
 kelsey	ave,cv	78023:2n;78211:1-3
 kelso		78248:n-o
@@ -9049,7 +9049,7 @@ kendall	st,way	78212:1-2,4-6,14;78264:6d-6g
 kenedy leaf		78253:1p
 kenilworth	blvd	78209:1-n
 kenley	pl	78232:1
-kenmar	dr	78220:1-3
+kenmar	dr|e	78220:1-3
 kenmore		78215:1
 kenna mist		78247:4e-4f
 kennebec	way	78245:2o
@@ -9167,12 +9167,12 @@ kingbird	ct,cv	78245:d-e;78260:78-79
 kinghurst		78248:0
 kinglet	ct	78251:26
 kingley	dr	78224:2b
-kings	hwy,ct,row	78073:15-19,1d;78201:9-n;78212:1-8;78217:2j-2k;78228:o-q;78257:0
+kings	hwy,ct,row|we	78073:15-19,1d;78201:9-n;78212:1-8;78217:2j-2k;78228:o-q;78257:0
 kings arms		78218:15
 kings canyon		78258:0
 kings castle		78257:0
 kings cross	st	78254:2j-2l
-kings crown	st	78233:1r-1u
+kings crown	st|w	78233:1r-1u
 kings forest	st	78230:3i-3m
 kings gate		78015:7z
 kings grant	dr	78230:2s-2v
@@ -9234,7 +9234,7 @@ kleir oak	st	78232:4q
 kless	dr	78242:1j-1k
 klondike	st,cv	78154:38;78245:b-d
 knapwood		78248:0
-kneupper	rd,ave,ln	78109:1-3,2k-2n
+kneupper	rd,ln,ave	78109:1-3,2k-2n
 knibbe	ave	78209:1
 knight robin	dr	78209:s,u-v
 knighthood		78254:2i,2l
@@ -9250,9 +9250,9 @@ knob hill		78258:51
 knob oak		78250:2p
 knobsby	way	78253:3a
 knoke	st	78237:1-5
-knoll	vis,rdg	78240:1l;78247:4d-4m;78263:21
+knoll	vis,rdg|n	78240:1l;78247:4d-4m;78263:21
 knoll creek	dr	78247:15
-knoll krest	dr,st	78242:1i-1o
+knoll krest	st,dr	78242:1i-1o
 knoll ridge	ln	78263:21
 knoll tree	st	78247:r
 knollbend		78247:14
@@ -9321,7 +9321,7 @@ krier ledge		78109:2h
 kriewald	rd	78245:2n-2r,2t,2v
 kristen	way	78258:5b-5c
 kristidawn		78253:38
-krocker	way,st	78207:i-j
+krocker	st,way	78207:i-j
 krueger	st	78211:j-o
 krueger moore	rd	78250:26-2a
 krugerrand	dr	78232:4w-4x
@@ -9422,7 +9422,7 @@ lacewood hill		78244:20
 lacey	st	78203:1
 lacey james		78258:5w
 lacey oak	cv,path	78223:22;78230:1;78250:26
-lachapelle	st	78204:1-6
+lachapelle	st|Ew	78204:1-6
 lackell	dr,ave	78226:1-5
 laclede	ave	78214:1-2
 ladbroke grove		78109:2h
@@ -9443,8 +9443,8 @@ lago	vis	78023:33-36
 lago del mar		78211:2o
 lago frio		78239:23
 lagoon	dr	78224:r
-lagos	ave,ln	78209:1
-laguna	rd,vis	78216:3k;78223:1m-1w,3j-3v,45-4b
+lagos	ln,ave	78209:1
+laguna	rd,vis|w	78216:3k;78223:1m-1w,3j-3v,45-4b
 laguna beach		78109:1y;78244:1y
 laguna falls		78251:2f-2k
 laguna hills		78154:2j
@@ -9457,7 +9457,7 @@ laheema hbr		78251:2e
 lahemaa falls		78251:2d-2e
 laivita mist		78251:i-k
 lajitas bend		78254:2a-2e
-lake	blvd,vis	78201:1-d;78222:1l-1m;78223:3p;78227:12,28,2b;78244:1x;78245:b-c;78254:2r
+lake	blvd,vis|n	78201:1-d;78222:1l-1m;78223:3p;78227:12,28,2b;78244:1x;78245:b-c;78254:2r
 lake altair	st	78222:q
 lake arbor		78222:r-s
 lake arrowhead		78222:r
@@ -9492,7 +9492,7 @@ lake mitchell		78223:1e
 lake mont	st	78222:r
 lake nacoma	st	78222:1n
 lake oak		78222:s
-lake oaks		78251:1a-1c
+lake oaks	|W	78251:1a-1c
 lake path	dr	78217:2z-31
 lake peipsi		78251:i-j
 lake pine	dr	78222:1n
@@ -9519,7 +9519,7 @@ lakebury	st	78222:1m
 lakecrest	st	78222:1n
 lakedale	st	78222:1n
 lakedon	st	78222:r
-lakefield	st,dr	78230:z-10
+lakefield	dr,st	78230:z-10
 lakefront		78222:1k-1o
 lakehaven		78222:p-r
 lakehills	st	78251:p-s
@@ -9541,7 +9541,7 @@ lakota winter		78261:74
 lamar	st,brg	78202:1-l;78249:3c-3d
 lamb	rd	78229:20-21;78240:20-21
 lambda	dr	78245:48-4a
-lambert	st	78204:1-3
+lambert	st|ew	78204:1-3
 lambeth	dr	78228:1c-1d
 lambshead draw		78245:8-9
 lame beaver		78260:78-7a
@@ -9574,13 +9574,13 @@ landmark hill		78217:3s-3u
 lands end		78231:3r
 lands point	st	78250:2l-2m
 lands pond		78253:37
-lands run	st,dr	78230:2x-33
+lands run	dr,st	78230:2x-33
 lands wake		78247:4q
 lane	dr	78263:14-1d
 lanerose	pl	78251:26
 langdon	rd,dr	78109:12-16;78260:c-d
 langford	pl	78221:1-3
-langley	blvd	78148:1-7
+langley	blvd|Ew	78148:1-7
 langport		78239:27-28
 langton	dr	78216:1-3
 langtry	st	78248:3p-3q
@@ -9604,9 +9604,9 @@ larchmont	dr	78209:1-3
 larco	way	78230:k
 larcrest	ln	78251:26
 lardner	st	78211:g-m
-laredo	st,rd	78201:h;78204:8-d,f;78207:1-2,b,e-z;78221:5,4g-4h,4j-4k
+laredo	st,rd|Sn	78201:h;78204:8-d,f;78207:1-2,b,e-z;78221:5,4g-4h,4j-4k
 lari dawn		78258:7-8
-lariat	rd,dr,cv	78232:1-2;78260:a
+lariat	dr,rd,cv	78232:1-2;78260:a
 larimer	sq	78249:1o
 lark	ave,rdg,xing	78228:18-1g;78250:1f,26
 lark haven	ln	78263:1v-20
@@ -9625,7 +9625,7 @@ larkplace	dr	78233:3o
 larkshall	ct	78253:d
 larksong	st	78238:1z
 larkspur	dr,crst	78154:4e-4f;78213:f-o
-larkstone	st,dr	78232:3z-41
+larkstone	dr,st	78232:3z-41
 larkwalk	st	78233:3o
 larkway	st	78233:3o
 larkwood	dr	78209:1-7,t-u
@@ -9642,7 +9642,7 @@ las cruces	st	78233:17-18
 las gravas		78253:19
 las jollas		78245:2i
 las lomas	blvd	78258:5s-5w
-las moras	st	78207:1-5,c
+las moras	st|ns	78207:1-5,c
 las nubes	st	78233:3c-3e
 las olas	blvd	78250:26-28
 las palmas	dr	78237:1-4
@@ -9663,7 +9663,7 @@ last run		78260:6k
 laswell	st	78211:h-p,2k
 latch	dr	78213:1-3
 lateleaf oak		78223:2u-2y
-latigo	st,dr	78227:22,26-29
+latigo	dr,st	78227:22,26-29
 latimer	st	78220:1-3,g
 latrobe post		78240:0
 lattes wheel		78254:2d
@@ -9679,7 +9679,7 @@ laura lee	way	78223:u-v
 laural	ln	78148:1
 lauras farm		78244:1p
 laureate	dr	78249:31
-laurel	st,pt	78023:4s;78201:9-t;78207:e,n-q;78209:0;78212:1-8;78228:v-y;78240:16;78245:d;78253:2-3;78260:j-l,77-78
+laurel	st,pt|We	78023:4s;78201:9-t;78207:e,n-q;78209:0;78212:1-8;78228:v-y;78240:16;78245:d;78253:2-3;78260:j-l,77-78
 laurel bend		78250:27-2d
 laurel berry		78260:l
 laurel bloom		78260:7p
@@ -9728,7 +9728,7 @@ lawley	st	78211:j-o
 lawn	vw	78220:4
 lawn valley	dr	78242:1p
 lawn view	st	78220:4
-lawndale	dr	78209:f-l
+lawndale	dr|Ew	78209:f-l
 lawnwood	dr	78227:1z
 lawrence	way,ave	78015:84-85;78226:1
 lawrey	rd	78259:61
@@ -9850,7 +9850,7 @@ lensgrove	ln	78251:n
 lenten rose		78259:11-12
 leo	st	78228:0-1
 leon creek	dr	78257:5l-5n
-leona	st	78207:1,5-a
+leona	st|Sn	78207:1,5-a
 leona river		78253:16
 leonard		78239:1r
 leonhardt	rd	78233:1b-1i
@@ -9911,7 +9911,7 @@ lightning	ln	78238:1a
 lightstone	dr	78258:6-b,e
 lignoso		78261:17
 lignum	cir	78260:69
-ligustrum	dr	78228:1-5
+ligustrum	dr|We	78228:1-5
 lilac	ln,ct	78209:1-3;78261:r
 lilac blossom	st	78247:3c
 lilac dawn		78253:3i
@@ -9944,7 +9944,7 @@ limpio	st	78233:16-17
 limpkin	ct	78245:2e
 linares	ave	78225:1-b,e
 linbrooke		78250:2k
-lincoln	ave,st	78207:1-2
+lincoln	st,ave	78207:1-2
 lincoln crk		78254:3g
 lincoln village	dr	78244:23
 lincolnshire	dr	78220:1-7
@@ -9958,9 +9958,9 @@ lindal	pt	78260:j
 lindale springs		78254:3s
 lindaver	ln	78260:j
 lindberg	dr	78235:29
-lindbergh	blvd,lndg	78148:1-6;78235:2a
+lindbergh	blvd,lndg|we	78148:1-6;78235:2a
 lindell	pl	78212:1-2
-lindeman	ave,st	78211:1,4-7
+lindeman	st,ave	78211:1,4-7
 linden	ave	78211:0-e
 lindenwood	dr	78209:2a-2e
 lindquist		78248:0
@@ -10001,15 +10001,15 @@ liscum hill		78258:51
 liser glen		78257:0
 lisianthus		78253:3h-3i
 lismore		78260:1-2
-litchfield	st,dr	78230:w-11
+litchfield	dr,st	78230:w-11
 little	ln	78229:17
 little angel	cv	78245:8
 little bear	st	78242:2a
-little beaver	st,dr	78242:2e
+little beaver	dr,st	78242:2e
 little bend		78250:2o
 little brandywine creek		78233:1n-1p
 little brook		78260:73-76
-little creek	st,dr	78242:1f-1j
+little creek	dr,st	78242:1f-1j
 little fawn	st	78238:1q
 little feather	st	78242:1f
 little geronimo	st	78254:2f-2n
@@ -10025,7 +10025,7 @@ little squaw	st,dr	78242:2b
 little stick		78233:0-2
 little sugar creek		78109:2v
 little walnut	dr	78264:6a-6g
-little wolf	st,dr	78242:2e
+little wolf	dr,st	78242:2e
 little wren	ln	78255:45-47
 littlemill		78259:0
 littleport		78239:2a-2d
@@ -10046,7 +10046,7 @@ llano sound		78258:6b-6c
 llano verde		78023:2l-2m
 llewellyn	rd	78002:4l-4n
 lloyd hughes		78260:1
-lobelia	dr,st	78232:3p-3q
+lobelia	st,dr	78232:3p-3q
 lobo	ln	78240:28
 lobo montana		78253:4
 loch maree		78240:1o
@@ -10071,7 +10071,7 @@ lockridge	st	78254:2l
 locksley	st	78254:2j-2k
 lockspring		78254:0
 lockway	st	78217:2f-2g
-locust	st	78212:1-8
+locust	st|Ew	78212:1-8
 lodestone	dr	78253:2c
 lodge arbor		78253:3c
 lodge pole		78223:1
@@ -10175,9 +10175,9 @@ loon	ct	78245:2f
 loop	rd,st	78212:0,a
 loop 106		78101:2s-2w
 loop 107		78101:38-3d
-loop 1604		78073:17-1f,1k-1n,3o-3u,3x;78101:1p-2k;78112:1x-1z,24-2k,2p;78148:v,37,3a,3l;78223:43-49;78232:1-2,4-6,8-d,f-l,r-s;78247:w,z,11-13,15,1e-1h,1j,1l-1m,1r-1t,1x;78248:b,q,s;78249:15-19,1d,1f,1i-1k,1x-20,2e,2h,2j-2k;78251:c,g,t,v;78252:3k;78257:14;78258:c-d;78263:2q-2s,2v-32,35,39,3e,3h;78264:1-a,d,n,r-s,u-v,10-14
-loop 410		78201:10;78209:7-g;78211:1b;78213:a-b,j-l,u,w-x;78216:0-1,3,5-6,8;78217:h-s;78218:n,s-u;78220:3-n;78222:o-x,11,18-19,1b,1e-1f,1h,1k,1n;78223:2l-2n;78224:3f,3l-3n,3v;78227:5-7,c-d,f-i,k,m-n,p-q,s,v-w,1g-1j,1q,1u,1w;78229:11-1i;78230:a-b,m-v;78238:1j-1z;78242:27,2a-2c,2e,2g;78245:1-3,20
-loop 410 access	rd	78219:1h
+loop 1604	|nsew	78073:17-1f,1k-1n,3o-3u,3x;78101:1p-2k;78112:1x-1z,24-2k,2p;78148:v,37,3a,3l;78223:43-49;78232:1-2,4-6,8-d,f-l,r-s;78247:w,z,11-13,15,1e-1h,1j,1l-1m,1r-1t,1x;78248:b,q,s;78249:15-19,1d,1f,1i-1k,1x-20,2e,2h,2j-2k;78251:c,g,t,v;78252:3k;78257:14;78258:c-d;78263:2q-2s,2v-32,35,39,3e,3h;78264:1-a,d,n,r-s,u-v,10-14
+loop 410	|Ns	78201:10;78209:7-g;78211:1b;78213:a-b,j-l,u,w-x;78216:0-1,3,5-6,8;78217:h-s;78218:n,s-u;78220:3-n;78222:o-x,11,18-19,1b,1e-1f,1h,1k,1n;78223:2l-2n;78224:3f,3l-3n,3v;78227:5-7,c-d,f-i,k,m-n,p-q,s,v-w,1g-1j,1q,1u,1w;78229:11-1i;78230:a-b,m-v;78238:1j-1z;78242:27,2a-2c,2e,2g;78245:1-3,20
+loop 410 access	rd|N	78219:1h
 lopez	vis	78073:61-62
 lopez dr	way	78073:61-62
 lopez valley	rd	78073:1j-1l
@@ -10285,7 +10285,7 @@ loyal valley		78251:2n
 loyola	st	78249:1c
 loyola beach		78242:1r
 lubbers	way	78242:1m-1n
-lubbock	st	78204:1-5,7
+lubbock	st|we	78204:1-5,7
 lucas	st,cir	78209:1-3;78245:3q
 lucca mist		78260:6t
 lucchese	st	78253:2
@@ -10318,18 +10318,18 @@ luisa		78259:61
 luke	blvd	78236:p
 lula mae	dr	78219:1-4
 lulac	st	78237:4-6
-lullwood	ave	78201:9-g;78212:1-8
+lullwood	ave|We	78201:9-g;78212:1-8
 lumber		78212:0
 luna	rdg,vis	78023:49-4e;78255:5l-5m
 luna vista	dr	78255:5l-5m
-lunar	st,dr,way	78109:1x;78219:1b-1d;78244:1x
+lunar	dr,st,way	78109:1x;78219:1b-1d;78244:1x
 lunber sound		78252:28
 lundblade	ln	78213:2
 lundys	ln	78239:1y-1z
 luneville	ln	78154:2v
 lupine canyon		78023:2v-2x
 lupine meadow		78023:2n
-lupon	rd	78152:4-8,3z-4i
+lupon	rd|En	78152:4-8,3z-4i
 lura	ln	78228:w-z
 luskey	blvd	78255:20;78256:24
 luther	dr	78212:1-3
@@ -10363,7 +10363,7 @@ lynn kaye		78217:z-10
 lynn lake	dr	78244:1y-1z
 lynn wood		78244:1y-1z
 lynridge	dr	78260:69
-lynwood	ave	78201:9-g;78212:1-8
+lynwood	ave|We	78201:9-g;78212:1-8
 lynx	path,xing	78251:2v-2w
 lynx bend		78251:a-c
 lynx mountain		78251:5-6
@@ -10400,7 +10400,7 @@ mackinac		78260:d
 macro		78218:19-1b
 madarin		78218:1
 maddie	ln	78255:27-28
-maddux	st,dr	78227:4-5
+maddux	dr,st	78227:4-5
 madeleine	dr	78229:1q-1v
 madera	pkwy	78258:5b
 madero	st	78207:1-3
@@ -10428,7 +10428,7 @@ magic oaks		78239:1s-1t
 magna vista	ct	78258:5
 magnes	st,ln	78227:1i,1l-1n
 magnifico	st	78233:3g
-magnolia	ave,way,dr	78023:3r-3w;78201:9-n;78212:1-8,q;78228:o;78251:9-a
+magnolia	ave,way,dr|We	78023:3r-3w;78201:9-n;78212:1-8,q;78228:o;78251:9-a
 magnolia bend		78251:8-a
 magnolia blossom	st	78247:3d-3e
 magnolia bluff		78218:1z-22
@@ -10458,7 +10458,7 @@ maid marian		78154:3i
 maiden	ln,way	78109:12-15;78228:1-c;78244:12-15
 maiden hair		78258:12
 maidenstone	dr	78250:2n-2o
-main	ave,plz,cir	78002:2t-2w;78054:2u;78148:0-1;78204:2-d;78205:1-8,h-i;78212:8-u,w-16,18-19
+main	ave,plz,cir|Ns	78002:2t-2w;78054:2u;78148:0-1;78204:2-d;78205:1-8,h-i;78212:8-u,w-16,18-19
 mainland	dr,rdg	78240:29,2d;78250:22-28,2g
 mainland bluff		78250:2g
 mainland woods		78250:25-27
@@ -10494,8 +10494,8 @@ mallard meadow		78244:1s
 mallory	ln	78257:0
 mallow		78239:27-29
 mallow grove		78253:1-4
-mally	blvd	78211:m;78221:1-a;78224:c-m
-malone		78214:1-5;78225:6-n;78226:n
+mally	blvd|We	78211:m;78221:1-a;78224:c-m
+malone	|We	78214:1-5;78225:6-n;78226:n
 maloy manor		78250:29-2a
 malta	rd,st	78211:s;78224:s
 maltese	ln	78260:a
@@ -10509,7 +10509,7 @@ mancero park		78230:i
 manchester	dr,way	78223:10-13;78249:1
 mancro park		78230:i
 manda	dr	78239:1s
-mandalay	dr,way	78023:2n-2p;78212:1-6
+mandalay	dr,way|we	78023:2n-2p;78212:1-6
 mandavi		78258:0
 mandell		78240:25
 manderly	pl	78109:28-2c
@@ -10544,12 +10544,12 @@ mansions blfs		78245:1j
 mantano	rdg	78023:2d-2e
 manteca	dr	78023:3u
 mantle	dr	78258:52
-manton	ln	78213:1-3,2t
+manton	ln|Sn	78213:1-3,2t
 mantova		78260:a
-many oaks	st,dr	78232:6
+many oaks	dr,st	78232:6
 manzanita	st	78245:3b-3d
-manzano	dr,st	78211:2n-2o
-maple	st,vis,crst	78212:1;78247:1h-1i;78261:6u-6v
+manzano	st,dr	78211:2n-2o
+maple	st,vis,crst|ew	78212:1;78247:1h-1i;78261:6u-6v
 maple brook	dr	78232:3r
 maple glade		78247:4o
 maple lake	dr	78244:1v-1w
@@ -10560,11 +10560,11 @@ maple ranch		78245:2t-2u
 maple ridge	dr	78239:2b-2d
 maple silver		78254:2l
 maple spring		78249:1w
-maple valley	st,dr	78227:1
+maple valley	dr,st	78227:1
 maplerock	st	78230:3c
-mapleton	st,dr	78230:10
+mapleton	dr,st	78230:10
 mapletree	st	78249:3f
-maplewood	ln	78216:1-4
+maplewood	ln|w	78216:1-4
 marathon	dr	78148:2d-2e
 maraval creek		78245:2m
 marbach	rd,crst,pass	78227:1w-2h;78245:12,2i-2u,2w-3a
@@ -10611,7 +10611,7 @@ margate	st	78232:j
 margil	st	78225:1-6
 margo	st	78223:1-4
 maria	aly	78207:1
-maria elena	ave	78228:1-d
+maria elena	ave|N	78228:1-d
 maria isabel	dr	78211:2n-2o
 marian	st	78204:1-3,5-6;78225:8-h,j-l
 maribelle	dr	78228:v
@@ -10631,7 +10631,7 @@ marina bay	dr	78242:1o
 marina del ray		78109:7,r,1z-22;78244:1z-20
 mariner	st	78242:1n
 marion	rd	78209:1-5
-mariposa	dr,pass	78201:8-h;78212:1-5;78251:2m-2n
+mariposa	dr,pass|We	78201:8-h;78212:1-5;78251:2m-2n
 mariposa grove		78251:2n
 marisa	pl	78247:4e-4f
 marjorie	dr,ct	78204:1
@@ -10639,7 +10639,7 @@ mark	dr	78218:1y
 mark alan	dr	78261:12-15
 mark osborne	st	78255:79
 mark wayne		78261:7k-7m
-market	st	78205:1-6,8-a
+market	st|We	78205:1-6,8-a
 market hill		78256:49,4c
 markham	ln,st	78230:17;78247:3z
 markham glen		78247:3z
@@ -10679,7 +10679,7 @@ mart	st	78211:1
 martesia		78259:y-z
 martha	walk,rd	78264:b-d
 martha glynn	ct	78213:1
-martin	st	78205:1-4;78207:1-2,4-18;78237:19-1c
+martin	st|We	78205:1-4;78207:1-2,4-18;78237:19-1c
 martin luther king	dr,blvd	78203:2-9,c-q;78220:r-10
 martinelli		78253:27
 martinez	st,rd,pass	78108:34-35;78205:3;78221:4a-4k,4n
@@ -10769,7 +10769,7 @@ maybrook woods	st	78249:19
 maycrest		78250:24
 mayfair	dr	78109:1;78217:s-v
 mayfair farm		78244:1p
-mayfield	blvd	78211:4-k;78214:1-5;78221:1-3;78224:6
+mayfield	blvd|We	78211:4-k;78214:1-5;78221:1-3;78224:6
 mayflower	ave,st	78209:1-2
 mayhill	dr	78249:3j
 mayo	dr	78227:1k-1n
@@ -10779,10 +10779,10 @@ mayspring		78217:1e-1f
 maytum	cir	78023:2n-2p
 maywood	dr	78230:y
 mazattan	way	78256:5b
-mazzurana	pl,st	78207:1
+mazzurana	st,pl	78207:1
 mc allister	ct	78201:1
 mc bride	dr	78255:6y
-mc connell	rd	78002:j,51,54-5f,5i;78069:5e
+mc connell	rd|S	78002:j,51,54-5f,5i;78069:5e
 mc cullough	ave	78205:3;78212:2,4,a-1v;78215:1-a;78216:1w-2u
 mc davitt	rd	78227:1k-1n
 mc donald	ave	78210:1-2
@@ -10805,7 +10805,7 @@ mccaskey	rdg	78258:r-t
 mccauley	ave	78221:1-b;78224:b-f,h-k
 mcchord	st	78236:m-n
 mccluskey	ct	78252:2f
-mcconnell	rd	78002:j,51,54-5f,5i;78069:5e,5k-5l
+mcconnell	rd|S	78002:j,51,54-5f,5i;78069:5e,5k-5l
 mccord	st	78236:m-n
 mccormick	st	78247:z
 mccoy	pass	78109:2g-2l
@@ -10840,7 +10840,7 @@ mcnarney	st	78211:1-4
 mcneel	rd	78228:1-9
 mcnutt		78222:o-q
 mcqueen	pl	78240:1k
-meadow	dr,cir	78109:1,2p-2q;78148:1;78210:10-14;78231:t-u;78239:30;78250:1f;78251:v-y;78253:5-6;78260:75-77
+meadow	dr,cir|n	78109:1,2p-2q;78148:1;78210:10-14;78231:t-u;78239:30;78250:1f;78251:v-y;78253:5-6;78260:75-77
 meadow arbor	ln	78148:6-8
 meadow ash	dr	78109:1u-1w
 meadow bea		78251:s
@@ -10908,7 +10908,7 @@ meadowcrest	dr	78258:78-7i
 meadowhome	st	78230:31
 meadowlake	dr	78253:s
 meadowland	dr	78148:0-2
-meadowlane	dr	78209:1-7
+meadowlane	dr|wne	78209:1-7
 meadowlark	ave	78210:10-14;78223:10-14
 meadowlark bay		78260:78-7a,7t
 meadowood	ln	78216:1-3
@@ -10930,7 +10930,7 @@ mediator run		78109:2n-2o
 medical	dr	78229:z-1g,1i;78240:1h-1i
 medici		78258:0
 medicine rock		78148:1
-medina	st,cir,cv	78207:1-a,c-e;78245:u;78264:h-i
+medina	st,cir,cv|sn	78207:1-a,c-e;78245:u;78264:h-i
 medina base	rd	78227:1h,1v,25;78242:1h,1k-1n,1u
 medina farm		78222:1k-1l
 medina mill		78253:3d-3e
@@ -10955,13 +10955,13 @@ mellbrook	st	78230:2j
 melliff	dr	78216:1-2
 mello oak		78258:6-7
 mellow	rdg,ct,cir	78015:22,8b-8c
-mellow wind	dr	78015:89
+mellow wind	dr|s	78015:89
 mellwood	pl	78109:22
 melody	ln	78239:2
 melody canyon	dr	78239:1v
 melody fields		78109:10;78244:10
 melon	st	78247:3e-3f
-melrose	pl,dr	78023:3y;78148:3q;78212:1-3;78250:2e-2f
+melrose	pl,dr|e	78023:3y;78148:3q;78212:1-3;78250:2e-2f
 melrose canyon	dr	78232:o-q
 melton	dr	78218:1r-1s
 melton gln		78254:2g
@@ -11041,7 +11041,7 @@ mesa verde	st	78249:1q
 mescal	trl,pass	78244:29;78252:2c
 mescal creek		78223:w
 meseta		78023:4l
-mesquite	st,trl	78109:1-7,25-26;78202:1-b;78203:1-8;78208:e;78210:9-f;78223:3e;78253:45-4a;78254:2r;78264:k-l,6h
+mesquite	st,trl|sn	78109:1-7,25-26;78202:1-b;78203:1-8;78208:e;78210:9-f;78223:3e;78253:45-4a;78254:2r;78264:k-l,6h
 mesquite bend		78264:l,6h-6n
 mesquite creek		78244:21
 mesquite farm		78239:24-26
@@ -11071,7 +11071,7 @@ mg	rd	78251:27
 miami	dr	78218:1-2
 micalet	ct	78249:31
 micayla	cv	78244:1y-1z
-michael	loop,ave	78223:1-2;78253:1t-1v,44-45
+michael	loop,ave|wesn	78223:1-2;78253:1t-1v,44-45
 michael brian		78237:t
 michael collins	dr	78219:1c
 michael run		78052:3x
@@ -11089,8 +11089,8 @@ mid hollow	dr	78230:w
 mid walk	dr	78230:2p
 midas		78148:8
 midbury		78259:m,66
-midcrest	dr	78201:2;78228:1-4
-midcrown	dr	78218:1i-1s,20-28,2f;78239:29-2g
+midcrest	dr|ew	78201:2;78228:1-4
+midcrown	dr|e	78218:1i-1s,20-28,2f;78239:29-2g
 middle	ln	78217:3i-3l
 middle fork		78258:6o-6s
 middle oaks	st,dr	78227:1v
@@ -11126,7 +11126,7 @@ mildred	st	78214:1
 miles	rd	78002:30-3j
 milestone		78253:38
 milford	dr	78213:1-3
-military	dr,hwy,plz	78148:0,5;78205:0-1;78211:w-14;78213:e-m;78214:7-h;78221:1-k;78222:16-17;78223:i-s,u-16;78224:k-v;78227:1w-29,2b;78231:n-q,2d,3c,3n-3q,3s-3z,41-4g,4j-4m,4o;78242:1a-1j;78245:2e,2h;78251:2m-2n,2p-2r,2t-2u,2y,30,33,38;78253:38,3f;78257:4s,56-5d
+military	dr,hwy,plz|snw	78148:0,5;78205:0-1;78211:w-14;78213:e-m;78214:7-h;78221:1-k;78222:16-17;78223:i-s,u-16;78224:k-v;78227:1w-29,2b;78231:n-q,2d,3c,3n-3q,3s-3z,41-4g,4j-4m,4o;78242:1a-1j;78245:2e,2h;78251:2m-2n,2p-2r,2t-2u,2y,30,33,38;78253:38,3f;78257:4s,56-5d
 milkyway dawn		78252:21-22
 mill	path,ct	78230:12;78253:3g;78254:2n-2w,3c
 mill bend		78217:17
@@ -11153,7 +11153,7 @@ mill wheel	st	78238:1y
 millard	st,pt	78212:2-4;78239:1r
 millbank	st	78238:1n-1p
 millbrook	dr	78245:2m-2o
-milldale	st,dr	78230:2x
+milldale	dr,st	78230:2x
 miller	rd	78109:2l-2m,2t-2u,2y-31;78124:4i-4j;78152:3t-4h;78233:2c,2g-2h,2l,2t-2w,2y-31;78239:2c-2g,2l-2m,2t-2u,2w
 millers	rdg,trl	78239:2n-2o;78244:27
 millgrove	st	78230:z
@@ -11193,7 +11193,7 @@ miners	pt	78252:2c
 miners gap		78247:4i
 miners hill		78244:1r-1s
 ming heights	dr	78230:3p
-mingo	ln,st	78224:2f-2g
+mingo	st,ln	78224:2f-2g
 minipark	ln	78237:15
 mink	dr	78213:1-3
 minnetonka	st	78210:n,p-r
@@ -11202,7 +11202,7 @@ minnow	ln	78224:l
 mint	st	78247:3e
 mint julep		78251:2i
 mint trail	dr	78232:3w
-minter	st	78207:1-f,i,u
+minter	st|sn	78207:1-f,i,u
 minthill	dr	78230:10-11
 minuet	ln	78216:1
 minuteman	dr	78233:3h
@@ -11263,7 +11263,7 @@ missouri bend		78247:1h-1i
 missy	ct	78240:2h
 mistflower	dr	78109:12-16
 mistic grove		78247:z-10
-mistletoe	ave,cir	78023:2p;78201:9-n;78212:1-9;78228:o-s
+mistletoe	ave,cir|We	78023:2p;78201:9-n;78212:1-9;78228:o-s
 misty	trl,cv,pt	78245:3r;78250:1g-1h;78254:2o-2p;78260:7a
 misty ash	dr	78109:2p
 misty bend		78217:45-46
@@ -11299,15 +11299,15 @@ misty water	ln	78258:76;78260:4-a
 misty way	st	78250:1d
 misty willow	st	78250:2a
 mitchel meadow		78264:w
-mitchell	st	78069:5i-5k;78204:1-6;78210:0-5
+mitchell	st|we	78069:5i-5k;78204:1-6;78210:0-5
 mitchell bluff		78248:4b-4c
 mitre peak		78245:3i
-mittman	st	78202:1-a;78203:1-8;78210:9-g,i-s,u-y;78223:11-12
+mittman	st|Sn	78202:1-a;78203:1-8;78210:9-g,i-s,u-y;78223:11-12
 ml		78253:3g
 moana	dr	78218:15-19
 mobeetie	trl	78245:i,l-m
 moberly	st	78201:2
-mobile bay	dr,st	78245:2j
+mobile bay	st,dr	78245:2j
 mobud	st	78238:1l
 moccasin	st	78238:1q
 moccasin bend		78223:1
@@ -11337,7 +11337,7 @@ monahan park		78254:32
 monarch	pass	78255:5z-61;78259:v-x
 monarchy	row	78255:2g
 moncayo	dr	78232:s
-monclova	aly,st	78207:1-2,5-b
+monclova	st,aly	78207:1-2,5-b
 mondavi		78258:0
 mondean	st	78240:1q-1s
 monet		78258:6
@@ -11358,7 +11358,7 @@ montana	st,pass	78203:3-j;78260:7i-7k
 montana bay		78254:0
 montana meadow		78258:9
 montauk		78251:37
-montclair	ave,st	78209:1-3
+montclair	st,ave	78209:1-3
 monte	vis	78023:2q
 monte alto	rd	78023:2q,4s-4u
 monte cristo	dr	78239:23
@@ -11394,7 +11394,7 @@ montrose wood		78259:18,1a-1b
 montview	dr	78213:d-i
 monument oak		78015:2b-2h
 monument parke		78254:2h-2l
-monumental	st	78202:1-6;78203:1-6
+monumental	st|ns	78202:1-6;78203:1-6
 moody cavern		78254:2a
 moon	walk,st	78204:1;78250:27
 moon lake		78244:1x
@@ -11527,7 +11527,7 @@ mossridge		78148:1
 mossrock	dr	78230:q-v
 mossy	rdg	78227:l
 mossy creek	dr	78245:i-l
-mossy cup	st,ln	78231:0-1
+mossy cup	st,ln|w	78231:0-1
 mossy grv		78253:5
 motel	dr	78219:1
 moten	aly	78202:4-5
@@ -11562,7 +11562,7 @@ mountain shadows	st	78233:3
 mountain spring		78249:1w
 mountain star		78251:2,i-k
 mountain top	blvd	78216:2-9;78255:2f
-mountain valley	dr,st	78227:1
+mountain valley	st,dr	78227:1
 mountain vista	dr	78247:1h-1j
 mountain wood	st	78232:42
 mountainside	rdg	78233:40,42-44
@@ -11587,7 +11587,7 @@ mt eden	dr	78213:a-b
 mt erin	pass	78212:1
 mt erin pass	dr	78212:1
 mt evans		78251:2v-2x
-mt everest	dr,st	78232:4m-4t
+mt everest	st,dr	78232:4m-4t
 mt haven		78250:2k
 mt helen		78251:1h-1k
 mt hood		78251:2v-2w
@@ -11622,7 +11622,7 @@ muddy peak	dr	78245:j-q
 muegge	st	78202:3-4
 muir glen	dr	78257:4z-54
 muirfield	st	78229:17
-mulberry	ave,path,way	78023:2o;78201:9-n;78209:9-d;78212:1-9;78228:o-q;78251:2l-2n,q4
+mulberry	ave,path,way|we	78023:2o;78201:9-n;78209:9-d;78212:1-9;78228:o-q;78251:2l-2n,q4
 mulberry tree		78251:j-k
 mule train		78255:2j
 mule tree	st	78232:47
@@ -11643,7 +11643,7 @@ murphy	hts	78254:2d
 murphy farm		78239:1v
 murphy haven		78254:3t-3u
 murray winn		78239:b-d
-murry	st,ln	78201:6-v;78207:1-b,d-e
+murry	st,ln|ns	78201:6-v;78207:1-b,d-e
 muscatine	dr	78228:1i
 muses		78148:3q-3r
 mushroom	trl	78231:q
@@ -11674,7 +11674,7 @@ myda		78237:g
 myna bird	st	78223:21-25
 myrick	blvd	78221:2-3
 myrna	dr	78218:17-18
-myrtle	st,trl	78201:b;78212:1-b;78244:22-23
+myrtle	st,trl|ew	78201:b;78212:1-b;78244:22-23
 myrtle glade		78109:28
 myrtle oak		78230:3
 myrtle valley	st	78242:1y
@@ -11698,7 +11698,7 @@ naco perrin	blvd	78217:13-17;78233:16,18
 nacogdoches	rd,pl	78209:1-n;78217:o-y,2u-3v;78247:3w-4m;78266:4n-4y
 nadine	rd	78209:1-3
 nagel	st	78224:2k
-nakoma	dr	78216:1-a
+nakoma	dr|Ew	78216:1-a
 nakoosa	dr	78260:6-b
 nancy	pl	78204:1-2
 nancy carole	way	78223:u-v
@@ -11709,7 +11709,7 @@ napier	ave	78214:a-e
 naples		78257:0
 napoli valle		78253:3m
 narcissus	path	78015:2b
-narrow pass	st,dr	78233:24-25
+narrow pass	dr,st	78233:24-25
 narva pln		78251:2f-2g
 nash	blvd	78223:1-4,12-13
 nashua	sq	78245:b-c
@@ -11736,7 +11736,7 @@ native oak	dr	78112:14
 nature	pass,trl	78109:2h;78249:25
 nature oaks		78258:5b-5c
 nautico	dr	78254:40-41
-navajo	st	78211:p,t-u;78224:p-s
+navajo	st|w	78211:p,t-u;78224:p-s
 navajo blanket		78223:1
 navajo lake		78245:3
 navajo peace		78261:x-y
@@ -11745,7 +11745,7 @@ navasota	cir,dr	78258:4;78259:w-z,66-68
 navasota parke		78254:3n-3o
 navato	blvd	78232:1
 nave	way	78152:3u
-navidad	st	78201:g-i,l-o;78207:1-n
+navidad	st|ns	78201:g-i,l-o;78207:1-n
 naylor	st	78210:1-7
 neal	rd,ave	78214:1;78264:0-a,d
 neches branch		78258:3-4
@@ -11784,7 +11784,7 @@ new	aly	78207:1
 new berlin	rd	78124:14-16;78152:44-4k
 new bond	st	78231:g
 new braunfeis		78210:d
-new braunfels	ave	78202:1-c;78203:1-8;78208:d-f,h-j;78209:t-1o,1r-2f;78210:9-y;78217:2d-2e;78223:z-19,1f-22,26;78234:r-s;78235:24,26,28,2a-2b
+new braunfels	ave|Ns	78202:1-c;78203:1-8;78208:d-f,h-j;78209:t-1o,1r-2f;78210:9-y;78217:2d-2e;78223:z-19,1f-22,26;78234:r-s;78235:24,26,28,2a-2b
 new castle	dr	78218:1-2
 new cedar		78023:3l
 new dawn		78250:29
@@ -11841,7 +11841,7 @@ nightfall	pass	78259:y,18
 nighthawk	ln	78255:70-72
 nightingale	st	78226:1
 nightshade		78260:f-i
-nika	st	78208:1-3
+nika	st|N	78208:1-3
 nike	cir	78148:3u
 nikita	dr	78248:0
 nimitz	dr	78211:x
@@ -11887,17 +11887,17 @@ norham	hts	78254:2h
 noria	st	78207:1-3
 norias wheel		78254:2d
 noriega	ave	78227:1-2;78228:2-4
-norland	st,dr	78232:3r-3v
+norland	dr,st	78232:3r-3v
 norma	st	78221:n-q
 norman	ln	78240:1z-20
 normandy	ave	78209:1-5
 normangee	st	78211:x-y
-norris	dr,pl	78109:1-3,29;78201:i
+norris	dr,pl|we	78109:1-3,29;78201:i
 norris west	dr	78112:21-23,4t
 norse		78240:1o
 norte		78213:f
 north	blvd,dr,st	78108:2y,3c;78109:1-3;78148:3-5,8-d;78201:0-4;78227:0-1
-north loop	rd	78216:1-5,37-3d
+north loop	rd|ewn	78216:1-5,37-3d
 northallerton		78109:21-22
 northampton	dr	78230:2r-2w
 northaven	dr	78109:2b;78229:1-3
@@ -11925,7 +11925,7 @@ northland	dr	78217:q-r
 northledge	dr	78233:3b-3j
 northlight	ter	78233:1
 northmont	dr	78239:2c-2d
-northmoor	st,ln	78230:y
+northmoor	ln,st	78230:y
 northoak	dr	78232:1
 northridge	dr	78209:1-6,u,w
 northstar	dr	78216:3-8
@@ -11939,12 +11939,12 @@ northwestern		78238:w-x
 northwood	ln	78259:6k
 norton	st	78226:2
 norwich	dr	78217:2d-2f
-norwood	ct	78212:1-8
+norwood	ct|We	78212:1-8
 norwood canyon		78255:2t
 noseler	dr	78228:1f
 notre dame	dr	78228:1-6
 notting hill		78232:h
-nottingham	pl,dr,ln	78023:5c-5h;78209:1-7,d
+nottingham	pl,dr,ln|ew	78023:5c-5h;78209:1-7,d
 nottingshire		78154:1z
 nova icaria		78253:38
 nova mae	dr	78216:1
@@ -11952,12 +11952,12 @@ novella	ave	78101:5-f,1h
 noyes	rd	78073:15-1f,1j-1q
 nu pecan grove		78154:1
 nubuck ranch		78109:2k-2m
-nueces	st	78207:1-a,l-m
+nueces	st|Sn	78207:1-a,l-m
 nueces canyon		78251:2n-2p
 nueces parke		78254:3p
 nueces spring		78258:2-4
 nuemann	cv	78249:3n
-nueva	st,vis	78204:1-2;78205:1,3-5;78207:2-4;78258:1
+nueva	st,vis|we	78204:1-2;78205:1,3-5;78207:2-4;78258:1
 nueva leon	st	78207:9-a
 nuevo	cir	78253:39
 nufy	rdg	78209:29
@@ -11972,7 +11972,7 @@ nutmeg	trl	78238:1i
 nuttall oak		78223:13
 nyack pass	st	78260:7p-7s
 o hara	dr	78251:b-e
-oak	dr,path,st	78109:5-6;78148:1,5-6;78209:1;78215:4;78216:0,4;78228:11-13;78232:4k;78253:3k-3l;78254:27;78256:1w-1z;78258:b-d
+oak	dr,path,st|w	78109:5-6;78148:1,5-6;78209:1;78215:4;78216:0,4;78228:11-13;78232:4k;78253:3k-3l;78254:27;78256:1w-1z;78258:b-d
 oak arbor	st	78232:3w
 oak ash		78232:3s
 oak bank	st	78230:30
@@ -12002,7 +12002,7 @@ oak cross		78251:2c-2d
 oak crown		78232:k
 oak dew		78232:k-l
 oak downs	dr,ct	78230:2j-2l
-oak estates	dr	78260:1-e
+oak estates	dr|We	78260:1-e
 oak falls		78231:t
 oak fanfare		78260:d
 oak farm		78258:5p-5q
@@ -12027,7 +12027,7 @@ oak leigh	st	78232:q-t
 oak loft	st	78232:47
 oak manor	dr	78229:21
 oak maple		78254:38-39
-oak marsh	trl,st	78233:22
+oak marsh	st,trl	78233:22
 oak meadow	ln	78253:4-5
 oak meadows		78148:3s-3x
 oak mill		78251:p-s
@@ -12057,7 +12057,7 @@ oak spring		78232:48
 oak spur	st	78232:47
 oak star		78229:28-29
 oak stead		78231:3x
-oak summit		78232:45
+oak summit	|n	78232:45
 oak terrace	dr	78233:3l-3m
 oak thicket	ln	78255:2b-2e
 oak timber	st	78251:2d-2f
@@ -12065,7 +12065,7 @@ oak top	vw	78255:77
 oak trace	st	78232:n
 oak valley	dr	78227:1-3
 oak village	dr	78253:4-7
-oak vista	st,dr	78232:k
+oak vista	dr,st	78232:k
 oak water		78249:3a-3b
 oak wild	st	78232:l
 oak willow		78245:g
@@ -12102,14 +12102,14 @@ oakmere	st	78232:47
 oakmont	ct	78212:1
 oakmont downs		78154:28
 oakridge	dr	78229:1w-1z
-oaks	ct	78213:0;78255:2f
+oaks	ct|w	78213:0;78255:2f
 oaks hike		78245:34-37
 oakshire	dr,st	78232:j-k
 oakside		78148:1-2
 oakstead	st	78231:3x
 oakstone		78251:25
 oaktree park		78249:32
-oakview	pl,rdg,pass	78015:2d,83-85;78209:1-2;78249:3u
+oakview	pl,rdg,pass|ew	78015:2d,83-85;78209:1-2;78249:3u
 oakview bend		78015:83-84
 oakway	dr	78228:1c-1d
 oakwell	ct	78218:w-y
@@ -12184,12 +12184,12 @@ oletha	st	78211:2f-2h
 olga	dr	78237:1
 olimito	st	78224:j
 oliphant	ct	78212:1
-olive	st	78202:1-d;78203:1-7;78205:1;78208:d-e,g-i;78210:8-t,w;78223:z-11
+olive	st|sn	78202:1-d;78203:1-7;78205:1;78208:d-e,g-i;78210:8-t,w;78223:z-11
 olive green		78260:12
 oliver	rd	78264:6r-6v
 olivia	vw	78109:5;78260:9-a
 olivia dale		78260:6
-olmos	dr,ln	78201:b-n;78209:a;78212:1-a
+olmos	dr,ln|we	78201:b-n;78209:a;78212:1-a
 olmos creek	dr	78230:s-u
 olmstead park		78109:2g-2h
 olney	dr	78209:3-7;78218:7-b
@@ -12207,7 +12207,7 @@ ondara		78023:2u,4i
 one oak	dr	78201:1;78228:1-3
 oneida	dr	78230:u,w-y
 oneoak		78201:1;78228:1-3
-onslow	st	78202:5-e
+onslow	st|N	78202:5-e
 ony	st	78224:28
 oo loo te ka	dr	78218:1j-1l
 opal cliffs		78109:1x;78244:1x
@@ -12335,7 +12335,7 @@ owl woods		78154:2v
 owlwolf creek		78245:j
 ox	brg	78232:3p
 ox bow		78228:1i
-ox bridge	st,ln	78232:3p
+ox bridge	ln,st	78232:3p
 ox eye	trl	78258:p
 oxalis		78260:6
 oxana	ave	78221:v-13
@@ -12383,7 +12383,7 @@ paige	trl	78249:3g
 paint	ave,dr	78227:26-27
 paint brush		78023:3k-3l
 painted daisy		78253:3d-3h
-painted horse	dr,st	78242:1i-1j
+painted horse	st,dr	78242:1i-1j
 painted oak		78255:2h
 painted post	ln	78231:1
 painted ridge	dr	78239:25
@@ -12395,7 +12395,7 @@ painter	way	78240:1x-23
 painter green		78240:1j
 paisano	pass	78255:2e-2f
 paisanos	pkwy	78231:y-10
-paisley	st,dr	78231:i
+paisley	dr,st	78231:i
 pakawa		78221:4x
 palace	trl	78073:17-19;78248:45
 palace place	dr	78248:0
@@ -12405,9 +12405,9 @@ palamon farm		78228:1i
 palatine hill		78253:3l-3v
 palazzo torre		78253:1
 pale horse	ln	78254:2c
-pale valley	dr,st	78227:k-l
-palestine	ave,blvd	78211:1-2
-palfrey	dr,st	78223:1-5,12-14
+pale valley	st,dr	78227:k-l
+palestine	blvd,ave	78211:1-2
+palfrey	dr,st|Ew	78223:1-5,12-14
 palisades	dr	78148:1-2,2a;78233:2a
 palladio	pl	78253:9
 palm	dr,pt,cir	78213:1;78228:1-4;78259:17-18
@@ -12426,7 +12426,7 @@ palma nova	st	78253:1b-1c
 palmdale		78230:2x
 palmer	vw	78260:f-i
 palmera	dr	78023:2w
-palmetto	st,way	78202:1-b;78203:1-7;78208:e,g-i;78210:1,8-g,k-x;78223:y;78245:y-z;78253:1l-1u;78254:28
+palmetto	st,way|sn	78202:1-b;78203:1-7;78208:e,g-i;78210:1,8-g,k-x;78223:y;78245:y-z;78253:1l-1u;78254:28
 palmetto falls		78254:2g-2h
 palmetto park		78109:2g-2h
 palmilla	ct	78257:1
@@ -12456,8 +12456,8 @@ palomino oaks		78254:2p-2q
 palomino pony		78254:2g-2h
 palos	st	78223:2k-2l
 pamela	dr	78223:1-4
-pan am	expy	78204:f;78218:16
-panam	expy	78208:m
+pan am	expy|ns	78204:f;78218:16
+panam	expy|N	78208:m
 panama	ave,st	78210:1-2
 pancho villa	dr	78238:1o-1q
 pancoast	st	78204:1
@@ -12506,8 +12506,8 @@ parfun	way	78209:1
 parham	ave	78227:1-2
 parhaven	dr	78232:g-m
 paria canyon		78109:q,s
-park	ave,dr	78023:2p-2q;78148:0,2;78204:1-6;78212:1-9;78216:3;78217:3l-3m;78218:1i-1n;78226:0;78237:1-4,15;78241:0;78250:2j,2s;78253:5-8;78259:n
-park bend	dr	78227:8
+park	ave,dr|ewns	78023:2p-2q;78148:0,2;78204:1-6;78212:1-9;78216:3;78217:3l-3m;78218:1i-1n;78226:0;78237:1-4,15;78241:0;78250:2j,2s;78253:5-8;78259:n
+park bend	dr|n	78227:8
 park bluff	st	78259:5j-5k
 park canyon	dr	78247:k
 park central		78216:3l
@@ -12545,7 +12545,7 @@ parker	ave	78006:0;78210:1-2
 parkett		78223:1z-21
 parkford		78249:1d
 parkglen	dr	78213:1-2
-parkhurst	st,dr	78232:3x-3z
+parkhurst	dr,st	78232:3x-3z
 parkland	dr	78230:2i
 parkland green	dr	78240:27
 parkland hills	dr	78254:2a
@@ -12600,7 +12600,7 @@ paso doble	dr	78237:k
 paso hondo	st	78202:1-2,4,7-f;78205:1-2
 paso rocoso		78258:5s
 paso valley	dr	78242:1p
-pass	rd	78255:2l
+pass	rd|S	78255:2l
 passiflora		78261:10
 passion elm		78254:2s
 passion flower		78253:1h-1i
@@ -12634,7 +12634,7 @@ pavona	rdg	78240:1r-1u
 pawnee		78252:3d
 pawnee pride		78261:w
 pawtucket	dr	78230:1i
-payne	rd	78069:1z-24,5m-5n,5r
+payne	rd|S	78069:1z-24,5m-5n,5r
 paynes gray		78023:37
 peabody	ave	78211:1-a
 peace	cir	78006:7e-7f
@@ -12653,7 +12653,7 @@ peach tree	st	78238:1u-1v
 peach valley	dr	78227:1
 peacock	ave,aly,rdg	78201:1-7;78205:2-5;78228:1k
 peacock haven		78260:a,e
-peak	pt	78242:1l;78245:37
+peak	pt|n	78242:1l;78245:37
 peale		78239:28
 pear blossom	st	78247:m
 pear tree		78218:1v
@@ -12697,7 +12697,7 @@ pebble valley		78232:q
 pebblebrook	dr	78220:6-7
 pebblestone		78250:2t
 pebblewood		78250:21-22
-pecan	st,ct,hts	78205:1-4;78226:1;78244:26-27;78247:4f;78264:6e
+pecan	st,ct,hts|ew	78205:1-4;78226:1;78244:26-27;78247:4f;78264:6e
 pecan acres	dr	78240:1t
 pecan branch		78154:2w-2x
 pecan canyon		78252:33-35
@@ -12719,12 +12719,12 @@ pecan way	dr	78240:4
 peche	st	78207:1-3
 peck	ave	78210:f-l
 pecne	path	78023:2w
-pecos	st	78207:2-3,6-9,b-d
-pecos la trinidad		78207:9-a
+pecos	st|sn	78207:2-3,6-9,b-d
+pecos la trinidad	|S	78207:9-a
 pecos parke		78254:3p
 pecos sunset		78255:6q
 pecos vly		78254:3f
-peden	aly	78204:1-3
+peden	aly|we	78204:1-3
 pedernales	dr	78223:u-w
 pedernales rio		78023:2j
 pedregoso	ln	78258:5r-5v
@@ -12778,7 +12778,7 @@ pentridge		78250:21
 peoples	dr	78253:44-46
 pepita		78261:18
 pepper	trl	78244:27
-pepper bush	ln,st	78231:1
+pepper bush	st,ln	78231:1
 pepper oak		78258:7
 pepper tree	st	78230:11,39
 pepperdine bay		78249:1q
@@ -12800,9 +12800,9 @@ perfect cedar		78023:3l
 perge wheel		78254:45
 pericles	dr	78148:2c
 peridot		78154:2i
-perimeter	rd	78223:2d;78227:1-2
+perimeter	rd|ew	78223:2d;78227:1-2
 perini ranch		78254:24,3i
-periwinkle	pl,st	78232:f
+periwinkle	st,pl	78232:f
 perkins	dr	78240:2k
 perks	pl	78223:0,1e
 perla	way	78253:3a-3b
@@ -12838,13 +12838,13 @@ pescador		78023:4o
 pescados		78245:4
 pescala	rdg	78252:1y
 petal	dr	78216:3a
-petaluma	blvd	78221:1-9;78224:9
+petaluma	blvd|We	78221:1-9;78224:9
 peter baque	rd	78209:0-1
 peters	ct	78204:1
-petersburg	st,dr	78245:l
+petersburg	dr,st	78245:l
 peterson	ave	78224:e-i
 petit blossom		78247:j
-petite	ln,st	78230:3e-3g
+petite	st,ln	78230:3e-3g
 petroleum	dr	78218:5,15-16;78234:14
 petry	dr	78219:11-12
 petseri park		78251:l-m
@@ -12887,10 +12887,10 @@ pickwell	dr	78223:1-p,1y
 pickwick		78260:9
 pico de aguila		78255:2c
 picolo	pl	78260:7i
-picoso	pt	78207:1-g;78252:2c
+picoso	pt|Sn	78207:1-g;78252:2c
 piedmont	ave	78203:1-7;78210:8-v;78223:y-16
 piedmont glen		78249:1m-1n
-piedras	dr	78228:15-19
+piedras	dr|es	78228:15-19
 piedras creek		78252:2c
 piegan	st	78207:1
 pierce	ave	78208:1,3-6
@@ -12915,7 +12915,7 @@ pin tail	pt	78239:2f
 pinafore	st	78253:7
 pinckney	st	78209:1-4
 pindale cliff		78259:5p
-pine	st	78202:1-d,j-k;78203:1-7;78208:e,g-i;78209:r;78210:8-e,g-v;78223:w-13
+pine	st|Sn	78202:1-d,j-k;78203:1-7;78208:e,g-i;78209:r;78210:8-e,g-v;78223:w-13
 pine arbor		78254:2m
 pine branch		78250:20
 pine breeze	dr	78247:12
@@ -12940,7 +12940,7 @@ pinebrook	dr	78230:24-29
 pinecomb woods	st	78249:1a
 pinecrest	blvd	78209:1
 pinedale	dr	78230:2x
-pinehill	dr,st	78230:30
+pinehill	st,dr	78230:30
 pinehurst	blvd	78221:2-5
 pinehurst mesa		78247:18-1a
 pinehurst run		78239:2v
@@ -12967,7 +12967,7 @@ pinosa		78252:3h-3l
 pinseeker		78154:2h-2i
 pintado	ln	78015:29
 pintail	pt	78239:2f;78253:46-47
-pinto	st,pass	78207:1-6,8,a-c;78247:v;78251:29
+pinto	st,pass|sn	78207:1-6,8,a-c;78247:v;78251:29
 pinto canyon		78254:2d-2g
 pinto creek		78244:1b-1c
 pinto pony	ln	78247:y-z
@@ -13060,7 +13060,7 @@ pleasantville	rd	78233:4j
 pleasonton	hts	78221:3
 pleasonton spg		78221:2-3
 pleasure hill	dr	78229:13
-pleasure park	st,dr	78227:8-9
+pleasure park	dr,st	78227:8-9
 pletz	dr	78226:1-5
 plover	pl	78221:37-3a
 plum	ln	78218:0
@@ -13085,7 +13085,7 @@ poerner	trl	78261:74
 poets corner	st	78232:g
 poinciana	st	78245:3b-3f
 poinsettia	st	78202:7-a
-point	crst,xing,pass	78228:1;78253:7-8,3j-3k
+point	crst,xing,pass|w	78228:1;78253:7-8,3j-3k
 point bluff	dr	78258:53-54
 point comanche	st	78257:1n-1p
 point view	dr	78148:2g
@@ -13094,7 +13094,7 @@ pointer	ct	78260:8,5z
 points edge		78250:2j-2m
 polar bear		78238:20
 polar bend		78238:1x-1y
-polaris	st	78202:1-9;78203:1-a;78210:a-b
+polaris	st|Sn	78202:1-9;78203:1-a;78210:a-b
 polk	st	78212:1
 pollote	st	78224:p-r
 polly	ct	78251:j
@@ -13128,7 +13128,7 @@ pool	dr	78223:1-3,x
 poolside	dr	78253:48
 pop gunn	st	78219:4-8
 popes creek	st	78233:3j
-poplar	st,pass	78207:c-v,x;78212:1-a;78228:w-11;78254:44-45
+poplar	st,pass|We	78207:c-v,x;78212:1-a;78228:w-11;78254:44-45
 popping	dr	78229:1e
 poppy	st,cir	78203:1-2;78260:6n
 poppy hills		78015:2e-2f
@@ -13144,7 +13144,7 @@ port bay		78242:1x-1y
 port bluff		78216:3u-3v
 port elizabeth		78109:1t-1u;78244:1u
 port entry		78222:1f-1h
-port hudson	st,dr	78245:2j
+port hudson	dr,st	78245:2j
 port kenton		78240:1d
 port lavaca		78242:1z
 port of call	dr	78242:2e-2f
@@ -13161,7 +13161,7 @@ portobello	way	78109:2h-2j
 portola	blvd,vw	78251:2n;78261:p-q
 portola bay		78251:2n
 portrait	ct	78217:2x
-portside	dr,st	78242:2f-2i
+portside	st,dr	78242:2f-2i
 portsmouth	dr	78223:10-13
 posada	cir,dr	78237:k,11
 poseidon	way	78109:1t-1u,1w;78148:3p-3q
@@ -13229,7 +13229,7 @@ precious	dr	78237:3-5
 prelude	pl	78220:1
 prelude pass	dr	78112:16-18
 prentiss	dr	78240:1k-1n
-presa	st	78205:1-6;78210:6-13;78223:14-33
+presa	st|Sn	78205:1-6;78210:6-13;78223:14-33
 prescot falls		78255:6e
 prescott	dr	78245:2q-2v
 prescott dam		78233:1u-1v
@@ -13363,7 +13363,7 @@ putting green		78217:16-18
 pvt	st	78257:0
 pyle	st	78223:1k-1s,1u-1v
 pyrite	loop	78006:72;78222:1n-1p
-pyron	ave,st,rd	78069:5i-5j;78211:b-k;78214:1-h;78221:3-4,6-b;78223:i-j
+pyron	ave,st,rd|We	78069:5i-5j;78211:b-k;78214:1-h;78221:3-4,6-b;78223:i-j
 quadrille	ln	78015:7v-7w
 quail	rdg,dr,pass	78023:33-34;78148:1-2;78223:24-25;78247:4f;78249:33-34;78250:1z,2c;78263:1l-1m,2c-2f
 quail branch		78250:1w-1x
@@ -13420,7 +13420,7 @@ queen forest		78230:3k-3l
 queens	ct,cres	78202:1;78212:1,4;78257:0
 queens castle	dr	78218:1r
 queens crescent	st	78212:1,4
-queens crown	st	78233:0,1t-1v
+queens crown	st|we	78233:0,1t-1v
 queens forest	st	78230:3k-3n
 queens gate		78218:0
 queens heath		78257:0
@@ -13439,7 +13439,7 @@ questa	dr	78211:2n
 quicksilver	st,dr	78245:2m-2p
 quiet	dr,pt	78260:76,78
 quiet canyon		78252:35
-quiet creek	st,dr	78242:2a
+quiet creek	dr,st	78242:2a
 quiet eve		78260:1-3
 quiet forest		78239:1r-1t
 quiet fox	ln	78245:3t-3u
@@ -13456,20 +13456,20 @@ quiet stream		78222:1b
 quiet valley	st	78242:21
 quig	dr	78223:1w-1z
 quihi	way,st	78211:2b-2f;78254:2g-2j
-quill	dr	78228:1-5
+quill	dr|We	78228:1-5
 quince flower		78253:1-3
-quincy	st	78205:2;78212:1-5,a-c;78215:1-a
+quincy	st|Ew	78205:2;78212:1-5,a-c;78215:1-a
 quincy lee	dr	78250:39
-quinta	rd,st	78210:1-2
+quinta	st,rd	78210:1-2
 quintana	rd	78002:3v-3y;78073:2v,3o-3s;78211:5,8-v,1y-2m,2w;78226:n
 quintard	st	78214:1f-28
 quintin	way	78230:u
-quirt	dr,st	78227:26-28
+quirt	st,dr	78227:26-28
 quitman	st	78208:1-a
 quitman oak		78258:8,64
 quiver	dr	78238:w-14
 quivira	dr	78148:1-3
-r larson	rd	78261:n-o
+r larson	rd|W	78261:n-o
 raba	dr	78251:2o-2p
 rabbit run		78260:1-3
 rabbit springs		78245:36-37
@@ -13530,7 +13530,7 @@ ralph	st	78204:1
 ralph fair	rd	78015:76-7o,7q,7s-84,87,89,8d
 ralston	rd	78109:2
 ramada	cir	78237:11
-ramblewood	st	78261:2,q-r,t,7i-7p
+ramblewood	st|e	78261:2,q-r,t,7i-7p
 ramblin river	dr	78251:2q-2t
 rambling	dr	78220:1-2
 rambling oak		78232:3m
@@ -13539,11 +13539,11 @@ rambling trail	dr	78240:1s-1u
 rambowllette	dr	78247:1g-1i
 ramelle	cv	78250:2h
 ramona	st	78201:m-n
-rampart	dr	78216:1-4
+rampart	dr|Ew	78216:1-4
 ramsdell	st	78214:3
-ramsey	rd	78216:1-7
+ramsey	rd|we	78216:1-7
 ramsgate	st	78230:14-18
-ranch	rd,pkwy,crst	78006:7k-7l,7n-7r;78023:0,36-37;78217:r-v;78222:16-1c;78250:2j;78254:2e;78264:7
+ranch	rd,pkwy,crst|e	78006:7k-7l,7n-7r;78023:0,36-37;78217:r-v;78222:16-1c;78250:2j;78254:2e;78264:7
 ranch bluff		78006:7n
 ranch corner		78250:2j
 ranch creek		78006:7k-7p
@@ -13575,7 +13575,7 @@ randall	ave	78237:2-5
 randolph	blvd	78233:1e-1v;78239:1e
 randolph brooks	pkwy	78233:0
 randolph plaza	dr	78148:0
-range		78253:3k;78255:69-6c
+range	|E	78253:3k;78255:69-6c
 range field		78245:c-f
 range finder		78245:c-f
 range water		78261:6p
@@ -13612,7 +13612,7 @@ ravenhill	dr	78214:1-2
 ravens ranch		78253:x-z
 ravenscroft	dr	78253:i
 ravenswood	dr	78227:5,1d
-ravina	dr,st	78222:o-u
+ravina	st,dr	78222:o-u
 ravine	pass	78255:66
 raw sienna		78023:34
 raw silver		78254:3d-3e
@@ -13652,7 +13652,7 @@ recanto		78260:7o-7q
 recio	st	78204:5;78225:6-b
 reckless		78254:2w
 recoleta	rd	78216:2-5
-rector	dr,st	78216:1-8
+rector	dr,st|we	78216:1-8
 red	pass	78255:26
 red alder	trl	78256:1
 red ascot		78254:2r
@@ -13708,7 +13708,7 @@ red rock	xing	78245:l-m
 red rock ranch		78245:b-c
 red sage		78023:30
 red sand	dr	78264:65-6b
-red sky	st,dr	78242:1i-1j
+red sky	dr,st	78242:1i-1j
 red stable	rd	78254:2l-2m
 red tail		78023:3o
 red top hill		78112:17
@@ -13854,7 +13854,7 @@ retama crown		78154:4l-4n
 retama hollow		78233:3c
 retama way	dr	78240:4
 retreat run		78253:11-13
-retta	st,rd	78222:1-2
+retta	rd,st	78222:1-2
 return	dr	78214:1o
 reunion	pl	78216:2s-2t
 reunion oak		78015:2b
@@ -13873,7 +13873,7 @@ reyes canyons		78023:2z-32
 reyglen	dr	78255:7b-7e
 reynolds	rd	78234:o
 reynosa		78261:0
-rhapsody	dr	78216:1-8
+rhapsody	dr|We	78216:1-8
 rheims	pl	78258:c
 rhesus	vw	78245:k-l
 rhett	rd	78251:2k
@@ -13887,7 +13887,7 @@ rhodes villa		78249:3q
 rhonda	dr	78148:1
 rhyder	rdg	78254:2t-2x
 rialto	way	78230:j;78257:27
-riata	ave,dr,cir	78227:26-28;78261:7m,7p-7q
+riata	dr,ave,cir	78227:26-28;78261:7m,7p-7q
 riata canyon		78258:6m
 riata ranch	dr	78261:7n-7r
 ribbon	rdg	78023:3q
@@ -13907,12 +13907,12 @@ richland hills	dr	78245:1-6;78251:b-h
 richmond	ave	78205:2-4;78212:6-7;78215:1-6
 richmond hill	st	78250:2i
 richmond park		78109:2h
-richter	st,rd	78112:1v-26;78207:1-8,a;78223:24,26-28
+richter	st,rd|sn	78112:1v-26;78207:1-8,a;78223:24,26-28
 richwood	dr	78230:10
 ricks	cir	78251:d
 riddle	st	78210:0-5
 riders	pt,walk	78227:2,5
-ridge	path,dr	78223:2x-2z;78228:1-2;78232:1;78247:3d-3e;78250:2h-2k;78251:2b;78258:2-8,5e-5g;78260:1-2,4-5
+ridge	path,dr|w	78223:2x-2z;78228:1-2;78232:1;78247:3d-3e;78250:2h-2k;78251:2b;78258:2-8,5e-5g;78260:1-2,4-5
 ridge arbor	st	78250:1p-1q
 ridge ash		78247:y
 ridge basin		78250:1s
@@ -13963,7 +13963,7 @@ ridge mist	dr	78239:25
 ridge moon	dr	78239:2f
 ridge mountain	st	78250:2g
 ridge oak	pkwy	78249:3v;78250:1p-1s
-ridge park	st,dr	78232:j
+ridge park	dr,st	78232:j
 ridge pass	dr	78233:1r-1s
 ridge peak	dr	78233:1t
 ridge pilot	dr	78239:2e
@@ -14011,7 +14011,7 @@ ridgeside		78217:z
 ridgetop	dr	78230:2b
 ridgeview	trl	78015:85-86
 ridgeway	dr	78259:x-1a
-ridgewood	ct	78201:9-k;78212:1-3,5-8
+ridgewood	ct|We	78201:9-k;78212:1-3,5-8
 ridingate farm		78228:6-9
 riebe	aly	78207:8-b,d
 rife	ln,ave	78073:3r-3w;78211:2
@@ -14025,7 +14025,7 @@ rigsby	ave	78101:1f;78210:1-l;78222:m-11,13-1i
 riley	ln	78260:9
 rilla vista	dr	78216:0-4
 rilling	rd	78214:d-k
-rim	dr	78245:n;78257:51-54
+rim	dr|S	78245:n;78257:51-54
 rim oak		78232:o-q
 rim rock	trl	78251:o-s,v
 rimcrest	dr	78217:2y
@@ -14050,7 +14050,7 @@ rio colorado		78259:5y-61
 rio comal		78259:5y-60
 rio d oro		78233:4-v,18
 rio frio		78251:2n
-rio grande	st	78202:1-f;78203:1-8
+rio grande	st|Ns	78202:1-f;78203:1-8
 rio guadalupe		78259:q-s
 rio hato	st	78233:1h
 rio linda	st	78245:b-d
@@ -14070,7 +14070,7 @@ rio verde		78207:1
 ripford	st	78204:1-3,5;78225:6-a
 ripley	ave	78212:1-a
 ripon	dr	78228:1-a
-ripple creek	st,rd	78231:1
+ripple creek	rd,st	78231:1
 ripplewind		78203:2
 ripplewood		78253:39
 rippling brook	rd	78052:3v
@@ -14078,7 +14078,7 @@ rippling rill	st	78232:m
 rippling spring	dr	78261:7d
 riptide		78264:e-g,3x
 risada	st	78233:1e-1f
-rische	st	78204:1-2
+rische	st|Ew	78204:1-2
 rise		78253:4
 risen bay		78254:2v-2w
 rising hill		78260:6v
@@ -14103,7 +14103,7 @@ river canyon		78222:19-1b
 river elms		78240:1y
 river falls		78259:11-14
 river fork		78222:1a
-river glen	dr	78216:a,44
+river glen	dr|wn	78216:a,44
 river hills		78239:1t
 river hollow		78232:l
 river kenton		78240:1e
@@ -14122,8 +14122,8 @@ river station		78253:3m-3n
 river stroll	st	78230:32
 river valley		78249:28
 river village		78245:6
-river vista	dr	78216:b,44
-river walk	st	78205:0-8
+river vista	dr|nsw	78216:b,44
+river walk	st|e	78205:0-8
 river wind	dr	78233:45
 rivera	cv	78249:2z-33
 riverbank	pass	78023:d,3r-3v
@@ -14229,7 +14229,7 @@ rockbrook	cv	78261:6j
 rockdale	dr	78219:18
 rocket	ln	78109:2p
 rockford	st	78249:1c
-rockgate	dr,st	78227:q
+rockgate	st,dr	78227:q
 rockhampton	st	78232:3p-3q
 rockhill	dr	78209:1-6
 rockhouse	rd	78112:40
@@ -14242,7 +14242,7 @@ rockland	dr	78230:2w
 rockline	st	78251:2d
 rocklyn	dr,ln	78239:6-7,1l
 rockmoor	dr	78230:2d
-rockport	rd,st	78002:2u-2w;78073:23,26-2b,2f-2g;78252:2t;78264:6-e,t,v,x,13,17-19
+rockport	rd,st|w	78002:2u-2w;78073:23,26-2b,2f-2g;78252:2t;78264:6-e,t,v,x,13,17-19
 rockrimmon		78240:27
 rockroot		78154:3c
 rockside	dr	78258:4y
@@ -14269,7 +14269,7 @@ rodena	st	78201:1-2
 rodeo ranch		78260:7-8
 rodrick	dr	78224:e-f
 rodrigues	cir	78234:1f
-rodriguez	rd,ave	78227:k-m
+rodriguez	ave,rd	78227:k-m
 roesler	rd	78220:1-2
 roft	rd	78253:1h-1z
 rogans harbor		78244:17
@@ -14289,9 +14289,9 @@ rogers run		78251:2s
 rogers wood		78248:0
 rohde	dr	78201:1
 rohrdanz		78233:25
-roland	rd,ave	78210:3-7,x-11;78222:12-19
+roland	ave,rd	78210:3-7,x-11;78222:12-19
 roleto	dr	78213:1-2
-rolling	vw,path	78253:1-6,3o-3q
+rolling	vw,path|ns	78253:1-6,3o-3q
 rolling brook		78253:3p-3q
 rolling circle	st	78254:28
 rolling creek		78253:3p
@@ -14302,8 +14302,8 @@ rolling green	dr	78228:1-2
 rolling grove		78253:5-9
 rolling hills		78227:1y-20
 rolling meadow	dr,ln	78052:55-56,58;78211:58
-rolling oaks	ln	78253:1-3
-rolling ridge	dr	78228:1f-1k
+rolling oaks	ln|Ns	78253:1-3
+rolling ridge	dr|E	78228:1f-1k
 rolling river		78249:28-29
 rolling rock	dr	78245:9
 rolling stone	st	78254:2c
@@ -14315,7 +14315,7 @@ rollingfield	dr	78228:1c-1d
 rollins	ave	78228:1-3
 roman	pl	78230:u
 roman shade		78260:75
-romana	st,plz	78205:0-3
+romana	st,plz|w	78205:0-3
 romance pt	st	78260:7a-7b
 romero		78237:8-i
 romin	dr	78264:6l-6r
@@ -14336,7 +14336,7 @@ rosa	st,trl	78221:8,48-4i;78253:46-4a
 rosa verde	st	78207:3-4
 rosabell	st	78228:1-3
 rosanna	rdg	78148:1
-rosary	st	78202:2-3,8-9;78203:s-t
+rosary	st|N	78202:2-3,8-9;78203:s-t
 rose	ln,rdg,crst	78212:0-2;78247:t-u;78248:4c
 rose anna	dr	78237:3-4
 rose blossom	st	78247:3c
@@ -14354,7 +14354,7 @@ rosefield		78240:1x-1z
 roseheart		78259:0-4
 rosehill	dr	78213:1-9
 roselawn	rd	78226:r-x
-rosemar	rd,ln	78101:2z-32
+rosemar	ln,rd	78101:2z-32
 rosemary	ave	78209:1-3
 rosemarys farm		78244:1b
 rosemire	way	78254:2p
@@ -14367,9 +14367,9 @@ rosetta		78253:3w
 rosetti	dr	78247:w-y
 roseview		78253:37
 roseville	st	78219:o
-rosewood	ave,crst,dr	78148:1-2;78201:9-g;78212:1-8;78238:1t-1u
+rosewood	ave,crst,dr|We	78148:1-2;78201:9-g;78212:1-8;78238:1t-1u
 rosewood creek		78245:2v-2x
-rosillo	st	78207:1-c
+rosillo	st|Sn	78207:1-c
 rosillos peak		78245:l-n
 rosin jaw	trl	78245:30-32
 rosita	pl	78207:3-4
@@ -14448,7 +14448,7 @@ royal ridge	dr	78239:1q-1s
 royal stable		78238:1d-1e
 royal sun	st	78238:1p
 royal turf	cir	78015:2b
-royal valley	st,dr	78242:1o
+royal valley	dr,st	78242:1o
 royal vista	dr	78247:1j
 royal waters	dr	78248:0
 royal way	dr	78239:2z
@@ -14495,7 +14495,7 @@ ruidoso chase		78154:25-28
 ruidoso rally		78154:25,ll
 ruiz	st	78207:4-p;78228:q-v,x-12;78237:y-12
 rullman	ave	78208:2-3
-run		78249:3m
+run	|nw	78249:3m
 runaway crown		78154:4k
 runnels	ave	78208:3-7
 runner		78245:36
@@ -14519,7 +14519,7 @@ rushing oaks		78254:2g
 rushing waters	st	78260:8
 rushing winds		78254:2h
 ruslin		78248:0
-russell	pl	78201:b-d;78212:2-a
+russell	pl|We	78201:b-d;78212:2-a
 russell park		78260:5
 russi	st	78223:4-b,1n
 russwood	cir	78148:1
@@ -14565,7 +14565,7 @@ rusty		78148:1
 rusty leaf	ln	78264:6e-6k
 rutgers garden		78249:3q
 ruth	dr	78228:1
-ruth lee	dr,st	78263:2f-2l
+ruth lee	st,dr	78263:2f-2l
 rutledge	st	78219:o
 ryan	dr	78223:1-3,x
 ryan balmer	ct	78236:q
@@ -14580,7 +14580,7 @@ sabal	rdg	78260:9
 saber	pt	78253:49
 sabinal maple		78261:z
 sabinal river		78253:3j-3k
-sabinas	st	78201:g-o;78207:1-k
+sabinas	st|ns	78201:g-o;78207:1-k
 sabine	pass,way	78223:19;78242:1t-1x;78253:x
 sabine parke		78254:3o
 sabine summit		78258:6b-6c
@@ -14607,7 +14607,7 @@ sacramento		78201:9-a,c-n;78212:4-6
 sacre coeure		78232:4j
 sacre couer		78232:4j
 sacred		78247:40-41
-saddle	trl,pass	78015:20;78253:16-19,43;78255:2g-2n,6r-6t,6x-74,rn
+saddle	trl,pass|n	78015:20;78253:16-19,43;78255:2g-2n,6r-6t,6x-74,rn
 saddle bend	dr	78238:22
 saddle cp		78259:5q-5r
 saddle creek		78238:20
@@ -14651,7 +14651,7 @@ sage bluff	cir	78216:4,3w
 sage brush	ln	78223:3e
 sage creek		78006:7h-7i
 sage heights	dr	78230:3p
-sage hill	dr,st	78230:v-w
+sage hill	st,dr	78230:v-w
 sage hollow		78249:1l;78251:o-r
 sage kenton		78240:1e
 sage meadow		78222:z
@@ -14687,7 +14687,7 @@ saints retreat		78220:6-9
 saints view	dr	78220:1o
 saintsbury		78253:3n
 saipan	pl	78221:1-8
-salado	st,pkwy	78109:1;78207:0-9,b;78217:y
+salado	st,pkwy|sn	78109:1;78207:0-9,b;78217:y
 salado canyon		78258:56-5b
 salado creek	dr	78217:y
 salado draw		78258:4y
@@ -14699,7 +14699,7 @@ salazar	trl	78216:c-d
 saldana	st	78204:5;78225:6-a
 salem	dr	78201:1-3
 salerno	way	78253:3k
-salinas	st	78205:1-2;78207:a,e-h,j-16
+salinas	st|W	78205:1-2;78207:a,e-h,j-16
 salisbury	dr	78217:1-2,2o,2q
 sally agee		78238:1t-1u
 sally gay	dr	78223:6,p-q
@@ -14714,7 +14714,7 @@ salto del agua		78255:4h
 salty marsh		78245:12-14
 salvador	ave	78221:4a
 salvadore	ave	78221:j
-sam houston	aly,pl,way	78212:1-2;78226:6-8;78253:3x-3z
+sam houston	pl,aly,way	78212:1-2;78226:6-8;78253:3x-3z
 sam nail ranch		78245:34
 sam snead	st	78240:2a
 samar	dr	78217:u-v
@@ -14727,7 +14727,7 @@ sampson	dr	78251:b-c
 sams	dr	78221:7-a
 sams ranch	rd	78023:5o-5u,5w
 samsel falls		78254:29-2a,2d-2e
-samuel	st,dr	78227:4
+samuel	dr,st	78227:4
 samuel chase	st	78233:3l
 samuel prescott	st	78233:3l
 san acacia		78214:e-f
@@ -14737,40 +14737,40 @@ san anita	st	78207:1
 san antonio	ave	78201:1-9,d;78221:j
 san anza		78260:6-8
 san arturo	st	78210:1-2
-san augustine	ave	78228:5-6;78237:1-9
+san augustine	ave|Sn	78228:5-6;78237:1-9
 san benito	dr	78228:1h-1j
-san bernardo	ave	78228:5-6;78237:1-9
+san bernardo	ave|Sn	78228:5-6;78237:1-9
 san blas	st	78214:4
 san carlos	st	78207:1-d,f-j
 san casimiro		78214:d-h
 san cayetano		78023:4e-4i
 san clemente		78260:7q-7s,82
 san cristobal		78251:1c
-san dario	ave	78228:5-6;78237:1-9
+san dario	ave|Sn	78228:5-6;78237:1-9
 san diego		78232:5-6
 san dizier		78232:6
 san dominique		78232:4i
-san eduardo	ave	78228:5-6;78237:1-c
-san felipe	ave	78228:4-6;78237:1-6
+san eduardo	ave|Sn	78228:5-6;78237:1-c
+san felipe	ave|ns	78228:4-6;78237:1-6
 san felipe bay		78255:4x
 san fernando	st	78207:3-5,7,9-p,r,v-11;78237:12-1k
 san fidel	way	78255:29-2f
 san fidel rio		78245:2m-2o;78255:29,2o
 san francisco	st	78201:9-l
-san gabriel	ave	78228:4-6;78237:1-6
-san horacio	ave	78228:4-6;78237:1-6
-san ignacio	ave	78228:4-6;78237:1-6,c-e
+san gabriel	ave|ns	78228:4-6;78237:1-6
+san horacio	ave|ns	78228:4-6;78237:1-6
+san ignacio	ave|sn	78228:4-6;78237:1-6,c-e
 san isidro		78261:0
-san jacinto	st	78204:l-n;78207:1-e,g-k
-san joaquin	ave	78228:4-6;78237:1-a
+san jacinto	st|sn	78204:l-n;78207:1-e,g-k
+san joaquin	ave|Sn	78228:4-6;78237:1-a
 san jose	dr	78214:1t-1v
 san juan	rd	78223:1-5
 san judas		78237:y-z,1b-1d
 san lino	st	78207:1
 san lucas	st	78245:l
 san luis	st	78207:4,8-d,i-m,o-r,t-u,x-10;78237:14-17
-san manuel	ave	78228:5-6;78237:1-9
-san marcos	st	78201:g-i;78207:1-j;78212:i-m
+san manuel	ave|Sn	78228:5-6;78237:1-9
+san marcos	st|sn	78201:g-i;78207:1-j;78212:i-m
 san marguerite		78260:7p
 san marino	dr	78250:28
 san martin	st	78207:1
@@ -14785,7 +14785,7 @@ san pedro	ave,pl	78205:1-2;78212:1,3-1n,1p;78216:1o-22,2j-2u,32-36,3a-3c,3e-3q;7
 san portola		78260:7o-7p
 san rafael	st	78214:d-h
 san roman	dr	78213:2
-san saba	st	78204:8;78207:1-4
+san saba	st|sn	78204:8;78207:1-4
 san saba bluff		78258:6b-6c,7k
 san salvador	ave	78210:1-4;78230:1
 san simeon	dr	78228:1h-1i
@@ -14799,7 +14799,7 @@ sand pebble	dr	78250:27-28,2a
 sand rock	st,ln	78263:2m-2n
 sand spring	ct	78227:20
 sand wedge		78258:c
-sandalwood	ln	78209:e-f;78216:3-5
+sandalwood	ln|e	78209:e-f;78216:3-5
 sandau	rd	78216:1-6
 sandbar	pt	78254:28-29
 sandbar hill		78230:3b-3c
@@ -14816,7 +14816,7 @@ sandiland		78217:3z
 sandledge	dr	78219:1-2
 sandlet	trl	78254:2q-2t
 sandlot	way	78254:3n-3o
-sandman	st,dr	78216:36-3b
+sandman	dr,st	78216:36-3b
 sandmeyer	st	78208:1-7
 sandoval	st	78201:1;78212:1
 sandown	st	78239:1t
@@ -14876,8 +14876,8 @@ santa maria		78228:0-1,9-a
 santa monica	st	78201:9-a,c-n;78212:4-8
 santa paula	ave	78201:1-m
 santa rita	st	78023:3y-41;78214:b-h
-santa rosa	st	78204:5-7;78207:1-6
-santa rose	ave	78204:5-7;78207:1,3-4
+santa rosa	st|ns	78204:5-7;78207:1-6
+santa rose	ave|S	78204:5-7;78207:1,3-4
 santa ursula		78023:1
 santee		78240:1r
 santiago	st	78207:5-6,a,c-d,f-g,i-m
@@ -14936,7 +14936,7 @@ saxon forest		78023:2h
 saxonhill	dr	78253:9-k
 sayanora	ct	78216:37
 saybrook		78250:1z
-sayers	ave	78214:1-5
+sayers	ave|Ew	78214:1-5
 scales	st	78201:1-3;78213:4-c
 scarborough	sq,ct	78218:0;78249:34
 scarlet creek		78148:2h-2i
@@ -14948,7 +14948,7 @@ scarlet ohara		78223:w-x
 scarlet sage		78253:3i-3j
 scarlett	pl	78221:2g-2h
 scarsdale	st	78217:c,3g-3t
-scates	st,dr	78227:4-5
+scates	dr,st	78227:4-5
 scattered oaks	st	78232:t-u
 scaup	ct	78245:a
 scenic	pass,ln,pt	78230:x;78251:1a;78254:32;78255:60-65,6t;78260:78-79
@@ -14979,7 +14979,7 @@ schoolhouse	rd	78255:2k-2l
 schrader	rd	78220:1-3
 schrank oais		78124:1o-1q
 schreiner	pl	78212:1
-schubach	st	78203:5-7
+schubach	st|S	78203:5-7
 schultz	rd	78112:1z-27
 schumacher	rd	78220:1
 schumann	rd	78109:8-9
@@ -15001,7 +15001,7 @@ scotty	dr	78227:3-5
 scotty oaks		78023:2l
 scrub jay		78240:1r
 se villa		78260:b-d
-sea	ln	78216:23
+sea	ln|S	78216:23
 sea eagle		78253:6
 sea gull	ct	78245:36
 sea holly		78245:33
@@ -15024,7 +15024,7 @@ seal	pointe,cv	78109:2,q-r;78244:q-r;78255:6y
 seale	rd	78219:1-3
 searcy	dr	78232:h
 seascape	dr	78251:4-8,a
-seashell	pl,dr	78242:1
+seashell	dr,pl	78242:1
 seatide	vis	78249:28
 seaton	hts	78254:2e
 seaton green		78209:0
@@ -15050,7 +15050,7 @@ seekers	st	78255:4c-4h,50
 seeling	blvd	78228:1-4
 seford	dr	78209:1-2
 segovia	way,st	78251:2o;78253:1a-1e
-seguin	rd,st	78109:1-b,2j;78208:1-8;78219:11-14,16-1l
+seguin	rd,st|sn	78109:1-b,2j;78208:1-8;78219:11-14,16-1l
 segura	st,way	78237:1-3;78254:2e-2f
 seibel	way,rdg	78148:1-4
 seidel	rd	78209:1u-24
@@ -15214,7 +15214,7 @@ shaenfield	rd,pl,ct	78254:2d-2f,2v-36
 shaenleaf		78254:2y-2z
 shaenmeadow		78254:2y-30
 shaenpath		78254:2y-2z
-shaenridge		78254:2y-2z
+shaenridge	|Sn	78254:2y-2z
 shaenview		78254:2y-2z,4q
 shaenwest		78254:2b,2f-2i,2z
 shagbark		78264:2,5-6
@@ -15232,7 +15232,7 @@ shane	rd	78223:t-x
 shanes woods		78023:2o
 shanetag		78232:k
 shannon	dr,cir	78221:1-3;78260:2
-shannon lee	dr,st	78216:1-4
+shannon lee	st,dr	78216:1-4
 shannon rose		78260:5
 shara mist		78251:1e
 sharer	st	78208:1-5
@@ -15261,7 +15261,7 @@ shavano wind		78230:3t-3u
 shavano woods		78249:17-1a
 shaw island		78253:3f
 shawanee pass	st	78260:c-d
-shawn marie	st,dr	78210:w
+shawn marie	dr,st	78210:w
 shawnee	way,st	78211:u;78261:y
 shawnee bluff		78109:2q-2u
 shay	pass,cir	78124:4b;78251:19
@@ -15294,7 +15294,7 @@ sheraton	dr	78209:1-5
 sherborne	ln	78257:0
 sherborne wood		78218:0
 sherbrooke oak		78249:1l-1m
-sheridan	st	78204:1-3
+sheridan	st|ew	78204:1-3
 sheringham		78218:0
 sherlock	ln	78154:1w,1y,3j-3k
 sherman	st	78202:1-h
@@ -15304,7 +15304,7 @@ sherri	dr	78148:1-2
 sherri ann	rd	78233:1e-1j
 sherri oaks	st	78250:2a-2b
 sherril brook	rd	78228:11-14
-sherry	dr,st	78242:1f,1h-1l;78264:6k
+sherry	st,dr	78242:1f,1h-1l;78264:6k
 sherry wood		78264:5-7,6f
 sherrywood	ln	78264:5-7,6f
 shervin	way	78109:14;78244:14
@@ -15375,7 +15375,7 @@ sicily		78253:3k
 sicily isle		78148:2f
 sid katz	dr	78229:1b-1c
 sidbury	cir	78250:1z-23
-side	dr	78212:1-4
+side	dr|W	78212:1-4
 side cliff		78253:i
 side saddle	dr	78222:1-6
 sidney	st	78203:1
@@ -15408,7 +15408,7 @@ siesta valley	dr	78242:1p
 sight scape		78255:4f-4g
 sigma	rd	78258:55
 signal hill		78023:2q
-signature	st,ln	78263:1w-20
+signature	ln,st	78263:1w-20
 silas crk		78245:3u-3v
 silent	path,cir	78250:21-22
 silent canyon		78023:3b;78254:3b
@@ -15477,7 +15477,7 @@ silver rock		78255:2f-2g
 silver rose		78154:4f;78245:33-35
 silver saddle	dr	78264:5p-5q
 silver sage	dr	78253:3s
-silver sands	dr	78216:1-9
+silver sands	dr|We	78216:1-9
 silver set		78245:y-10
 silver shadow	dr	78239:1w-1x
 silver sky		78254:39
@@ -15498,7 +15498,7 @@ silvercrest	dr	78228:1k-1n
 silverfeather		78254:2m
 silverhollow		78232:3y
 silverhorn	dr	78216:0
-silversands		78216:5
+silversands	|W	78216:5
 silversmith		78260:6k
 silverstar	dr	78218:2c
 silverstone		78258:6y
@@ -15528,7 +15528,7 @@ single		78254:2o-2q
 single peak		78261:u-x
 single tree	dr	78264:c-g
 sinkin	walk	78207:1
-sinsonte	blvd,st	78230:2n
+sinsonte	st,blvd	78230:2n
 sinsonte haven	st	78230:2p
 sioux	st	78211:1
 sioux spgs		78261:73
@@ -15556,7 +15556,7 @@ six iron		78221:8
 six mile	dr	78224:m-n
 sixmile	dr	78224:m-n
 sixpence		78253:g
-skaggs	rd,st,pl	78002:2w-2z,48-4c;78235:1
+skaggs	rd,st,pl|ws	78002:2w-2z,48-4c;78235:1
 skelton	dr	78219:16-18
 skila	dr	78112:6c-6h
 skip jack	dr	78242:2h
@@ -15587,7 +15587,7 @@ skyline ridge	dr	78239:25
 skyplace	blvd	78216:8-a,h
 skyridge	ave,cv	78210:10-14;78261:p
 skysail		78023:4l
-skyview	dr	78228:1-3
+skyview	dr|we	78228:1-3
 sladen hill		78253:j-k
 sladen hills		78253:j-k
 slash pine woods	st	78249:41
@@ -15597,7 +15597,7 @@ slaton fields		78109:1v-1x;78244:1v-1x
 slattery		78240:1j
 slayden	dr	78228:19-1f
 sleeping elk		78223:1
-sleepy	ln,st	78109:2g-2h
+sleepy	st,ln	78109:2g-2h
 sleepy cove	st	78230:0
 sleepy daisy		78245:4
 sleepy elm		78209:1
@@ -15621,7 +15621,7 @@ slumber	pass,ln,st	78109:2f-2h;78260:1-k
 slumberwood		78015:87
 small creek		78260:h-i
 smallwood	dr	78210:1-3
-smith	rd,st,aly	78069:c,1n,1z,22-27,29,2b;78073:15-1v,5x;78207:1-8,b,f;78239:1v;78264:16-19
+smith	rd,st,aly|sn	78069:c,1n,1z,22-27,29,2b;78073:15-1v,5x;78207:1-8,b,f;78239:1v;78264:16-19
 smithson	rdg	78261:12-13
 smithson ridge	rd	78261:12-13
 smithson valley	rd	78261:7a-8h
@@ -15715,7 +15715,7 @@ sonora falls		78023:41-42
 sonora mesa		78232:u-v
 sonora sunset		78239:2x
 sonora valley		78254:3u
-sonterra	blvd,pl	78258:1-9,b-g,52-55;78259:i-j,l
+sonterra	blvd,pl|E	78258:1-9,b-g,52-55;78259:i-j,l
 soogan	trl	78245:31
 sophora		78261:74
 sorrell place	dr	78248:0
@@ -15729,7 +15729,7 @@ south	st,plz	78109:1;78207:23;78227:2
 southampton	dr	78228:1h
 southbridge	dr,st	78216:1-2
 southcreek		78109:2u
-southcross	blvd	78210:d;78211:7-t;78214:1-b;78221:1-6;78222:10-1d;78223:c-10
+southcross	blvd|ew	78210:d;78211:7-t;78214:1-b;78221:1-6;78222:10-1d;78223:c-10
 southcross ranch	rd	78222:1h-1i
 southeast	dr,rd	78148:0;78222:17-18
 souther field		78222:12-13
@@ -15788,7 +15788,7 @@ spartan	ter	78148:2d-2e
 spear	st	78237:12-13
 spearhead	dr	78238:18
 spearwood		78233:1v
-specht	rd	78260:0-6
+specht	rd|W	78260:0-6
 specie creek		78260:h
 specie crk		78260:h
 spectrum	dr	78249:3j
@@ -15841,8 +15841,8 @@ spotted oak woods		78249:19-1a
 spotted owl		78109:2e
 spotted trail	dr	78240:1u
 spotters	rdg	78233:1p-1q
-spriggsdale	blvd,ave	78220:1,3-6
-spring	st,xing	78148:2w;78207:1-9;78247:1f,1h-1j,1l-1n,49;78251:1k-1l
+spriggsdale	ave,blvd	78220:1,3-6
+spring	st,xing|ns	78148:2w;78207:1-9;78247:1f,1h-1j,1l-1n,49;78251:1k-1l
 spring arbor	st	78249:3a
 spring arrow		78247:1f-1g
 spring ash		78247:1f-1l
@@ -15904,7 +15904,7 @@ spring moon	st	78247:1k-1l
 spring morning		78249:1z-20
 spring night	st	78247:1k-1l
 spring oak	dr	78219:16-17
-spring park	dr,st	78227:8-9
+spring park	st,dr	78227:8-9
 spring pebble		78247:1m
 spring pine		78249:34
 spring point	st	78249:1z
@@ -15914,7 +15914,7 @@ spring ranch		78247:47-48
 spring ridge	dr	78249:39
 spring robin		78247:47
 spring rock		78247:49
-spring rose	st,dr	78249:1t-1x
+spring rose	dr,st	78249:1t-1x
 spring run		78023:3n-3o
 spring scent		78258:6m-6n
 spring shadow	st	78249:39-3a
@@ -15958,7 +15958,7 @@ spruce mist		78245:2
 spruce ridge	dr	78109:2p-2s
 spruce stream		78247:4d
 spruce tree	ln	78247:4m
-sprucewood	ln	78216:1-5,7-8
+sprucewood	ln|w	78216:1-5,7-8
 spur	dr	78227:n-r
 spurs	ln	78240:0,1i
 spurs ranch		78245:2z-32
@@ -15993,7 +15993,7 @@ st leonard	st	78228:1f
 st louis	ave	78237:1-3
 st lukes	ln	78209:0-2
 st martin	ave	78202:1-6
-st marys	st	78205:1-a;78210:b-j;78212:h-13;78215:9-g
+st marys	st|Ns	78205:1-a;78210:b-j;78212:h-13;78215:9-g
 st nicholas	st	78228:1f
 st philips		78203:1
 st xavier		78232:0,5
@@ -16028,7 +16028,7 @@ stag	pt	78248:f
 stag horn mill		78109:2g
 stag meadow	st	78248:f
 stage coach	ln	78023:3g-3l
-stagecoach	ln,dr	78227:22-27
+stagecoach	dr,ln	78227:22-27
 stagecoach bay		78254:2s-2u
 stagecoach run		78253:3s-3t
 stagehand	rd	78245:46-49
@@ -16041,7 +16041,7 @@ stags leap		78253:3m
 stagwood	pass	78254:31-33
 stagwood hill		78254:29-2a
 stahl	rd	78217:12-19,1d;78247:1e-1k,1n-1z
-stahl park		78217:1a-1b,1d
+stahl park	|N	78217:1a-1b,1d
 stahmann	way	78015:2k
 stains	st	78228:1-2
 stairock	st	78248:3o-3q
@@ -16059,7 +16059,7 @@ stampede stead		78254:2w-2x
 standing bear	st	78242:2e
 standing creek	ln	78230:2k
 standing oaks	st	78233:23
-standing rock	dr,st	78242:2c-2e
+standing rock	st,dr	78242:2c-2e
 standish	rd	78258:5k-5n
 standwood		78254:0
 stanfield	ave	78210:1-5;78223:5
@@ -16071,7 +16071,7 @@ stanton	dr	78253:3a
 stanton oaks		78259:m
 stanwood	st	78213:1w
 staplehurst	st	78228:1f
-stapleton	st,dr	78227:1
+stapleton	dr,st	78227:1
 stapper	rd	78152:w-1d
 star	st,vw,vis	78202:1;78205:1;78221:34;78260:6k
 star creek	dr,cir	78251:2b-2g
@@ -16410,7 +16410,7 @@ summerstone		78254:2w-2x
 summertime	dr	78216:1-3
 summerton oak	st	78232:48
 summerwood	dr	78232:h-j
-summit	ave,pkwy	78201:9-n;78212:1-8,d;78228:o-q,1h;78229:1e,1j;78253:3h-3i;78256:26-28;78258:b-c,6y-6z;78261:r
+summit	ave,pkwy|We	78201:9-n;78212:1-8,d;78228:o-q,1h;78229:1e,1j;78253:3h-3i;78256:26-28;78258:b-c,6y-6z;78261:r
 summit bluff		78258:d
 summit canyon		78259:6e
 summit creek		78258:c-e,6y-6z
@@ -16458,7 +16458,7 @@ sun trail	st	78232:47
 sun valley	dr	78227:1q-1z
 sun vista	ln	78217:17-18
 sun wood	st	78232:m
-sunbelt	dr	78218:z,1x
+sunbelt	dr|sne	78218:z,1x
 sunbend falls		78224:d-m
 sunbird	pass	78224:l
 sunbird bay		78245:v-z
@@ -16539,7 +16539,7 @@ sunrise village		78244:1n
 sunrise wood		78245:3o
 sunriver	dr	78244:1x
 sunscape	way	78250:21-22
-sunset	rd,pl,hts	78023:33-37,3b-3c;78209:0-4;78216:5-7;78233:2;78237:0-1;78242:1l;78244:20;78245:2q-2u;78249:1n;78253:6-8;78258:c;78261:10-11,6l;78264:73-74
+sunset	rd,pl,hts|we	78023:33-37,3b-3c;78209:0-4;78216:5-7;78233:2;78237:0-1;78242:1l;78244:20;78245:2q-2u;78249:1n;78253:6-8;78258:c;78261:10-11,6l;78264:73-74
 sunset bay		78245:m-n
 sunset bend		78244:n-t
 sunset bluff		78244:1d,27
@@ -16557,11 +16557,11 @@ sunset peak		78258:6k-6n
 sunset rainbow		78245:3o-3p
 sunset ranch		78023:38-3a
 sunset stone		78254:2v
-sunset valley	st,dr	78242:1x-1y
+sunset valley	dr,st	78242:1x-1y
 sunset village	dr	78249:1x
 sunset woods	rd	78023:38-3a
 sunshadow	st	78217:16-18
-sunshine	dr	78228:0-g
+sunshine	dr|Ew	78228:0-g
 sunshine park		78244:17
 sunshine peak		78244:1l
 sunshine ranch	rd	78228:z-12
@@ -16581,7 +16581,7 @@ sunview valley		78244:1e-1f
 sunway	dr	78232:1-3
 supreme	dr	78220:j
 sur		78109:r;78237:0-7;78244:r
-surfrider	pl,st	78242:1
+surfrider	st,pl	78242:1
 surfside		78264:e-g
 surrells	ave	78228:0-4;78237:0
 surrels	ave	78237:0
@@ -16614,7 +16614,7 @@ swann	ln	78219:18,1a-1i
 swans	xing,lndg	78217:15;78250:2k-2n
 sway tree	st	78233:0
 swayback rnch		78254:2p-2q
-swaying oaks	st,dr	78227:c-f
+swaying oaks	dr,st	78227:c-f
 sweet	st	78204:1-2
 sweet bay	dr	78112:12
 sweet desiree		78253:1l
@@ -16644,7 +16644,7 @@ swindow	cir	78109:27-28
 swinford		78239:1z
 swinging bow		78261:6j
 swisher	st	78112:43-44
-swiss	st	78202:1-2
+swiss	st|N	78202:1-2
 swiss oaks	dr	78227:1u
 switch oak		78230:2
 switchgrass		78252:3e-3h
@@ -16747,7 +16747,7 @@ taos valley		78245:1
 tapia		78261:18
 tara	dr	78216:5
 tara oak	st	78231:40
-tarasco	st,dr	78227:2-3,5-7
+tarasco	dr,st	78227:2-3,5-7
 tarifa	way	78253:19
 tarin	pt	78109:2f
 tarkio	way	78247:4s
@@ -16776,7 +16776,7 @@ taylor	st,walk,crst	78023:2e;78205:1;78249:34
 taylor kenton		78240:1e
 taylore run		78259:55-57
 taylors bend		78247:18-19
-tayman	st	78226:2-4;78241:7
+tayman	st|ns	78226:2-4;78241:7
 tea rose		78264:6e
 tea rose glen		78259:10
 teaberry	dr	78250:2g
@@ -16803,7 +16803,7 @@ teel	st	78221:7
 teepee	ln	78006:7c-7e
 tehama	ln	78245:36
 tehama gate		78223:1v
-tejas	trl	78257:1r,5m-5x,65
+tejas	trl|w	78257:1r,5m-5x,65
 tejas creek		78257:1n,5o
 tejas spring		78257:1n
 tejasco		78218:17-19
@@ -16816,7 +16816,7 @@ tempera	ln	78245:a
 tempestuous		78251:2t
 temple	sq	78245:b-d
 temple hill	dr	78217:17-19
-temptation	dr,st	78216:38
+temptation	st,dr	78216:38
 tenaca	trl	78266:4m
 tenbury		78253:c
 tendick	st	78209:1-4
@@ -16829,10 +16829,10 @@ teresa	st	78214:1-3;78225:4
 terlingua	cv	78109:2c-2d;78233:1s
 terlingua bend		78261:6w-70
 terlingus bend		78261:6w-70
-terminal	dr	78216:b-d,2m,2o
+terminal	dr|ns	78216:b-d,2m,2o
 terr	walk	78223:30
 terra	vis	78015:87-88
-terra alta	rd	78209:1-3,f-h
+terra alta	rd|Ew	78209:1-3,f-h
 terra ark	vw	78109:1u-1v
 terra bella		78015:88
 terra brook		78255:5d
@@ -16855,7 +16855,7 @@ terra rye		78240:1o-1p,1v-1x,25
 terra stone		78255:5e
 terra summit	rd	78233:18
 terrabianca		78258:5n-5o
-terrace	pass,crst,pl	78223:2y-2z;78230:0;78259:3j-3l
+terrace	pass,crst	78223:2y-2z;78230:0;78259:3j-3l
 terrace view	dr	78222:1
 terranova		78240:27
 terrell	rd,ave,st	78203:q;78209:1-8;78214:1-5
@@ -16913,7 +16913,7 @@ theis	dr	78222:18
 thelka	st	78214:1-2
 thelma	dr	78212:1-6
 themis	way	78245:k-n
-theo	ave	78210:4-8;78214:1-5,8;78225:6-f
+theo	ave|We	78210:4-8;78214:1-5,8;78225:6-f
 theodor	dr	78219:l-m
 thera isle		78245:3v
 thessaly		78148:3p-3s
@@ -16922,7 +16922,7 @@ thicket palm		78247:4q
 thicket trail	dr	78248:j-k
 thistle	dr	78238:1i
 thistle down		78217:3i
-thomas	rdg,dr,rd	78006:7u-7v;78251:8-b
+thomas	rdg,rd,dr	78006:7u-7v;78251:8-b
 thomas broughton	ct	78240:22
 thomas jefferson	dr	78228:1-6
 thomas oaks		78261:73-76
@@ -16932,7 +16932,7 @@ thomas spgs		78254:3d
 thomas sumter	st	78233:3j-3m
 thomas york	blvd	78251:2i-2j
 thompson	pl,rd	78225:1-7;78226:1,8-k,n
-thorain	blvd	78201:8-i;78212:1-7
+thorain	blvd|W	78201:8-i;78212:1-7
 thoreaus	way	78239:1s
 thoreaus way	dr	78239:1s
 thorman	pl	78209:1-3
@@ -16951,7 +16951,7 @@ thorpe hollow		78109:1s-1t
 thousand oaks	dr	78217:12-17,3d-3h;78232:f-s;78233:18-1c,1f-1h;78247:t-11
 thrasher	dr	78245:8
 thrasher oak		78232:o
-threadneedle	dr,ln	78227:1-3
+threadneedle	ln,dr	78227:1-3
 threadway	dr	78219:o
 three forks		78258:i-k
 three iron		78221:8
@@ -17101,7 +17101,7 @@ timber west	st	78250:2d-2e
 timber whip		78250:1d
 timber whisper	dr	78250:2c
 timber wind		78250:1d-1e,2c-2d
-timber wolf	st,dr	78242:2d
+timber wolf	dr,st	78242:2d
 timberbranch	st	78250:1f
 timberbriar	st	78250:2c-2f
 timberbrook	dr	78238:15-16
@@ -17143,7 +17143,7 @@ tippecanoe	dr	78245:2v-2w
 tipperary	ave	78223:1
 tippit	trl	78240:24-25
 tips jewels	ln	78258:i
-tipton	ave,st	78204:1-3
+tipton	st,ave	78204:1-3
 tiptop	ln	78253:i-m
 tisbury	pkwy	78251:8-9
 titan	dr,way	78109:1w-1x;78148:3p-3r;78217:2o-2r
@@ -17228,7 +17228,7 @@ touring	ln	78257:65
 tournament green		78257:0
 tourney	st	78254:2j
 toutant beauregard	rd	78006:6z-7v;78255:6x-6z,7l
-tower	dr,ter	78015:7m;78223:1;78228:1m;78232:1-4;78259:63-66
+tower	dr,ter|s	78015:7m;78223:1;78228:1m;78232:1-4;78259:63-66
 tower creek		78253:3b-3d
 tower forest		78253:3a-3c
 tower view	rd	78023:2m-2q
@@ -17242,7 +17242,7 @@ town creek	st	78238:1o
 town crest	st	78238:o
 town gate	dr	78238:n-o
 town grove	dr	78238:n
-town oak	dr	78232:h-l
+town oak	dr|s	78232:h-l
 town ville	st	78238:p-q
 townbreeze	st	78238:n-o
 towncliff	cir	78238:o-p
@@ -17304,7 +17304,7 @@ transfer	aly	78204:1
 trappers	rdg	78109:2t
 trappers run	st	78245:7-8
 travertine	ln	78213:1-5
-travis	st,path	78205:1-6;78207:2,9,c-15;78253:3a-3b
+travis	st,path|We	78205:1-6;78207:2,9,c-15;78253:3a-3b
 travois	st	78238:19
 trawalter	rd,ln	78002:3p,46-4j;78252:3j
 trawood		78250:2p
@@ -17314,7 +17314,7 @@ treasure trail	dr	78232:3s
 treaty creek		78255:6s,7w
 treaty oak		78258:7-a
 treble creek		78258:r
-tree	st,vw	78220:1m-1n;78247:3w;78254:2r
+tree	st,vw|n	78220:1m-1n;78247:3w;78254:2r
 tree bend	st	78263:1y-20
 tree crossing	st	78247:3u-3w
 tree fern		78260:h
@@ -17362,7 +17362,7 @@ trilby		78253:8-9
 trill hill		78260:7i
 trillium	ln	78213:1
 trinidad	rd	78112:2l-2m
-trinity	st,pass	78201:g-i,k,m-n;78204:n;78207:1-g,i-m;78212:0-1;78261:p-r,7h-7j
+trinity	st,pass|sn	78201:g-i,k,m-n;78204:n;78207:1-g,i-m;78212:0-1;78261:p-r,7h-7j
 trinity bend		78261:7i-7k
 trinity cross		78260:7k-7m
 trinity falls		78261:q-r
@@ -17443,7 +17443,7 @@ tuna	st	78214:1-2
 tunstall	st	78204:1
 tupelo	ln	78229:10-13
 tupper	ave	78221:1p-1v
-turbo	dr	78216:1-2
+turbo	dr|We	78216:1-2
 turf club		78154:4k
 turf paradise	ln	78015:27
 turfway park		78154:4c-4e
@@ -17537,9 +17537,9 @@ two wood	way	78221:b
 twohig	ave	78210:2-3;78220:2-3,5
 twohill	pass	78247:1g
 twynbridge		78259:0
-tx 1604	loop	78101:7,b-l,q-17;78152:9
+tx 1604	loop|E	78101:7,b-l,q-17;78152:9
 ty terrace	st	78229:1d
-tyler	ave,st	78204:1
+tyler	st,ave	78204:1
 tyler oaks		78023:2k-2l
 tyndall	st	78236:1
 tyne	dr	78222:o-t
@@ -17580,7 +17580,7 @@ upton creek		78260:78-7a
 upton hill		78253:k
 upton park		78253:3b-3h
 upton village		78260:j
-upwood	st,dr	78238:1p
+upwood	dr,st	78238:1p
 urban	loop	78204:5-7;78207:3-4
 urban crest	dr	78209:s-x
 urban hill		78250:24
@@ -17588,10 +17588,10 @@ urbano		78210:1-2
 uresti fields		78109:x
 urrutia	st	78207:1
 ursula	st	78224:2n
-us hwy 181		78112:43-44;78223:2n,2v-2z,31,33-42,44-4h
+us hwy 181	|s	78112:43-44;78223:2n,2v-2z,31,33-42,44-4h
 us hwy 281		78212:x-11;78214:1i-1j,2q-34;78215:l;78221:1i,2x-3r,3y,42-43,45-53,58-5l;78232:48-49;78258:54-55,58-5f,5h-6x,71,73-7d;78260:7d-7h,7j-7l,7o-7v;78264:5m-7d
 us hwy 87		78101:1f,2t-3l,3n-40;78201:b-1a;78204:f;78210:3-7,i-l;78222:m-11,13-1p,1r-1t;78229:1b-2d;78240:2e-2r,30-32;78257:6j,6m-6n;78263:1u-2d,2f-2p,2r
-us hwy 90		78009:45,47;78039:49-4b;78207:f;78220:11;78225:6-a;78227:33-34,46;78237:11-14;78245:a-b,33,38-3k,3m-3q,3t-4a;78252:38-39
+us hwy 90	|w	78009:45,47;78039:49-4b;78207:f;78220:11;78225:6-a;78227:33-34,46;78237:11-14;78245:a-b,33,38-3k,3m-3q,3t-4a;78252:38-39
 us hwy 90 access	rd	78227:1i-28,2a-2f;78237:1a;78245:2h-2v;78252:3i
 usaa	blvd	78240:1c-1f
 utah	st	78210:1-3
@@ -17602,7 +17602,7 @@ utopia	ln,ave,blvd	78154:8,26,29-2b;78222:m-q,18;78223:1-4,6-a,1v;78247:26;78257
 utsa	blvd,dr	78249:1e-1h,1j-1m,1o-1q,1u-20,23-24
 uvalde	st,cir	78210:1-4;78264:6k
 vadalia	st	78228:1
-vado	pl,st	78214:1-2;78221:4
+vado	pl,st|w	78214:1-2;78221:4
 vail	crst	78217:3n
 valdez	ave,pl	78212:1
 vale	dr,pass	78245:2o-2p;78255:61
@@ -17640,7 +17640,7 @@ valley cliff	dr	78250:1p-1q
 valley cove	st	78250:1n
 valley creek		78261:w-x
 valley dale	st	78250:2k-2n
-valley forge	ave,cir	78233:1l-1m,1o-1p,3e-3f
+valley forge	ave,cir|E	78233:1l-1m,1o-1p,3e-3f
 valley garden		78245:37-39
 valley gate	dr	78250:2l
 valley glen		78250:1n
@@ -17666,7 +17666,7 @@ valley star	dr	78224:32-35
 valley stone		78250:1o
 valley trails	st	78250:1w-20,23-2a
 valley tree	st	78250:1p
-valley view	ln,ave	78209:1-4;78217:u-w,2i-2n
+valley view	ln,ave|es	78209:1-4;78217:u-w,2i-2n
 valley villa		78250:2q
 valley vine		78250:1p
 valley way	dr	78250:2l-2m
@@ -17692,7 +17692,7 @@ vanderheck	st	78209:1-2
 vanderhoeven		78209:1-9
 vanderpool	st	78251:2n
 vandewalle		78227:1m-1n
-vandiver	rd	78209:1,4-9,1q-2b
+vandiver	rd|Ns	78209:1,4-9,1q-2b
 vanley	dr	78228:1-2
 vantage	dr,pt	78230:28;78249:1f;78251:2e
 vantage hill		78231:3w-41
@@ -17700,12 +17700,12 @@ vantage view	dr	78228:16
 vaquero	pass	78247:v
 vaquillas	vw	78109:2l
 vardon	way	78248:4r-4v
-vargas	aly,st	78203:1-3
+vargas	st,aly	78203:1-3
 vario	ln	78260:7w
 varrientos	st	78233:3k
 varsity	dr	78228:1
 vassar	ln	78212:1
-vasso	vw,way	78109:2s
+vasso	way,vw	78109:2s
 vaughan	pl	78201:0-1
 vaughns	vw	78260:7i
 vaux hall		78209:0
@@ -17744,7 +17744,7 @@ verano	pkwy	78224:b
 verbena	st,path	78023:33;78240:1h-1n
 verbena hill		78258:2
 verdant	st	78209:1
-verde	dr,rdg	78207:3,7;78240:26-2c;78255:2g-2j,2s;78258:2,d;78259:u;78261:0-1
+verde	dr,rdg|ns	78207:3,7;78240:26-2c;78255:2g-2j,2s;78258:2,d;78259:u;78261:0-1
 verde bluff		78258:2
 verde bnd		78245:37
 verde bosque		78223:12-13
@@ -17769,7 +17769,7 @@ versailles	dr	78219:10
 versant bluff		78015:2f
 versant hills		78015:7s-7u
 vespero	st	78217:16;78233:16-17
-vestal	pl	78221:1-e;78224:f-i
+vestal	pl|We	78221:1-e;78224:f-i
 vfw	blvd	78223:9-a
 vhoories	st	78203:1
 via acuna	st	78263:1v-1x
@@ -17821,7 +17821,7 @@ viking coral		78244:1d-1e
 viking oak		78247:0-1
 viljandi moon		78251:h-j
 villa	dr	78148:1;78239:2b-2d;78254:2q
-villa ann	st,dr	78213:1
+villa ann	dr,st	78213:1
 villa arboles		78228:1-2
 villa barbaro		78259:5v-5w
 villa basilica		78255:4g
@@ -17853,7 +17853,7 @@ villa taranto		78253:3k-3l
 villa toscana		78260:7e-7j
 villa valencia		78258:5u-5w
 villa verde		78230:0
-village	pkwy,dr,vw	78217:2d-2l;78218:1b-1g;78226:c-e;78232:1-2;78240:25-29;78249:3u-3v;78250:1q;78251:l,n-u
+village	pkwy,dr,vw|s	78217:2d-2l;78218:1b-1g;78226:c-e;78232:1-2;78240:25-29;78249:3u-3v;78250:1q;78251:l,n-u
 village arbor		78250:1r
 village basin		78250:2p-2q
 village blacksmith		78255:6m
@@ -17877,7 +17877,7 @@ village way	dr	78218:1d
 village wood		78216:3t
 villamain	rd	78223:2h-2r
 villareal	st	78210:1-4
-villaret	blvd	78221:1-6;78224:7-g
+villaret	blvd|We	78221:1-6;78224:7-g
 ville serene		78253:1-3
 villers st paul		78257:0
 villita	st	78205:1-5
@@ -18023,7 +18023,7 @@ walnut mill		78244:1m-1p
 walnut park	st	78227:8-9
 walnut springs		78148:2h-2i
 walnut trail	dr	78247:4d
-walnut valley	dr,st	78242:1u-1w,1y,20-21
+walnut valley	st,dr	78242:1u-1w,1y,20-21
 walnut vista	dr	78247:1h
 walnut woods	st	78249:18
 walsbrook		78260:k
@@ -18031,7 +18031,7 @@ walsh	st,rd	78212:1;78224:n-r
 walt schirra	st	78219:1e
 walter raleigh		78239:j
 walter t bahl		78234:14
-walters		78202:1-g;78203:1-9;78208:h-m;78210:9-z;78223:10-13
+walters	|sn	78202:1-g;78203:1-9;78208:h-m;78210:9-z;78223:10-13
 walthampton	st	78216:3f-3g
 walton	ave	78225:1-6
 walzem	rd	78218:17-1p,1y;78239:1j,1o-1z;78244:1z-22,26-27
@@ -18052,12 +18052,12 @@ war knife	st	78238:u
 war lodge		78238:1q
 war pony	st	78238:l
 war princess	dr	78238:1q
-warbler	way	78231:1
+warbler	way|s	78231:1
 warbler creek		78255:2h-2i
 ward	ave	78223:1-4
 ward spring		78245:l
 warden	st	78245:a
-ware	blvd	78214:8-a;78221:1-7
+ware	blvd|w	78214:8-a;78221:1-7
 ware seguin	rd	78109:2t-30;78154:30-38,3a-3j
 ware sequin	rd	78219:2s
 warfield	st	78216:39-3c
@@ -18158,12 +18158,12 @@ webbwood	way	78250:1z-20
 webster	st	78214:1-2,4
 wedge		78244:1c
 wedgefield	dr	78239:2i-2l
-wedgewood	dr	78230:5,2v-32;78231:32
+wedgewood	dr|s	78230:5,2v-32;78231:32
 weeping oak	trl,dr	78233:3i-3k
 weeping willow	st	78232:c
 wega	st	78245:v
-weichold	rd	78109:0,13,18,2k-2o,2q-2t
-weidner	rd	78233:0-4,2r-2t,34-3e;78239:2,2o-2t
+weichold	rd|w	78109:0,13,18,2k-2o,2q-2t
+weidner	rd|ns	78233:0-4,2r-2t,34-3e;78239:2,2o-2t
 weigela		78261:74
 weimar	way	78233:i,3a-3b
 weimer	way	78233:3a
@@ -18224,7 +18224,7 @@ wesp	way	78233:0
 west	ave,dr,plz	78201:1-u;78213:d,n,v-1x,28,2d-38,3n;78216:39-3r;78227:1y
 west carolina	st	78210:1
 westbend	dr	78227:5
-westberry	dr	78228:17,1i-1j
+westberry	dr|wns	78228:17,1i-1j
 westbluff	dr	78227:i
 westboro	pl	78229:1z-20
 westbrair		78227:1z-21
@@ -18240,7 +18240,7 @@ westedge	dr	78227:e-i
 westelm	cir,pt	78230:0
 westelm garden		78230:0
 westerleigh		78218:0
-western	trl,vw	78023:2i;78223:3e;78238:w-x;78244:1z;78254:2a,2c
+western	trl,vw|n	78023:2i;78223:3e;78238:w-x;78244:1z;78254:2a,2c
 western cactus		78245:31
 western meadow		78261:6n-6o
 western oak	dr	78023:3p-3q
@@ -18268,14 +18268,14 @@ westlake	dr	78227:1
 westlawn	dr	78227:1w-20
 westleaf	st	78227:8-9
 westlyn	dr	78227:1z-25
-westmar	dr,st	78227:h-i,k-l
+westmar	st,dr	78227:h-i,k-l
 westmark		78259:y-z
 westmill	dr	78245:2,2o
 westminster	ave,ct,cir	78228:1-5;78257:0
 westmont	dr	78227:1
 westmoor	pl,st	78227:l-m
 westmoreland	dr	78213:1-7,9-a
-westoak	rd,dr	78148:5-6;78227:1-4,q
+westoak	dr,rd	78148:5-6;78227:1-4,q
 weston		78251:c
 westover	rd,cir,vw	78209:1-3;78251:q-r
 westover bluff		78251:2r-2t
@@ -18356,7 +18356,7 @@ whisper quill	st	78230:s
 whisper sloe	st	78230:3a
 whisper sound	st	78230:34-38
 whisper spring		78230:b,33-34
-whisper springs	st,dr	78230:b,33-34
+whisper springs	dr,st	78230:b,33-34
 whisper trail	st	78230:38
 whisper valley	st	78230:30-39
 whisper view	st	78230:s-t
@@ -18373,7 +18373,7 @@ whistling duck		78253:3
 whistling wind		78257:6y
 whitby	rd	78240:1m-1w
 whitby tower		78258:c-d
-white	ave,trl	78073:63-65;78214:1-8;78223:9-a
+white	ave,trl|Ew	78073:63-65;78214:1-8;78223:9-a
 white ash	st	78245:3e
 white birch	st	78245:3b-3f
 white bonnet	st	78240:2t-2x
@@ -18400,7 +18400,7 @@ white quail		78250:2f
 white river	dr	78254:3b-3e
 white rock	st	78245:c-d
 white sands	st	78233:32-34
-white star	st,dr	78242:2e
+white star	dr,st	78242:2e
 white tail	dr	78228:s-u
 white tip		78245:35
 whitebrush	dr	78109:14,2c-2d
@@ -18423,7 +18423,7 @@ whitman	ave	78211:0-g
 whitney	ave,cir	78223:3d-3g;78254:2h
 whitney green		78244:16
 whitneys	ct	78260:a
-whittier	st	78210:1-3,5
+whittier	st|Ew	78210:1-3,5
 whittlewood	st	78250:28
 whittney	rdg	78239:1z
 wichita	ct,pass	78225:1;78258:6b-6c
@@ -18442,7 +18442,7 @@ widgeon	ct	78245:2e
 wiggins	pl	78214:1
 wiggins creek		78253:3-4
 wigwam	dr	78238:1q-1t
-wikieup	st,dr	78211:2n-2o
+wikieup	dr,st	78211:2n-2o
 wilborn	dr	78217:r
 wilby	ln	78253:j-k
 wilchester	ln	78220:5
@@ -18508,7 +18508,7 @@ wildrose hill		78230:3d
 wildstone	cir,pl	78232:3u;78254:2l-2m
 wildt	rd	78222:16-18
 wildwind	dr	78239:1n-1o
-wildwood	dr,way,rdg	78148:2z;78201:6-o;78212:1-6;78250:2n-2o
+wildwood	dr,way,rdg|We	78148:2z;78201:6-o;78212:1-6;78250:2n-2o
 wilkerson	rd	78257:1b
 wilkins	ave	78210:1-3
 will cloudsley		78154:3h
@@ -18521,13 +18521,13 @@ william bonney		78254:23-26
 william carey		78253:37-3b
 william classen	dr	78232:1
 william grove		78254:27
-william penn	st,dr	78230:y-11
+william penn	dr,st	78230:y-11
 william rancher	rd	78238:1r-1t
 william travis	st	78238:l
 williams	ave,rd	78201:1-3,h;78234:12
 williamsburg	pl	78201:1-5
 williford	way	78228:1
-willim	ave,st	78209:1
+willim	st,ave	78209:1
 willingham bay		78254:2h
 willis		78223:2-4
 willis ranch		78260:7u-7x
@@ -18577,7 +18577,7 @@ wimbledon	st	78254:2g
 winans	rd	78234:j,14
 wincheap farm		78228:1i
 winchester	rd,way	78209:1-4;78254:2d,2f-2g
-wind	path,trce,ter	78023:3o-3q;78069:3b;78223:1g;78239:1s-1t,2j,2p
+wind	path,trce,ter|s	78023:3o-3q;78069:3b;78223:1g;78239:1s-1t,2j,2p
 wind canyon		78239:1s-1t
 wind cave	st	78232:4f
 wind crown		78239:2j-2k
@@ -18686,13 +18686,13 @@ winnco	dr	78218:0
 winnetka	rd	78229:1
 winneway	dr	78222:19,1b-1j
 winning colors		78248:n
-winnipeg	ave	78225:7-j
+winnipeg	ave|W	78225:7-j
 winridge	dr	78228:1h
 winsford		78239:25-29
 winslow	st	78208:1
 winsome	ln	78224:v
 winsong	dr	78239:1j-1l
-winston	ln,cv	78213:1-2;78260:d-g
+winston	ln,cv|sn	78213:1-2;78260:d-g
 winston oaks		78249:3t
 winter	rdg,ln	78109:1z;78215:1
 winter cherry		78245:1c-1e
@@ -18719,7 +18719,7 @@ winton park	dr	78250:2t
 wisdom	rd,rdg	78002:2y,32-3m,3o,3q-4t;78052:4w-4y;78252:2i-2k
 wiseman	blvd	78251:y-15,19-1a,1e;78253:1j
 wishing lake	dr	78222:t
-wishing oaks	way,st	78233:23
+wishing oaks	st,way	78233:23
 wishing star		78258:6
 wishing well		78258:7;78260:6-7
 wismar	path	78023:2q
@@ -18817,7 +18817,7 @@ woodheather	st	78254:2k-2l
 woodhill		78218:1m-1n
 woodhollow		78218:1m
 woodhull	dr	78214:1-2
-woodlake	pkwy,vw,dr	78109:o,q;78218:20;78229:1-4;78239:1z;78244:1c-1u,1w,22-27
+woodlake	pkwy,vw,dr|e	78109:o,q;78218:20;78229:1-4;78239:1z;78244:1c-1u,1w,22-27
 woodlake center		78244:1o-1q
 woodlake club	dr	78244:1x-1y
 woodland	pkwy,pass	78006:2h-2i;78015:2g-2h;78264:6-8
@@ -18827,7 +18827,7 @@ woodland green		78015:7k-7q
 woodland hills		78250:2m-2p
 woodland pines		78254:2p-2s
 woodlark		78231:3y
-woodlawn	ave,rdg	78201:9-n;78212:1-8;78228:o-11;78259:6e-6j
+woodlawn	ave,rdg|We	78201:9-n;78212:1-8;78228:o-11;78259:6e-6j
 woodley	st	78232:r
 woodlief	st	78212:1-3
 woodline	st,dr	78251:p-t
@@ -18890,7 +18890,7 @@ wren haven		78248:4c
 wren lake		78244:1d
 wrenwood	st	78233:41
 wrexham	hts	78254:2e
-wright	blvd	78148:1-6
+wright	blvd|We	78148:1-6
 wright carpenter		78221:p-y
 wright patterson	st	78233:3d
 wright way	st	78240:1x
@@ -18900,7 +18900,7 @@ wt montgomery		78245:1x;78252:1o-1z,2f,2h-2i,3n
 wurzbach	rd,pkwy	78109:2s;78216:4c;78229:1i-1j,1r-1t,21-2c;78230:2q-33,39-3a;78231:9;78233:1g;78238:v-12,1f-1s;78240:1p-1v,1x-20,2d-2n
 wurzbach access	rd	78240:1w
 wuthering heights	st	78254:2j-2k
-ww white	rd	78219:1-9;78220:5-i;78222:j-19,1z-27,2c-2m;78223:2c-2r;78233:1k;78234:z
+ww white	rd|Sn	78219:1-9;78220:5-i;78222:j-19,1z-27,2c-2m;78223:2c-2r;78233:1k;78234:z
 wyanoke	dr	78209:1-2
 wyckham rise	st	78209:1
 wycliff	dr	78220:1a-1e
@@ -18956,7 +18956,7 @@ yorkshire	pl,ct	78210:0-4;78249:18
 yorktown	dr	78230:w-x
 yosemite	dr,cv	78232:1-4;78251:2n
 yosemite oaks	cir	78213:f
-young	ave,blvd	78148:1;78214:1-4
+young	ave,blvd|ew	78148:1;78214:1-4
 young bear	st	78242:2e
 young oak	dr	78112:1c
 yount	cir	78236:i
@@ -18968,15 +18968,15 @@ yukon	blvd	78221:2-5
 yukon straight		78261:x
 yuma	st	78211:1-2
 yvonne	ave	78211:1
-zabra	st,dr	78227:1-5
+zabra	dr,st	78227:1-5
 zacatecas		78253:3b
 zachry	dr	78228:1-9
 zagato	ln	78257:66
 zambrano	rd	78209:1-3
 zangs	dr	78238:1m-1o
 zapata	st	78210:1
-zarzamora	st	78201:g-v;78207:1-q;78211:19-1u,3l;78224:1v-2p,2s-3l;78225:r-18
-zavalla	st	78204:1-2
+zarzamora	st|Sn	78201:g-v;78207:1-q;78211:19-1u,3l;78224:1v-2p,2s-3l;78225:r-18
+zavalla	st|ew	78204:1-2
 zebra dale		78253:49
 zebulon	dr	78240:2l
 zenia	ln,cir	78237:11;78260:b

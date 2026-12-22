@@ -56,6 +56,7 @@ input.look { background: var(--yellow); border-color: #a67c00; }
 .tabs button[aria-pressed=true] { background: var(--green); color: #fff; }
 .rowpic .rest { display: none; }
 .maybe { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; font-size: 18px; color: var(--soft); }
+.one-date + .maybe { margin: 0 0 20px; }
 .maybe button { font-size: 18px; padding: 8px 14px; min-height: 44px; }
 .sums { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: var(--green); color: #fff; border-radius: 18px; padding: 20px 8px; margin: 0 0 8px; }
 .sums div { display: flex; flex-direction: column; justify-content: space-between; padding: 0 14px; border-left: 1px solid #ffffff55; }

@@ -106,8 +106,8 @@
   async function readAddress(l, { plan, places }, zips, index) {
     const { views, starts } = await study(l, plan, index);
     if (!places) return shown(Words.settle(starts, views, plan, Words.SET));
-    const r = Places.settle(places, Words.suggest(starts, plan, Words.SET), views, zips, Words.SET);
-    return { ...shown(r), zips: r.zips };
+    const options = Words.suggest(starts, plan, Words.SET), hold = near => { const r = Places.settle(places, options, views, zips, Words.SET, near); return { ...shown(r), street: r.street, zips: r.zips }; };
+    return { ...hold(null), again: hold };
   }
 
   // Says quickly whether a picture is good enough, before the slow reading starts.
@@ -165,12 +165,20 @@
     const known = streets.places ? Reader.zipChances(out.rows.map(r => r.zipSteps), [...streets.places.size.keys()]) : [];
     done = 0;
     for (const [row, l] of places) {
-      const r = row.address = await readAddress(l, streets, known[out.rows.indexOf(row)] || new Map(), reader.index);
-      row.zipHint = r.zips && r.zips.size ? { zips: r.zips, sure: r.sure } : null;
+      row.address = await readAddress(l, streets, known[out.rows.indexOf(row)] || new Map(), reader.index);
       if (progress) progress(0.7 + 0.3 * ++done / places.length);
     }
-    const wide = Cells.dateStrips(page, 48), close = Cells.dateStrips(page, 48, true), qs = [];
-    for (const r of readers) for (const s of [...wide, ...close]) qs.push(await r.probs(s));
+    // Neighbours tend to come together, so the streets read clearly on these sheets help with the doubtful ones.
+    const near = engine.near || (engine.near = Object.assign(new Map(), { all: 0 }));
+    for (const [{ address: a }] of places) if (a.street && a.sure > 0.8) { near.set(a.street, (near.get(a.street) || 0) + 1); near.all++; }
+    for (const [row] of places) {
+      if (near.all && row.address.again && row.address.sure < 0.9) row.address = row.address.again(near);
+      const { again, zips, street, ...a } = row.address;
+      row.address = a; row.zipHint = zips && zips.size ? { zips, sure: a.sure } : null;
+    }
+    // The large reader is much the better one at dates.
+    const qs = [];
+    for (const s of [...Cells.dateStrips(page, 48), ...Cells.dateStrips(page, 48, true)]) qs.push(await readers[1].probs(s));
     out.date = reader.date(qs, today);
     out.datePhoto = datePhoto(page);
     return out;

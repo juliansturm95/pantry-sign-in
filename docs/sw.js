@@ -1,5 +1,5 @@
 // Keeps a copy of the app itself (never the pictures or names) so it opens without internet.
-const NAME = 'pantry-3';
+const NAME = 'pantry-4';
 const FILES = ['./', 'index.html', 'style.css', 'core.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'words.js', 'places.js', 'sheet.js', 'app.js', 'worker.js', 'manifest.json', 'icon.png',
   'vendor/ort.wasm.min.js', 'vendor/ort-wasm-simd.wasm', 'model/words.txt', 'model/second.txt', 'model/figures.txt', 'model/letters.txt',
   'lists/first.txt', 'lists/last.txt', 'lists/areas.txt', 'lists/streets.txt'];

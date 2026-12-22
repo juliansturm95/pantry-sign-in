@@ -1,12 +1,12 @@
 11th	rd	38109:1a-1b
 12th	rd	38109:1a-1b,1d-1f
 1st	ave,rd,cv	38053:1c-1d,1o-1p;38109:1-2;38134:i
-2nd	st,ave,cv	38018:2d;38053:1b-1e;38101:5-7;38103:0-7;38126:5-6;38134:i;38138:22-23
+2nd	st,ave,cv|S	38018:2d;38053:1b-1e;38101:5-7;38103:0-7;38126:5-6;38134:i;38138:22-23
 2nd northside	dr	38127:15
-3rd	st,rd,ave	38053:3-4,1e-1f;38101:5;38103:0-5;38105:1-5;38106:5,7-g;38107:4-a;38109:h-1n;38126:0,3-7;38134:1m;38135:1z-23
-4th	st,ave	38103:0-1;38105:1-2,4-5;38107:2,5-7,9;38109:1b;38126:0-b;38135:21-23
-5th	st,aly,ave	38053:24;38105:4-6;38107:6-8;38109:1b-1c;38126:6-7
-6th	st	38105:4-6;38107:6-7,9-b
+3rd	st,rd,ave|Sn	38053:3-4,1e-1f;38101:5;38103:0-5;38105:1-5;38106:5,7-g;38107:4-a;38109:h-1n;38126:0,3-7;38134:1m;38135:1z-23
+4th	st,ave|sn	38103:0-1;38105:1-2,4-5;38107:2,5-7,9;38109:1b;38126:0-b;38135:21-23
+5th	st,aly,ave|Ns	38053:24;38105:4-6;38107:6-8;38109:1b-1c;38126:6-7
+6th	st|N	38105:4-6;38107:6-7,9-b
 7th	rd	38135:1w-1z
 8th	rd	38109:1a-1g;38135:1x-1y
 9th	rd	38109:19
@@ -80,7 +80,7 @@ adrianne	pl	38133:21-23
 adrick	rd,cv	38128:x-y,15
 adryon	cv	38139:p
 advantage	cv	38141:1j-1n
-advantage way	dr	38128:11-12
+advantage way	dr|ns	38128:11-12
 adventure	cv	38002:1f
 afterglow	cv	38018:2d-2e
 afternoon	ln	38141:1p-1q
@@ -119,7 +119,7 @@ albright	dr	38135:1c
 alcorn	ave	38112:t
 alcott	cv	38125:18
 alcove	ln	38016:2k
-alcy	rd	38106:8-f;38109:3-6;38114:f-o,q-r
+alcy	rd|Ew	38106:8-f;38109:3-6;38114:f-o,q-r
 alcy manor	ln	38114:n-o
 alcy park	ln	38114:n-o
 alden	rd	38116:a-b
@@ -144,7 +144,7 @@ algiers	dr	38116:1g-1h
 alibi	dr,ct	38115:11,1r
 alice	ave,dr	38106:5-b;38109:13-18
 alice ann	dr	38128:15-16
-alicia	dr	38112:0-1
+alicia	dr|Ns	38112:0-1
 alida	ave	38106:6-8
 alidar	pl	38016:d
 aline	rd	38127:17-19
@@ -170,7 +170,7 @@ allison	ave,cv	38112:u-w;38122:4,12-14
 allrand	rd	38118:1b-1c
 allshore	st	38118:t-u
 alma	st,dr	38107:7-9;38127:11-12
-almadale	ct,pl	38017:j-k;38139:j-k,2r
+almadale	ct,pl|wne	38017:j-k;38139:j-k,2r
 almadale farms	pkwy	38017:i-j
 almadale lake	dr	38017:i
 almo	ave	38118:16-1b
@@ -183,7 +183,7 @@ alpena	ave	38127:r-s
 alpine	ave	38108:13-14;38128:14
 alps	rd	38128:15-16
 alrose	ave	38117:1c-1f
-alston	ave	38106:1-3;38126:2-8
+alston	ave|ew	38106:1-3;38126:2-8
 alta	rd	38109:t-y
 alta vista	ave	38127:d-u
 althea	ln	38017:4-5
@@ -196,7 +196,7 @@ altruria creek	ct	38135:1t
 alumni	st	38111:10-11;38152:10
 alvin	ave	38114:q-s
 alydar	dr	38017:d-e
-amanda	cir,st	38117:2-3;38128:14-16
+amanda	cir,st|nes	38117:2-3;38128:14-16
 amanda oaks	cir	38141:18-1a,1r
 amarillo	st	38114:e-g
 ambassador	ln	38002:1h,3b
@@ -217,14 +217,14 @@ amberwood	dr,cv	38141:1s-1t
 amboy	rd	38117:19-1d
 ambrose	rd	38116:f-16
 amelia	cv	38017:2-3
-american	way	38115:o,1d-1g;38118:y-1g
+american	way|n	38115:o,1d-1g;38118:y-1g
 american way	dr	38118:q-r
 amersham	dr	38119:1u-1x
 ames	cv	38134:1t
 amesbury	st	38135:y-z
 amethyst	cv	38127:m
 amey	rd	38109:1b-1c
-amherst	rd,cv,st	38053:14-17,1p-1r;38106:m-n
+amherst	rd,cv,st|s	38053:14-17,1p-1r;38106:m-n
 amido	ave	38114:g,j
 amity	ave	38108:j-k
 amos	st	38028:b,37-39
@@ -257,7 +257,7 @@ andy way	ln	38128:y-z
 angarath	dr	38125:17
 angel	ave	38122:18-19
 angel crest	cir	38016:m
-angela	rd	38117:1e-1g;38120:1g-1l
+angela	rd|sn	38117:1e-1g;38120:1g-1l
 angelace	dr,cv	38135:13-15,1j
 angelin	dr	38135:x-z
 angelina	pl	38122:8
@@ -335,7 +335,7 @@ appling oaks	cir,dr	38016:h-j,22
 appling rain	dr	38016:21-22
 appling ridge	dr	38018:21
 appling walk	ln	38016:e-f
-applingwood	cv	38016:e-f
+applingwood	cv|ns	38016:e-f
 apricot	cv	38115:12
 april	cv	38109:1e-1f
 april forest	dr,cv	38141:1i-1j
@@ -361,7 +361,7 @@ arborgreen	cv	38133:p
 arborvalley	ln	38119:s
 arborwood	dr	38115:1q-1r
 arcadia	st	38119:f-h
-arcadian	cir	38103:0
+arcadian	cir|sn	38103:0
 arcaro	way	38018:4
 archer	cv,dr	38109:14-15
 archie	dr	38127:7-8
@@ -371,7 +371,7 @@ arctic	cv	38053:1q
 arden	st	38112:g
 arden landing	cv,dr	38139:j-k
 arden meadows	dr	38139:2h-2i
-arden oaks	dr	38139:j-k
+arden oaks	dr|we	38139:j-k
 arden walk	ln	38138:j
 arden woods	cv	38002:3i
 ardent	rd,cv	38118:y,11-12
@@ -404,7 +404,7 @@ armour	rd,cv	38053:20-21,24-2o
 armour woods	cv	38053:20-21
 arms	ave	38128:1b-1d
 armscote	pl	38016:2b
-armstrong	rd,ave	38109:0-1;38115:1t
+armstrong	rd,ave|ew	38109:0-1;38115:1t
 arnett	rd	38108:v-w
 arnette	pl	38053:1u-1v
 arnold	rd,pl,cv	38118:t,w-12,18;38126:a-b
@@ -447,15 +447,15 @@ ashcraft	cir	38017:l
 ashcroft	dr,cv	38125:1a-1d,2c
 ashfarm	way	38017:a,2w-2x
 ashford	rd	38109:y-z
-ashglen	cir,cv	38017:1a,2x
+ashglen	cir,cv|swen	38017:1a,2x
 ashland	st	38105:1-4;38127:w-x
 ashland grove	st	38002:1d-1e
 ashlar	ln	38118:18-19
-ashlawn	rd,cv	38112:0-o
+ashlawn	rd,cv|ns	38112:0-o
 ashlee farm	rd	38016:26-28
 ashley	sq,dr,rd	38002:1n-1z;38017:3-4;38120:1j-1l
 ashley creek	ln	38016:f
-ashley glen	cir	38018:5-6,2d-2e
+ashley glen	cir|nsew	38018:5-6,2d-2e
 ashley hall	ct	38017:2
 ashley nicole	cv	38016:a,2x
 ashley oaks	dr	38125:20-22
@@ -471,7 +471,7 @@ ashview	cv	38118:13-14
 ashville	dr	38127:d-e
 ashwood	st,cv	38118:t-w,14
 ashworth	rd,cv	38118:u;38138:23-24
-askersund	cv	38018:2c-2d
+askersund	cv|we	38018:2c-2d
 aspen	ave,cv	38053:1n;38128:1b-1c
 aspen glade	cv	38016:s
 aspen green	cv	38016:g-h
@@ -512,10 +512,10 @@ auburn leaf	dr	38017:d
 auburn oaks	dr	38028:d
 auburn tree	cv	38134:j
 auburn woods	dr,cv	38017:b-f,3e
-auburndale	st,pl	38104:0-1;38107:6-9;38112:1-2
+auburndale	st,pl|Ns	38104:0-1;38107:6-9;38112:1-2
 auction	ave	38105:5
 audie	dr	38109:12
-audrey	cv,rd	38109:1f;38127:u
+audrey	cv,rd|s	38109:1f;38127:u
 audubon	dr	38117:8-b
 audubon ridge bend		38135:11-13
 audubon view	cir	38117:1b
@@ -541,7 +541,7 @@ autumn brook	dr	38141:1h-1i
 autumn creek	dr	38016:27-28;38018:25-27
 autumn crest	cv	38125:1x-1y
 autumn evening	ln	38125:1e-1g
-autumn forrest	dr	38125:1g-1h,1z-20
+autumn forrest	dr|s	38125:1g-1h,1z-20
 autumn glade	ln	38016:26-27
 autumn glen	dr,cv	38134:1j-1k
 autumn gold	ln	38119:u-v
@@ -571,10 +571,10 @@ autumnhill	ln,dr	38135:16,1v-1y
 autumnlight	dr	38002:2r
 autumnwood	ave,dr	38115:u-v;38116:1d-1e
 aux arms	dr	38128:14-15
-avalon	st,way	38016:e;38104:0-1;38107:4,6-c;38112:1-5
-avant	ln	38105:5-6
+avalon	st,way|Ns	38016:e;38104:0-1;38107:4,6-c;38112:1-5
+avant	ln|ns	38105:5-6
 avanti	dr	38018:2d
-avenel	cv	38125:v-w
+avenel	cv|ns	38125:v-w
 avent ridge	dr,cv	38017:a,2s-2t
 averbury	dr,cv	38016:2q-2r
 averett	cv,ln	38018:a-b
@@ -607,7 +607,7 @@ baggett	dr	38127:e-f
 bailey	ct,dr	38002:1b-1c;38116:15-16;38118:15-16
 bailey creek	cv	38017:x-y
 bailey station	rd	38017:x-y,12-16
-bailey woods	dr,ln	38017:0,j-k
+bailey woods	dr,ln|ns	38017:0,j-k
 baileys creek	dr	38053:1n-1q
 bainbridge	dr	38119:1u-1x
 baine	ave	38111:g-h,z-10
@@ -624,7 +624,7 @@ bald oak	dr	38141:1t
 baldwin	ave,sq	38117:13-15;38127:h-j
 bale	rd	38016:a,2s
 balfour	st	38127:12-15
-ball	rd	38106:8-b,e-f,o-p;38114:f-n
+ball	rd|nw	38106:8-b,e-f,o-p;38114:f-n
 ballantrace	ct	38134:1t
 ballarat	cv	38018:28
 ballard	dr	38133:x-10
@@ -650,7 +650,7 @@ bannockburn	rd	38128:s-w
 banstead	cv,dr	38016:i
 banyan	ln,cv	38133:y-z,2e
 baptist church	rd	38018:1z-20
-barbara	cir,dr,ln	38028:3-4,b,33-34;38108:8-a;38128:q-r
+barbara	cir,dr,ln|ew	38028:3-4,b,33-34;38108:8-a;38128:q-r
 barbara lynn	dr	38017:8-a
 barbaro	dr	38134:n-o
 barbera	rd	38119:22-23
@@ -677,7 +677,7 @@ barkley gate	dr	38017:2l
 barkley glen	dr	38017:19-1a
 barkley hall	dr	38017:2l-2m
 barkley manor	dr,cv	38017:19-1a,2m
-barksdale	st,cv,ct	38104:0-7,9-a;38107:6-a;38114:7-j
+barksdale	st,cv,ct|Sn	38104:0-7,9-a;38107:6-a;38114:7-j
 barkshire	dr,cv	38141:1b-1f,1t-1u,nn
 barkwood	dr	38109:2-3
 barley	cv	38141:1t-1u
@@ -692,7 +692,7 @@ barnett oaks	ln,cv	38002:2l-2m
 barnsbury	way	38016:j-k
 barnsley	cv	38053:1o
 barnstable	rd,cv	38125:14-15,1z-22
-barnwell	cv	38018:a
+barnwell	cv|n	38018:a
 baroness	dr	38116:h-i
 baronne	way,pl	38117:2,13-14
 baronsmede	cv	38016:j
@@ -744,7 +744,7 @@ basswood	st	38118:t-v
 batchelor	rd	38109:x-10
 bateman	rd	38053:19-1g
 battle	cv	38028:k
-battle creek	dr,cv	38128:q-r;38134:r-s,1e-1g
+battle creek	dr,cv|ew	38128:q-r;38134:r-s,1e-1g
 battle forest	cv	38128:1d
 battleboro	dr	38134:u-v
 battlefield	dr,pl,cv	38125:22;38128:10-11,13-15
@@ -753,7 +753,7 @@ bauman	dr	38108:c-d
 bauxhall	dr	38138:1v
 bavarian	dr	38138:22-23
 baxter	ave,cv	38127:e-f;38133:p
-bay	ln,dr,cv	38053:17-18;38118:u,19-1a;38125:20
+bay	ln,dr,cv|n	38053:17-18;38118:u,19-1a;38125:20
 bay bridge	rd	38002:16
 bay hollow	cv	38125:1z-20
 bay leaf	dr,cv	38118:u-v,19
@@ -783,7 +783,7 @@ bazeberry	rd	38018:0
 bazemore	rd	38018:2b-2i
 beach	st	38106:9;38126:9-b
 beach shore	cv	38125:15-16
-beacon	rd	38109:i-j,13-14
+beacon	rd|w	38109:i-j,13-14
 beacon hill	dr,cv	38127:16-19
 beacon hills	dr	38127:15-16
 beacon park	dr	38134:1k-1l
@@ -793,8 +793,8 @@ beagle	ln,trl,dr	38002:1f-1h,1u-1w;38118:u-v,1a
 beagle creek	cv	38002:1f-1g
 beagle run	ln	38002:1u-1w
 beale	st,cv	38103:0-9
-beamon	cir	38016:j
-bean	aly	38106:0
+beamon	cir|we	38016:j
+bean	aly|we	38106:0
 bear	dr	38118:u-v
 bear creek	cv,ln	38141:16-17
 bear mountain	dr	38119:w
@@ -879,8 +879,8 @@ bellbrook center	dr	38116:s-v
 belldeer	ln	38016:g-h
 belle fleurs	cv	38139:2j
 belle forest	dr	38115:1o-1p
-belle grove	rd,cv	38115:u-w,1o-1p
-belle haven	rd	38109:0-2
+belle grove	rd,cv|ns	38115:u-w,1o-1p
+belle haven	rd|ew	38109:0-2
 belle manor	dr	38002:b,38
 belle meade	ln,cv	38117:1-3,15-16
 belle oak	rd	38115:1n-1o
@@ -890,30 +890,30 @@ belle trees	dr	38016:f-g
 belle watley	ln,cv	38017:5-7
 belleair	dr	38104:0
 belleau	st	38127:10-12
-belledeer	dr,cv	38016:g-h,2h
+belledeer	dr,cv|w	38016:g-h,2h
 bellehurst	dr,cv	38016:2h-2j
-bellevue	blvd,trce,pkwy	38016:1x-1y,28;38104:0-8;38105:2-5;38106:1,9-d,i-j;38107:5-9,b-h;38136:j
+bellevue	blvd,trce,pkwy|ns	38016:1x-1y,28;38104:0-8;38105:2-5;38106:1,9-d,i-j;38107:5-9,b-h;38136:j
 bellevue grove	cv	38016:g-h
 bellewood	cv	38017:a-b
 bellmont	cv	38134:w-x
 bellville	dr	38138:20-22
 bellwood	dr,cv	38128:y-10
 belmar	st	38106:j-k
-belmont	cir,dr	38108:g-i,n-o;38135:1r-1t
+belmont	cir,dr|we	38108:g-i,n-o;38135:1r-1t
 belmont run	cv	38125:24-25
 belover	dr	38127:k-l
 belsfield	rd,cv	38119:v,1y-1z
 belt line	st,cv	38111:4-6,p-q
-belvedere	blvd,ct	38104:0-7,g-h;38107:6-b;38108:b-c
-belz	blvd	38109:0-3
+belvedere	blvd,ct|ns	38104:0-7,g-h;38107:6-b;38108:b-c
+belz	blvd|Ew	38109:0-3
 ben avon	way	38111:2-3
 ben bow	dr	38116:0,x-z
 ben venue	cv	38118:13
 bena	cv	38016:n
 benadine	pl	38115:1l-1m
 benchmark	dr	38018:a-b
-bend	dr	38016:j-k
-bendel	cir	38117:0-1,1f-1g
+bend	dr|S	38016:j-k
+bendel	cir|Ws	38117:0-1,1f-1g
 bender	rd	38116:g-1b
 bendigo	dr	38018:2-3
 bending	trl	38002:1d
@@ -961,11 +961,11 @@ berclair	rd	38117:3-4;38122:5-d
 berea	rd	38109:w-y
 beretta	rd	38133:y-z
 bergen	dr,cv	38018:2b-2c
-beringer	dr	38018:e-f,1x-1z
+beringer	dr|s	38018:e-f,1x-1z
 berkeley	ave,sq	38108:l-m;38120:4-5
 berkley woods	dr	38125:18
-berkshire	ave,cv	38018:3;38108:g-h,12-14;38128:15-17
-berlinwood	cv,dr	38133:11-12,2f-2g
+berkshire	ave,cv|sn	38018:3;38108:g-h,12-14;38128:15-17
+berlinwood	cv,dr|ns	38133:11-12,2f-2g
 bermuda run		38116:k-l
 bernadette	cv	38002:b,33-34
 bernadine	dr	38116:13-14
@@ -983,7 +983,7 @@ berrybrook	rd,cv	38115:14-15
 berrydale	ave	38118:1b-1c
 berryfield	cv	38017:0-1
 berryhill	rd	38016:c-s,2k;38018:c-e
-berrypick	ln	38141:18-1a,1p-1r
+berrypick	ln|s	38141:18-1a,1p-1r
 berrywood	ave	38118:14-15
 berta	rd,cv	38109:5,19-1g
 bertha	ave	38106:2-3
@@ -1012,11 +1012,11 @@ bevy ridge	ln	38125:23
 bey	st	38114:7
 bickford	ave	38107:1-3
 biddlesdon	ln	38125:19
-big bend	dr	38116:j-l,z-11
+big bend	dr|Wn	38116:j-l,z-11
 big chimney	dr	38141:17-18
 big creek	cv	38135:1r
 big creek church	rd	38053:15-1x
-big creek view	cir	38053:m,1p-1q
+big creek view	cir|wen	38053:m,1p-1q
 big orange	rd	38018:a-e
 big springs	ln	38133:y
 big tree	cv	38128:z
@@ -1033,11 +1033,11 @@ billy bryant	rd	38017:6-b
 billy cross	dr	38138:s-t
 billy maher	rd	38134:s;38135:y,10-1c
 biloxi	ave,cv	38053:18-1d,25-27
-bilrae	cir,pl	38053:1c-1e
+bilrae	cir,pl|sn	38053:1c-1e
 biltmore	st	38122:a-b
-bingham	st	38108:7-a;38112:0-7
+bingham	st|Ns	38108:7-a;38112:0-7
 birch	st	38108:8-9
-birch bend	rd,sq	38116:e,y-z
+birch bend	rd,sq|n	38116:e,y-z
 birch creek	cv	38016:29
 birch fork	dr	38115:13
 birch glen	dr	38115:13-14
@@ -1072,7 +1072,7 @@ birkhill	cv	38139:i
 birmingham	ln	38125:17-18
 birnam wood	dr,cv	38138:o-p,27
 birthstone	ave,cv	38109:5-8
-biscayne	rd	38109:0-2
+biscayne	rd|Ew	38109:0-2
 biscoe	ave	38122:1c-1e
 bishop dale	dr,cv	38141:1n-1o
 bishop dozier	dr	38016:2x-2y
@@ -1090,7 +1090,7 @@ bison	st,cv	38109:10-12
 bitter bush	ln	38002:b,38
 bitter creek	dr,cv	38127:8,1f-1h
 bittersweet	dr	38125:13
-bixby	pl	38138:25
+bixby	pl|Sn	38138:25
 black	rd	38117:1c-1e
 black bass	cv	38109:d-e
 black bay	cv	38128:z
@@ -1187,7 +1187,7 @@ blueridge	dr	38134:1f-1g
 blues	blvd	38115:1t
 blueslate	cv	38133:z
 bluestem	cv	38002:2r
-bluff	rd,pt	38053:23-2d;38117:b;38135:11-12
+bluff	rd,pt|ns	38053:23-2d;38117:b;38135:11-12
 bluff ridge	cv	38018:3-4
 bluff springs	cv,dr	38002:1e-1f
 bluff view	cv	38018:2a
@@ -1206,7 +1206,7 @@ bobwhite	cv	38128:z
 bobwood	dr	38138:28
 bocage	cv	38103:c-d
 bodedo	rd	38133:2d
-bodley	ave	38106:4-9;38109:0-5
+bodley	ave|Ew	38106:4-9;38109:0-5
 bodman	pl	38002:1n
 boeingshire	dr,st,cv	38116:y-11,15-1f
 bogart	st	38116:19-1a
@@ -1217,7 +1217,7 @@ bolling brook	cv	38138:1w-1x
 bolton	way	38053:25
 bolton bottom	rd	38053:1n
 bolton estates	rd	38053:2l-2n
-bolton heights	cv	38002:1z-21
+bolton heights	cv|sn	38002:1z-21
 boltwood	ln	38017:2k-2l
 bomprezzi	rd	38002:17-18
 bon air	st	38112:5-6
@@ -1283,7 +1283,7 @@ boxborough	cv	38119:1x-1y
 boxdale	st,cv	38118:u-z
 boxer	dr	38053:19
 boxford	ln	38016:o-p
-boxtown	rd	38109:g-12
+boxtown	rd|e	38109:g-12
 boxwood	st	38108:d-g
 boxwood green	ln	38117:16
 boyce	rd,ave	38111:15-17;38117:17-1a
@@ -1356,7 +1356,7 @@ brattonwood	cv	38135:1w-1x
 bravo	rd	38017:5,3g-3j
 braxton	ln,ct	38115:1o-1p
 bray	cv	38017:c
-bray park	dr	38017:c-d
+bray park	dr|ew	38017:c-d
 bray station	rd	38017:0-a,c-e
 braycliff	ave,cv	38109:3-4
 braycrest	cv	38128:y-z
@@ -1401,7 +1401,7 @@ brenton	ave	38120:1g-1i
 brentridge	dr	38018:21-22
 brents walk	cv	38028:o
 brentway	dr	38118:18
-brentwood	cir,pl	38111:6-7,s;38134:h-i
+brentwood	cir,pl|swe	38111:6-7,s;38134:h-i
 brer bear	cv	38018:2d
 brer fox	cv	38018:2d-2e
 brer rabbit	cv	38018:2d-2e
@@ -1415,7 +1415,7 @@ brian	cv	38114:o-p
 brian casey	cv	38133:20-21
 brian ridge	rd	38002:1e-1f
 brianway	dr	38118:18
-briar	dr,cv,pl	38016:j-k;38115:12;38116:e-f
+briar	dr,cv,pl|W	38016:j-k;38115:12;38116:e-f
 briar creek	dr,cv	38139:2b-2c
 briar manor	ln	38135:w-x
 briar patch	ln	38115:1r
@@ -1432,7 +1432,7 @@ briargrove	dr	38128:10
 briarhill	dr	38135:1w-1x,qx
 briarly	ln	38135:u-v
 briarmeadows	dr	38120:1v-1w
-briarpark	dr,loop	38116:x-z
+briarpark	dr,loop|we	38116:x-z
 briarway	rd,cv	38115:14,1s
 briarwind	dr,cv	38002:1e-1f,26-27
 briarwood	dr,cv	38018:2g;38111:b-e
@@ -1444,7 +1444,7 @@ bricknell	cv	38128:12
 brickwood	ln	38128:17-18
 bridal	ln,cv	38002:b,1l,3a-3b
 bridelwreath	dr	38125:23-24
-bridge	dr,ln	38017:e-f;38125:17-18;38138:1v-1w;38139:k-l,2j-2l
+bridge	dr,ln|en	38017:e-f;38125:17-18;38138:1v-1w;38139:k-l,2j-2l
 bridge creek	dr	38016:2b-2c
 bridge forest	dr	38138:2h-2i
 bridge meadow	cv,ln	38125:1i
@@ -1466,7 +1466,7 @@ bridle path	dr	38134:1n-1o
 bridlewood	ln	38016:2g-2i
 brief	rd	38002:1f-1h
 brier harbor	cv	38016:2h
-brierbrook	rd	38138:d-m
+brierbrook	rd|w	38138:d-m
 briercrest	ln	38127:e
 brierdale	ave,dr	38120:1m-1n;38125:1i-1j
 brierfield	ave	38120:1m-1n
@@ -1481,7 +1481,7 @@ bright	cv	38134:v
 bright ridge	cv	38115:x
 bright star	ln,cv	38134:w,1t-1v
 brightleaf	pl	38016:2a
-brighton	rd,cv,pl	38117:4-5;38128:k-l,11-14
+brighton	rd,cv,pl|s	38117:4-5;38128:k-l,11-14
 brightside	st	38126:4-6
 brightwood	dr,cv	38016:1w-1y;38018:1w-1y;38134:1q-1s
 brigidier	st	38116:1a-1b
@@ -1517,7 +1517,7 @@ broad oaks	ave	38116:l-m
 broadford	dr	38125:29-2a
 broadleaf	cv	38125:24
 broadmoor	st	38111:c-d
-broadstone	ln,cv	38016:d
+broadstone	cv,ln	38016:d
 broadway	rd,st	38002:14-1a;38029:16;38133:w-12;38135:z-15
 brockcliff	cv	38128:y-z
 brockcrest	st,cv	38128:x-18
@@ -1551,7 +1551,7 @@ brooke	cir	38139:2q-2r
 brooke edge	ln	38017:x-y
 brookfield	rd	38119:9-d
 brookgreen	dr	38116:h-i
-brookhaven	cir	38117:6-8
+brookhaven	cir|we	38117:6-8
 brookhill	ln	38135:15-16
 brookins	st	38108:e-h
 brooklawn	dr	38018:2b
@@ -1559,7 +1559,7 @@ brookline	rd,cv	38128:k-l;38138:f
 brooklyn	ave	38114:m-o
 brookmeade	st	38127:v-13
 brookmere	dr	38017:6
-brooks	rd,aly	38109:0-4,l-m;38116:5-m,40;38132:m-n
+brooks	rd,aly|Ew	38109:0-4,l-m;38116:5-m,40;38132:m-n
 brooks bend	rd	38017:j
 brooks bluff	cv	38017:j-k
 brooks branch	rd	38002:1a-1c
@@ -1577,7 +1577,7 @@ brookwater	cv,ln	38125:1g-1h,24
 brookway	st	38109:15-16
 brookwood	cv	38117:1d-1e
 brooxie	cv	38138:28
-brother	blvd	38133:t-y,25-29
+brother	blvd|n	38133:t-y,25-29
 brotherwood	cv	38017:o-p
 brower	st	38111:7-d
 browley	rd	38109:i-k
@@ -1611,7 +1611,7 @@ bryan	st	38108:c-g
 bryan station	rd	38018:1y-1z
 brydon	dr	38134:1f
 bryn manor	ln	38139:2a-2b
-bryn mawr	cir,cv	38138:g-i
+bryn mawr	cir,cv|e	38138:g-i
 bryndale	ave	38118:1c-1f
 brynhurst	pl	38016:l
 bryson	cv	38128:12
@@ -1643,7 +1643,7 @@ buffalo	rd	38109:z-11
 buffalo springs	ln	38135:1q-1r
 buffer	dr	38128:19-1a
 buford	ave	38053:1c-1d
-buford ellington	dr	38111:9-a,15-16
+buford ellington	dr|sewn	38111:9-a,15-16
 builders	way	38109:0
 bull creek	ln	38017:c-d
 bullington	ave	38106:2-4,6-9
@@ -1654,7 +1654,7 @@ bur oak	dr	38118:v-w,18
 burbank	rd	38118:1a-1c
 burdan	cv	38118:11
 burdette	ave	38127:5-6
-burdock	ave	38106:2;38109:0,2-3
+burdock	ave|We	38106:2;38109:0,2-3
 burfordi	ln	38138:l-m
 burgess	dr,cv	38118:w-y,1c
 burgundy	rd	38111:16-17
@@ -1668,7 +1668,7 @@ burlingate	dr	38016:l-m
 burlington	cir	38127:4-6
 burloe	ln,cv	38133:x-y,20
 burma	rd	38106:3-4
-burnette	pl,cv	38141:17-18,1k-1l
+burnette	pl,cv|e	38141:17-18,1k-1l
 burnham	ave,cv	38127:i-l
 burning tree	ln,cv	38125:2a-2c
 burns	ave	38114:o-r
@@ -1693,8 +1693,8 @@ bushrod	cv	38017:2r-2s
 business	dr	38125:11-12
 buster	rd	38118:v-w
 busy	cv,st	38125:1c-1d,27
-butler	ave	38103:0-2;38126:2-4
-butler woods	cv	38126:3-4
+butler	ave|Ew	38103:0-2;38126:2-4
+butler woods	cv|Ns	38126:3-4
 butterfly	dr	38133:1z-20
 butterfly view	ln	38133:2c-2d
 buttermilk	dr,cv	38125:1b-1c
@@ -1704,16 +1704,16 @@ buttonwood	cv	38139:2d
 buxbriar	ave	38120:1k-1l
 buxton	rd	38116:f-i
 buxway	dr	38118:18
-byfield	dr	38109:0-1
-byhalia	rd	38017:0-i
+byfield	dr|We	38109:0-1
+byhalia	rd|Sn	38017:0-i
 byrd	ave	38114:q-s
 byre hollow	cv	38018:2a
 byrn	rd	38132:m-n
 byron	dr,rd,cv	38109:1-6,17-18;38122:1c-1e
 c	st	38018:b;38053:0,26-27
 c d smith	rd	38125:2b-2f;38138:27-2h
-cabana	cir	38107:9-a,j-l
-cabernet	cv	38141:1t
+cabana	cir|ens	38107:9-a,j-l
+cabernet	cv|ew	38141:1t
 cable	ave	38114:m-o
 cabot	ct,dr	38103:0,6;38118:11
 cades	cv	38125:22
@@ -1732,9 +1732,9 @@ calebs	ln	38018:20
 caledon	cv	38119:1v
 caledonian	rd	38119:u-v
 calgary	cv,pl	38125:1b
-calhoun	ave	38103:0-2;38126:2-4
+calhoun	ave|Ew	38103:0-2;38126:2-4
 caliber	dr	38016:2l-2m
-california	ave	38106:0
+california	ave|We	38106:0
 california terrace	dr	38122:11
 calkins	rd,cv	38139:n-r,2g
 calkins creek	cv	38139:r
@@ -1758,7 +1758,7 @@ calvert	ave	38108:o-p,s-v
 calvin	rd	38109:8-9
 calvin creek	dr	38002:c,3e
 calypso	ct	38118:17-18
-camberley	cir,ct	38119:i,1r-1s
+camberley	cir,ct|we	38119:i,1r-1s
 cambracrest	ln,cv	38002:3i-3k
 cambrain	dr,cv	38134:a-b
 cambramill	dr	38002:1r-1s
@@ -1773,7 +1773,7 @@ camelot	ave,ln,cv	38118:v,13-16
 cameo	ave	38128:1b-1c
 cameron	st	38106:d-g
 cameron ridge	trl	38016:a,2r-2t
-camilla	st	38104:0-7
+camilla	st|Sn	38104:0-7
 camille	way	38016:g-h
 camp john	cv,rd	38053:1v-1w
 campaldino	ave	38018:2g-2h
@@ -1795,7 +1795,7 @@ canberra	ln	38016:f
 candace	dr	38116:7-8
 candi	cv	38125:21
 candle ridge	dr,cv	38016:h-i
-candlelight	dr	38109:15-17
+candlelight	dr|We	38109:15-17
 candlewood	cv	38119:1r-1s
 candlewyck	cir	38114:m-n,s
 candy apple	cv	38119:24-25
@@ -1812,7 +1812,7 @@ canisbay	rd	38128:v-x,8w
 canna hill	dr,cv,ct	38135:14-16,1u-1w
 canney creek	dr	38053:n
 canning	cv	38119:t
-cannon	st,ave,cv	38016:k;38017:1-2;38106:b-d
+cannon	st,ave,cv|w	38016:k;38017:1-2;38106:b-d
 cannondale	cv	38119:1x-1y
 canon gate	cv	38138:23
 canopy	ln	38016:f
@@ -1860,7 +1860,7 @@ carisbrooke	dr	38017:k-l
 carissa holly	ct	38115:1s
 carla	ln	38135:13
 carlock	cv	38118:z-10
-carlos	rd	38117:0-1
+carlos	rd|We	38117:0-1
 carlsbad	rd	38016:a,2s
 carlton	rd	38106:b-f
 carlton ridge	dr	38016:c-f;38018:c
@@ -1882,7 +1882,7 @@ carol	dr	38116:c-g
 carol ann	cv	38127:8
 carol elaine	cir	38133:26-27
 carol trace	rd,walk	38115:r,1j-1k
-carolina	ave	38103:0;38126:1-4
+carolina	ave|E	38103:0;38126:1-4
 caroline	cv	38017:6
 carolot	ln,cv	38135:1p-1t
 carolton	cv	38017:2
@@ -1979,7 +1979,7 @@ cazassa	rd	38116:w-12
 cecil	dr,ave	38108:14-15;38116:14-15
 cecilia	dr	38117:1-4
 cedar	ave,dr,rd	38028:b,32-33;38107:1-2;38119:t-v;38135:1z-21
-cedar bark	cv	38128:18-19
+cedar bark	cv|ns	38128:18-19
 cedar bay	dr	38053:1l-1m
 cedar bend	cv	38018:2b
 cedar bluff	dr	38127:1g-1i
@@ -2013,7 +2013,7 @@ cedar pine	dr	38128:1a
 cedar point	rd	38002:14-16
 cedar post	cv	38017:2-3
 cedar reach	cv	38016:2h
-cedar ridge	dr,cv,ln	38053:1a-1b;38118:1f-1h;38128:18-19;38138:o-q,28;38654:1h-1n
+cedar ridge	dr,cv,ln|n	38053:1a-1b;38118:1f-1h;38128:18-19;38138:o-q,28;38654:1h-1n
 cedar rose	dr	38053:19-1b
 cedar run	dr,cv	38016:d-e
 cedar springs	dr	38128:w-x
@@ -2042,16 +2042,16 @@ cella	st	38114:7-g
 celt	dr,cv	38118:v-15
 celtic	cv	38134:b
 centennial	dr	38125:z,25,27
-center	ln,st,dr	38017:0-5;38018:9-a;38103:0-1,3-4;38105:4;38107:9;38109:t-v;38112:5-7;38134:l
+center	ln,st,dr|sn	38017:0-5;38018:9-a;38103:0-1,3-4;38105:4;38107:9;38109:t-v;38112:5-7;38134:l
 center college	rd	38053:1s-24
 center ridge	rd	38017:9-b
 center springs	dr,pl	38017:0-3
 centerview	pkwy	38018:28
 central	ave,cv,ter	38104:a-q;38111:3,h,q-1e;38117:15-16
-central park	st	38111:2,y
+central park	st|W	38111:2,y
 centralia	rd	38135:1y-21
 centre oak	way	38138:t-u
-century	st,rd	38002:21-22;38111:0-1
+century	st,rd|sn	38002:21-22;38111:0-1
 century arbor	pl,ln	38134:e-f,1t-1v
 century center	cv,pkwy	38134:g-h
 century grove	cv	38028:a,2x
@@ -2097,7 +2097,7 @@ channel	ave	38106:d,m,r-u;38113:9-s
 channel 3	dr	38103:2,8
 channing	cv	38125:17-18
 chantilly	dr	38127:1e-1g
-chantrey	st	38128:z-10
+chantrey	st|W	38128:z-10
 chanwil	pl	38117:14-17
 chapel	rd,cv	38002:17;38128:w-y
 chapel creek	pkwy,cv	38016:h,23-25
@@ -2109,14 +2109,14 @@ chapel ridge	dr,cv	38016:h,23-26
 chapelle	cir	38120:1p
 chapman	ave	38119:1k-1l
 charbon	ln,cv	38133:11-12,25-26
-chardonnay	cv	38141:1t
+chardonnay	cv|ew	38141:1t
 chariden	dr	38016:2r-2s
 charing cross	st	38116:18-1a
 charity glen	dr,cv	38135:19-1a
 charjean	rd,cv	38114:k-o
 charlene	rd	38135:z-10
 charles	dr,pl	38112:6-9;38116:11-15
-charles bartlett	rd	38053:y-16,2l-2n
+charles bartlett	rd|e	38053:y-16,2l-2n
 charles brown	cv	38133:11
 charles bryan	rd,cv	38016:g-j;38018:b-g;38133:k-l;38134:n-v,1t
 charles hamilton	dr	38017:4-6
@@ -2125,7 +2125,7 @@ charleston	ct,rd,sq	38103:6;38122:11;38128:k-13
 charleston run	cv	38125:22
 charlestowne	pl	38115:t-u
 charleswood	ave	38117:16-1a;38122:y-11
-charlotte	cir,rd	38109:v-y;38117:0-1,1f
+charlotte	cir,rd|ens	38109:v-y;38117:0-1,1f
 charlotte oak	cv	38002:1g
 charlton	way	38018:1z
 charly hill	ln	38016:2k-2l
@@ -2149,7 +2149,7 @@ chastain	pl	38018:2j-2l
 chateau rhodes	cir	38111:10
 chatfield	dr	38116:1g
 chatham	ln,cv	38018:2-3;38138:k
-chatham pond	cir,dr	38135:21
+chatham pond	cir,dr|sn	38135:21
 chatman	cv,way	38018:c-d
 chatsworth	dr	38138:i-j
 chattering	ln	38127:l-m,o-p
@@ -2172,19 +2172,19 @@ cherbourgh	pl	38120:b
 cherokee	dr,ave,blvd	38106:7-8;38111:0-2,g-h
 cherokee rose	ln	38125:1g-1h
 cheron	cv	38118:16-1g
-cherry	rd,cir,dr	38117:0-j;38118:q-v,10-11
+cherry	rd,cir,dr|we	38117:0-j;38118:q-v,10-11
 cherry bark	dr,cv	38141:1e,1t-1u
-cherry blossom	cv,dr,ln	38120:f;38133:1x-1y
+cherry blossom	dr,cv,ln	38120:f;38133:1x-1y
 cherry breeze	dr,cv	38133:u-v
 cherry center	dr	38118:16
-cherry creek	ln	38141:17,1n-1o
+cherry creek	ln|n	38141:17,1n-1o
 cherry hall	pl	38117:4
 cherry hill	ln,dr	38135:12-13,1v
 cherry hollow	cv	38018:3-4
 cherry laurel	cv	38139:2n-2o
 cherry leaf	cv	38018:1
 cherry park	dr	38120:f
-cherry place	dr	38117:17-18
+cherry place	dr|W	38117:17-18
 cherry ridge	cv	38018:c
 cherry spring	dr,cv	38016:n,2e-2g
 cherry tree	cv	38018:2g
@@ -2201,7 +2201,7 @@ cheshire	dr,cv	38116:1g-1h;38134:1r-1s
 cheshunt	ln	38016:h-i
 chesley	ln	38138:1v-1w
 chessway	dr	38116:10-11
-chester	st,ln,cv	38002:18-1r;38103:3-4;38119:z-10;38134:v
+chester	st,ln,cv|n	38002:18-1r;38103:3-4;38119:z-10;38134:v
 chesterfield	cv,pl	38016:o;38134:1j
 chesterton	dr,cv	38127:8-9,1e
 chesterwood	dr,ct	38118:10,1c-1d
@@ -2220,7 +2220,7 @@ chicago	ave	38107:a-c
 chichester	ln	38119:k
 chickadee	cv	38017:3
 chickamauga	ave	38109:b-c
-chickasaw	rd,pkwy,cv	38111:0-3;38117:15-1e;38120:1h
+chickasaw	rd,pkwy,cv|ew	38111:0-3;38117:15-1e;38120:1h
 chickasaw bluff		38103:3
 chickasaw land	way,cv	38017:3-5
 chickasaw oaks	dr	38111:0
@@ -2231,7 +2231,7 @@ childress	rd	38132:u
 childs	dr,cv	38116:16-17,1b-1f
 chilligan	dr	38109:7
 chimney top	dr	38119:x,27
-chimneyrock	blvd	38016:j-k,29-2l
+chimneyrock	blvd|e	38016:j-k,29-2l
 chinaberry	dr,cv	38115:14,1p
 chingford	cv	38016:k-l
 chinkapin oak	cv	38141:1h
@@ -2249,7 +2249,7 @@ chowning	rd	38135:y-z
 chris suzanne	cir	38018:2e
 christina wood	dr	38135:1p-1q
 christine	rd,cir	38118:t-10
-christine gardens		38118:x,12-13
+christine gardens	|wes	38118:x,12-13
 christopher	ave,cv	38118:1e-1f;38134:n
 christoval	st,cv	38133:s-u
 christy	cv,ln	38111:11-12;38135:y-z
@@ -2265,7 +2265,7 @@ chumley	dr	38119:o-p
 church	st	38053:24-28
 church hill downs	dr	38135:1w-1y
 churchill	st,cv	38118:r-v,1e-1f
-churchill downs	dr	38135:1w-1x;38138:f-i
+churchill downs	dr|Ew	38135:1w-1x;38138:f-i
 churchill gate	cv	38016:j
 churnak	cv	38118:1d
 cicalla	ave	38122:w-y
@@ -2275,12 +2275,12 @@ cimino	cv	38135:19
 cimmaron	dr,cv	38109:17-1b
 cincinnati	rd	38106:g-j
 cinderella	st,dr	38109:14-15,18-19
-cinderhill	cv	38016:2i-2j
+cinderhill	cv|ew	38016:2i-2j
 cinders	rd	38133:27-28
 cindy	ln	38127:9-a
 cindy lynn	ln	38141:1u
 cinnamon	dr,cv	38117:3,1b
-circle	rd,ave	38112:n;38127:2-9,1a-1c,1e-1h
+circle	rd,ave|nse	38112:n;38127:2-9,1a-1c,1e-1h
 circle gate	dr	38138:t-u
 circleshade	dr	38138:28
 circletrees	cv	38138:27
@@ -2301,7 +2301,7 @@ clairice	cv	38133:10
 clancy	st,rd	38053:t-v;38106:e-g
 clanden	st	38116:l
 clandon	cv	38139:o
-clanlo	dr	38104:6-7,f-g
+clanlo	dr|E	38104:6-7,f-g
 clara	cv	38116:1j-1k
 claredale	dr	38133:26-28
 claree	dr	38116:11-12,14-15
@@ -2316,13 +2316,13 @@ clarke	rd,cv	38115:r-15,1k;38141:15-1a
 clarke address		38115:1j-1k
 clarke landing	cv,dr	38016:k-n
 clarksdale	ave	38108:k-m
-clarkson	cir	38002:1r-1t,3j
+clarkson	cir|enw	38002:1r-1t,3j
 classic	dr,cir	38125:y-11,2e-2g
 claudette	rd,cv	38118:r-15
 claudine	cv	38127:u
 claverton	cv	38017:e-f
 clawson	cv	38117:2-3
-claybrook	st,cv	38104:0-5;38107:4,6-a,c-d
+claybrook	st,cv|Ns	38104:0-5;38107:4,6-a,c-d
 claycreek	rd	38120:5
 claymore	dr	38116:z-10
 clayphil	ave	38111:y-10
@@ -2353,7 +2353,7 @@ cleo	ave	38122:18
 cleoford	ave	38127:g-h
 cleopatra	cv,dr	38128:17-18
 clermont	pl	38017:q
-cleveland	st	38104:0-4,6
+cleveland	st|ns	38104:0-4,6
 cliffdale	st,cv	38127:n,13-16
 clifford	ave	38106:6-7
 cliffrose	cv	38138:22
@@ -2371,7 +2371,7 @@ cloudburst	rd,cv	38141:16-18
 cloudland	dr	38118:x-y
 cloudy cape	cv	38017:2w
 clove	dr	38117:3
-clover	dr	38120:5-7,1g-1i
+clover	dr|Wn	38120:5-7,1g-1i
 clover hill	dr,cv	38135:12-1e,1n-1x
 clover run	cv	38016:25
 cloverbrook	ln	38138:26-27
@@ -2423,7 +2423,7 @@ cohasset	cv	38125:14-15
 cohay	ave,cv	38134:1s-1t
 coke	cv	38127:1e
 coker	st	38107:b-d
-colbert	st,cv	38017:2-3,8-9,d
+colbert	st,cv|e	38017:2-3,8-9,d
 colby	st	38107:b-c
 colchester	dr	38134:v
 cold creek	dr,cv	38017:6-a
@@ -2447,7 +2447,7 @@ college	st	38017:1-4;38106:a-e
 college park	dr	38126:8-9
 collier	st,rd	38127:j-k,u-v
 collierville	rd,ct	38017:0-1,5,a,2t-34
-collierville arlington	rd	38002:1r-2o;38017:0-c,u;38028:c-t,v-y
+collierville arlington	rd|ns	38002:1r-2o;38017:0-c,u;38028:c-t,v-y
 collingham	dr,cv	38017:9-a,e-g
 collingwood	cv,rd	38117:1g-1h;38120:1h-1i
 collins	st	38112:0-4,6
@@ -2460,7 +2460,7 @@ colonial towers	dr	38016:q-r
 colony	ln	38119:1h
 colony park	dr	38118:q-r
 colonyhill	dr	38135:1n-1o
-colorado	ave	38106:0-1
+colorado	ave|We	38106:0-1
 colorday	cv	38053:16
 colson	cv	38125:24
 colt	cv	38002:a,2u
@@ -2517,7 +2517,7 @@ cook	rd	38109:x-10
 cookie	cv	38118:w
 cool springs	cv,blvd	38002:17,2s
 coolidge	cv	38018:9-a
-cooper	st,rd	38017:0-2;38104:0-a;38114:b,d-g;38133:25
+cooper	st,rd|Sn	38017:0-2;38104:0-a;38114:b,d-g;38133:25
 cooper ridge	cv	38016:a,2v
 coors creek	dr	38017:j-k
 copiah	cv	38119:v
@@ -2541,7 +2541,7 @@ cordes	rd,cir	38139:j-n,2d
 cordie lee	ln,cv	38138:s-u,26
 cordova	rd,cv	38016:24-2b;38138:d-i
 cordova center	dr	38016:29
-cordova club	dr	38018:b-c,22-24
+cordova club	dr|s	38018:b-c,22-24
 cordova green	dr	38018:b-c
 cordova mills	cv	38016:f
 cordova oaks	cv	38018:2g
@@ -2566,7 +2566,7 @@ corona	cv	38053:1q
 coronado	rd,ave	38053:1r-1s;38116:a
 corporate	ave	38132:c-l,p-q
 corporate center	dr	38138:23
-corporate edge	dr	38138:u-v,2i
+corporate edge	dr|ews	38138:u-v,2i
 corporate gardens	dr	38138:2i
 corrine	ave	38107:5-9
 corry	rd	38106:j-m,o
@@ -2577,7 +2577,7 @@ cortina	ct	38115:v-w
 cortona	cir,pl	38018:a-b,2g
 corvus	loop	38053:1o
 cosby	cv	38018:a
-cosby mill	cv,st	38018:a
+cosby mill	st,cv	38018:a
 coscia	st	38127:s-v
 cosgrave	cv	38125:11-12
 cosgrove	cv	38117:1g
@@ -2641,7 +2641,7 @@ country manor	dr	38133:1w-1y,qx
 country maple	cv	38016:2h-2i
 country meadow	ln	38133:p
 country mill	cv	38016:29
-country oaks	cir,dr,cv	38115:1s-1t;38125:c,1z-20
+country oaks	cir,dr,cv|ns	38115:1s-1t;38125:c,1z-20
 country park	dr	38133:1v-1x
 country pecan	cv	38016:2h-2i
 country place	dr	38017:t-v
@@ -2653,7 +2653,7 @@ country valley	dr,cv	38002:b-c,3b-3c
 country view	ln	38134:1e-1f
 country village	dr	38016:28-29
 country walk	ln	38018:1x-1z
-country way	dr	38018:1-5,a,2s-2u
+country way	dr|ne	38018:1-5,a,2s-2u
 countryhill	dr,cv	38135:y-z,1o
 countrywood	pkwy,fwy	38016:o-r,2b-2c
 countrywood fairway		38016:2b-2c
@@ -2668,7 +2668,7 @@ courtney	dr,ln,cv	38017:9-a;38128:o-q;38141:1w-1x
 courtney ridge	cv	38125:22
 courts meadow	cv	38017:g
 courtyard	plz	38119:27
-cove		38115:u
+cove	|E	38115:u
 coventry	dr	38127:h-j,15-17
 coventry mall		38118:10,1b
 covey	ln	38117:7
@@ -2680,7 +2680,7 @@ coward	pl	38104:9
 cowden	ave	38104:i-m;38111:u-w,z-10
 cowdrie	cv	38119:p-q
 coweta	pl	38107:a-b
-cox	st	38104:0-a
+cox	st|Sn	38104:0-a
 cox hollow	cv	38017:l
 cozy willow	way	38002:1j-1k
 crab orchard	cv	38125:1e
@@ -2714,7 +2714,7 @@ creek mill	ct	38053:2d
 creek mist	cv	38141:1r
 creek ridge	cv	38139:2b
 creek valley	dr	38017:c-d
-creek view	cir,dr	38128:t-13
+creek view	dr,cir	38128:t-13
 creek way	cv	38016:29
 creekbed	cv	38141:16-17
 creeklaurel	way	38125:1h
@@ -2749,7 +2749,7 @@ crestover	dr	38017:6-7
 crestridge	rd,dr,cv	38119:t,1x-23
 crestview	dr	38134:1e-1l
 crestway	dr	38134:k-l,1q
-crestwood	dr	38119:b-g
+crestwood	dr|We	38119:b-g
 crestwyn	dr,cv	38138:x-10,2l-2m
 crestwyn hills	dr,cv	38125:2j-2k,2m
 crete	ave	38111:w
@@ -2784,7 +2784,7 @@ cross breeze	dr	38018:1-3
 cross country	dr	38138:q-u
 cross creek	ct,cv	38125:17,29
 cross flower	dr	38138:h-i
-cross hill	rd,dr	38018:a,2s-2t
+cross hill	dr,rd	38018:a,2s-2t
 cross meadow	rd	38018:a-b
 cross oak	dr,cv	38141:1t-1u
 cross pike	dr	38138:26-28
@@ -2795,7 +2795,7 @@ cross valley	dr,cv	38018:a-b,2s-2t
 cross village	dr,cv	38138:t,23-28
 cross winds	dr	38138:u-v
 cross wood	ln	38018:a-b
-crossberry	cv	38017:h-i
+crossberry	cv|ns	38017:h-i
 crossbow	cv	38138:28
 crossbrook	ln	38134:1s
 crossfield	rd,cv	38109:8-9,1e-1h
@@ -2827,7 +2827,7 @@ crystal brook	cv	38133:24-25
 crystal creek	cv	38017:a,2u
 crystal hill	dr	38141:1t-1v
 crystal lake	dr	38016:21-23
-crystal oak	dr,cv	38141:1g-1i,1t-1u
+crystal oak	dr,cv|we	38141:1g-1i,1t-1u
 crystal springs	dr	38128:1a
 crystal view	cv	38141:16-17
 cub	rd	38109:d
@@ -2929,10 +2929,10 @@ danita	st,cv	38122:a-b
 danner	ct	38103:0
 dannon springs	dr	38017:0-1
 danny	ave	38111:12-13
-danny thomas	blvd	38103:0-1;38105:2-5;38126:2-8
+danny thomas	blvd|sn	38103:0-1;38105:2-5;38126:2-8
 dante	ave,cv	38128:10-13
 danube	ln	38119:u-v
-danville	rd,cir,cv	38117:h-j;38118:s-w
+danville	rd,cir,cv|ew	38117:h-j;38118:s-w
 daphne	rd,cv	38118:x,1b-1c
 darby	st	38128:u-v
 darby dan	cv,ln	38138:w-x,2g
@@ -2956,7 +2956,7 @@ dashwood	dr	38119:1x-1y
 datsun	dr	38116:s-u
 dattel	st	38122:b-c
 dauphin	ave	38127:r
-davant	ave	38106:4-8;38109:0-4
+davant	ave|Ew	38106:4-8;38109:0-4
 davenport	cv	38139:2b
 daventry	cv,dr	38017:e-f
 davey	dr,cv	38127:p-q,17
@@ -2964,7 +2964,7 @@ david	dr,st	38114:7-h;38116:c-h
 davidcrest	dr	38128:16-18
 davidson	rd,cv,dr	38116:c-d;38118:1h-1k;38119:1r-1s
 davies manor	dr	38133:x-14
-davies plantation	rd,cv	38002:t-u,2n-2o;38016:q-s;38133:2g-2l,2n-2o
+davies plantation	rd,cv|e	38002:t-u,2n-2o;38016:q-s;38133:2g-2l,2n-2o
 davieshire	dr,cv	38133:y-10
 davis	st,cv,aly	38016:b;38017:1-2;38108:d-g;38116:1c-1e;38128:i-16
 dawes	ave	38108:a
@@ -2994,7 +2994,7 @@ deans	cv	38017:7
 deans creek	dr	38017:7
 deanwood	cv	38139:2f-2g
 dearborn	st	38109:12-14
-dearing	rd,cv	38117:a-j,18-1a;38118:s-u
+dearing	rd,cv|e	38117:a-j,18-1a;38118:s-u
 deauville	cv	38138:2d
 deb	dr	38127:8-9
 debbidan	cv	38108:14
@@ -3036,7 +3036,7 @@ deerland	st	38109:15-19
 deermont	dr	38134:1s-1u
 deerskin	dr,cv	38109:4-6,11
 deerstone	dr	38135:26-27
-deerwood	ave,cv	38111:y-11
+deerwood	ave,cv|sw	38111:y-11
 deerwoods	cv	38139:k-l
 dehaig	ln	38017:g
 del norte	st	38116:16
@@ -3072,7 +3072,7 @@ demetra	cv	38133:x
 demo	ave	38116:e-f
 democrat	rd	38118:l-10;38132:l-n
 dempsey	dr	38002:b,37-38
-dempster	ave	38106:5-9,b-f;38109:0-1
+dempster	ave|Ew	38106:5-9,b-f;38109:0-1
 dena	dr,cv	38018:2e;38127:f-h
 denali park	dr,cv	38017:1b-1c,2x
 deneen	dr	38109:1d-1e
@@ -3100,7 +3100,7 @@ desert pine	ln	38017:c
 desert rose	cv	38133:24-25
 desha	st	38117:5-6
 desmond	cv	38139:k
-desoto	ave	38106:0-1;38111:11-12
+desoto	ave|we	38106:0-1;38111:11-12
 dessa	dr	38127:i-j
 destin	dr	38018:b-c
 detroiter	dr	38127:e
@@ -3123,7 +3123,7 @@ dewfall	dr	38002:1a
 dewhurst	cv	38138:r
 dewitt	cv	38118:u-1c
 dexter	rd,ln,ave	38016:b-h,1x-2i;38018:b,26;38028:31;38108:m-p
-dexter chase	cir	38016:i
+dexter chase	cir|ns	38016:i
 dexter creek	ln	38016:29-2a
 dexter grove	dr	38016:f-g,23-24
 dexter hills	dr	38016:23-24
@@ -3139,7 +3139,7 @@ dexter woods	dr	38016:g
 diamond	way	38109:6-7
 dian	cv	38138:2d
 diana	st	38104:0,5
-dianne	dr,cir	38114:f-g,j-k;38116:16-17,1a-1f
+dianne	dr,cir|nwse	38114:f-g,j-k;38116:16-17,1a-1f
 dibrell trail	dr	38017:o-q
 dickens	cv	38139:h
 dickinson	st	38107:6-9;38112:3-6
@@ -3153,7 +3153,7 @@ diplomat	pl	38134:1m-1o
 directors	row,dr,cv	38131:k-l,s-v
 dirks cairn	dr,cv	38018:3-4
 discover	dr	38141:1p
-dison	ave	38106:3-7;38109:0-3
+dison	ave|Ew	38106:3-7;38109:0-3
 distribution	dr,pkwy	38017:3-5;38141:1j-1n
 distriplex	dr,cv	38118:11,18-1a
 distriplex farms	dr	38141:1g-1j
@@ -3168,7 +3168,7 @@ dobbin ferry	ave	38118:x-y
 doberman	dr,cv	38134:w-x
 doby	rd	38128:x-y
 dock	st	38113:g-i
-dodd	rd	38109:g-j,1a-1d
+dodd	rd|w	38109:g-j,1a-1d
 dodge	dr	38128:s-t
 dodson	rd	38053:2n-2p
 doe hollow	dr	38002:17-18
@@ -3178,7 +3178,7 @@ doe trail	cv	38018:3-4,2h
 doe valley	cv	38135:10-11
 doefield	trl	38135:1w-1y
 dogwood	rd,dr,ct	38017:7;38111:b-d;38116:u-y;38138:23-29;38139:k-l,27,29-2r
-dogwood creek	dr,ct,cv	38017:j-l;38139:f-h,2m-2n
+dogwood creek	dr,ct,cv|nw	38017:j-l;38139:f-h,2m-2n
 dogwood crest	cir	38138:m
 dogwood estates	dr,cv	38139:k-l,2m-2n
 dogwood garden	dr	38139:j-k
@@ -3200,12 +3200,12 @@ domar	st	38118:t-v
 dominion	dr,ct,cv	38002:u;38118:10;38125:20-21
 domino	cv	38002:1w
 don	st	38109:15-18
-don krag	cir	38106:p
+don krag	cir|ew	38106:p
 don valley	dr,cv	38133:w-x,21-22
 donald	rd	38106:p-q
 doncaster	ln	38125:21-22
 donegal	cv	38139:2c
-donelson	dr,rd	38002:3e-3f;38028:1e
+donelson	dr,rd|w	38002:3e-3f;38028:1e
 donelson farms	pkwy	38002:3c-3d
 dongan	cv	38002:3i
 dongourney	cv	38125:17
@@ -3243,12 +3243,12 @@ douglas oaks	dr	38053:1y-1z
 douglass	ave,st	38002:39-3c;38111:t-14;38114:m-t
 dove	st,ave	38106:0-1;38127:d,s-t
 dove call	cv	38128:10-11
-dove creek	cir,dr	38116:x-y
+dove creek	cir,dr|ew	38116:x-y
 dove field	cv	38138:22
 dove flight	ln	38116:c-d
 dove glen	cv	38133:o
 dove grove	cv	38139:m-o
-dove hollow	dr,cir	38018:9-b
+dove hollow	dr,cir|e	38018:9-b
 dove meadow	cv	38139:2o
 dove ridge	cv	38135:24
 dove roost	cv	38119:1x
@@ -3298,8 +3298,8 @@ dry well	cv	38016:r
 duane	cv	38118:z
 dublin	ave	38114:k-l
 dubois	dr	38109:1-2
-dubraay	pl	38017:c
-dubray	pl	38017:c
+dubraay	pl|S	38017:c
+dubray	pl|N	38017:c
 dubray bridge	dr	38017:1
 dubray creek	cir	38017:1
 dubray lake	cir	38017:c
@@ -3311,10 +3311,10 @@ duck hill	cv	38002:14
 duck river	rd	38135:1c-1d
 duckhorn	dr	38138:20
 duckling	cv	38141:1u
-dudley	st	38103:0;38104:1-8
+dudley	st|S	38103:0;38104:1-8
 dudney mead	cv	38017:1
 duelling oaks		38116:1g-1h
-dugan	cir	38116:11-12
+dugan	cir|Ew	38116:11-12
 duke	rd,cir	38108:f-g;38122:d-e;38139:w
 duke ellington	ave	38115:v,8t
 dulwich	rd	38016:2c-2d
@@ -3325,10 +3325,10 @@ dumbarton oaks	dr	38127:s-t
 dumbeath	rd,cv	38128:t-w
 dumfries	cv	38139:2f
 dun leaf	way	38017:30
-dunbar	rd	38109:0-1
+dunbar	rd|We	38109:0-1
 duncan	rd,ln	38053:15-1e;38133:1w
 duncan williams	rd	38119:3,v-x
-duncan woods	ln	38017:a,2v-2w
+duncan woods	ln|N	38017:a,2v-2w
 duncansby	st	38128:t
 duncanshire	rd	38016:k
 duncansky	rd	38128:t
@@ -3336,9 +3336,9 @@ dundee	cv,rd	38016:2f;38128:s-t
 dunedin	cv	38138:t
 dungreen	st	38118:x-y,19
 dunkley	ave	38108:m-s
-dunlap	st,cv	38103:0-1;38105:0-5;38107:6-b;38126:1-3
+dunlap	st,cv|Ns	38103:0-1;38105:0-5;38107:6-b;38126:1-3
 dunleith	dr	38103:d
-dunmoor	st	38114:e-g,s
+dunmoor	st|s	38114:e-g,s
 dunmow	ln	38138:i-j
 dunn	ave,cv,rd	38106:7-8,a-b,d-f,o;38111:y-17;38114:f-t;38117:18-1b
 dunnan	cv	38016:2b
@@ -3387,7 +3387,7 @@ dylan	rd	38002:2r
 dylan valley	cv,dr	38135:1a-1b
 dymoke	dr	38017:h-i
 e	pkwy	38104:0-a;38112:0-5;38114:9-c
-e h crump	blvd	38104:7,9-a;38106:0-1;38126:2-8
+e h crump	blvd|Ew	38104:7,9-a;38106:0-1;38126:2-8
 eads	ave	38106:6
 eagan	cv	38134:n
 eagle	st,trce,dr	38053:1o-1p;38115:t-v;38120:2;38125:z
@@ -3412,7 +3412,7 @@ eaglet	cv	38016:25
 eagleton nest	cv	38017:a,2u-2v
 eaglewood	dr	38115:12
 ealing	cir	38138:l-m
-earhart	dr	38134:w,1t
+earhart	dr|ws	38134:w,1t
 earl	dr	38128:w-x
 earls court	rd,cv	38118:v-w,10-11
 early	st	38127:z-10
@@ -3477,10 +3477,10 @@ edge burg	ln	38016:h
 edgefield	dr,cv	38128:z-11
 edgehill	st	38128:14
 edgemont	ave	38128:19-1a
-edgeware	rd,cv	38118:u-w,z
+edgeware	rd,cv|sw	38118:u-w,z
 edgewater	cv,dr	38115:s;38134:1m
 edgeway	pl	38103:0-1
-edgewood	st,cv	38104:0-5,m
+edgewood	st,cv|sn	38104:0-5,m
 edgewood park	cv	38104:m-n
 edgeworth	ln	38119:u-w
 edison	cv,rd	38118:10-13
@@ -3490,11 +3490,11 @@ edmondson	ave	38114:h-i
 edmonton park	ln	38138:26
 ednam	cv	38139:2n-2o
 edney ridge	dr	38016:2c-2f
-edsel	ave	38109:0,2-3
+edsel	ave|w	38109:0,2-3
 educators	ln	38133:26-27
 edward	ave,cv	38107:g-k
 edwards mill	rd	38139:i-j
-edwin	cir	38104:2,o-p
+edwin	cir|nwe	38104:2,o-p
 edwin forest	rd	38141:1i-1j
 effie	rd	38106:b-e
 effingham	dr	38138:29
@@ -3540,12 +3540,12 @@ elkhorn	dr	38016:f
 elkins	st	38114:t-u
 elkmont	rd	38116:j-k
 elkstone	pl	38017:5,g-h
-elkwood	st,cv	38111:b-f,z-10
+elkwood	st,cv|w	38111:b-f,z-10
 ellas pond	cv	38017:1
 ellawood	ln	38017:2
 ellen	ln,st	38053:18;38109:f-g
 ellen davies	dr,rd,cv	38133:10-11,2j-2k
-ellendale	rd	38135:16-1c,1u,1w-1z
+ellendale	rd|w	38135:16-1c,1u,1w-1z
 ellenview	cv	38133:z-10
 ellenwood	cv	38133:2g-2h
 ellie	pl,cv	38017:4-5
@@ -3607,7 +3607,7 @@ emmie	st	38114:8-a
 emmit	st	38053:1t
 emmitt	st	38053:1t
 emmons	dr	38128:w-y
-emory	rd	38109:0
+emory	rd|ew	38109:0
 empire	ave	38107:b-d
 empressor	cv	38017:3
 encanto	rd	38109:b
@@ -3616,7 +3616,7 @@ encino	cv	38115:1k
 enclave	rd	38016:e
 enclave green	ln,cv	38139:h-i,2j-2l
 enclave hollow	ln,loop	38139:h-j,2i
-end	row,dr	38016:o;38053:1c
+end	row,dr|ewn	38016:o;38053:1c
 endahwin	cv	38053:z
 enfield	rd	38116:8-a
 england	st	38127:z-10
@@ -3643,30 +3643,30 @@ epperson wood	dr	38053:10-11
 epping way	dr	38128:q-t
 epworth	dr,cv	38135:11-12,1g
 eric	dr,ln	38115:y;38134:1t
-ericson	rd,dr,cv	38018:0-8,2d
+ericson	rd,dr,cv|N	38018:0-8,2d
 erie	ave	38114:l
 erin	dr	38117:5-6
 ernest	cv	38141:1t
 ernie	dr	38116:17-19
-erwin	dr	38117:2-4,1a
+erwin	dr|Es	38117:2-4,1a
 escrow	st	38128:16
 espalier	cir,cv	38119:o,1t
 esperance	st	38135:12-13
 espie	cv	38125:23-24
 espirit	pl	38016:a,2r-2s
 esplanade	pl	38106:9-b
-essex	ave,st,dr	38053:0,1k-1o,24-25;38106:0-6;38109:2-3;38119:c-d,1m;38120:4
+essex	ave,st,dr|ewsn	38053:0,1k-1o,24-25;38106:0-6;38109:2-3;38119:c-d,1m;38120:4
 essex court	cv	38016:2d
 essexbriar	cv	38016:i-j
 essexshire	ave	38117:1c-1d
-estacada	way	38018:e-f,1x-1y
+estacada	way|s	38018:e-f,1x-1y
 estanaula	rd	38017:2-5
 estate	dr,pl	38119:8-h;38120:7-8
 estate office	dr	38119:1h
 estes	st	38115:t-w
 estill	st	38109:e-f
 estival	pl	38126:8-9
-estridge	dr,cv	38122:5-8,17-18
+estridge	dr,cv|w	38122:5-8,17-18
 esty	rd,cv	38002:1b-1d
 ethan	cv	38017:4
 ethel	st,rd	38114:8-e;38135:z-15
@@ -3699,10 +3699,10 @@ eveningview	dr	38134:l-n
 evensong	cv	38120:1o
 eventide	dr	38120:7-8
 everest	st	38127:t-u
-everett	ln,cir,ave	38002:1o-1p;38112:p-q;38115:1g-1h,np
-everett hill	cir	38002:c,1n-1p,3d
+everett	ln,cir,ave|w	38002:1o-1p;38112:p-q;38115:1g-1h,np
+everett hill	cir|se	38002:c,1n-1p,3d
 everetts folly	st	38134:j-k
-evergreen	st,rd	38002:1e-1j;38104:0-1;38107:6-b;38108:b-c;38112:1-5
+evergreen	st,rd|Ns	38002:1e-1j;38104:0-1;38107:6-b;38108:b-c;38112:1-5
 evergreen creek	dr	38002:1h,2x
 evergreen ridge	cv	38017:b-c
 eversholt	ln	38138:i-j
@@ -3742,10 +3742,10 @@ fairlane	dr,cv	38115:1j-1k;38128:1a-1b
 fairley	rd,dr,cv	38109:3,1a-1d,1f-1g
 fairmeade	ave	38114:h-j
 fairmeadow	rd	38117:9-c,17-19
-fairmont	ave,cir,cv	38017:1a,2k-2l;38108:15-17;38122:z-13
+fairmont	ave,cir,cv|ns	38017:1a,2k-2l;38108:15-17;38122:z-13
 fairoaks	ave	38122:y,10-12
 fairview	dr,st	38106:d-e;38109:1-2,d
-fairway	ave,cv	38109:0-3
+fairway	ave,cv|Ewns	38109:0-3
 fairway forest	dr	38016:c-e,23-24
 fairway gardens	dr	38016:2f-2g
 fairway glen	cv,dr	38017:r-s
@@ -3783,7 +3783,7 @@ falling star	cv	38134:w
 falling stream	dr,cv	38127:r-s
 falling tree	dr	38141:1t-1u
 fallingwater	ln	38016:n-o
-falls	rd,dr	38109:0-1;38116:i-j
+falls	rd,dr|ew	38109:0-1;38116:i-j
 falls creek cr		38016:i
 falls hollow	cv	38125:1z
 fallstone	rd	38125:25-26
@@ -3807,7 +3807,7 @@ farmer	ave	38114:k-l
 farmhill	cv	38135:26-27
 farmhouse	dr	38125:1y-1z
 farmingdale	rd	38138:26-29
-farmington	blvd,cv	38138:23-29;38139:2a-2f
+farmington	blvd,cv|w	38138:23-29;38139:2a-2f
 farmington bend	dr	38139:j-k
 farmland	way	38002:1d-1f
 farmoor	rd	38139:2g-2j
@@ -3817,7 +3817,7 @@ farmwood	dr	38116:1c-1d
 farmyard	dr,cv	38016:e,2q-2r
 farnell	ave	38134:1s-1t
 farnifold	dr	38138:27
-faronia	rd,sq,dr	38116:d,13-1a
+faronia	rd,sq,dr|wens	38116:d,13-1a
 farrah	ln	38139:2c
 farrington	st	38109:h-l
 farris	cir,rd	38109:6-7,1b-1c
@@ -3827,12 +3827,12 @@ farwoods	dr	38018:d
 faulkner	rdg,rd	38118:y-12;38134:1l
 favell	dr	38116:c-g
 fawn	cv	38111:z
-fawn hollow	cir,cv	38141:19,1r-1s
+fawn hollow	cir,cv|snw	38141:19,1r-1s
 fawn lake	dr	38053:2-4;38127:4
 fawn ridge	cv	38016:25-26
 fawn valley	dr,cv	38125:12-13,29
 faxon	ave	38104:b-f;38105:8-b;38112:g-i,n-v;38122:w-15
-fay	ave,rd	38018:2d-2f;38109:0,2-3
+fay	ave,rd|w	38018:2d-2f;38109:0,2-3
 fayette	rd	38128:16-17
 featherbend	ln	38002:1f
 featherleigh	ln	38138:2f-2g
@@ -3852,7 +3852,7 @@ felton	rd	38128:w-z
 felts station	rd	38127:11-13
 fenmore	cv	38016:2i-2j
 fenway	dr	38141:1k-1l,l1
-fenwick	rd	38111:0-4
+fenwick	rd|Sn	38111:0-4
 ferber	ave	38114:i-j
 ferdie	cv	38127:12-13
 ferguson	rd	38106:b-e;38134:1j-1m
@@ -3875,8 +3875,8 @@ fernhill	cv	38127:4
 fernleaf	ave	38134:1e-1i
 fernleigh	cv	38017:4-5
 fernspring	cv	38138:i
-fernway	rd,cv	38117:0-4
-fernwood	ave,cv	38106:3-5;38109:0-2;38138:2f-2g
+fernway	rd,cv|Ns	38117:0-4
+fernwood	ave,cv|e	38106:3-5;38109:0-2;38138:2f-2g
 ferrell	dr	38134:1r-1s
 ferrell park	dr,cv	38116:g,t-u
 ferrin	cv	38053:1a
@@ -3898,12 +3898,12 @@ filmore	ave,cir	38114:i-j,l-m,p-u
 fincastle	cv	38134:1i-1j
 finch	rd,dr,cv	38127:a-c;38141:1s-1x
 finchwood	ave,cv	38115:1h-1j
-finlay	st	38112:1
+finlay	st|S	38112:1
 finley	rd	38116:b-g,i-m
 finney	cv	38139:k
 finsbury	cv	38016:k
 fir	ln	38115:10-11
-fir hill	dr	38002:14-15,2k-2m;38133:14-15
+fir hill	dr|ewn	38002:14-15,2k-2m;38133:14-15
 firefly	cv	38119:k-l
 firenze	ln	38106:b-c
 fireoak	cv	38002:1e
@@ -3957,7 +3957,7 @@ fletcher glen	dr	38133:o
 fletcher hollow	rd	38017:3
 fletcher park	cir,cv	38016:r,2h-2i
 fletcher ridge	ln	38133:2a
-fletcher run	cir	38016:i,2a
+fletcher run	cir|swn	38016:i,2a
 fletcher trace	pkwy	38002:2j-2m;38016:2h;38133:2j
 fletcher view	dr	38016:r-s
 fletcher wood	dr	38016:2j-2k
@@ -3980,7 +3980,7 @@ flower hill	dr	38135:1j-1k
 flower valley	ave	38128:w-x
 flowering cherry	ln	38115:v
 flowering peach	dr,cv	38115:12,1f-1k
-flowering tree	dr,cv	38134:o-p
+flowering tree	dr,cv|sn	38134:o-p
 flowering way	ct	38119:1g
 flowers	st	38122:d-e
 flowers oak	cv	38138:k
@@ -4018,7 +4018,7 @@ forest glen	cv,st	38118:v-w
 forest grove	dr,cv	38119:m-n,1q-1u
 forest hill	ct,ln,way	38134:l-m;38138:2j-2k;38139:2j-2l
 forest hill irene	rd	38018:0-5;38125:11-1k;38138:u-11;38139:l-t
-forest hillirene	rd,cv	38016:l-o;38018:0-2;38139:2h-2i
+forest hillirene	rd,cv|n	38016:l-o;38018:0-2;38139:2h-2i
 forest hills	ct,dr	38134:l-m,1l-1m
 forest island	dr	38017:2j-2k
 forest lake	dr	38117:7;38128:13-14
@@ -4041,8 +4041,8 @@ forest wind	dr,cv	38017:2j-2m
 forest wood	cv	38017:b-c
 forestdale	dr	38017:5-7
 forestwood	rd	38138:2k-2n
-fork	dr	38002:c,3e-3f
-forked river	cv	38135:1r-1s
+fork	dr|S	38002:c,3e-3f
+forked river	cv|ew	38135:1r-1s
 formosa	rd	38109:w-x
 forrest	ave,st,cir	38002:c,3c-3j;38104:b-c;38105:9-b;38112:f-i,n-o,t;38122:x-14;38135:1u-1w
 forrest ridge	cv	38018:2g-2h
@@ -4082,7 +4082,7 @@ four seasons	dr	38133:p
 fourwinds	dr	38028:b,32-35
 fowler	rd	38002:b,31-33
 fox	st	38111:d-f
-fox bend	cv,ave	38115:1l-1n
+fox bend	cv,ave|we	38115:1l-1n
 fox bridge	cv	38125:23-24
 fox chase	dr,cv	38017:5-6;38115:w-y
 fox creek	dr	38138:q-s
@@ -4098,7 +4098,7 @@ fox heather	cv	38016:2d
 fox hedge		38141:1w-1x
 fox hill	cir,dr	38139:o-r,2m-2p
 fox hollow	dr	38115:w-y
-fox horse	cv	38141:1w-1x
+fox horse	cv|we	38141:1w-1x
 fox hound		38141:17
 fox hunt	dr,ln	38115:x-z;38134:h
 fox lair	dr,ave,cv	38017:5-6,3e-3g;38115:1l-1n
@@ -4116,23 +4116,23 @@ foxberry	cv	38017:4-5
 foxboro	cv	38017:0-1
 foxbough	ln	38002:2a
 foxbriar	dr	38115:w-x
-foxburrow	cir	38115:w-x,1l-1m
+foxburrow	cir|nse	38115:w-x,1l-1m
 foxcroft	st	38111:c-d
 foxdale	rd	38115:1l-1n
 foxee run		38133:y
 foxfield	trl,cv	38135:z-10,1x-1y
 foxgate	dr	38115:w-x
 foxhall	dr,cv	38118:1c-1d
-foxhill	dr	38135:13-14,1y
+foxhill	dr|Ne	38135:13-14,1y
 foxmoor	ln	38016:m-n
 foxwood	dr,cv	38018:2h-2i;38115:w-x
-foy	cir	38122:5,17
+foy	cir|wn	38122:5,17
 foyle	cv,way	38125:1c-1d,20-21
 frances	pl	38111:s-t
 frances wood	dr,cv	38135:1a,1o-1q
 francisco	st,blvd	38116:j-15
 franie	ln	38002:1v-1w
-frank	ave,rd	38017:2s-2v;38106:4-7;38109:0-2;38139:2o-2r
+frank	ave,rd|ew	38017:2s-2v;38106:4-7;38109:0-2;38139:2o-2r
 frankfort	st	38122:9-a
 frankie	ln	38109:1d-1f
 frankie carolyn	dr	38118:z
@@ -4157,7 +4157,7 @@ freemile	ave	38111:10-11
 freemont	rd,ave	38114:i-j,l-m
 freeport	ave	38141:1n-1p
 freland	dr	38118:x-y
-frence creek	cv	38016:g-h
+frence creek	cv|sn	38016:g-h
 french	cv	38134:1u-1v
 french bend	ln	38127:1d-1e
 french broad	ln,cv	38135:1d-1e
@@ -4178,7 +4178,7 @@ friendship	ln,cv	38017:1-2;38115:14-15,1q
 friendship church	rd	38053:1q-1t
 frisco	ave,rd	38114:j-s;38118:z-11
 frog hollow	ln	38125:1i-1j
-front	st	38053:2j;38103:0-6,8;38105:2-5,7-8;38107:6-9
+front	st|sn	38053:2j;38103:0-6,8;38105:2-5,7-8;38107:6-9
 front nine	dr	38002:2k-2l
 frost	dr	38125:24-25
 frost hill	cv	38135:15-16
@@ -4194,11 +4194,11 @@ fun valley	dr	38125:12-14
 funafuti	st	38054:0-f
 furlong	cv	38017:6
 furry	cv	38125:1b
-g e patterson	ave	38103:0-2;38126:2-4
+g e patterson	ave|Ew	38103:0-2;38126:2-4
 gabay	st	38106:e-g
 gable	ln,cv	38017:7,9
 gadwall	dr	38141:1c-1t
-gage	ave	38106:4-8;38109:0-2
+gage	ave|Ew	38106:4-8;38109:0-2
 gail	dr	38133:20-21
 gail bluff	cv	38135:19
 gailwood	ave,dr	38122:15-19;38134:r-s
@@ -4216,7 +4216,7 @@ gallan	dr	38134:1s-1t
 gallery	ct,dr	38125:w-x;38138:1y-1z
 gallina	cir	38017:j-m
 gallop	dr	38018:1w-1x
-galloway	ave,dr	38104:d-e;38105:6-b;38111:0-2,z-14;38112:f-k;38122:5,w-11
+galloway	ave,dr|senw	38104:d-e;38105:6-b;38111:0-2,z-14;38112:f-k;38122:5,w-11
 galloway levee	rd	38002:c,38-3m
 galloway oaks	cv	38111:0
 galveston	st	38114:e-g
@@ -4235,7 +4235,7 @@ garden gap	dr	38134:1k
 garden gate	dr	38016:h
 garden grove	cir,cv	38128:q-r,1b-1c
 garden leaf	dr	38134:i-j
-garden manor	dr	38125:12,24-26
+garden manor	dr|Snwe	38125:12,24-26
 garden oak	cv	38120:1m-1n
 garden oaks	dr,way	38116:1a;38120:1u-1w
 garden park	dr,cv	38016:r-s
@@ -4292,8 +4292,8 @@ gaywinds	ave,cv	38115:x-y,1k-1l
 gazebo	cv	38115:1u
 gear	ln	38118:v
 gedor	st	38016:h
-geeter	rd	38109:0-1
-gemini	dr,cv	38109:v-y;38134:o
+geeter	rd|Ew	38109:0-1
+gemini	dr,cv|ew	38109:v-y;38134:o
 gemstone	way	38109:1g-1j
 genesis	cir	38106:e-f
 genevieve	ln	38017:3
@@ -4305,7 +4305,7 @@ george r james	rd	38028:b,k,n-s,38-3d
 george selby	dr	38002:3h
 george wythe	cv	38134:y
 georgetown	dr,pl	38118:s-t;38139:2a
-georgia	ave	38103:0-1;38104:9;38126:0-9
+georgia	ave|Ew	38103:0-1;38104:9;38126:0-9
 georgian	dr	38127:g-h
 gerald	rd	38122:4-5,15-16
 gerald ford	dr	38016:q-r
@@ -4320,9 +4320,9 @@ german oak	dr	38018:2
 german park	cv	38018:1-2
 germanshire	ln,cv	38125:14,1z-22
 germanshire oaks	cv	38125:20
-germantown	rd,pkwy,trl	38002:14-1d;38016:2,a-p;38018:0-a;38115:x-15;38119:v-y;38125:10-1a,1x-21;38133:q-y,11-14;38138:b-u,22;38141:15-1k,1x-1y
+germantown	rd,pkwy,trl|sn	38002:14-1d;38016:2,a-p;38018:0-a;38115:x-15;38119:v-y;38125:10-1a,1x-21;38133:q-y,11-14;38138:b-u,22;38141:15-1k,1x-1y
 germantown bend	cv	38018:2-3
-germanwood	ct,ln	38125:11-12,1z;38138:p
+germanwood	ct,ln|snw	38125:11-12,1z;38138:p
 geronimo	ct	38118:y-z
 gertrude	dr	38125:1b-1e
 gettysburg	cv	38017:a
@@ -4392,7 +4392,7 @@ glen park	dr	38018:1-2
 glen ridge	cv	38139:2c
 glen rock	cv	38016:2a
 glen trace	cv	38135:z
-glenalden	dr	38139:k-m,2h-2i
+glenalden	dr|we	38139:k-m,2h-2i
 glenalp	st	38127:14
 glenarm	ave,cv	38109:0-1,1d
 glenbar	dr	38139:l-n
@@ -4406,15 +4406,15 @@ glencliff	st	38119:m-n
 glencoe	rd,dr	38109:2-4;38115:12-13
 glencrest	ln	38117:18-19
 glenda	rd	38139:2k-2l
-glendale	ct,dr,cv	38018:2-3,2g-2h;38128:13-14
+glendale	ct,dr,cv|sew	38018:2-3,2g-2h;38128:13-14
 glendower	cv	38016:j
 gleneagles	dr	38141:1y-1z
 glenfiddich	ln	38016:2r
 glenfield	cv	38133:24
 glenfinnan	rd	38128:u-v
-glengarry	rd,cv	38128:t-v
+glengarry	rd,cv|es	38128:t-v
 glenhill	ln,cv	38002:w-x,2n
-glenhome	dr	38134:j-k,1o-1p
+glenhome	dr|ne	38134:j-k,1o-1p
 glenlaurel	way	38125:7,23-24
 glenlivet	dr	38119:p-q
 glenllyn	cv	38139:p
@@ -4434,7 +4434,7 @@ glenwick	dr	38141:1w-1x
 glenwild	ave,rd,cv	38119:1h-1l
 glenwood	pl	38104:g-h
 global	dr	38141:1o-1q
-gloria	rd	38116:9-a,1a-1b
+gloria	rd|w	38116:9-a,1a-1b
 glory	dr,cir	38053:1r;38114:i-k
 gloucester	ave,cv	38135:10,1e-1h
 gloucester way	dr	38125:1y-1z
@@ -4481,16 +4481,16 @@ good fortune	ln,cv	38135:16-18
 goodbar	ave	38104:c-g
 goodhaven	dr	38116:g-m
 goodland	st,cir	38111:3-5
-goodlett	st,pl,rd	38111:5-8,f-j,14;38117:0-8,15;38118:r-10
+goodlett	st,pl,rd|Sn	38111:5-8,f-j,14;38117:0-8,15;38118:r-10
 goodlett farms	pkwy	38016:1x-22;38018:1w-1y
 goodlett grove	cv,dr	38018:e-f,1y
 goodloe	ave	38106:0-1
-goodman	st,cir	38111:5-c,12-13
+goodman	st,cir|ws	38111:5-c,12-13
 goodview	dr	38139:k
 goodway	ln	38117:0
 goodwick	dr	38125:14-15
 goodwill	ln,rd	38108:o-q;38109:18-1a
-goodwyn	st,cir,cv	38111:0-8,u-v
+goodwyn	st,cir,cv|ew	38111:0-8,u-v
 goodwyn green	cir	38111:u
 gookin	pl	38111:6
 gooseberry	cv	38016:2g-2h
@@ -4526,10 +4526,10 @@ gracie	ln,cv	38016:2h-2i
 gracious way	cv	38135:16-17
 grady	ln	38127:q-r
 grafton	cv	38017:f-g
-gragg	rd,ave	38053:2e-2i;38108:11-12
+gragg	rd,ave|n	38053:2e-2i;38108:11-12
 graggland	cir	38108:g-h
 gragson	dr	38106:1-4
-graham	st,cv	38108:e-j;38111:5-8;38117:0-3;38122:4-e
+graham	st,cv|Ns	38108:e-j;38111:5-8;38117:0-3;38122:4-e
 graham oaks	ct	38122:14
 grahamdale	cir	38122:13
 grahamwood	dr,cv	38122:4-5,12-14
@@ -4539,11 +4539,11 @@ gramont	cv	38119:u-v
 granada	rd	38109:6-7
 grand	st	38114:7-e
 grand bay	cv	38125:20
-grand cedar	ln	38128:17-18
+grand cedar	ln|N	38128:17-18
 grand central	cir	38017:w-x,2s
 grand cypress	dr,cv	38017:b,e-g
 grand fields	ln	38119:t-u
-grand heights	dr	38109:0-1
+grand heights	dr|We	38109:0-1
 grand oak	dr	38138:2b-2c
 grand oaks	cv	38002:2d-2e
 grand opera	rd,cv	38106:d-e,h-j
@@ -4586,7 +4586,7 @@ gray oak	ave	38115:1p
 gray ridge	cv	38138:i
 graybourne	dr	38028:a,2v-2x
 grayce	dr	38134:1o
-graycrest	ave	38017:1-2
+graycrest	ave|ew	38017:1-2
 grays creek	dr	38002:r-s
 grays hollow	dr,cv	38018:0-1,2o
 grays lake	cv	38018:2o
@@ -4627,7 +4627,7 @@ green knoll	rd,dr	38138:2l-2n
 green leaves	dr	38139:2h
 green level	rd	38017:6-7
 green meadows	rd	38120:1o-1q
-green moss	dr,cv	38018:a,2t-2u
+green moss	dr,cv|ns	38018:a,2t-2u
 green oaks	ln,dr	38017:5-8;38117:9
 green orchard	cv	38138:d-e
 green park	ave	38126:8
@@ -4680,7 +4680,7 @@ greenvale	st	38120:1
 greenview	rd,cv,cir	38017:4-5,8-c;38108:h-i
 greenway	pl,ave,rd	38017:8-9;38117:2-4,1c-1f
 greenwood	st,dr	38106:9-e;38115:1t
-greer	st	38111:0-d
+greer	st|Sn	38111:0-d
 gregory	ave,dr	38127:g-j
 grenadier	cv	38127:t
 grendel	pl	38016:l
@@ -4719,7 +4719,7 @@ grosvenor	ave	38119:1m-1n
 grouse	ln	38141:1u
 grouse hollow	cv	38018:25-26
 grouse meadows	dr	38018:9-a
-grove	ave,rd,dr	38016:2k-2o;38104:7-a;38126:7-8;38135:1t-1u;38138:f,26-27
+grove	ave,rd,dr|w	38016:2k-2o;38104:7-a;38126:7-8;38135:1t-1u;38138:f,26-27
 grove brook	ct	38138:26-27
 grove creek	cv,pl	38018:2a-2b;38117:0
 grove dale	st	38120:0-2
@@ -4730,7 +4730,7 @@ grove lake	ct	38138:26
 grove manor	way,dr	38016:q,2k-2l
 grove meadow	ct	38138:e-f
 grove mill	cv	38138:f
-grove park	rd,cir,cv	38117:0-4;38139:2l
+grove park	rd,cir,cv|Sn	38117:0-4;38139:2l
 grove row	dr	38139:2e
 grove run	pl	38111:0
 grove spring	dr	38139:2g
@@ -4764,7 +4764,7 @@ gunnison	dr,cv	38017:6-8
 gunsmoke	ave	38128:1a-1b
 gunther	cv	38133:2j
 guthrie	ave,ln	38107:2,4-6;38133:26
-guy	rd	38002:22-25
+guy	rd|S	38002:22-25
 guyboro	cv	38139:2f
 gwendolyn	dr	38125:1j
 gwyllim	cv	38125:11-12
@@ -4902,13 +4902,13 @@ harmon wood	ln	38115:r-s
 harmony	ct	38122:x
 harmony woods	dr	38122:x
 harper	dr	38116:k
-harpers ferry	rd,dr	38017:1-7
+harpers ferry	rd,dr|Ew	38017:1-7
 harpeth	dr,cv	38134:a-d,1u-1v
 harpy	dr	38125:26
 harrell	st,rd,dr	38002:z-10,13,3g-3i;38112:2-3,5-7
 harriet	rd	38128:14-16
 harrington	ave	38118:1d-1e
-harris	ave,st,cir	38017:1-5;38111:v-y;38114:s-v
+harris	ave,st,cir|nw	38017:1-5;38111:v-y;38114:s-v
 harris estate	dr	38017:5
 harris park	st	38017:1-2
 harrison	st	38108:a,c-h
@@ -4924,7 +4924,7 @@ harts	way	38017:4-5
 harts way	cv	38017:3
 hartsway	cv	38017:3
 hartwell manor		38017:h-i
-hartwell ridge	dr,cv	38017:e,w,2w
+hartwell ridge	dr,cv|n	38017:e,w,2w
 hartz	dr	38116:14-15
 harvard	ave	38112:o-s
 harvest	ln	38133:z
@@ -4982,7 +4982,7 @@ hawksmoor	pl	38016:m-n
 hawksprings	cv	38138:2d
 hawkview	dr	38018:9-a
 hawthorn hill	dr,cv	38139:k,2l
-hawthorne	st,rd	38107:6-a;38112:1-5;38134:o-p,1p-1r
+hawthorne	st,rd|e	38107:6-a;38112:1-5;38134:o-p,1p-1r
 hay loft	dr	38016:29-2a
 hayden	rd,pl	38111:1;38138:h-i
 hayes	rd	38002:1i-1l
@@ -4991,7 +4991,7 @@ hayfield	ln,cv	38141:1q-1s
 hayley	cv	38138:v
 hayling	cv	38135:14
 haymarket	rd,cv	38120:5,1m-1n
-hayne	rd,cir	38119:a-h,1h-1i
+hayne	rd,cir|wns	38119:a-h,1h-1i
 haynes	st,rd	38111:2-8;38114:8-d;38133:10-13
 hays	rd	38114:g-j
 haystack	cv	38016:2e-2f
@@ -5023,7 +5023,7 @@ heather ridge	cv,dr	38017:b-c;38115:10
 heather view	dr	38125:1j-1k
 heatherbrook	ln	38138:p-q
 heatherglen	dr	38138:2a-2b
-heatherhill	dr	38135:12-13,1x
+heatherhill	dr|En	38135:12-13,1x
 heatherly	cv	38138:2e
 heatherton	cv	38125:1g-1h
 heatherway	dr	38117:1f-1g
@@ -5042,7 +5042,7 @@ hedgemore	cv	38135:v-w
 hedgerow	dr	38109:12-13
 hedges	dr	38128:19-1b
 hedgeview	ln,cv	38139:2n-2o
-hedgewall	cir	38141:1c-1x
+hedgewall	cir|swn	38141:1c-1x
 hedgewood	ln,cv,ave	38116:d-e;38135:1w-1x
 hedgewyck	ct	38117:1g
 hedgington	dr	38125:22-24
@@ -5051,7 +5051,7 @@ heiskell	pl	38126:7-8
 heistan	pl	38104:c-e
 helen ann	dr	38127:11-12
 helena	ave	38054:e
-helene	rd,cv,dr	38053:1v-20,2o-2p;38117:17-1h;38119:1h
+helene	rd,cv,dr|ns	38053:1v-20,2o-2p;38117:17-1h;38119:1h
 helmsdale	rd	38128:v
 helmsley	dr,cv	38016:i,2l
 helmwood	st	38127:11-12
@@ -5107,7 +5107,7 @@ hibiscus	ln	38127:s
 hickman	st	38116:1g-1h
 hickory	rd,cv,cmns	38002:19-1a;38107:0-1;38116:b-h;38119:d-e;38141:1l-1o
 hickory bark	dr	38141:1d-1e,ci,i2
-hickory bluff		38128:r-s
+hickory bluff	|ew	38128:r-s
 hickory branch	dr,cv	38141:18-1a,1n
 hickory creek	dr	38115:w;38135:18-19
 hickory crest	dr,cv	38119:k-o,1v
@@ -5128,7 +5128,7 @@ hickory oaks	cir	38017:8-9
 hickory path	dr	38016:l-n
 hickory point	ln,cv	38115:r-s
 hickory ridge	trl,dr,cv	38115:1n-1o;38116:c-e
-hickory ridge mall		38115:11,1o-1p
+hickory ridge mall	|S	38115:11,1o-1p
 hickory run	pl	38028:15-18
 hickory shadow	ln	38141:1m-1n
 hickory trace	cv	38141:1n
@@ -5173,7 +5173,7 @@ high tree	st	38134:p-q
 highbury	ln	38002:1i-1j
 highgate	dr	38138:v
 highgrove	dr	38125:18
-highland	st,rd,cv	38108:e-j;38111:0-g,y;38122:3-e;38128:o-s
+highland	st,rd,cv|ns	38108:e-j;38111:0-g,y;38122:3-e;38128:o-s
 highland court	dr	38111:z
 highland glen	cir	38016:2c-2d
 highland oaks	dr,cv	38125:1y-22
@@ -5201,8 +5201,8 @@ hillsboro	cv	38127:13
 hillshire	dr,cir,cv	38133:k-m,1w-21
 hillside	ave	38127:l-o
 hilltop	rd	38135:1k-1l
-hillview	ave,dr,cv	38109:1-3;38114:k-l,o-p
-hillwood	rd,ln,dr	38017:0-1;38128:1c
+hillview	ave,dr,cv|we	38109:1-3;38114:k-l,o-p
+hillwood	ln,rd,dr	38017:0-1;38128:1c
 hillyglen	ln,cv	38135:18-19
 hilton	st	38114:7-8
 hilyard	ln	38126:6-7
@@ -5253,13 +5253,13 @@ holly spring	dr	38138:p-r
 holly view	dr	38125:22
 hollybrook	ln	38138:2h-2i
 hollydale	cv,dr	38127:b-c
-hollyford	rd	38114:n-o
+hollyford	rd|W	38114:n-o
 hollyhock	dr,cv	38138:p-q
 hollyoke	ln	38117:0-1
 hollyview	dr	38125:21-23
-hollywood	st	38104:2-3;38108:8-j,p-q;38111:4-6;38112:0-8,i-j;38127:k-m,p-q
+hollywood	st|Ns	38104:2-3;38108:8-j,p-q;38111:4-6;38112:0-8,i-j;38127:k-m,p-q
 holman	pl	38114:h;38118:y
-holmes	rd,st,cir	38017:b,2j-3c;38108:d-h;38109:0-k;38111:0-6;38112:3-5;38116:6-m;38118:m-1k;38122:3-b;38125:1y-2i;38141:1k-1x
+holmes	rd,st,cir|enw	38017:b,2j-3c;38108:d-h;38109:0-k;38111:0-6;38112:3-5;38116:6-m;38118:m-1k;38122:3-b;38125:1y-2i;38141:1k-1x
 holmes oaks	dr	38017:1e-1f
 holmescrest	ln	38118:1k
 holsten creek	cv	38135:1e
@@ -5281,7 +5281,7 @@ honey hill	cv	38138:2b
 honey locust	cv	38119:1w
 honey tree	dr,cv	38138:r-u,2a
 honeybrook	rd	38134:e,1s-1t
-honeysuckle	ln	38053:1a-1b,1y;38109:19-1a
+honeysuckle	ln|sw	38053:1a-1b,1y;38109:19-1a
 honeywood	ave	38118:1g-1h
 honor	dr	38054:0-2
 honor park	dr,loop	38118:y,11
@@ -5295,7 +5295,7 @@ horace	st	38106:c-e
 horizon	cv	38125:1d-1e
 horizon center	blvd	38133:27-28
 horizon lake	dr	38133:p-q
-horn lake	rd,cv	38109:1,s-1l,2j
+horn lake	rd,cv|w	38109:1,s-1l,2j
 hornbeam	rd	38127:q
 hornet	ave	38053:4,b-c,24,28-29;38054:4-b,1n-25
 hornsby	dr,cv	38116:k-l,1b-1f
@@ -5313,11 +5313,11 @@ houck	ave	38108:p-s
 houghton	cv	38128:12-13
 hound hill	pl	38017:3-4
 hound ridge	pl,cv	38017:2-3
-houston	way,st,pass	38111:5-7;38139:k-l,2q-2r
+houston	way,st,pass|s	38111:5-7;38139:k-l,2q-2r
 houston birch	dr,cv	38016:a,s,2r-2s
 houston hill	rd	38028:3-6
-houston levee	rd,cv	38016:b-k,n,s;38017:j-k,x,z-12,15-16,1a-1b;38018:1-c;38028:0-1,3,5;38139:g-h,k-z,2q-2r
-houston oak	dr	38139:2q-2r
+houston levee	rd,cv|sn	38016:b-k,n,s;38017:j-k,x,z-12,15-16,1a-1b;38018:1-c;38028:0-1,3,5;38139:g-h,k-z,2q-2r
+houston oak	dr|ns	38139:2q-2r
 houston oaks	cv	38139:t
 howard	rd,dr,aly	38053:1e;38106:9;38109:1-6;38138:l-q
 howard baker	cv	38111:a;38117:a
@@ -5327,7 +5327,7 @@ howling	dr	38017:d-f
 hoyahka	st	38017:8-9
 hoyaka	cv	38017:5
 hubbard	ave	38108:m-o
-hubert	ave,cir	38108:i-m
+hubert	ave,cir|ns	38108:i-m
 huckleberry	st,rdg,cv	38109:19-1a;38116:y-11
 hudgins	rd	38116:16-19,1f-1j
 hudson	st	38112:6-b
@@ -5337,16 +5337,16 @@ hughes	st,rd,cv	38017:2,5;38111:5-6
 hughes creek	cv	38139:s
 hughes glen	cv	38125:25-26
 hughes meadow	dr,cv	38125:16-1a
-huling	ave	38103:0-3
+huling	ave|w	38103:0-3
 hull	ave	38112:v
 hulon	st	38134:v-x
 hulsey	cir	38017:a,2v
 humber	st	38106:d-g
-humes	st	38111:0-2
+humes	st|Sn	38111:0-2
 hummingbird	ln	38117:1b-1d
 humphrey	rd	38018:j,2q-2w
 humphrey oaks	cir	38120:a
-humphreys	blvd,pl	38120:0-3,1p-1v;38126:3
+humphreys	blvd,pl|n	38120:0-3,1p-1v;38126:3
 humphreys center		38120:0-1,1q
 humphreys ctr		38120:0
 humphreys farm	cv	38120:1p
@@ -5368,7 +5368,7 @@ hunters bluff	dr	38120:g-h
 hunters creek	dr	38138:h-i
 hunters crossing	dr	38018:26-27
 hunters forest	dr,cv	38138:q-s,2c
-hunters glen	st,dr,cv	38128:16-19,1b-1c
+hunters glen	st,dr,cv|esw	38128:16-19,1b-1c
 hunters green	cir,cv	38018:b,25
 hunters grove	ln	38138:29
 hunters hill	dr,cv	38138:h-j
@@ -5405,16 +5405,16 @@ hyacinth	dr,cv	38115:10-12,1j-1k
 hyde park	blvd	38108:c-g
 hyman	dr	38133:26-27
 i a c	dr	38116:i-j
-iberville	cv,ct	38002:a,17,2r-2s
+iberville	cv,ct|ew	38002:a,17,2r-2s
 ic	rd	38053:1r-1s
 ichabod	cv	38002:2i
 ida	pl	38126:7-9
 idaville	rd	38004:2r-2u
-idlewild	st	38104:0-2;38107:6-a
+idlewild	st|Ns	38104:0-2;38107:6-a
 idlewood	cv	38139:l
 ikea	way	38016:27
 ila	ln,ct	38109:0
-illinois	ave	38106:0-4
+illinois	ave|We	38106:0-4
 imagination	dr	38118:1b-1c
 imogene	st	38114:k-o
 imperial	ave	38107:8-9
@@ -5429,10 +5429,10 @@ indian hollow	cv	38017:4-5
 indian trail	dr	38141:17-18
 indian village	dr	38109:i-j
 indian walk	ln	38002:1c-1d
-indian wells	dr	38017:b,e-g
+indian wells	dr|Es	38017:b,e-g
 indianapolis	ave	38054:d-f
 indigo	cir	38016:i
-industrial	ave	38109:0-6
+industrial	ave|We	38109:0-6
 industrial park	ln	38017:2
 inez	st	38111:6-8
 ingle	ave	38109:0-3
@@ -5470,7 +5470,7 @@ iron ivy	ln	38105:2
 irongate	dr,ct	38017:k
 ironwood	dr,cv	38115:10-11;38125:23-24
 iroquois	rd	38111:r-u
-irvin	dr	38119:a-c,1h-1i
+irvin	dr|es	38119:a-c,1h-1i
 irvin calvin	dr	38106:6-7
 irvin park	cv	38119:1i
 irwins gate	dr	38017:b
@@ -5553,7 +5553,7 @@ jan	dr	38127:j-l,n-o
 jane eyre	st	38134:d
 jane marie	cv	38135:25
 janelle	cv	38133:2g
-janice	ave,cir	38122:a,17-1a
+janice	ave,cir|wsn	38122:a,17-1a
 janie	ave,cv	38053:1a-1c
 janis	dr	38116:d-l
 janssen	dr	38128:17-18
@@ -5573,7 +5573,7 @@ jean	dr,cv	38053:1b-1c;38118:t-w
 jeanne	dr	38109:0-5
 jeannine	st	38111:d-f
 jeff	dr,cv	38109:3-4,1d-1e
-jefferson	ave,pl,rd	38028:s-t;38103:0-8;38104:9-f,i-n;38105:5-9
+jefferson	ave,pl,rd|ns	38028:s-t;38103:0-8;38104:9-f,i-n;38105:5-9
 jeffery	st	38053:17-18
 jeffrey	ln,ave	38017:5-6;38114:q-r
 jeffrey keith	dr,cv	38002:1e-1g
@@ -5624,13 +5624,13 @@ john edwards	ln	38128:o-p
 john paul	dr	38114:h-i
 john paul jones	ave	38053:25
 john ridge	dr,cv	38017:8-9,d-h
-john ronza	cir	38106:q
+john ronza	cir|we	38106:q
 john sikes	dr	38115:r-s
 john sunderland	dr	38053:2d-2e
 john thomas	cv	38133:2l
 johnash	ct	38017:5-f
 johns river	rd	38116:1g
-johnson	rd,ave,cir	38112:2-3,s-w;38117:1a-1b;38139:i-w,2m
+johnson	rd,ave,cir|wn	38112:2-3,s-w;38117:1a-1b;38139:i-w,2m
 johnson park	dr	38017:2-4
 johnston	st,cv	38016:2g-2i
 johnwood	dr	38122:y-11
@@ -5650,7 +5650,7 @@ joseph	pl	38107:8-c
 josephine	st	38111:2-7;38114:6-8
 joshua	cv	38133:1z-20
 joshua oak	dr	38002:b,37
-josibpet	ln,cir	38116:t-v
+josibpet	ln,cir|we	38116:t-v
 joslyn	st,cv	38128:u-11
 joubert	ave	38109:1-4
 jowood	cv	38134:f
@@ -5684,15 +5684,15 @@ juniper valley	dr	38016:h-i
 jupiter	ave	38134:1q-1r
 justana	dr	38017:5-7
 justine	st	38127:x-y
-k singleton	pkwy	38128:14-16,1d-1f
+k singleton	pkwy|W	38128:14-16,1d-1f
 kaki	ln	38002:2m
 kalamath	cv	38128:11-12
 kallaher	ave	38122:y-z
 kalty	ct	38125:26
-kamali	ave,cv,ct	38018:1v-1w;38128:17-18;38134:c,1u-1v
+kamali	ave,cv,ct|ew	38018:1v-1w;38128:17-18;38134:c,1u-1v
 kamin	ln	38125:2c-2d
 kanawha	cv	38118:19-1a
-kanita	cv	38125:18
+kanita	cv|sn	38125:18
 kansas	st	38103:6-7;38106:8-e;38109:e-q
 kant	st	38106:g-h
 kaplan	ct	38126:3-4
@@ -5787,7 +5787,7 @@ keough	rd	38017:1-8
 kerfield	dr	38128:12
 kernstown	cv	38017:a
 kerr	ave,rd,st	38002:3b;38053:11-16;38106:7-h;38114:h-i,m
-kerrville rosemark	rd	38053:1n-1v,1x-2o
+kerrville rosemark	rd|n	38053:1n-1v,1x-2o
 kerry	dr	38018:28-29
 kerry valley	ln	38018:1v-1w
 kerston	dr	38128:11-13
@@ -5885,7 +5885,7 @@ kings trail	dr,cv	38016:2b-2d
 kings valley	cv	38128:16-18
 kingsbridge	cv	38002:2o-2q
 kingsbrook	rd	38117:c,18-19
-kingsbury	rd	38122:13-14
+kingsbury	rd|S	38122:13-14
 kingscrest	ln,cv	38115:15,1q-1r
 kingsgate	pl,dr,ave	38116:z-11;38117:4-5,1b-1c;38118:u-v
 kingsland	dr,cv	38125:13-14,1y-22
@@ -5976,7 +5976,7 @@ krystal lake	dr	38119:v
 kylan	dr	38125:22-23
 kyle	st	38106:9,b-h;38114:8-b,g-h
 l n	ave	38108:v-w
-l taylor	dr	38106:1-6
+l taylor	dr|W	38106:1-6
 la casa	dr	38133:1y-21
 la croix	dr	38017:2
 labelle	st	38114:g-p
@@ -5995,7 +5995,7 @@ ladue	st	38127:x-12
 ladurl	dr,cv	38133:v,2e-2g
 lady slipper	ln	38141:16-17
 lafarge	dr	38128:15
-lafayette	cir,st,pl	38111:0-3,t-v
+lafayette	cir,st,pl|snwe	38111:0-3,t-v
 lagena	st	38106:p-q
 lago	ln	38017:5
 lagrange	cir,ave	38018:1w-1x;38107:9-a
@@ -6009,7 +6009,7 @@ lagrange park	cv	38111:6
 lagrange pines	rd	38018:1o,1w-1x
 laguna	ln	38119:23
 laird	dr,cir	38139:2b;38141:18-19
-lake	pike,cv,dr	38002:2d-2e;38112:f;38117:1c-1d;38119:j-m;38125:x-y
+lake	pike,cv,dr|n	38002:2d-2e;38112:f;38117:1c-1d;38119:j-m;38125:x-y
 lake arbor	dr,pl	38115:1q-1r
 lake branch	cv,dr	38109:1j
 lake breeze	cv	38002:2q
@@ -6017,20 +6017,20 @@ lake bridge	dr	38002:2k-2n
 lake country	cv	38133:p-q
 lake cross	dr	38125:15,25-26
 lake edge	dr,cv	38016:n-o,2g-2h
-lake forest	dr	38128:13-14
+lake forest	dr|n	38128:13-14
 lake garden	dr	38134:n-o
 lake grove	st	38108:e-g
 lake hill	ct	38016:m
 lake hollow	ln	38017:2
 lake meadow	dr,cv	38017:7
 lake miguel	rd	38109:8-9
-lake oaks	dr	38134:n,1l-1m
+lake oaks	dr|swen	38134:n,1l-1m
 lake page	dr	38017:l-n
 lake park	rd,cv	38127:r-t,12
 lake point	cir	38141:1v
-lake pointe	dr	38017:b-c
+lake pointe	dr|Ew	38017:b-c
 lake port	dr	38053:1l-1m
-lake shore	dr	38127:q-s
+lake shore	dr|wn	38127:q-s
 lake springs	ln,cv	38016:l-m,2h
 lake tide	cv	38120:1n
 lake valley	dr,cv	38141:1d-1e,1s-1u,o2
@@ -6044,7 +6044,7 @@ lakecrest	cir	38127:q-s
 lakefield	cv	38016:l
 lakefront	dr	38017:j-k
 lakehurst	dr	38128:z-12
-lakeland	dr	38127:r-s
+lakeland	dr|we	38127:r-s
 lakeland hills	dr,cv	38002:t-u,2o-2p
 lakemont	dr,cv	38128:12-14,19-1b
 lakeridge	dr	38109:1a-1c
@@ -6053,7 +6053,7 @@ lakeside	dr,cv	38016:2h;38133:p-r
 lakespur	cv	38138:2e
 lakeview	rd	38109:1g;38116:s-13
 lakewin	ct	38118:y-z
-lakewood	dr,cv,trl	38017:a-c;38128:w-x,11-14
+lakewood	dr,cv,trl|snw	38017:a-c;38128:w-x,11-14
 lamar	ave,cv,cir	38104:a-e;38114:e-v;38118:x-1h,1j-1l
 lamb	rd,pl	38002:1i-1l;38118:p-t
 lamb valley	dr,cv	38002:1g-1h
@@ -6074,7 +6074,7 @@ lancelot	ln,cir,cv	38017:5-9
 lancelot dream	cv	38135:18
 lancer	dr	38115:1t
 landfair	dr	38138:d
-landing	way	38115:1v-1w
+landing	way|ns	38115:1v-1w
 landing oaks	dr	38017:8-9
 landing party	ln,cv	38017:5-7
 landis	st	38104:6-7
@@ -6105,7 +6105,7 @@ laramie	st	38106:j-l
 larch	ln	38119:1t-1u
 larch point	cv	38002:15
 larch trail	dr	38134:q
-larchmont	dr,cir	38111:0-1
+larchmont	dr,cir|ns	38111:0-1
 laredo	st	38127:s-t
 largeo	cv	38125:1d-1e
 lark	rd	38108:t
@@ -6136,7 +6136,7 @@ latting valley	rd	38016:i;38028:i-j
 latting woods	rd	38016:a,2t-33
 laudeen	dr	38116:b-e
 lauder	ln	38139:2f-2g
-lauderdale	st	38103:0-1;38105:1-3;38106:b-n;38126:2-b
+lauderdale	st|Sn	38103:0-1;38105:1-3;38106:b-n;38126:2-b
 laughlin	rd	38118:1a-1b
 laura	cir,st	38114:m-x;38133:r-s,1y
 laura ann	dr	38017:3-4
@@ -6152,9 +6152,9 @@ laurel falls	cv	38028:3
 laurel forest	dr,cv	38125:1d-1e
 laurel greens	dr	38125:1d-1e
 laurel hill	cv,dr	38002:15,2k-2m
-laurel hollow	ln,cir	38139:h-j,2p-2q
+laurel hollow	ln,cir|ew	38139:h-j,2p-2q
 laurel knoll	ln,cir	38139:g-h,2q-2r
-laurel lake	dr,cv	38125:1d-1e,28
+laurel lake	dr,cv|w	38125:1d-1e,28
 laurel landing	cv	38125:2a
 laurel leaf	cv	38128:1a-1b
 laurel manor	cv	38125:1j
@@ -6184,7 +6184,7 @@ lawncrest	cv	38017:6-7
 lawndale	dr	38109:1-2
 lawnhill	dr	38135:1n-1o
 lawnview	st	38109:15-17
-lawnwood	dr,cv	38017:1-7
+lawnwood	dr,cv|ew	38017:1-7
 lawrence	rd,ave	38112:g-h;38122:14-1a
 lawrenceton	cv	38115:11-12
 lawson	dr	38016:e-g
@@ -6287,16 +6287,16 @@ lester	st	38112:5-7
 leta	cv	38119:o
 letrec	cv	38127:s-t
 levee	rd	38107:b,e-f;38108:6-e
-levee oaks		38017:a,r-16,2w
+levee oaks	|wsne	38017:a,r-16,2w
 level creek	dr	38139:2c-2d
 leven	rd,cv	38118:11-12,1c-1e
-levi	rd	38109:0-9
+levi	rd|We	38109:0-9
 leweir	st	38127:j,12-15
 lewellen	rd	38116:f-g
 lewis	st	38107:8-b
 lexie	st,dr,cv	38116:1e-1i
 lexie garner	dr	38002:21-22
-lexington	cir,rd	38107:a-e;38120:5,1g-1i
+lexington	cir,rd|nsw	38107:a-e;38120:5,1g-1i
 lexington club	ct,cv	38117:5,1f-1g
 lexington manor	ln,cv	38028:3-5
 lexington park	cir	38120:5
@@ -6345,14 +6345,14 @@ lindstrom	dr,cv	38016:2g-2h
 linell	ln,cv	38016:2g-2i
 linkenholt	dr	38017:n-o
 links	dr	38125:11,2h
-links view	ln	38018:a-b,22-23
+links view	ln|wes	38018:a-b,22-23
 linkwood	ln	38018:2a-2b
 linnean	cv	38016:c
 linnie	cv	38002:1s,1z-21
 linton	cv	38139:h
 linwood	rd	38116:7-a
 lion	st,ct	38107:5,c-d
-lions gate	dr,cv	38116:b-c,1d
+lions gate	dr,cv|snwe	38116:b-c,1d
 lipford	st	38112:3-7,s
 lipscomb	dr,cv	38125:13,25-26
 lipsey	cv	38139:2p-2q
@@ -6374,7 +6374,7 @@ liverpool	dr	38116:h
 livewell	cir	38114:e-k
 lizzie white	ln	38109:2
 llano	ave,cv	38134:a-b,1r-1s
-lloyd	cir,st	38108:h,z-10;38114:m
+lloyd	cir,st|wns	38108:h,z-10;38114:m
 lloydminster	cv	38141:17
 ln	ave	38108:u-w
 loblolly view	ln	38002:a,2v-2w
@@ -6393,7 +6393,7 @@ lochmoor	ave	38115:1l-1m
 lochober	cv	38119:1t-1u
 lock bay	ln	38135:1h-1i
 lockbay	ln	38135:1h
-locke	rd	38053:c-k,1u-25,2d-2e
+locke	rd|w	38053:c-k,1u-25,2d-2e
 locke cuba	rd	38053:a-l
 lockesburgh	cv	38128:12
 lockesley	cv	38139:q
@@ -6632,7 +6632,7 @@ maid marian	ln	38111:10-12
 maiden	cv,ln	38120:1o-1p;38139:h
 maiden grass	dr	38135:1g-1i
 maids morton	ln	38125:19
-main	rd,st	38017:3-5;38053:1r-1s;38134:1l-1m
+main	rd,st|s	38017:3-5;38053:1r-1s;38134:1l-1m
 main sail	dr	38103:4
 maison privee	cv	38120:1q-1r
 maize	cv	38138:29
@@ -6650,15 +6650,15 @@ mallard	ln	38138:s-t
 mallard lake	rd,cv	38017:1b,2n-2o
 mallard nest	dr,cv	38141:1b-1c,1t-1u
 mallard point	dr,cv	38109:1d-1e;38128:12-13
-mallard ridge	dr	38141:1b,1t
+mallard ridge	dr|e	38141:1b,1t
 malloch	dr	38119:1p-1q
-mallory	ave	38106:3-f;38109:0-5;38111:z-17;38117:17-1b
+mallory	ave|Ew	38106:3-f;38109:0-5;38111:z-17;38117:17-1b
 mallory depot	dr	38122:x-y
 mallory heights	dr	38109:0-1
 malone	rd,ave	38114:m-q;38118:16-1k
 malvern	st	38104:2-4
 mamie	rd	38128:13-15
-manassas	st	38103:0-2;38105:0-5;38107:6-c
+manassas	st|Ns	38103:0-2;38105:0-5;38107:6-c
 manchester	rd,cir	38018:3,29;38114:n-p
 mandalay	dr	38111:11
 mandel knoll	cv	38016:g-h
@@ -6674,7 +6674,7 @@ mann	cir	38103:7
 manndale	dr	38127:s-u
 mannigan	aly	38126:5-6
 manning	dr	38128:x-y;38133:w
-manor	ln,cir,cv	38116:14-15;38120:1n-1o;38127:12-13
+manor	ln,cir,cv|we	38116:14-15;38120:1n-1o;38127:12-13
 manor brier	dr	38125:17
 manor grove	cv	38017:y
 manor haven	dr	38128:16-17
@@ -6682,7 +6682,7 @@ manor oaks	cv	38139:l
 manor view	cv	38018:2o-2p
 manor woods	ct	38138:1y-1z
 manorhaven	dr	38128:16-17
-mansfield	st	38104:5-7,9;38107:7-9
+mansfield	st|ns	38104:5-7,9;38107:7-9
 mansfield manor		38017:q
 manslick	rd	38018:1v-1z
 manson	rd	38109:1b-1g
@@ -6727,7 +6727,7 @@ mardite	cv	38138:24-25
 marechalneil	st	38114:6-e
 margaret	rd	38109:b-d
 margaretta	rd	38128:w-y
-margaux	cv	38141:1t
+margaux	cv|ew	38141:1t
 margie	dr	38127:7-8
 margo	ln	38122:7-8
 margot	st	38118:q-r
@@ -6738,7 +6738,7 @@ marianna	st	38111:3-6;38114:6-8,e-g
 marianne	ln	38117:1c-1d
 marie	rd	38016:g
 marietta	blvd,cv	38135:z-10
-marigold	ln	38109:8-9,18-1a
+marigold	ln|w	38109:8-9,18-1a
 marina	cv	38115:1h-1i
 marina cottage	dr	38103:6-7
 marina point	ln	38103:1
@@ -6757,7 +6757,7 @@ market	st,ave,blvd	38017:2-5;38103:0-1;38105:0-2
 market center	dr	38017:0
 market cross	ln	38017:2s
 market square	dr	38125:1z-20
-markham	pl,cir,dr	38118:t-14
+markham	pl,cir,dr|n	38118:t-14
 markim	dr	38133:1y-1z
 markley	st	38127:v-w
 marksman	st	38106:c
@@ -6780,7 +6780,7 @@ marsha woods	dr,cv	38125:26-28
 marshall	ave	38103:5-7
 marsonne	st	38109:11-12
 marston	rd	38118:11-12
-mart	rd	38109:4,z-13
+mart	rd|w	38109:4,z-13
 martelia	ln	38002:1c-1d
 martha	rd,cv,dr	38053:27-28;38122:8-9,13-14;38127:g-h
 martha cole	ln	38118:18-1a
@@ -6820,9 +6820,9 @@ marysville	ave	38016:2d-2e;38018:2e
 marywood	st	38106:7-8
 mason	rd,st,cv	38117:1e-1g;38120:1g-1l;38122:10-11;38126:8-a
 masonwood	ln	38116:10-12
-massey	rd,ln,cv	38119:i-n;38120:c-i,1s-1w
+massey	rd,ln,cv|we	38119:i-n;38120:c-i,1s-1w
 massey estates	cv	38120:1r-1s
-massey hill	dr	38120:1q-1r
+massey hill	dr|nse	38120:1q-1r
 massey manor	ln,cv	38120:e-f,1r
 massey oaks	cv	38120:1q-1s
 massey pointe	ln,cv	38120:f-g,1s-1t
@@ -6843,7 +6843,7 @@ maury	st	38107:6-a
 maverick	ave	38127:p-q
 max	dr	38053:27
 maxey	st	38111:7-9
-maxima	cv	38120:1g-1i
+maxima	cv|ew	38120:1g-1i
 maxine	st	38111:e-h
 maxwell	dr	38109:0-1
 may	st	38108:d-g
@@ -6875,7 +6875,7 @@ mcallen	cv	38016:e
 mcarthur	dr	38128:o-q
 mcauley	st	38002:b,39-3a
 mccain	rd,st	38053:1n-1p;38109:11-17
-mccall	cv,dr	38017:0-1
+mccall	cv,dr|ns	38017:0-1
 mccalla	rd	38053:2a-2e
 mcclellan	ln	38138:j
 mccleskey	cv	38018:1z-20
@@ -6895,7 +6895,7 @@ mcdermitt	rd	38120:3-5
 mcdonald glen	cv	38017:1
 mcduff	ave	38111:z-10
 mcelrie	cv	38133:12
-mcelroy	rd,cv	38120:0-5,1h-1i
+mcelroy	rd,cv|s	38120:0-5,1h-1i
 mcevers	rd,cir	38111:9-b
 mcewen	pl	38126:3-4
 mcfarland	dr,cv	38109:3-5
@@ -6912,7 +6912,7 @@ mckans	cv	38120:1g-1h
 mckayla	cv	38135:13
 mckee	rd	38109:4-6
 mckell	dr	38127:v-x
-mckellar	ave	38106:4-8,b-c;38109:0-2
+mckellar	ave|Ew	38106:4-8,b-c;38109:0-2
 mckellar hills	ave	38116:k-l
 mckellar park	ct	38116:1d
 mckellar woods	dr,ct	38116:l,1d-1f
@@ -6921,14 +6921,14 @@ mckenzie	st,cv	38118:x-z
 mckinley	st	38126:5-7
 mckyle	cv	38120:1h
 mclaren	ln	38016:f
-mclean	blvd	38104:0-7;38107:6-b;38108:b-c;38112:2-5;38114:7-a,e-g;38127:p-q
-mclemore	ave	38106:0-g;38114:i-l
+mclean	blvd|ns	38104:0-7;38107:6-b;38108:b-c;38112:2-5;38114:7-a,e-g;38127:p-q
+mclemore	ave|Ew	38106:0-g;38114:i-l
 mcmillan	st	38106:c-i,l-n
 mcmiller	rd	38128:i-j
 mcmullen	cir	38053:2g-2h
 mcmurray	st	38118:q-r
 mcnair	st	38108:g-h
-mcneil	st	38104:0-1;38107:7-b;38108:c-e;38112:1-5
+mcneil	st|Ns	38104:0-1;38107:7-b;38108:c-e;38112:1-5
 mcpherson	rd,cv	38116:i-k,1f
 mcqueen	cv,dr	38119:1n-1o
 mcquiston	rd	38004:2r-2x;38011:2p-2x
@@ -7031,10 +7031,10 @@ memphis oaks	dr	38118:1f
 menager	rd	38106:d-h
 menawa	cir	38118:w-z
 mendel	dr	38135:11
-mendenhall	rd,cv,pl	38115:q-15,1b-1j;38117:0-8,1c-1e;38122:6-a;38141:15-1j
-mendenhall mall		38115:z,1h-1i
+mendenhall	rd,cv,pl|Sn	38115:q-15,1b-1j;38117:0-8,1c-1e;38122:6-a;38141:15-1j
+mendenhall mall	|S	38115:z,1h-1i
 mendenhall park	pl	38115:1g-1h
-mendenview	dr	38117:5,1c-1d
+mendenview	dr|ewsn	38117:5,1c-1d
 mendota	cv	38133:q-r
 mensi	st	38127:u-w
 mer rouge	dr	38138:2a
@@ -7061,7 +7061,7 @@ merrycrest	dr	38111:b-h
 merryville	st	38128:z-10
 merrywind	rd,cv	38115:13,1q,ie
 merrywood glen		38117:7-8
-merton	st	38108:c-g;38112:0-8
+merton	st|Ns	38108:c-g;38112:0-8
 mesa	dr	38133:24-25
 mesquite	rd,cv	38120:1g-1o
 messick	rd,cv	38119:o,1q-1y;38138:1x-1y
@@ -7069,7 +7069,7 @@ metal museum	dr	38106:3
 metatero	cv	38017:7
 metcalf	ln,pl	38104:7;38125:2h-2j
 metrie	dr	38114:r
-metropolitan	ln,cir,cv	38118:y-10
+metropolitan	ln,cir,cv|ew	38118:y-10
 metz	pl,cv	38028:b-c,p,36-3c
 meverett	ln	38016:n
 mew	cv	38119:t
@@ -7078,11 +7078,11 @@ miac	dr,cv	38118:x,10-11
 miami	rd,cv	38111:10-12
 michael	rd,st,cv	38111:f-g;38116:9,12-15
 michael barton	cv	38134:1l-1m
-michelle	cir	38107:a,f-g
+michelle	cir|sen	38107:a,f-g
 michigan	st	38106:8-9,c-g
 mickey	dr	38116:11-1c
 micro	dr	38053:12
-mid america mall		38103:0
+mid america mall	|S	38103:0
 mid south	cv	38017:1
 midas	cv	38018:b-c
 middle	dr	38106:6-7
@@ -7152,7 +7152,7 @@ millview	dr,ct	38116:e-f,1a
 millwalk	dr	38116:g
 millwind	dr	38002:37-38
 millwood	rd	38109:v-w
-milnor	dr	38128:1b-1c
+milnor	dr|sn	38128:1b-1c
 milstead	rd	38122:7-8
 milton	ave	38111:p-t
 milton meadows	dr	38002:b,37-38
@@ -7227,7 +7227,7 @@ misty valley	cv,dr	38002:r-s
 misty woods	cv	38016:q-r
 mistywood	ln	38138:29
 mitch	st	38115:y
-mitchell	rd,ln	38109:0-6,9-a,c-d,f-13
+mitchell	rd,ln|we	38109:0-6,9-a,c-d,f-13
 mitchwood oak	dr	38002:19-1a
 mitscher	st,dr	38053:1n,25
 mobile	dr	38118:y-z
@@ -7252,7 +7252,7 @@ monarch	dr	38016:a,2r-2s
 monasco	rd	38053:2l-2q
 monessen	dr	38128:z-10
 monette	ave,cv	38127:o-q,v
-monica	dr	38134:n
+monica	dr|W	38134:n
 monmouth	dr	38120:1t-1v
 monroe	ave,rd,dr	38002:a-12,2s-31;38103:0-9;38104:9-h,k-n;38112:o;38134:1m-1n
 monsarrat	st	38109:e-g
@@ -7261,11 +7261,11 @@ mont blanc	dr,pl	38138:c,1z-21
 montague	ave,cv	38114:r-t
 montana	st	38109:14-15
 montavesta	dr	38139:2f
-montclair	dr	38111:11-12
+montclair	dr|s	38111:11-12
 monte carlo	dr,cv	38139:o,2f
 monte vallo	cv	38138:s-t
 monteagle	dr	38109:5-6
-montebello	cir	38018:a-b
+montebello	cir|We	38018:a-b
 montee	rd	38109:1b-1c
 montego	dr,pl	38016:l-m,2a-2b
 monteigne	blvd	38103:4-6
@@ -7273,14 +7273,14 @@ monteleone	way	38002:17-18
 montelo	rd	38120:1-3
 monterey	rd,dr	38017:3d-3i;38028:30-3d;38128:15-16
 monterey downs	rd	38017:1-3
-monterey farms	cv	38017:1-3
+monterey farms	cv|ns	38017:1-3
 monterey forest	cv	38028:a,30
 monterey mills	rd,cv	38017:1-3,7,3g
 monterey oaks	cv	38028:0-2
 monterey woods	cv	38028:a,2z-30
 monterrey	sq	38111:v
-montgomery	st,rd	38053:1a-1d;38104:0-5;38106:e-f;38107:4,6-9
-monticello	ln,dr,cir	38107:9-a,i-j;38115:w-x,1u
+montgomery	st,rd|Ns	38053:1a-1d;38104:0-5;38106:e-f;38107:4,6-9
+monticello	ln,dr,cir|we	38107:9-a,i-j;38115:w-x,1u
 montpelier	dr	38134:1j-1m
 montreat	dr	38134:j-k
 montridge	cv	38115:1p
@@ -7336,7 +7336,7 @@ morningside	st,pl	38104:0-1;38127:t-x
 morningside park	cv	38112:0
 morningview	dr,cv	38118:t-x,z,1d-1e
 morris manor	dr	38017:0-1
-morrison	st	38104:0
+morrison	st|sn	38104:0
 morten	st	38053:1e-1f
 morton	rd	38017:2-3
 moryle	pl	38111:g-h
@@ -7383,14 +7383,14 @@ mt moriah	rd,pkwy,vw	38115:o-r,1g,1k-1t;38117:6-h
 mt olive	rd	38108:t-x
 mt palomar	dr,cv	38134:u-v,1t-1u
 mt pisgah	rd	38109:7-9
-mt pleasant	rd	38017:0-6,8-c
+mt pleasant	rd|Sn	38017:0-6,8-c
 mt repose	dr	38139:j
 mt vernon	rd	38111:8-b
-mud island	rd	38103:0-1,d-g;38107:f-g
+mud island	rd|N	38103:0-1,d-g;38107:f-g
 muddy river	ln	38106:0
 mudville	rd	38004:2a-2f;38053:1p-29,2g-2p
 muirfield	dr,cv	38017:7;38125:13-14
-mulberry	st,rd	38004:2g-2p;38017:0-1;38103:2-5
+mulberry	st,rd|ew	38004:2g-2p;38017:0-1;38103:2-5
 mulkins	ln	38139:2l
 mullen	rd	38114:n-o
 mulligan	ln	38018:22-23
@@ -7444,17 +7444,17 @@ narvick	cv	38018:1
 nash	dr	38125:25
 nassau	st	38117:b-c
 natalie	dr	38128:10-11
-natchez	pt,ln,st	38017:1-3;38103:a-c;38111:r-t
+natchez	pt,ln,st|w	38017:1-3;38103:a-c;38111:r-t
 nate	cv	38018:b-c
 nathan	ave	38112:s-w
 nathaniel	cir	38134:l
-national	st	38053:24-26;38108:f-h;38122:5-f
+national	st|we	38053:24-26;38108:f-h;38122:5-f
 national club	dr	38017:2s-2u
 nautical	cv	38125:20
 nautilus	ave	38053:25-26
 navaho	ave	38118:14-16
 navajo	ln	38119:v-w
-navy	rd,cir	38053:19-1y,24-26
+navy	rd,cir|se	38053:19-1y,24-26
 naylor	dr,cv,rd	38128:y-14,16
 nebo	st	38126:3
 nebraska	ave	38106:0-2
@@ -7483,7 +7483,7 @@ nesting dove	ln,cv	38016:f,25
 nesting wood	cir	38018:9
 netherhall	dr,cv	38139:o-p
 netherwood	ave	38106:e-h;38114:h-j
-nettleton	ave	38103:0-1
+nettleton	ave|E	38103:0-1
 neva	ln	38114:h
 nevil	ct	38017:i
 nevis	dr	38125:19
@@ -7515,7 +7515,7 @@ new well	ter,cv	38016:r,2t-2u
 new willow	rd	38111:13-16
 new york	st	38104:6-a
 newark	ave	38106:c
-newberry	ave,ln	38115:y-z,1h-1m
+newberry	ave,ln|sne	38115:y-z,1h-1m
 newcastle	rd	38117:1d-1f
 newell	st	38111:7-a
 newfields	rd	38139:i-l
@@ -7560,7 +7560,7 @@ noble oak	dr	38002:1l,3h-3i
 noel mission	dr	38125:1c-1d
 nohapa	cv	38138:23
 nolan	ln	38018:9-b
-nolley	dr,cv	38017:1-4,a
+nolley	dr,cv|Ew	38017:1-4,a
 nolton	cir	38016:a,2s-2t
 nonconnah	rd,blvd	38109:4-8;38132:g-k,q-r
 nonconnah view	cv	38119:22
@@ -7579,7 +7579,7 @@ norich	ave	38117:1e-1f
 norma	aly,rd	38109:b-c,1g-1h
 normal	cir,st	38111:6-8;38152:5-6
 norman	ave	38108:m-o
-normandy	ave,rd,cir	38111:0;38117:17-1g;38120:1g-1l
+normandy	ave,rd,cir|e	38111:0;38117:17-1g;38120:1g-1l
 norris	rd,ave,cir	38106:9-f,m-n;38111:10-12
 norriswood	ave	38111:y-12
 norseman	dr	38018:1-2
@@ -7603,13 +7603,13 @@ northshore	ct	38016:s
 northside	dr	38127:e-f
 northumberland	ln	38128:o-q
 northwind	dr,cv	38125:22;38128:10-12
-northwood	dr,cv	38111:0,x-12
+northwood	dr,cv|e	38111:0,x-12
 northwood glen	st	38128:1b
 northwood hills	dr,cv	38128:16-1b
 norton	rd,ln	38109:w-x;38135:13
 norwal	rd	38117:0-1
 norwich	dr	38018:28
-norwood	ave	38106:3-5;38109:0-4
+norwood	ave|we	38106:3-5;38109:0-4
 nott	ave	38114:p-q
 notting creek	cv	38028:0-1
 notting hill	rd,dr	38016:a,2s;38139:2o
@@ -7618,7 +7618,7 @@ nottoway	blvd	38103:0-1
 nova	cv	38016:e-f
 nova scotia	ln	38002:v
 novarese	rd	38122:5-a
-november 6th	st	38103:0-1,3-4
+november 6th	st|ns	38103:0-1,3-4
 noyes	ct	38119:1m-1n
 numie	ln	38002:21-22
 nunn	cv	38125:22
@@ -7646,7 +7646,7 @@ oak crest	cv	38002:1b-1c
 oak estates	dr	38119:1t
 oak forest	dr,way	38118:1a;38135:10-13
 oak glen	cv	38053:1o
-oak grove	rd	38120:0-3,5-6
+oak grove	rd|ns	38120:0-3,5-6
 oak harbour	trce	38053:1a-1c
 oak hedge	cv	38018:2g
 oak heights	ln	38017:a-b
@@ -7671,8 +7671,8 @@ oak ridge	dr	38111:a-e;38117:16
 oak river	rd	38120:a-c
 oak run	dr,cv	38138:i,20-22
 oak shade	cv	38118:11
-oak shadows	cir	38119:i-j,1s-1t
-oak side	dr,cv	38118:w-y,11-12
+oak shadows	cir|swne	38119:i-j,1s-1t
+oak side	dr,cv|E	38118:w-y,11-12
 oak spring	dr,cv	38053:16-17,27
 oak springs	dr,cv	38016:i-o,2f
 oak timber	cir	38017:a-c
@@ -7720,8 +7720,8 @@ oakwood	dr,st	38108:e-h;38116:c-i
 oasis	cv	38018:6
 oates	cir	38053:1e-1f
 oban	dr,cv	38016:2r
-oberle	ave,rd	38127:7-8,d-h
-obion	st,dr	38127:y-z
+oberle	rd,ave	38127:7-8,d-h
+obion	dr,st	38127:y-z
 ocoee	dr	38016:2s
 oconner	st	38053:1e
 october rose	dr,cv	38119:23-25
@@ -7736,8 +7736,8 @@ oil field	ln	38002:c,3e-3f
 oilstone	cv	38017:5
 oklahoma	ave	38106:1-3
 olathe	dr	38128:15-16
-old farm	rd	38125:1d-1e,20
-old hearthstone	cir	38017:4-5,9-b
+old farm	rd|enw	38125:1d-1e,20
+old hearthstone	cir|wen	38017:4-5,9-b
 old mill	rd	38138:f-i
 oldfield	dr	38134:l-m
 oldham	dr,cv	38016:2p-2r
@@ -7745,7 +7745,7 @@ olds	ave	38128:1b-1c
 ole bartlett	ct	38134:t-14
 ole bob	dr	38017:b,34-35
 ole pike	dr,cv	38138:r-t,2a
-olive	ave,rd	38106:0-5;38135:12-13
+olive	ave,rd|Ew	38106:0-5;38135:12-13
 olive bark	dr,cv	38134:j-k
 oliver	ave	38104:j-n;38114:i-j
 oliver grove	ln	38002:1e-1f
@@ -7779,7 +7779,7 @@ orchard grove	cv	38138:p-q
 orchard hill	dr,cv	38138:q,2c
 orchard park	cv	38018:2g
 orchi	rd	38108:y-12
-orchid	dr	38114:k-n
+orchid	dr|en	38114:k-n
 oregon	dr	38115:1r
 orenda	ave	38107:e-f
 organized camp	rd	38053:b
@@ -7789,7 +7789,7 @@ oriole	st,cv	38108:e-g;38134:1f-1g
 orion	cv	38134:u
 oriskany	st	38054:0-7
 orland	st	38127:10-11
-orleans	st,rd	38103:0-1;38105:0-1;38106:b-j,l-n;38116:12-15;38126:2-4,6-b
+orleans	st,rd|Sn	38103:0-1;38105:0-1;38106:b-j,l-n;38116:12-15;38126:2-4,6-b
 orleans walk	cv	38139:2j
 orman	ave	38127:q-r
 ormand	dr	38125:13
@@ -7810,7 +7810,7 @@ osprey	dr	38053:1m
 osprey creek	dr	38017:b
 ostlers	way	38017:9-a
 otis	ct	38106:7-8
-otsego	dr	38109:0
+otsego	dr|e	38109:0
 ottawa	ave	38106:9
 otter	dr	38128:12-14
 otter creek	cv	38017:z-10
@@ -7914,7 +7914,7 @@ park place mall		38119:c
 park ridge	pkwy,dr	38017:19-1a;38138:2a
 park side	dr,cir,ln	38017:8,19-1a
 park town	pl	38104:g
-park trail	dr	38139:i,2d
+park trail	dr|w	38139:i,2d
 park valley	rd	38119:8-9
 parkbrook	ln	38018:1x-1z
 parkchester	ave	38118:14-16
@@ -7970,12 +7970,12 @@ paul jones	rd	38028:a,2q-2t
 paul r lowery	rd	38109:n-t
 paul r lowry	rd	38109:w,z-10,13-16
 paula	dr,cv	38116:f-g,11-1a
-pauline	st,cir	38104:0-4;38105:0-2
+pauline	st,cir|nsew	38104:0-4;38105:0-2
 paullus	ave,cv	38127:d-x
 pavillion	dr	38109:e
 pavillion green	dr	38119:a,1h-1i
 pawnee	ave	38109:6-9
-paxton	ln	38109:0
+paxton	ln|we	38109:0
 peabody	ave,pl,sq	38103:0-2;38104:3-5,9-l
 peabody green	dr	38104:i
 peace	st	38109:1c-1d
@@ -8009,18 +8009,18 @@ pecan gardens	cir	38122:7-8
 pecan grove	ln,cv	38017:7;38120:1g-1j
 pecan harvest	dr	38017:1a
 pecan lake	dr,cir	38115:u-x
-pecan meadows		38134:1i-1k
+pecan meadows	|Ns	38134:1i-1k
 pecan mill	ln	38128:15-16
 pecan orchard	dr	38128:17-18
-pecan park	dr,ct	38128:14-17
+pecan park	dr,ct|sn	38128:14-17
 pecan ridge	dr	38017:e-g
 pecan trace	cv	38135:13
 pecan trees	dr	38138:d-e
-pecan valley	st	38017:1-2
+pecan valley	st|Ew	38017:1-2
 pecanhill	dr	38135:1v-1w
 pecanville	cv	38135:13
-peebles	rd,cv	38109:0-7
-peg	ln	38117:3,1d-1g
+peebles	rd,cv|We	38109:0-7
+peg	ln|nw	38117:3,1d-1g
 peggy	rd	38128:t-v
 peggy jo	dr,ct	38116:9,15-17
 pegram	cv	38128:z-10
@@ -8061,10 +8061,10 @@ percheron	pass	38017:c-d
 percy	rd,pl	38017:h-i;38109:19-1c
 peregrine	ln,cv	38125:11-12
 peres	ave	38108:m-s
-perimeter	dr	38118:s-t
+perimeter	dr|W	38118:s-t
 periwinkle	st,cv	38002:20;38127:v-w
-perkins	rd,ter	38117:0-i,t,19-1a;38118:q-13;38122:5-a
-perkins cut off	rd	38118:12-13
+perkins	rd,ter|snw	38117:0-i,t,19-1a;38118:q-13;38122:5-a
+perkins cut off	rd|S	38118:12-13
 perkins grove	cv	38122:19
 perkins manor	cv	38117:1a
 perry	rd,cv	38106:j-p
@@ -8074,7 +8074,7 @@ persimmon	dr,trl	38017:b-c;38125:2h
 persimmon hill	cv	38135:15
 persimmon view	dr,cv	38135:14-15,1r-1s
 persimon ridge	rd	38053:q,29
-person	ave	38106:0-g;38109:0-3;38114:h-m
+person	ave|Ew	38106:0-g;38109:0-3;38114:h-m
 perth	cv	38119:u
 perthshire	cv	38119:p-q
 pete	dr	38017:b,g,3a-3f
@@ -8151,7 +8151,7 @@ pine frost	cv	38125:1c
 pine grove	dr,cv	38017:4-5,7
 pine hill	cv,pl	38002:14-15;38106:m
 pine hollow	dr	38116:15-16
-pine lake	dr	38134:5
+pine lake	dr|N	38134:5
 pine needle	dr,cv	38139:2d-2f
 pine oak	ln,cv	38135:1i-1j
 pine point	dr,cv	38002:2n-2p
@@ -8208,7 +8208,7 @@ plantation elm	cv	38017:a,2v
 plantation forest	cv	38017:1b
 plantation gate	cv	38018:0-1
 plantation lake	rd	38017:2m-2o
-plantation oaks	dr	38018:0,2f-2g
+plantation oaks	dr|En	38018:0,2f-2g
 plantation place	cv	38018:2g-2h
 plantation trail	cv	38018:2g
 plantation way	ln	38139:2l-2m
@@ -8223,7 +8223,7 @@ players	ln,cir	38125:v-w,2e-2h
 players club	pkwy,cir	38119:24-27;38125:v-10
 players fairway		38125:2e-2f
 players forest	dr	38119:26-27
-plaza	dr,ave	38111:x-y;38116:14-15
+plaza	dr,ave|s	38111:x-y;38116:14-15
 pleasant	vw,cv,rd	38053:3,21-25;38109:4-5;38122:13
 pleasant grove	fwy	38018:4-5
 pleasant hill	rd	38118:18-1k
@@ -8231,7 +8231,7 @@ pleasant hollow	dr,ct	38115:z-10
 pleasant ridge	rd	38002:b,17-18,1y-38;38053:14-1x
 pleasant run	rd	38118:1b-1d
 pleasant top	dr	38002:1q-1r
-pleasant view	rd	38053:0-3;38134:1e-1m
+pleasant view	rd|w	38053:0-3;38134:1e-1m
 pleasantville	dr	38125:24-25
 pleasantwood	rd	38141:1w-1x
 pleasure	dr	38118:10-11
@@ -8246,7 +8246,7 @@ plymouth	ave	38128:13-14
 podesta	st,cv	38120:5-6;38134:l-n
 poe	ave	38114:m-n
 poinciana	rd	38120:0-1
-point	dr	38115:1n-1o
+point	dr|E	38115:1n-1o
 point church	ave,rd	38127:l-p,12-14;38128:15-16
 point pleasant	ave	38118:x-z
 pointe	dr,cv	38002:a,12-13,2s;38125:w
@@ -8255,8 +8255,8 @@ pointe south	cv	38125:w-x
 pojest	dr	38127:p-q
 polaris	dr	38053:1m-1p
 polder	dr	38133:1z-20
-pole	cv	38125:29
-polk	st,ave,cv	38002:1m-1p;38104:8-9;38126:5-8;38128:1c-1d
+pole	cv|ns	38125:29
+polk	st,ave,cv|ew	38002:1m-1p;38104:8-9;38126:5-8;38128:1c-1d
 polk woods	cv	38017:1
 polly	dr	38133:y-10
 polo grounds	blvd	38125:24-25
@@ -8267,26 +8267,26 @@ ponca	st	38109:14-15
 pond	st	38106:b-c
 ponderosa	ave	38116:j-k
 ponderosa pine	trl	38115:1n
-pondside	cir,dr	38119:t,1t-1u
+pondside	cir,dr|s	38119:t,1t-1u
 pondview	cv	38119:1u-1w
-pontotoc	ave	38103:0-2;38126:2-7
+pontotoc	ave|E	38103:0-2;38126:2-7
 pool	st	38127:t
 poolside	dr	38116:d-e
 pope	st	38108:b-h;38112:3-4,6-a
 popinjay	dr	38116:z-10
-poplar	ave,pike	38017:0-h,j-k,2u;38103:0-3;38104:0,c-n;38105:3-c;38111:r-14;38112:n-s;38117:14-1g,1k;38119:1g-1x;38138:1o,1q-2n,2p;38139:2m-2o,2q
+poplar	ave,pike|we	38017:0-h,j-k,2u;38103:0-3;38104:0,c-n;38105:3-c;38111:r-14;38112:n-s;38117:14-1g,1k;38119:1g-1x;38138:1o,1q-2n,2p;38139:2m-2o,2q
 poplar bluff	cv	38017:2
 poplar crest	cv	38119:i
 poplar estates	pkwy	38138:b-j
 poplar grove	ln,cir	38139:t-u,2l
-poplar lake	dr	38138:v,2f-2g
+poplar lake	dr|se	38138:v,2f-2g
 poplar leaf	rd	38017:9-a
 poplar oaks	cir	38120:f-g
 poplar pines	dr	38119:i
 poplar ridge	dr,cv	38120:c-f,1v-1w
 poplar tree	cv	38053:2-3;38119:1w-1x
 poplar view	ln,pkwy	38017:2-4,a-b
-poplar woods	cir,cv	38138:i-j,1t-1u
+poplar woods	cir,cv|e	38138:i-j,1t-1u
 poppen	dr	38111:a-d
 poppenheimer	way	38125:18
 poppy	ln,st	38111:1;38135:12-13
@@ -8297,11 +8297,11 @@ port charlotte	dr	38138:s-t
 port douglas	dr	38018:28-29
 port harbor	dr	38053:1m-1o
 port haven	dr,cv	38053:17-18,1l-1m
-port natchez	dr,cv	38017:6-7
+port natchez	dr,cv|e	38017:6-7
 port oak	pl	38120:h
 port royal	dr,cv	38053:1r;38125:19
-porter	st,rd,sq	38109:3-4;38116:6-7;38126:7-a;38134:1o
-porter run	dr	38017:1-2
+porter	st,rd,sq|ns	38109:3-4;38116:6-7;38126:7-a;38134:1o
+porter run	dr|we	38017:1-2
 portia	st	38118:t-u
 portland	ave	38127:g-l
 portree	dr	38125:29
@@ -8322,7 +8322,7 @@ powder mill	rd,cv	38125:13-14
 powder plant	dr,rd	38053:w,2c
 powder run	ln	38125:24-25
 powder springs	cv	38017:3
-powell	rd,ave,cv	38017:1-9;38112:u-w;38122:w-10,16-18
+powell	rd,ave,cv|we	38017:1-9;38112:u-w;38122:w-10,16-18
 powell run	cv	38017:g-h
 powers	rd	38128:v-10
 prado	ave	38116:h-k
@@ -8338,7 +8338,7 @@ preakness	dr	38028:o-q
 preakness run	ln	38017:f-h
 premier	ave,cv	38118:11-16
 prentiss	cv	38119:v
-prescott	st,rd,cir	38111:0-1,3-i,x-y;38118:y-18
+prescott	st,rd,cir|Sen	38111:0-1,3-i,x-y;38118:y-18
 preservation	ct	38028:0-1
 preserve	ln	38002:c,3d
 preserve woods	ln,cv	38002:c,3c-3d
@@ -8369,8 +8369,8 @@ princeton oaks	cv	38117:4-5
 princeton wood	cv	38117:4
 print	ave	38108:13-15
 priscilla	ave	38128:18-1c
-prism	cv	38018:2d-2e
-proctor	dr	38118:17
+prism	cv|e	38018:2d-2e
+proctor	dr|en	38118:17
 professional	plz	38138:u-v
 professional plaza	dr	38138:u-v
 profit	dr	38132:r-t
@@ -8405,20 +8405,20 @@ quail chase	st	38017:8-a
 quail covey	dr	38141:1u
 quail creek	cv	38119:j-k
 quail crest	dr,ln	38017:4-6;38141:1v
-quail flight	cv	38141:19
+quail flight	cv|ns	38141:19
 quail forest	dr	38017:f-g
 quail glen	ct	38135:1q-1r
-quail hollow	rd,ct	38119:1u;38120:g-h,1r-1v
+quail hollow	rd,ct|n	38119:1u;38120:g-h,1r-1v
 quail landing	dr	38135:13
 quail meadow	cv,xing	38135:16,1r
 quail park	cir	38134:i
 quail path	st,cv	38134:i
-quail pointe	cir	38120:f,1t-1u
+quail pointe	cir|e	38120:f,1t-1u
 quail ridge	ln,dr,trl	38116:c-d;38135:1q-1s;38141:18-19
 quail run	cv	38002:2n
 quail thicket	dr,cv	38134:1j
 quail valley	cv	38134:i
-quailbrook	cv,dr	38134:d-e,1u
+quailbrook	cv,dr|we	38134:d-e,1u
 quailfield	ln	38135:1w-1y
 quailrun	ln	38109:a-b
 quails nest	cv	38018:2k-2l
@@ -8468,10 +8468,10 @@ race	st	38106:b-c
 rachael	rd	38127:17-19
 rachel forrest	cv	38002:1f
 racine	st	38111:0-2
-racquet club	dr,pl	38117:4-5,1f;38119:1v
+racquet club	dr,pl|wen	38117:4-5,1f;38119:1v
 racquetball	ln	38016:26-27
 radar	rd	38109:1-3
-radford	rd,ave	38111:u-z;38114:t-u
+radford	rd,ave|ns	38111:u-z;38114:t-u
 radford ridge	rd	38138:24-27
 radiance	dr	38018:6-8
 radley	cv	38016:d-e
@@ -8479,19 +8479,19 @@ radnor	cv	38016:2h
 ragan	st	38106:d-h
 ragan farm	dr	38141:1r-1s
 ragan ridge	dr	38141:1h-1i
-ragland	cv	38002:1o-1p
+ragland	cv|ns	38002:1o-1p
 raible	dr	38053:1q-1r
 railton	rd	38111:9-g
 rain dance	way	38018:7-8
 rain hill	dr	38017:c-d
-rain hollow	cir	38017:1,c-d
-rain lake	ln	38017:1-2,c-e
-rainbow	dr	38107:9-a,i-j
+rain hollow	cir|s	38017:1,c-d
+rain lake	ln|ewn	38017:1-2,c-e
+rainbow	dr|ens	38107:9-a,i-j
 rainbranch	dr	38116:15
 rainbrook	ln	38134:1u
 raindrop	dr	38017:c-e
 raine	pl	38104:0
-raines	rd	38109:0-i;38115:1c,1i-1x;38116:1,6-m;38118:u-16,1c-1h;38141:1v
+raines	rd|Ew	38109:0-i;38115:1c,1i-1x;38116:1,6-m;38118:u-16,1c-1h;38141:1v
 raines oak	dr,cv	38109:0-1,14-15
 rainey	dr,cv	38127:e-f
 rainey woods	dr,cv	38125:15-17
@@ -8535,8 +8535,8 @@ randolph	st,pl,rd	38120:g-i;38127:v-w,y-11
 randy	ln,cv	38118:r-u
 raner	cv	38002:1u-1v
 raner creek	dr	38002:1s-1w;38135:1r-1s
-range	cv	38125:2b
-range hills	dr	38127:t,x-y
+range	cv|W	38125:2b
+range hills	dr|Wn	38127:t,x-y
 range line	rd	38127:k-m,r-1a
 range view	dr	38128:1a
 ranger	ave	38109:7
@@ -8554,7 +8554,7 @@ ravencliff	cv	38138:2e
 ravencrest	cv	38135:1a-1b
 ravendale	ave	38134:1h-1i
 ravenden	rd	38116:k-l
-ravenhill	dr	38138:g,29
+ravenhill	dr|esw	38138:g,29
 ravenna	cv	38017:a-b
 ravenoak	dr,ct	38115:12-13,1o
 ravens nest	dr	38115:12-13
@@ -8599,7 +8599,7 @@ red gum	cv	38119:1w-1x
 red hill	dr	38119:24-25
 red leaf	ln,cv	38109:7-9;38141:15-16
 red maple	cv	38139:2f-2g
-red oak	dr,st	38112:1-3
+red oak	dr,st|we	38112:1-3
 red oaks	cir	38115:1x
 red osier	dr	38125:2h
 red river	dr,cv	38125:21-23
@@ -8612,7 +8612,7 @@ red tulip	cv	38018:2i
 red vintage	cv,ln	38016:n-o
 red wolf	dr	38017:2-3
 redalder	cv	38016:f
-redbud	rd,cir,st	38109:u-y;38114:k-l,r-s
+redbud	rd,cir,st|wn	38109:u-y;38114:k-l,r-s
 redbud trail	dr,cv	38139:n-o,2d-2e
 redcliff	dr	38128:x-y
 redcoat	rd	38128:x-y
@@ -8630,7 +8630,7 @@ redwood	rd,ave,ct	38053:a,2p-2u,m5;38108:m-n;38115:v
 reed	ave	38108:14-18
 reed bend	cv	38002:1l-1m
 reenie	ave	38128:13-15
-reese	rd,st	38111:0-6;38133:1u-26
+reese	rd,st|sn	38111:0-6;38133:1u-26
 reese grove	ct	38133:o-p,1y
 reese lake	cir,cv	38133:p-q,1y
 reese point	dr,cv	38133:p-q,1y
@@ -8638,19 +8638,19 @@ reflections	cv	38016:2g
 regal	blvd	38118:z-10
 regal plaza	dr	38116:6-p,x-y
 regan	cv	38133:2k
-regatta	dr	38016:27
+regatta	dr|s	38016:27
 regency oaks	dr,cv	38135:11-12
-regency park	cir	38115:z,1u-1v
+regency park	cir|en	38115:z,1u-1v
 regent	pl	38106:6-7
 regents	walk,cv	38135:1s;38138:o-p
 regents park	dr	38104:g
-regis	pl,cv	38018:4-5,28-2a
+regis	pl,cv|sw	38018:4-5,28-2a
 registry	ln	38016:29
 regulus	st,dr	38053:23;38054:23
-reid hooker	rd,cv	38028:0-v
+reid hooker	rd,cv|Ns	38028:0-v
 reindeer	ave	38115:1u-1v
 reksten	cv	38018:3-4
-rembert	st,pl	38104:0-7,a,j;38114:a-b
+rembert	st,pl|Sn	38104:0-7,a,j;38114:a-b
 rembrook	dr	38016:2a-2c
 remington	ct,trce	38119:w
 remla	st	38116:1c-1d
@@ -8661,7 +8661,7 @@ rendezvous	ln	38118:v-w
 renfrew	ln	38139:2f-2g
 renners	rd,cv	38128:w-x,16-17
 reno	ave	38107:1-2
-renshaw	dr	38122:19-1a
+renshaw	dr|ns	38122:19-1a
 rensslaer	dr	38135:1k-1n
 rental	rd	38118:p-r
 renter	st	38053:1p,2j-2l
@@ -8677,7 +8677,7 @@ restington	ln	38119:j-k
 retreat	cv,ln	38114:h;38133:p,1w
 revell	pt,cv	38017:2-4
 revere	rd,cv	38120:1g-1i;38125:17-18
-rex	rd	38119:a,1k
+rex	rd|ws	38119:a,1k
 reynard	rd	38128:x-y
 reynell	cv	38119:u
 reynolds	rd	38017:1a-1g
@@ -8729,7 +8729,7 @@ ricks field	cv	38002:1s
 ricky bell	cv	38133:2d-2e
 rico	cv	38138:1z
 riddick	rd	38053:2-9
-ridge	ave,dr,trl	38109:15-16,1d;38115:14-15;38128:10-11
+ridge	ave,dr,trl|sn	38109:15-16,1d;38115:14-15;38128:10-11
 ridge bay	cv	38053:17-18
 ridge bend	rd	38120:1l-1n
 ridge cap	dr	38115:w-x
@@ -8807,7 +8807,7 @@ river estates	dr	38103:d-e
 river fall	cv,dr	38120:b,1s-1t
 river farms	cv	38016:f
 river glen	dr,cv	38139:i,2c-2d
-river green	cv,dr	38120:a-b,1t
+river green	cv,dr|sn	38120:a-b,1t
 river grove	cir,cv	38120:1q;38128:13-14
 river heights	dr	38103:0-1
 river hollow	dr,cv	38016:c,2e-2g
@@ -8834,7 +8834,7 @@ river spring	cv	38120:1t
 river star	cv	38016:c
 river tide	dr,cv	38120:1r-1s
 river town	dr	38103:2
-river trace	dr	38134:l-m
+river trace	dr|ew	38134:l-m
 river trail	rd	38120:5-7
 river valley	ln,dr	38119:w-x;38138:i-j
 river view	rd,cv	38120:3-7,1q-1r
@@ -8845,16 +8845,16 @@ riverchase	dr,cv	38139:k,2d-2f
 rivercrest	ln	38135:1c-1f
 riverdale	rd,cv	38115:x-15,1c;38119:u-y;38138:c-o,t,1z;38141:15-1k
 riverdale bend	dr	38125:1y-20
-riveredge	dr,cv	38018:2-5,2i-2m
-rivergate	dr,rd	38109:1-6
+riveredge	dr,cv|w	38018:2-5,2i-2m
+rivergate	dr,rd|n	38109:1-6
 riverhead	ave	38135:1k-1m
 riverport	rd	38109:n-t
 riverset	ln	38103:1
-riverside	blvd,dr	38103:0-7;38106:8-e;38109:d-m
+riverside	blvd,dr|n	38103:0-7;38106:8-e;38109:d-m
 riverstone	dr	38125:1h-1j,23
 rivertrail	cv	38018:2b-2c
-riverview	dr	38103:0-1
-riverwalk	pl,dr	38103:0-1;38120:9
+riverview	dr|we	38103:0-1
+riverwalk	pl,dr|we	38103:0-1;38120:9
 riverwind	cv	38138:c-d
 riverwood	st,cv	38119:1m;38138:d-e,1y-1z
 riverwood farms	pkwy	38016:2c-2i
@@ -8894,11 +8894,11 @@ rock bass	dr	38127:u
 rock garden	cv	38135:z
 rock maple	cv	38139:2f-2g
 rock point	dr	38116:9
-rock ridge	rd,cv	38134:l,1g-1h
+rock ridge	rd,cv|s	38134:l,1g-1h
 rock springs	rd	38125:12
 rockbridge	rd,cv	38002:29-2a;38134:1r
 rockbrook	dr	38141:1v-1x
-rockcreek	pkwy,cv,pl	38016:q-s,28-2g
+rockcreek	pkwy,cv,pl|n	38016:q-s,28-2g
 rockdale	ave	38116:g-h
 rocket	dr	38127:11-13
 rockford	rd	38053:25-26
@@ -8943,14 +8943,14 @@ rolling green	dr	38125:13-14
 rolling hills	dr	38127:d-h
 rolling lake	dr	38002:c,3i-3j
 rolling meadows	dr	38128:1a-1c;38134:1e-1g
-rolling oaks	ln,dr	38017:6-b;38119:c-e,1h-1i
+rolling oaks	ln,dr|ne	38017:6-b;38119:c-e,1h-1i
 rolling ridge	cv	38141:1g
 rolling rock	cv	38018:6-7
 rolling valley	dr	38138:k-l
-rolling woods	dr	38128:s-u,y-z
+rolling woods	dr|ne	38128:s-u,y-z
 rollingbrook	ln	38134:1u
 rollingwoods	dr	38128:y
-rollins	rd,st	38106:m-n;38109:0-1
+rollins	rd,st|we	38106:m-n;38109:0-1
 romac	st	38108:g-h
 romano	way	38138:10-11,2k-2l
 romero	dr	38002:23-25
@@ -8966,7 +8966,7 @@ rosa	st	38109:11
 rosabel	cv,rd	38128:x-y
 rosalee	ln	38004:2e-2g
 rosamond	ave	38122:w-z
-rose	rd	38117:0-3,14
+rose	rd|ns	38117:0-3,14
 rose creek	cv	38118:y
 rose garden	cv	38133:k-l
 rose heather	st	38109:18
@@ -8997,7 +8997,7 @@ rosewell	cv	38111:3
 rosewind	cir,cv	38141:15-16,1n-1o,1q
 rosewood	ave,cv	38018:2;38106:4-5,9-b
 rosie	dr	38109:0
-rosita	cir	38116:w-y
+rosita	cir|ew	38116:w-y
 ross	rd,cv	38115:10-15;38141:15-1k,1s-1u
 ross creek	dr,cv	38141:1b-1c,1u
 ross hollow	ln	38002:1b-1c
@@ -9006,7 +9006,7 @@ ross manor	dr	38141:1u-1v
 ross ridge	dr	38141:1v-1w
 rosser	rd	38120:3-4
 rossi	cv	38118:1d-1e
-rossiland	cir	38122:a,12-13
+rossiland	cir|sne	38122:a,12-13
 rossmore	cv	38128:s
 rosswood	dr	38128:15-19
 roswell	dr	38141:1b-1c
@@ -9024,7 +9024,7 @@ rover	ave	38108:p-s
 rowan	ln	38138:j
 rowe	ave	38106:1-2;38109:2
 rowen oak	rd,cv	38017:1d-1f
-rowlett	st	38017:0-7
+rowlett	st|Sn	38017:0-7
 rowley	cv	38016:2h
 roxburgh	dr,cv	38017:5-7
 roxbury	dr,cv,ct	38119:c,1m-1n;38138:1w-1x
@@ -9091,7 +9091,7 @@ rutherford	cir	38002:1r-1s
 ruthie	cv	38127:1d-1e
 rutland	rd	38114:a-d
 rutledge	st,cv	38017:2-5
-ryamar	cv	38016:g
+ryamar	cv|S	38016:g
 ryan	st,cv	38016:27;38127:17-18
 ryan hill	dr	38053:1z-20
 ryans run	rd	38141:18
@@ -9152,7 +9152,7 @@ samuels	st	38114:n-o
 san augusta	cv	38139:2k
 san augustine	ln	38138:29-2a
 san bernardo	ave	38116:g-i
-san gabriel	cv	38016:2x-2y
+san gabriel	cv|W	38016:2x-2y
 san mateo	cv	38115:1k
 sanbyrn	dr	38018:b-c
 sand creek	cv	38016:d
@@ -9187,7 +9187,7 @@ sandy stone	ln	38016:b-e
 sandyslate	cv	38133:z
 sandywood	ln	38133:26-29
 sanford	rd	38109:3-5
-sanga	rd,cir	38016:b-c;38018:0-b
+sanga	rd,cir|ns	38016:b-c;38018:0-b
 sanga creek	rd	38018:6-8
 sanibelle	ln	38016:e,2r
 santa	cv	38116:1j-1k
@@ -9328,7 +9328,7 @@ serenade	ln	38118:y-z
 serenbe	cv	38017:1
 serenity	dr	38002:a,2t
 sesame	st	38134:l-m
-session	ct	38119:c-d
+session	ct|ns	38119:c-d
 seth	cv	38133:2g
 seton	pl	38139:l
 settler	way	38103:1
@@ -9396,7 +9396,7 @@ shady elm	dr	38018:2b-2e
 shady fern	cv	38018:29-2a
 shady forest	cv	38017:x;38125:15
 shady glen	rd	38120:0-1,1k-1l
-shady grove	rd,ter,ln	38117:19-1g;38119:b;38120:3-a,1g-1r;38134:c-e
+shady grove	rd,ter,ln|sen	38117:19-1g;38119:b;38120:3-a,1g-1r;38134:c-e
 shady hollow	ln,cv	38028:5-6;38116:10-12
 shady leaf	cv	38018:2h-2i
 shady mill	cv	38135:14
@@ -9407,7 +9407,7 @@ shady pines	st	38120:3-4
 shady ridge	cv,dr	38135:1u-1v;38141:1g-1h
 shady rose	cv	38119:24
 shady trail	cv	38018:2d
-shady tree	ln	38002:c,3d
+shady tree	ln|Sn	38002:c,3d
 shady valley	cv	38128:x-y
 shady vista	dr	38127:s-t
 shady well	ln	38016:q-s
@@ -9425,7 +9425,7 @@ shallow ford	cv	38139:l
 shallow glen	trl	38016:28-2b
 shallow rock	cv	38016:2a
 shallow wood	ct	38115:12
-shallowhill	dr	38135:11-12,1o
+shallowhill	dr|n	38135:11-12,1o
 shambala	dr	38017:4
 shamrock	rd,aly	38053:24-26;38106:7-8
 shanborne	ln,cv	38017:9-a
@@ -9433,7 +9433,7 @@ shandy	dr	38125:1b-1c
 shane	rd	38053:11-13
 shane hollow	dr	38002:3j-3l
 shangrila	dr	38053:25
-shankman	cir	38108:a
+shankman	cir|ew	38108:a
 shannon	ave,cir	38108:k-n,t-u;38118:w
 shannon oaks	cv	38138:u
 sharon	ln,dr,cv	38122:4-5,14;38127:k-n
@@ -9445,14 +9445,14 @@ shaw	pl	38126:a
 shawnee	ave,cir	38106:3-6,a,i
 shaws ridge	cv,trl	38002:1c-1d
 shayne	ln,cv	38109:1c-1d
-shea	rd	38017:2-5,e,g,t-10
+shea	rd|s	38017:2-5,e,g,t-10
 shea oaks	cv	38017:a,x,2v
 shea woods	dr	38017:a,2u-2x
 sheffield	ave,cv	38118:v,16-17
 sheila	st	38053:20-21
 shelborne	cir	38134:1g
 shelbourne	dr	38108:16-18
-shelby	dr,st,rd	38017:a-c,2i-2p,2s-2v,30-3e;38053:v-1b;38109:0-n,x;38116:7-n;38118:m-y,10-1h,1m-1n;38125:1x-2l;38134:r-x;38141:1i-20
+shelby	dr,st,rd|Ew	38017:a-c,2i-2p,2s-2v,30-3e;38053:v-1b;38109:0-n,x;38116:7-n;38118:m-y,10-1h,1m-1n;38125:1x-2l;38134:r-x;38141:1i-20
 shelby acres	cv	38004:2v-2w
 shelby air	dr	38118:17-1a
 shelby briar	dr	38134:1r
@@ -9461,7 +9461,7 @@ shelby forest	cv	38125:24
 shelby glen	dr	38004:2s,2w
 shelby grove	rd,ct,cv	38018:5,25;38134:l
 shelby meadows	cv,ln	38004:2r-2s,2w
-shelby oaks	dr,cv,cir	38134:g-j,1i-1q
+shelby oaks	dr,cv,cir|n	38134:g-j,1i-1q
 shelby springs	pl	38134:l
 shelby trace	cv	38125:14
 shelby trail	rd	38127:1o-1r
@@ -9503,7 +9503,7 @@ shipp	rd	38053:1g-1j,2f
 shippan	cv	38016:f
 shira	dr	38002:1a-1d
 shire oaks	cv	38125:21
-shirley	dr,cir,cv	38109:13-15;38122:b-c;38127:v-w
+shirley	dr,cir,cv|we	38109:13-15;38122:b-c;38127:v-w
 shirlington	ave	38115:1h-1i
 shirlwood	ave	38122:y-12
 shively	ave	38017:3
@@ -9511,7 +9511,7 @@ shoal creek	ln	38017:h-i
 shoehorn	dr	38002:w-1g
 shofner	ave	38109:1-6
 shop	rd	38109:1
-shore	dr,cv	38109:e,1a-1f
+shore	dr,cv|E	38109:e,1a-1f
 shoreham	dr	38118:z-11
 shoreline	cir	38141:1v
 shorey	way,cv,ln	38018:9,1v-1w
@@ -9544,7 +9544,7 @@ silhouette	ave	38115:1u-1v
 silkwood	dr	38138:2f
 silky	cv	38134:d
 silsbe	ln	38028:b,31-34
-silver	st,cv,pl	38106:d-h,j-k,n-o
+silver	st,cv,pl|we	38106:d-h,j-k,n-o
 silver chalice	dr	38115:11-12
 silver fox	cv	38002:2o
 silver heron	ln	38002:a,2t-2u
@@ -9567,7 +9567,7 @@ silverland	cv	38115:1o-1p
 silverleaf	rd,dr,cv	38115:13-15;38134:m
 silverman	dr	38017:5-8
 silverthorn	cv	38139:2b-2c
-silverwind	dr,cv	38125:v-w,2a-2c
+silverwind	dr,cv|S	38125:v-w,2a-2c
 silverwood	cv,dr	38122:2e;38133:2e
 simmental hill	st	38128:u-v
 simmons	pl	38126:7-8
@@ -9602,7 +9602,7 @@ skylar	cv	38018:8
 skylar mill	ave	38018:1v-1x
 skylark	dr	38109:10-12
 skylight	dr	38135:y-z,1q-1s
-skyline	cir,trl	38017:2;38127:o-r
+skyline	cir,trl|wne	38017:2;38127:o-r
 skylonda	ct,cv	38127:o-p
 skyview	cir	38135:1q-1r
 skyward	cv	38118:1h
@@ -9630,12 +9630,12 @@ smoky oaks	ln	38017:a
 smythe	ave	38114:d-e
 snickers	dr	38002:1b-1d
 snoal	cv	38053:2k-2l
-snow drift	ln	38016:2i
+snow drift	ln|W	38016:2i
 snow fire	cv	38119:24
 snow frost	cv	38125:27
 snow park	ln	38119:w-y
 snow ridge	cv	38115:x
-snowden	ave,cir	38104:6-8;38107:b-f,i-k;38112:p-q
+snowden	ave,cir|we	38104:6-8;38107:b-f,i-k;38112:p-q
 snowden farm	rd	38017:9-c
 snowmass	ln	38141:16-17
 snowshill	cv	38120:1o
@@ -9655,7 +9655,7 @@ solar	ln	38118:1g-1i
 solitaire	way,cv	38109:7,1g-1h
 solway	dr	38119:1p-1r
 somerset	ln,cv,ave	38104:d-e;38119:1w;38138:2d-2g
-somerville	st	38104:0-3,5-7;38106:9-b
+somerville	st|Sn	38104:0-3,5-7;38106:9-b
 songbird	rd	38017:2-3
 sonic	dr	38125:22
 sonnet	cv	38134:d
@@ -9665,7 +9665,7 @@ sophia	st	38118:x-z
 sophie	ln	38138:26
 sorghum mill	dr	38016:g-h
 sorrento	pl	38018:a,2t
-south	st,ave	38017:1-6;38053:1d-1e;38106:d-f
+south	st,ave|ew	38017:1-6;38053:1d-1e;38106:d-f
 southaire	dr	38118:s-t
 southall	st,cv	38016:g-h
 southampton	dr	38119:1n-1p
@@ -9681,7 +9681,7 @@ southern peake	dr	38109:1i-1j
 southern pride	dr	38017:7
 southern winds	dr	38002:1h-1k
 southern woods	dr	38016:l-n
-southfield	cir	38016:f-h
+southfield	cir|We	38016:f-h
 southhill	ave	38109:1-3
 southington	ave	38118:1d-1f
 southknoll	ave	38053:1v-1x
@@ -9716,7 +9716,7 @@ sparks	st,cv	38106:e-q
 sparrow	st	38053:1o
 sparrow hill	dr	38002:14-15
 sparrow hop	st	38111:u
-sparrow springs	loop	38135:17
+sparrow springs	loop|W	38135:17
 sparrow wood	ln	38115:1h
 sparta	dr	38119:24-25
 sparton	dr	38127:e
@@ -9762,7 +9762,7 @@ spring glen	dr	38128:18-19
 spring grove	cir,cv	38018:2i;38119:w
 spring harbor	dr	38053:17-18
 spring hill	dr,cv	38127:r-v
-spring hollow	ln,dr,cv	38115:14-15;38139:j-p,2m-2o
+spring hollow	ln,dr,cv|s	38115:14-15;38139:j-p,2m-2o
 spring lake	rd	38135:1k-1l
 spring leaf	ln	38141:15-16
 spring loop	dr	38139:2n-2o
@@ -9882,7 +9882,7 @@ stansell	ct	38125:14
 stanton	rd	38108:y-z
 stanton hall	rd	38017:b
 staples	cv	38135:x-y
-star	dr,cv	38134:q-u,1q-1r
+star	dr,cv|N	38134:q-u,1q-1r
 star blossom	dr,cv	38103:1,3
 star crest	dr	38134:1s-1t
 star garden	cv	38134:w
@@ -9925,8 +9925,8 @@ state rte 4		38103:0-1;38104:7,9-e;38105:2-6;38107:5-8;38114:f-v;38118:x-16,1a-1
 state rte 57		38017:0-h,j-k,2u;38111:r-14;38112:1-8,n-s;38117:14-1g,1k;38119:1g-1t;38138:1o,1t-2m,2p;38139:2m-2o,2q
 state rte 86		38017:0-6
 stately	way	38135:18
-stately oak	cv	38002:1j
-stately oaks	dr	38002:c,1k,3e
+stately oak	cv|W	38002:1j
+stately oaks	dr|sw	38002:c,1k,3e
 staten	ave	38108:n-p
 states view	dr	38002:2t
 statesboro	dr	38017:d-e
@@ -9946,7 +9946,7 @@ steeple chase	cir	38141:1u
 steeple ridge	cv	38017:6-7
 steeplebrook	dr,cv	38016:i-l
 steeplechase	dr	38134:1m-1o
-steeplegate	dr,cv	38138:t-v,2f
+steeplegate	dr,cv|se	38138:t-v,2f
 steffan woods	cv	38135:16-17
 steinerbridge	ln	38139:2c
 stella	st	38127:w-x
@@ -9970,11 +9970,11 @@ steve ann	cir	38111:h
 steve way	dr	38111:g-h
 steven franklin	dr	38133:26-28
 steven view	dr	38115:1n
-stevens	cir	38116:6-8,15-16
+stevens	cir|Ne	38116:6-8,15-16
 stevenson	st	38106:e-f
 stevenwoods	ave,cv	38141:1w-1x
 stewart	rd	38002:1n,1s-1t,2h-2n,2q
-stewart forest	cv	38141:1u-1v
+stewart forest	cv|e	38141:1u-1v
 still forest	cv	38016:q
 still meadow	st	38116:1j-1k
 still oaks	cv	38018:2a
@@ -10025,7 +10025,7 @@ stonehill	dr	38135:11-12
 stonehurst	ave	38127:r-s
 stoneleigh	rd	38016:k-l
 stonetrace	dr,cir,cv	38135:z-11,1t-1v
-stonevillage	cv,dr	38017:2-3,7-8
+stonevillage	cv,dr|we	38017:2-3,7-8
 stonewall	st	38104:0-1,6;38107:6-a;38108:c-e;38112:1-5,7
 stonewyck	rd	38138:27-28
 stoney	cv	38134:1p
@@ -10046,7 +10046,7 @@ strahorn	ave	38109:1
 strait	cv	38016:2i
 stratfield	dr,cv	38017:2u-2v;38139:n-o,2h-2i
 stratford	rd	38122:6-b
-strathmore	cir	38112:2-3,n
+strathmore	cir|nse	38112:2-3,n
 strathspey	dr,cv	38119:p,1s
 stratton	rd	38017:32-34;38103:6
 strauss	way,ct	38116:h-i,z
@@ -10076,7 +10076,7 @@ sugarcrest	ln	38135:1b-1c
 sugaree	ln	38017:4
 sugarloaf	st	38108:h-i
 sugarwood	dr	38016:2j-2k
-suggs	dr,cv	38120:6-8,1g-1j
+suggs	dr,cv|wn	38120:6-8,1g-1j
 sulgrave	dr,cv	38119:p-q,1r-1u
 sulky	ln	38128:14-15
 sullivan	dr,rd,cv	38053:2l-2n;38109:0-5
@@ -10157,7 +10157,7 @@ sunray	dr,cv	38118:1g-1h;38135:10
 sunrise	st,ln	38127:t-x,z-10;38133:z
 sunrise ridge	dr,cir	38135:10-11,1u
 sunriver	dr,cv	38017:a-b
-sunset	pt,rd,st	38108:e-g;38135:16-17,1l;38138:k-m,1x-1y
+sunset	pt,rd,st|en	38108:e-g;38135:16-17,1l;38138:k-m,1x-1y
 sunset haze	cv	38103:3
 sunset lake	ln,cv	38135:13-14
 sunshine	cv,dr	38018:6-7
@@ -10180,7 +10180,7 @@ sutherland	dr	38119:m-n
 sutter	ln	38002:3g
 sutters mill	cv	38016:2i-2j
 suttle	cv	38016:2g
-sutton	dr,pl	38120:4-5;38127:g-10
+sutton	dr,pl|ws	38120:4-5;38127:g-10
 sutton meadow	ln	38016:d-g
 sutton ridge	ln	38016:a,2s-2v
 suzanne	dr	38127:y-11
@@ -10190,7 +10190,7 @@ swan	aly	38106:a-b
 swan hill	dr	38002:14-16
 swan lake	dr	38119:s
 swan nest	cv	38120:1r-1s
-swan ridge	cir	38122:3-5,10-12
+swan ridge	cir|ens	38122:3-5,10-12
 swanbrook	st	38109:13-14
 swansea	cv	38016:h
 swanson	st,cv	38118:x-y
@@ -10227,7 +10227,7 @@ sycamore bark	dr	38134:j
 sycamore bend	ct	38119:d-e
 sycamore bnd		38119:d-e
 sycamore creek	cv	38139:2j
-sycamore farms	dr,rd	38017:35-36
+sycamore farms	rd,dr	38017:35-36
 sycamore grove	ln	38120:1g-1l
 sycamore heights	ln	38134:j
 sycamore hill	dr	38135:1v-1w
@@ -10304,7 +10304,7 @@ tanoak	dr,cv	38138:t,2e-2f
 tant	rd,cv	38128:i-m,15
 tantallon	ln	38125:17
 taos trail	dr	38002:a,2w-2x
-taplow	way	38017:y-10
+taplow	way|Ew	38017:y-10
 tapton	pl	38126:3
 tara	ln	38111:3
 tara oaks	dr,cv	38017:4-5
@@ -10317,7 +10317,7 @@ tarbet	dr,cv	38119:m-p,1q
 tarbora	ave	38114:r-s
 tarkington	dr	38128:1a-1b
 tarleton	dr	38128:18-19
-tarren mill	cir	38017:3-4,9-a
+tarren mill	cir|wes	38017:3-4,9-a
 tarry	way	38118:r,15
 tarry park		38118:14-15
 tarrytown	dr	38117:1e-1g
@@ -10348,11 +10348,11 @@ techno	ln,cv	38105:0,5
 tecumseh	st	38053:24-26
 teddington	dr	38138:h-i
 teekwood	cv	38134:e
-tefall	cv	38016:2i-2j
+tefall	cv|w	38016:2i-2j
 tellico	dr	38128:y
 telluride	cv	38138:2h-2i
 temple	ave	38109:0-1
-templeton	cir	38017:j
+templeton	cir|ns	38017:j
 tempo	dr	38127:e
 tempsford	ln	38017:f-g
 ten oaks	dr	38017:8-a
@@ -10441,7 +10441,7 @@ three doves	cv	38133:11-15
 three iron	dr	38002:2k
 three pines	cv,ave	38016:j
 thrift	ave	38127:h-j
-thriveaway	cv	38135:1u
+thriveaway	cv|we	38135:1u
 thrush	rd	38108:t
 thrushcross	dr,cv	38134:c,1q-1r
 thrushoaks	cv	38134:1p-1q
@@ -10462,7 +10462,7 @@ tiergarten	st	38109:1d
 tiffany	rd	38134:1n-1o
 tiffany oaks	ln,cv	38135:y-11,1w-1x
 tifton	ave	38135:1k
-tiger paw		38111:2,12-13
+tiger paw	|wnes	38111:2,12-13
 tigrett	cv	38119:p
 tikamthi	cv	38109:4-5
 tilden	ct	38139:2c
@@ -10523,7 +10523,7 @@ tonawanda	st,cv	38109:4-5,15-17
 toni rose	dr	38002:1g
 tonstad	cv	38018:3-4
 tonto	rd	38109:4-5
-tonya marie	cv,ln	38135:12-14
+tonya marie	cv,ln|ns	38135:12-14
 tooley	cv	38133:2i
 top notch	loop	38125:1c-1d
 topaz	cv	38125:21-22
@@ -10593,7 +10593,7 @@ treasurer	dr	38131:l
 treasurer isle		38115:r-s
 treaty	rd	38017:c
 treble	ln	38002:w
-tree	dr,cv,ct	38016:2e;38017:7-a
+tree	dr,cv,ct|wsn	38016:2e;38017:7-a
 tree breeze	cv	38135:1w
 tree haven	cv	38016:e
 tree line	cv	38133:1y-1z
@@ -10607,13 +10607,13 @@ treva	ln	38127:s
 trevathan	cir	38109:13-14
 trey hobbs	cv	38135:z
 treys	cv	38133:2k
-trezevant	st	38108:8-9,b-g;38112:5-8;38114:c-i;38127:t-14
+trezevant	st|Ns	38108:8-9,b-g;38112:5-8;38114:c-i;38127:t-14
 trezevant view	pl	38111:1
 tribal land	cv	38017:5
 tribal woods	rd,cv	38017:3-5
 tributary	ln,cv	38002:2o-2p
 tricia	dr	38127:p-q
-trigg	ave	38106:0-d
+trigg	ave|Ew	38106:0-d
 trillium	trl	38141:1r-1s
 trimble	pl	38104:k-l
 trinity	rd	38018:25-2g
@@ -10629,7 +10629,7 @@ trl hill	cv	38016:e,2w
 trondheim	dr	38018:2b-2d
 troon	dr,cv	38125:2b;38139:h
 troost	dr	38128:15-16
-trophy	way	38125:2g-2h
+trophy	way|ew	38125:2g-2h
 tropicana	dr,cv	38018:8-9,2e-2f
 trotter	dr	38002:2m-2o
 trotters stop	cv	38018:c
@@ -10646,7 +10646,7 @@ truman	ave	38108:13-18
 truse	rd,pkwy	38117:7-8,1e-1f
 trysting oak	dr	38141:1s-1t
 tuckahoe	rd,ln,cv	38117:1-2,14-19
-tucker	st	38104:0-1
+tucker	st|Ns	38104:0-1
 tucker creek	ln,cv	38018:2p
 tudor	st,ct	38125:1f-1g;38127:t-u
 tugboat	ln	38016:r
@@ -10682,7 +10682,7 @@ turkey	cv	38053:k-l
 turkey run	ln	38116:c-d
 turley	ln,st	38002:b,32-3d;38126:2-3
 turnage valley	dr	38133:p
-turnberry	pl,cv	38017:9;38125:2g-2h
+turnberry	pl,cv|ew	38017:9;38125:2g-2h
 turnbridge	dr	38053:1o-1q
 turner	ave	38114:k-l
 turpins glen	dr	38138:m-p
@@ -10722,7 +10722,7 @@ twisted oak	cv	38016:q-r
 twisting pine	ln	38002:a,2v-2w
 twisting ridge	cv	38141:1h
 two	pl	38116:e-g
-tyla	dr	38127:q,z-10
+tyla	dr|ew	38127:q,z-10
 tyler	pl,cv	38018:c;38053:17;38133:u
 tylertown	ave,cv	38134:w-x,1j-1k
 tyndale	dr	38125:10-11
@@ -10738,7 +10738,7 @@ umansky	cv	38119:1o
 unbridle	way	38016:21-22
 uncle remus	rd	38115:1r
 underwood	dr,cv	38002:b,1j,38
-union	ave,rd,cir	38053:o-1f;38103:0-9,c;38104:1,3,9-n,p;38111:r-s;38112:n-r
+union	ave,rd,cir|w	38053:o-1f;38103:0-9,c;38104:1,3,9-n,p;38111:r-s;38112:n-r
 united	dr	38118:1j
 unity	ln	38107:1-2
 universal	dr	38118:1j-1k
@@ -10757,7 +10757,7 @@ us hwy 70		38002:28-33,37-3j,3m-3n;38103:3-9,c;38104:0-1,3,9-n;38106:0-1;38112:0
 us hwy 72		38017:0-h,j-k,2u;38111:r-14;38112:n-s;38117:14-1g,1k;38119:1g-1t;38138:1o,1t-2m,2p;38139:2m-2o,2q
 us hwy 78		38104:9-e;38114:f-v;38118:x-16,1a-1l;38126:1-9
 us hwy 79		38002:28-33,37-3j,3m-3n;38103:3-9,c;38104:0-1,3,9-n;38106:0-1;38112:0-5,n-w;38122:w-1h;38126:2-8;38133:1w-28,2m;38134:1h-1w
-utah	ave	38106:0-3
+utah	ave|We	38106:0-3
 vaal	ave	38109:0-3
 vagabond	dr	38127:11-13
 val halla	cv	38018:1
@@ -10769,7 +10769,7 @@ valerie	cv	38002:1g;38127:2l-2m
 valeta	cv	38125:14
 valkrie	ln	38002:2i-2j
 vallendar	dr,cv	38135:12,1u
-valley	blvd,cir,rd	38106:g-j;38109:i-j,12;38141:18
+valley	blvd,cir,rd|w	38106:g-j;38109:i-j,12;38141:18
 valley bend	dr	38141:1v
 valley birch	dr	38002:1c-1d
 valley chase	ln	38133:y-z
@@ -10798,7 +10798,7 @@ valley von	way	38002:1c-1d
 valleybrook	dr,cv	38120:5-9,1i-1j
 valleydale	dr,cv	38141:18,1n-1s
 valleyview	ln,cv	38017:1-2,9-a
-valleywood	dr,cv	38017:1-4,8-9
+valleywood	dr,cv|Ew	38017:1-4,8-9
 valmont	dr,cir	38016:b,2e
 valse	rd	38106:d-e
 van	rd	38002:a,25-31
@@ -10806,7 +10806,7 @@ van der veer	dr	38133:p-s
 van eaton	ln	38133:p-q
 van hersh	dr	38133:q-r
 van horn	ave	38112:n-o
-van huesen	dr	38109:0-1
+van huesen	dr|We	38109:0-1
 van leer	dr	38133:q-s
 vance	ave	38103:0-1;38104:9-g;38126:2-9
 vancouver	cv	38141:17
@@ -10870,11 +10870,11 @@ victor	dr,st	38106:e-g;38122:b-d,13-14
 victoria	rd,cv	38017:b;38116:g-m
 victoria park	cv,ln	38127:n,u
 victorian	pl	38104:i
-victory heights	ln	38118:z-12
+victory heights	ln|ens	38118:z-12
 vienna	way	38138:j
 view cove		38127:c
 viewcrest	dr	38053:1s-1t
-viking	dr,cv	38018:0-2
+viking	dr,cv|W	38018:0-2
 villa	rd	38108:g-h
 villa del rey	dr	38116:1f-1h
 villa inn		38109:w-x
@@ -10884,7 +10884,7 @@ village creek	dr	38002:2g-2h
 village cross	ln,cir,loop	38017:x-z,2s
 village gate	dr	38002:18-19
 village green	ln	38133:r-s
-village grove	pl,dr	38115:x-y,1p-1r
+village grove	pl,dr|we	38115:x-y,1p-1r
 village lake	ln	38002:2g-2h
 village oak	cv	38118:10-11;38120:9;38141:1h
 village park	rd,cv	38141:18-1q
@@ -10908,7 +10908,7 @@ vintage	dr	38016:o-p
 vinton	ave,sq	38104:5,c-m
 violet	ave,cv	38122:19-1c
 virgil	rd	38134:1g-1h
-virginia	dr,ave	38106:0-3,n-p
+virginia	dr,ave|e	38106:0-3,n-p
 virginia run	cv	38122:8
 virginia woods	pl,cv	38002:r-s
 viscount	ave,cir	38118:11-15
@@ -10936,7 +10936,7 @@ wages	dr	38053:2c-2e
 wagner	pl,st	38103:0-4
 wagnon	cv	38125:1h-1i
 wagon	cv	38002:b,3a-3b
-wagon hill	rd	38053:1n-1o
+wagon hill	rd|ew	38053:1n-1o
 wagon road gap		38134:1j-1k
 wagon trail	ln,cv	38109:d-e,16
 wagon wheel	dr,cv	38127:14-16;38133:p-q
@@ -10954,8 +10954,8 @@ walden pine	ct	38018:a,2v
 walden ridge	dr	38135:1j-1k
 walden valley	dr,cv	38135:1j-1l
 walden woods	cv	38139:2n
-waldorf	ave	38106:2-8,e-f;38109:0,2-3
-waldran	blvd	38104:0-4,6-a;38105:1-6
+waldorf	ave|Ew	38106:2-8,e-f;38109:0,2-3
+waldran	blvd|sn	38104:0-4,6-a;38105:1-6
 waldrup	st	38116:1e-1g
 wales	ave	38108:12-14;38128:12,14-16
 walk	pl,rd	38106:a-b;38109:9-b
@@ -10968,7 +10968,7 @@ wallace	rd	38117:0-3
 wallingford	st	38118:v
 walloon	dr	38118:x
 walnut	st,rd	38017:0-1;38103:1;38126:2-8;38128:n-u
-walnut bend	rd,cv	38018:0-8
+walnut bend	rd,cv|ns	38018:0-8
 walnut court	ln	38111:0
 walnut creek	rd,cv	38018:1-2,29-2a;38118:12
 walnut forest	cv	38018:2h
@@ -10994,11 +10994,11 @@ walston	ln	38017:5
 walter	st	38108:f-i
 walter forest	cv	38141:1u-1v
 walters woods	ln	38139:2l
-walthal	cir	38111:9-a
+walthal	cir|ew	38111:9-a
 waltham	trl	38119:27-28
 walton	rd	38109:3-4;38117:d-e
 walton hill	dr,cv	38125:1i-1j
-walton lake	dr	38017:7-8;38118:1f-1g
+walton lake	dr|e	38017:7-8;38118:1f-1g
 walts	aly	38126:6-7
 walworth	ct	38138:j
 wampum	rd	38053:19
@@ -11013,11 +11013,11 @@ warford	st,rd,pl	38108:a-i,s-t;38128:x-z
 wargate	ln	38138:28
 waring	rd,cv	38117:0-4;38122:4-b
 warner	ave	38127:g-j
-warren	st	38106:j-k,m-q
+warren	st|e	38106:j-k,m-q
 warren ridge	ln	38002:3g
 warrington	dr,cv	38118:12,1c-1e
 warwick	ave	38117:1c-1e
-warwick oaks	ln,dr	38017:5-6,9
+warwick oaks	ln,dr|ewn	38017:5-6,9
 warwick willow	ln,cv	38017:5
 washburn	dr,cv	38109:2-4
 washington	ave,st,rd	38017:1-5;38028:c,s-u,3f-3h;38103:1-3;38104:c-e,k-n;38105:3-9;38111:10-11;38139:2d
@@ -11042,7 +11042,7 @@ waterfall	dr	38133:12-13
 waterford	cir,rd,pl	38017:a,j,z-10,2u-2v;38125:28-29
 waterfowl	way	38120:0
 waterfront oak	dr	38128:1a-1c
-watergrove	dr	38119:u,1v-1x
+watergrove	dr|s	38119:u,1v-1x
 waterleaf	dr	38138:s-t
 waters bend	cv	38141:1x
 waters edge	dr,cv	38127:r-s;38141:1e-1f
@@ -11054,7 +11054,7 @@ watertown	ln	38114:d-e
 waterview	cv,cir	38119:t,1w-1x
 waterway	cir	38119:w
 waterworks	ave	38107:0
-watkins	st,rd,ln	38053:1m-23;38104:0-6;38107:6-b,g-k;38108:c-j;38127:o-1m;38138:h-i,24-26
+watkins	st,rd,ln|Ns	38053:1m-23;38104:0-6;38107:6-b,g-k;38108:c-j;38127:o-1m;38138:h-i,24-26
 watkins glen	cir	38002:1h,3b
 watklins glen	cir	38002:1h,3b
 watling	st	38016:h-i
@@ -11064,7 +11064,7 @@ watteker	rd	38128:14-15
 watts	ave	38108:15-17
 waverly	ave,xing,cv	38106:e-h;38111:r-u;38114:h-k,q-r;38125:11-12,2g;38138:28-2a
 waverly farms	rd	38053:17-1a,1n;38109:18
-waverton	cv	38017:h-i
+waverton	cv|sn	38017:h-i
 wax myrtle	dr	38115:10-11
 wax wing	ln	38134:1f-1g
 waxlander	cir	38138:j-k
@@ -11074,7 +11074,7 @@ waycross	ave	38053:1b-1e
 wayfarer	cir	38115:1f-1g
 waymar	dr	38117:15-16
 wayne	ave,pl	38122:10-12;38133:q-r
-waynoka	ave,cir,ln	38111:1-2,t-12;38117:14
+waynoka	ave,cir,ln|sn	38111:1-2,t-12;38117:14
 wayside	cv	38016:f-g
 weakley	ave,ct	38107:4-6,b-c
 weathers	dr	38126:4
@@ -11108,7 +11108,7 @@ weldon	pl	38117:3
 welford	dr	38133:z
 well	ter,cv	38016:r,2t-2u
 wellesley pine	cv	38138:i-k
-wellington	st,way,cv	38017:7-8;38106:b-i,k-m;38117:3-4;38126:8-b
+wellington	st,way,cv|S	38017:7-8;38106:b-i,k-m;38117:3-4;38126:8-b
 wellington way	cv	38017:7-8
 wellons	ave,cv	38127:i-q
 wells	ave,rd	38053:1c,2d-2g;38107:5-8
@@ -11132,22 +11132,22 @@ wentonwood	ln	38018:2q
 wentworth	dr,ln,cv	38125:18,26-27;38139:l-m
 wesfield	dr,cv	38115:x-y,1u
 wesgate	trl	38141:15-16
-wesley	ct,dr	38116:c-d;38119:u-v,1x-1y
+wesley	ct,dr|s	38116:c-d;38119:u-v,1x-1y
 wesley forest	pl,dr,cv	38109:0-2,13-14
 wesley house	cv	38002:3i
-wesley oaks	cir,dr	38109:1-2,13
+wesley oaks	cir,dr|sn	38109:1-2,13
 wesley park	dr	38135:1f-1g
 wesley woods	cir,dr	38018:5-6,2a-2b
 wesleyan	pl	38119:c
 wesselly	ave	38112:p-q
 wessex	dr	38116:i
 wesson	cv	38133:20
-west	st,dr,ave	38017:0-1;38053:28-29;38054:1;38112:5-8;38138:k-n
+west	st,dr,ave|s	38017:0-1;38053:28-29;38054:1;38112:5-8;38138:k-n
 west carolina	ave	38103:0-1
 west cove		38134:1p
 west virginia	ave	38103:1-3;38106:0-1
 westbriar	dr	38016:j-k
-westbrook	rd	38002:27-2a;38135:13-1b,29
+westbrook	rd|n	38002:27-2a;38135:13-1b,29
 westbury	dr	38141:18
 westchester	dr,cir	38134:k-l
 westcliff	cv	38115:1l
@@ -11222,7 +11222,7 @@ whistler valley	dr	38016:a,2t-2u
 whistling duck	dr	38109:1g-1h
 whitaker	dr,cv	38116:9-b
 whitcomb	ln	38016:a,2t
-white	rd	38017:0-7
+white	rd|We	38017:0-7
 white ash	cv	38119:n
 white birch	dr	38115:10-11
 white bluff	ln	38119:26-27
@@ -11242,15 +11242,15 @@ white pass	dr	38017:1a-1d
 white pearl	ln	38109:1i
 white sands	st	38118:18-19
 white spruce	dr,cv	38002:2n-2o
-white station	rd	38117:0-h;38122:6-a
-white wing	ln,cv	38002:29-2a
+white station	rd|sn	38117:0-h;38122:6-a
+white wing	ln,cv|w	38002:29-2a
 whitebark	dr	38133:k-l
 whitebridge	rd,cv	38135:11,1z
 whitebrook	dr,plz	38118:w-13
 whitehall	ave,cv	38117:1b-1g
 whitehaven	ln	38109:6-7;38116:7-d
-whitehaven capleville	rd	38116:b-j
-whitehaven park	cir	38116:9-a,13-15
+whitehaven capleville	rd|E	38116:b-j
+whitehaven park	cir|Es	38116:9-a,13-15
 whitehead	way	38141:1f
 whitehill	dr	38135:z-11
 whitehorn	cv	38135:11
@@ -11270,7 +11270,7 @@ whiteville	ave,cv	38109:2-5,17-18
 whitewater	rd,cv	38117:c-h,1e
 whiteway	dr,cv	38117:1e-1f
 whitewood	cv	38109:18-1a
-whitfall	cv	38125:1c-1d
+whitfall	cv|ns	38125:1c-1d
 whitfield	ave	38107:a-b
 whitford	pl	38106:8
 whiting	st	38117:a-e,1h
@@ -11292,8 +11292,8 @@ wickersham	ln,cv	38139:l-n
 wickerwood	cv	38119:m
 wickett	ln	38125:23
 wickham	dr	38118:u-v
-wickliff creek	cir,rd	38028:0-3
-wicklow	way,dr	38139:i-j,2b-2c;38141:1a
+wickliff creek	cir,rd|we	38028:0-3
+wicklow	way,dr|e	38139:i-j,2b-2c;38141:1a
 wicks	ave,aly	38126:4-6
 wickshire	cv	38138:1y-1z
 wickwood	dr	38018:8
@@ -11330,7 +11330,7 @@ wilde fall	rd	38134:j-k
 wilder	st	38002:b,38-39
 wilderidge	ln	38018:2j
 wilderness	dr,cv	38139:l-m,2d-2e
-wilderwood	ln	38016:2i-2j
+wilderwood	ln|Sn	38016:2i-2j
 wildflower	cv,ln	38109:18-19;38125:17
 wildfox	dr	38017:2-3
 wildleaf	dr,cv	38116:a-b,12-13
@@ -11347,7 +11347,7 @@ will fall	ln	38002:1d-1f
 will harris	dr	38002:3a
 will scarlet	rd	38111:a-c
 willard	dr	38118:z
-willett	st	38104:0-8;38106:a-f;38107:6-a;38108:c-e;38112:1-4;38114:0-1,8-a
+willett	st|sn	38104:0-8;38106:a-f;38107:6-a;38108:c-e;38112:1-4;38114:0-1,8-a
 willey	rd,st,cv	38119:f-g;38138:22-24
 william arnold	rd	38117:1c-1e
 william brown	dr	38139:2o-2p
@@ -11413,7 +11413,7 @@ winbrook	dr	38116:w-y
 winburg	cv	38016:e-f
 winburn	dr	38017:6
 winchest	pl,cv,ct	38115:z-10;38118:y-z
-winchester	rd,blvd,pl	38017:4-d,g,2r;38105:1-2;38109:2-4;38115:1h-1x;38116:5-m,o-r,v,x-z;38118:r-1h,1o;38125:1y-2i,2m-2p;38138:2i-2m
+winchester	rd,blvd,pl|ew	38017:4-d,g,2r;38105:1-2;38109:2-4;38115:1h-1x;38116:5-m,o-r,v,x-z;38118:r-1h,1o;38125:1y-2i,2m-2p;38138:2i-2m
 winchester ct park		38118:y
 winchester hills	st	38119:26-27
 winchester park	dr,cir,ct	38118:x-11
@@ -11442,7 +11442,7 @@ windemere	ln	38125:w-x,2d
 winder	dr	38128:t-u
 winderly	cv	38125:w
 winderly pine	cv	38125:v-w
-windermere	rd,cir,ln	38117:19-1a;38125:w-x,2d-2e;38128:s-u,z-16
+windermere	rd,cir,ln|e	38117:19-1a;38125:w-x,2d-2e;38128:s-u,z-16
 windersville	dr	38133:26-2c
 winderwood	cir	38128:11
 windfall	cv	38018:o-p
@@ -11464,7 +11464,7 @@ winding valley	ln,cv	38017:5
 winding way	cv	38139:q
 winding wind	cv	38135:z
 winding wolf	pl	38120:3
-winding wood	cir	38017:5,e-f
+winding wood	cir|wne	38017:5,e-f
 windmill	ln	38120:1v
 windolyn	cir,way	38133:13-14,2b-2d
 windover	rd,cv	38111:1-3
@@ -11483,7 +11483,7 @@ windsor park	cv,ln	38017:5-6
 windstone	way,cv	38138:t-v
 windstream	dr	38016:f,2r-2s
 windward	dr,cv	38109:15-1a;38125:20
-windward slope	dr,cv	38002:2p-2r
+windward slope	dr,cv|N	38002:2p-2r
 windy	ave	38128:11-13
 windy gap	cv	38135:1q
 windy haven	cv	38133:p
@@ -11523,7 +11523,7 @@ winnie	ave	38127:n
 winnona	ave	38108:o-p
 winnton	cv	38138:2a
 winoak	ln	38119:26
-winoka	rd,cv	38017:4-5,b-d
+winoka	rd,cv|we	38017:4-5,b-d
 winpark	ln,ct	38118:y-10
 winplace	rd	38118:10
 winrock	rd	38016:a,2r-2s
@@ -11552,7 +11552,7 @@ wintergreen	ln,cv	38018:b,22-23
 winterleaf	dr	38018:8
 winterpark	dr,cv	38141:16-1a,1t
 winthrop	ct	38139:2c
-winton	rd,pl	38117:3-5,7,1f
+winton	rd,pl|s	38117:3-5,7,1f
 wintree	ln	38017:9-a
 winview	dr	38116:d-e
 winward	ln	38119:26
@@ -11591,7 +11591,7 @@ wolf valley	ln	38133:2c-2d
 wolf view	cv	38018:4-5
 wolf willow	ln	38133:2c-2d
 wolf woods	dr	38002:33-34
-wolfchase	cir,ln	38016:i,2a;38018:i
+wolfchase	cir,ln|ew	38016:i,2a;38018:i
 wolfchase farms	pkwy	38002:1d-1f
 wolfcreek	ln,pkwy	38133:r-s
 wolfden	cir	38133:24-26
@@ -11622,7 +11622,7 @@ wood rail	cv	38119:22
 wood ridge	cv	38002:1i-1j
 wood run	cv	38016:s
 wood sage	dr,cv	38016:p-q
-wood shadows	ln,cv	38018:8-o,2b-2c
+wood shadows	ln,cv|n	38018:8-o,2b-2c
 wood thrush	dr,cv	38134:t-v,1f
 wood trail	dr,cir	38016:e;38120:1n-1o
 wood valley	dr	38017:5-6
@@ -11660,8 +11660,8 @@ woodhills	dr	38128:t-w
 woodhollow	cv,dr	38118:x-10;38135:13
 woodhue	ave	38109:2
 woodhurst	cv	38139:p
-woodlake	dr,cir	38118:w-x;38119:1w-1y
-woodland	dr,ave	38106:7-9;38111:11-12
+woodlake	dr,cir|ns	38118:w-x;38119:1w-1y
+woodland	dr,ave|sn	38106:7-9;38111:11-12
 woodland ash	dr,cv	38002:a,t,2s
 woodland bend	dr,cv	38002:a,2q-2s
 woodland birch	dr,cv	38002:a,2r-2t
@@ -11697,7 +11697,7 @@ woodland wind	rd	38018:2o
 woodland wood	cv	38018:2p
 woodlane	dr,cv	38138:u,2c-2e
 woodlark	ave,cv	38016:26;38117:1e-1f
-woodlawn	st,ter,cir	38017:19;38107:5-c;38127:q-u;38134:1i-1m
+woodlawn	st,ter,cir|w	38017:19;38107:5-c;38127:q-u;38134:1i-1m
 woodlawn terrace	cir	38127:s
 woodleaf	dr	38138:26-27
 woodlee	cv	38016:a,2s
@@ -11779,7 +11779,7 @@ yale	rd,ave,cv	38112:o-w;38122:u;38128:14-1e;38133:21-22;38134:1e-1o,1q-1v
 yalewood	dr	38134:x
 yancey	cir	38017:h-i
 yarrow	cv	38002:b,33-34
-yates	rd,st,cv	38119:a;38120:0-a,1j;38134:t-w
+yates	rd,st,cv|sne	38119:a;38120:0-a,1j;38134:t-w
 yazoo	st,ct,aly	38106:c-d,f-g;38109:j-l
 yellow birch	dr	38128:15-16
 yellow cedar	cv	38002:15
@@ -11809,7 +11809,7 @@ zaio	ave	38122:16-17
 zane	rd	38128:14
 zanone	ave	38114:m-o
 zapata	cv	38017:3g
-zarola	cir	38114:h-i
+zarola	cir|we	38114:h-i
 zelda	ln	38122:15-18
 zelin	st	38108:e-f
 zellner	st	38002:1n

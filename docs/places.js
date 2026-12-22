@@ -9,21 +9,23 @@
   [...ABC].forEach((c, i) => { id[c] = i; });
   const FULL = { ave: 'avenue', dr: 'drive', st: 'street', rd: 'road', ln: 'lane', ct: 'court', pl: 'place', blvd: 'boulevard', cir: 'circle', ter: 'terrace' };
 
-  // Lines of "street <tab> kinds <tab> zip:blocks;zip:blocks", with blocks in base 36 and runs as a-b.
+  // Lines of "street <tab> kinds|sides <tab> zip:blocks;zip:blocks", with blocks in base 36 and runs as a-b.
+  // Sides are the directions (n, s, e, w) a street goes by, as in N Hanley; a capital means that it nearly always has it.
   function load(text) {
     const streets = [], size = new Map();
     for (const line of text.split('\n')) {
-      const [name, kinds, where] = line.split('\t'); if (!where) continue;
+      const [name, about, where] = line.split('\t'); if (!where) continue;
+      const [kinds, sides] = about.split('|');
       const zips = new Map();
       for (const part of where.split(';')) {
         const [zip, runs] = part.split(':'), blocks = new Set();
         for (const r of runs.split(',')) { const [a, b] = r.split('-').map(x => parseInt(x, 36)); for (let i = a; i <= (b === undefined ? a : b); i++) blocks.add(i); }
         zips.set(zip, blocks); size.set(zip, (size.get(zip) || 0) + blocks.size);
       }
-      streets.push({ name, kinds: kinds ? kinds.split(',') : [], zips });
+      streets.push({ name, kinds: kinds ? kinds.split(',') : [], sides: sides || '', zips });
     }
     streets.sort((a, b) => a.name < b.name ? -1 : a.name > b.name ? 1 : 0);
-    return { streets, size, all: [...size.values()].reduce((a, b) => a + b, 0) };
+    return { streets, names: new Set(streets.map(s => s.name)), size, all: [...size.values()].reduce((a, b) => a + b, 0) };
   }
 
   // The same streets as a word list for Words.streetPlan: how many blocks each one has.
@@ -74,9 +76,16 @@
     return out.filter(x => x.score > out[0].score - 9).slice(0, 40);
   }
 
+  // How well one street fits after any of the numbers.
+  function fits(name, qs, froms, tails) {
+    let sum = 0;
+    qs.forEach((q, v) => { let s = froms[v], last = SPACE, x = 0; for (const c of name) { s = spell(q, s, last, id[c]); last = id[c]; } for (let t = 0; t <= q.length; t++) x += (s.n[t] + s.b[t]) * tails[v][t]; sum += Math.log(x + 1e-300); });
+    return sum / qs.length;
+  }
+
   // Finds the streets that fit best after any of the numbers, walking the sorted list so that shared beginnings are spelled once.
-  function find(streets, qs, froms, tails) {
-    const best = [], V = qs.length, stack = [{ d: 0, at: froms, last: SPACE }]; let bar = -Infinity, before = '';
+  function find(streets, qs, froms, tails, floor) {
+    const best = [], V = qs.length, stack = [{ d: 0, at: froms, last: SPACE }]; let bar = floor, before = '';
     for (const s of streets) {
       const w = s.name; let d = 0; while (d < w.length && d < before.length && w[d] === before[d]) d++;
       while (stack.length > d + 1) stack.pop();
@@ -95,27 +104,30 @@
       for (let v = 0; v < V; v++) { const { n, b } = top.at[v], e = tails[v]; let x = 0; for (let t = 0; t < n.length; t++) x += (n[t] + b[t]) * e[t]; sum += Math.log(x + 1e-300); }
       sum /= V;
       best.push({ s, score: sum });
-      if (best.length > 400) { best.sort((a, b) => b.score - a.score); best.length = 120; bar = best[119].score - 3; }
+      if (best.length > 400) { best.sort((a, b) => b.score - a.score); best.length = 120; bar = Math.max(floor, best[119].score - 3); }
     }
     return best.sort((a, b) => b.score - a.score).slice(0, 120);
   }
 
   // How likely an address on this street is before looking at the pen strokes: is it in the likely ZIP codes, with such numbers?
-  function chances(db, s, zips, set) {
-    const blocks = new Map(); let any = 0;
+  // `near` says how often each street has turned up on these sheets already: neighbours tend to come together.
+  function chances(db, s, zips, set, near) {
+    const blocks = new Map(), met = near && near.all ? (near.get(s.name) || 0) / near.all * set.near : 0; let any = 0, many = 0;
+    if (met) for (const all of s.zips.values()) many += all.size;
     for (const [zip, all] of s.zips) {
       const z = ((zips.get(zip) || 0) * (1 - set.stray) + set.stray * db.size.get(zip) / db.all) / db.size.get(zip);
       any += z * set.odd * all.size * 1e-4;
-      for (const b of all) blocks.set(b, (blocks.get(b) || 0) + z * (1 - set.odd) / 100);
+      for (const b of all) blocks.set(b, (blocks.get(b) || 0) + z * (1 - set.odd) / 100 + (met ? met / many / 100 : 0));
     }
     return number => any + (blocks.get(Math.floor(number / 100)) || 0);
   }
 
-  const SET = { stray: 0.1, odd: 0.05, listed: 0.9, trust: 0.7 };
+  const SET = { stray: 0.1, odd: 0.05, listed: 0.9, trust: 0.7, reach: 9, near: 0.15 };
 
   // others: what the word lists alone suggest, as [{ text, say }]; zips: how likely each ZIP code is for this row.
+  // near: the streets already met, see `chances`.
   // Returns every reading worth weighing, each with how likely the words are and how well they fit.
-  function weigh(db, others, views, zips, words, set = SET) {
+  function weigh(db, others, views, zips, words, near, set = SET) {
     const qs = views.map(v => ready(v, words)), found = new Map(), add = (text, say, s) => { const e = found.get(text); if (!e || e.say < say) found.set(text, { text, say, s }); };
     for (const o of others) add(o.text, o.say + set.trust * Math.log(1 - set.listed), null);
     const nums = numbers(others.map(o => o.text), qs);
@@ -123,8 +135,11 @@
       const low = qs.map((_, v) => Math.max(...nums.map(x => x.runs[v].top)));
       const from = qs.map((q, v) => { const n = new Float64Array(q.length + 1), b = new Float64Array(q.length + 1); for (const x of nums) { const w = Math.exp(x.score - nums[0].score) / x.runs[v].top; for (let t = 0; t <= q.length; t++) { n[t] += w * x.runs[v].n[t]; b[t] += w * x.runs[v].b[t]; } } return { n, b, top: low[v] }; });
       const tails = qs.map(endings), bonus = Math.log(words.bonus), figure = Math.log(words.figure);
-      const pairs = [], near = find(db.streets, qs, from, tails);
-      for (const { s, score } of near) for (let i = 0, of = chances(db, s, zips, set); i < nums.length; i++) {
+      // A street that the word lists suggested shows how good a fit can be, so that poor ones are dropped after a letter or two.
+      const guesses = new Set(others.slice(0, 60).flatMap(o => { const w = o.text.split(' ').slice(1); return [w.join(' '), w.slice(0, -1).join(' ')]; }).filter(w => w && db.names.has(w)));
+      const best = Math.max(-1e9, ...[...guesses].map(w => fits(w, qs, from, tails)));
+      const pairs = [], fitting = find(db.streets, qs, from, tails, best - set.reach);
+      for (const { s, score } of fitting) for (let i = 0, of = chances(db, s, zips, set, near); i < nums.length; i++) {
         const x = nums[i], p = of(+x.n);
         pairs.push({ s, n: x.n, p, score: score + x.score + set.trust * Math.log(p * set.listed) + s.name.length * bonus * 0.99 + x.n.length * figure });
       }
@@ -132,7 +147,7 @@
       for (const { s, n, p } of pairs.slice(0, 40)) {
         const say = (q, len) => set.trust * Math.log(p * set.listed * q) + n.length * figure + (len + 2) * bonus;
         const names = [[s.name, 0.86]];
-        for (const d of 'nsew') names.push([d + ' ' + s.name, 0.03]);
+        for (const d of 'nsew') names.push([d + ' ' + s.name, s.sides.includes(d.toUpperCase()) ? 0.5 : s.sides.includes(d) ? 0.15 : 0.001]);
         if (/^\d+(st|nd|rd|th)$/.test(s.name)) names.push([s.name.slice(0, -2), 0.3]);
         for (const [name, share] of names) {
           const base = n + ' ' + name; add(base, say(0.42 * share, name.length) - bonus, s);
@@ -155,13 +170,13 @@
   }
 
   // The winner, how sure it is, the runners-up, and what the address says about the ZIP code.
-  function settle(db, others, views, zips, words, set = SET) {
-    const ranked = weigh(db, others, views, zips, words, set), top = ranked[0].score, share = new Map(); let sum = 0;
+  function settle(db, others, views, zips, words, near, set = SET) {
+    const ranked = weigh(db, others, views, zips, words, near, set), top = ranked[0].score, share = new Map(); let sum = 0;
     // The same address with and without "Ave" is the same address.
     for (const r of ranked) { const e = Math.exp(r.score - top), key = r.s ? r.text.split(' ')[0] + ' ' + r.s.name : r.text; r.key = key; share.set(key, (share.get(key) || 0) + e); sum += e; }
     const lead = [...share].sort((a, b) => b[1] - a[1]), first = k => ranked.find(r => r.key === k);
     const win = first(lead[0][0]);
-    return { text: win.text, sure: lead[0][1] / sum, zips: win.s ? zipsOf(win.s, win.text) : null, others: lead.slice(1, 4).filter(x => x[1] / sum > 0.03).map(x => first(x[0]).text) };
+    return { text: win.text, sure: lead[0][1] / sum, street: win.s ? win.s.name : '', zips: win.s ? zipsOf(win.s, win.text) : null, others: lead.slice(1, 4).filter(x => x[1] / sum > 0.03).map(x => first(x[0]).text) };
   }
 
   return { load, weights, settle, weigh, numbers, find, SET };

@@ -1,54 +1,54 @@
-10th	st,ave,pl	91932:4-e;92004:1s-1t;92014:1-5;92025:1-9;92029:5m;92055:66;92065:1-c;92101:2-d,f-g;92103:11-13,15-17;92118:2-f
+10th	st,ave,pl|wne	91932:4-e;92004:1s-1t;92014:1-5;92025:1-9;92029:5m;92055:66;92065:1-c;92101:2-d,f-g;92103:11-13,15-17;92118:2-f
 11s04		92065:8v
-11th	st,ave,pl	91932:4-e;91950:0-3,g-i,k-n,s-u;92004:1s-1t;92014:1-5;92024:7,b-o;92025:1-e;92029:d-j,5m;92065:1-b;92101:2-d
-12th	st,ave,pl	91932:5-c,e;91950:0-6,8-a,e,g-j,l-m;92004:1s-1t;92014:1-3;92025:5-8,a-c;92029:5m;92065:1-7,a-c;92101:1-2,4-5,7-9
+11th	st,ave,pl|wen	91932:4-e;91950:0-3,g-i,k-n,s-u;92004:1s-1t;92014:1-5;92024:7,b-o;92025:1-e;92029:d-j,5m;92065:1-b;92101:2-d
+12th	st,ave,pl|wen	91932:5-c,e;91950:0-6,8-a,e,g-j,l-m;92004:1s-1t;92014:1-3;92025:5-8,a-c;92029:5m;92065:1-7,a-c;92101:1-2,4-5,7-9
 13s06		92036:1g-1r,1x
-13th	st,ave	91932:4-e,3w;92014:1-3;92024:l-n;92025:1-d;92065:1-4;92101:0,3-a;92113:0-1
+13th	st,ave|wse	91932:4-e,3w;92014:1-3;92024:l-n;92025:1-d;92065:1-4;92101:0,3-a;92113:0-1
 14s09		91916:6f-6g
-14th	st,ave,pl	91932:b-e;91950:5-7,d-f,l-r;92014:3;92024:a,j-m;92025:1-2,9;92054:1-6,8-b;92065:1-a;92101:0-a;92154:8-9
-15th	st,ave	91932:b-e;91950:0-6,8-a,e-f,q-t;92014:1-6;92025:1-c;92065:3;92101:0,3-a;92154:8-e
+14th	st,ave,pl|e	91932:b-e;91950:5-7,d-f,l-r;92014:3;92024:a,j-m;92025:1-2,9;92054:1-6,8-b;92065:1-a;92101:0-a;92154:8-9
+15th	st,ave|we	91932:b-e;91950:0-6,8-a,e-f,q-t;92014:1-6;92025:1-c;92065:3;92101:0,3-a;92154:8-e
 16s03		91901:y-19
-16th	st,ave	91950:0-v;92025:7-9;92065:2-a;92101:0-d;92113:1,9-a;92154:6-9,b-c
-17th	st,ave	91950:0-5,8,a-b,d-j,u;92025:3-8;92027:9;92101:0-b;92113:1;92154:6,b-d
-18th	st	91950:0-v;92014:1-2;92154:7-a
-19th	st	91950:3-b,i,o,r-v;92014:1-2;92102:0-6,9-b;92113:1
-1st	ave,st,pl	91910:0-7;91911:8,b-e;91950:0-7,9-f,k-r;92004:1r-1t;92021:1-h;92024:0-b,d;92028:1f-1g;92029:8,5j-5l;92054:a-e;92065:8-a;92069:12;92071:2g-2i;92078:12-13;92101:1-o;92103:l,p-16;92118:3-f
-20th	st	91950:0-5,7-b,d-f,i-j,l-v;92014:1-2;92102:0-6,8-b;92113:1
-21st	st	91950:0-b;92014:1-2;92102:0-6,8-c;92113:1
-22nd	st	91950:0-b,e-f,h-j,l-m;92014:1-2;92102:0-c;92154:b
-23rd	st	91950:7-b;92014:1-2;92102:8-c
-24th	st	91950:0-j,l-m,o-r;92014:1-2;92102:0-d;92154:7-8
-25th	st	91950:0-2;92014:1-2;92102:0-d;92154:b-e
-26th	st	91950:0-5,8-d,u;92014:1-2;92102:0-6,8-g,q;92113:9-c
-27th	st	91911:1;91950:0-3;92014:1-2;92102:0-d;92113:8,a-d;92154:8-f
-28th	st	91950:0-1,3-4,6-f;92014:2;92102:0-j;92104:k,q-12;92113:0-9,b-e
-29th	st	91950:2-3;92014:1;92102:0-2,5-6,8-j;92104:k-o,q-u,x-12;92113:1-5,8-a,c
-2nd	ave,st,pl	91910:0-7;91911:8,a-e;91932:7-a;91950:0-c,o-r,u-w;92004:1s-1t;92019:1-9;92021:1;92024:1-b;92025:1-b;92028:1d-1e;92029:8,5i-5l;92036:i-l;92040:31;92065:1-2;92071:2w-31;92101:1-7,a,d-o;92103:p-y;92118:3-k
-30th	st,pl	91950:0-f;92102:0-c,e-j;92104:k-17;92113:1-a,c;92116:18-1b;92154:b-e
-31st	st	91950:0-3;92102:0-7,b-j,v;92104:k-n,s-12;92113:1-a,c
-32nd	st	91950:a-f,m-p;92102:0-8,a-b,f-j;92104:k,m-16;92113:0-i;92116:18-1b
-33rd	st,pl	91950:0-2;92102:0-j;92104:l-17;92113:0-b;92116:18-1d
-34th	st	92102:3-5,8-9,b-c;92104:n-p,14-17;92113:2;92116:y,18-1f
-35th	st,pl	91950:0-4;92102:1-4;92104:10-17;92113:0-c;92116:18-1g
-36th	st	92102:1-6;92104:y-17;92113:1-d;92116:18-1b
-37th	st	92105:y-17;92113:2-f;92116:18-19
-38th	st	92102:a;92105:d-f,t-x,z-15,17;92113:2-g;92116:18-1a
-39th	st	92102:8-9,b;92105:h-o,s-z,12-17;92113:2-c,f-j;92116:18-1c
-3rd	st,ave,pl	91910:0-7;91911:5,8-g;91932:5-b;91941:19-1b;91950:0-7,a-c,k-r;92004:1s-1t;92019:1-6;92021:6-c;92024:1-b;92025:1-b;92029:5d-5l;92036:j-l;92054:0-1;92065:1-b;92101:3-7,a-o;92103:p-s,u-17;92118:3-f
-40th	st	92102:6-a;92105:t-z,11-13,15-18;92113:1-6,9-m;92116:18-1a
-41st	st	92102:4-a;92105:v-17;92113:7-b,e-l;92116:18
-42nd	st	92102:4-a;92105:f-g,u-17;92113:5-7,f-15;92116:18-1c
-43rd	st	92102:3-5;92105:x-17;92113:a-g
-44th	st	92102:1-3,7-c,u;92105:o-r,u-w,z-15;92113:7-8,a-e;92115:16-19
-45th	st	92102:1,4-8;92105:o-q,u-15;92113:1-e;92115:16,19
-46th	st	92102:3-4,9-c;92105:e,p-15,17;92113:2-8;92115:16-18
-47th	st	92102:1-j,1a-1b;92105:h-i,r-t,v-14,1a-1b;92113:1-e;92115:16-1a
-48th	st	92102:6-8,f-g,i;92105:14-15;92113:c;92115:16-1a;92120:1o
-49th	st	92102:1-3,6-8,d-i;92105:12,14;92113:3-4,9-d;92115:16-1c;92120:1r-1s
+16th	st,ave|ews	91950:0-v;92025:7-9;92065:2-a;92101:0-d;92113:1,9-a;92154:6-9,b-c
+17th	st,ave|ews	91950:0-5,8,a-b,d-j,u;92025:3-8;92027:9;92101:0-b;92113:1;92154:6,b-d
+18th	st|ew	91950:0-v;92014:1-2;92154:7-a
+19th	st|wes	91950:3-b,i,o,r-v;92014:1-2;92102:0-6,9-b;92113:1
+1st	ave,st,pl|ne	91910:0-7;91911:8,b-e;91950:0-7,9-f,k-r;92004:1r-1t;92021:1-h;92024:0-b,d;92028:1f-1g;92029:8,5j-5l;92054:a-e;92065:8-a;92069:12;92071:2g-2i;92078:12-13;92101:1-o;92103:l,p-16;92118:3-f
+20th	st|ew	91950:0-5,7-b,d-f,i-j,l-v;92014:1-2;92102:0-6,8-b;92113:1
+21st	st|ew	91950:0-b;92014:1-2;92102:0-6,8-c;92113:1
+22nd	st|ew	91950:0-b,e-f,h-j,l-m;92014:1-2;92102:0-c;92154:b
+23rd	st|ew	91950:7-b;92014:1-2;92102:8-c
+24th	st|e	91950:0-j,l-m,o-r;92014:1-2;92102:0-d;92154:7-8
+25th	st|we	91950:0-2;92014:1-2;92102:0-d;92154:b-e
+26th	st|esw	91950:0-5,8-d,u;92014:1-2;92102:0-6,8-g,q;92113:9-c
+27th	st|se	91911:1;91950:0-3;92014:1-2;92102:0-d;92113:8,a-d;92154:8-f
+28th	st|sew	91950:0-1,3-4,6-f;92014:2;92102:0-j;92104:k,q-12;92113:0-9,b-e
+29th	st|s	91950:2-3;92014:1;92102:0-2,5-6,8-j;92104:k-o,q-u,x-12;92113:1-5,8-a,c
+2nd	ave,st,pl|esw	91910:0-7;91911:8,a-e;91932:7-a;91950:0-c,o-r,u-w;92004:1s-1t;92019:1-9;92021:1;92024:1-b;92025:1-b;92028:1d-1e;92029:8,5i-5l;92036:i-l;92040:31;92065:1-2;92071:2w-31;92101:1-7,a,d-o;92103:p-y;92118:3-k
+30th	st,pl|sew	91950:0-f;92102:0-c,e-j;92104:k-17;92113:1-a,c;92116:18-1b;92154:b-e
+31st	st|se	91950:0-3;92102:0-7,b-j,v;92104:k-n,s-12;92113:1-a,c
+32nd	st|sew	91950:a-f,m-p;92102:0-8,a-b,f-j;92104:k,m-16;92113:0-i;92116:18-1b
+33rd	st,pl|s	91950:0-2;92102:0-j;92104:l-17;92113:0-b;92116:18-1d
+34th	st|s	92102:3-5,8-9,b-c;92104:n-p,14-17;92113:2;92116:y,18-1f
+35th	st,pl|s	91950:0-4;92102:1-4;92104:10-17;92113:0-c;92116:18-1g
+36th	st|s	92102:1-6;92104:y-17;92113:1-d;92116:18-1b
+37th	st|S	92105:y-17;92113:2-f;92116:18-19
+38th	st|s	92102:a;92105:d-f,t-x,z-15,17;92113:2-g;92116:18-1a
+39th	st|s	92102:8-9,b;92105:h-o,s-z,12-17;92113:2-c,f-j;92116:18-1c
+3rd	st,ave,pl|enw	91910:0-7;91911:5,8-g;91932:5-b;91941:19-1b;91950:0-7,a-c,k-r;92004:1s-1t;92019:1-6;92021:6-c;92024:1-b;92025:1-b;92029:5d-5l;92036:j-l;92054:0-1;92065:1-b;92101:3-7,a-o;92103:p-s,u-17;92118:3-f
+40th	st|s	92102:6-a;92105:t-z,11-13,15-18;92113:1-6,9-m;92116:18-1a
+41st	st|s	92102:4-a;92105:v-17;92113:7-b,e-l;92116:18
+42nd	st|s	92102:4-a;92105:f-g,u-17;92113:5-7,f-15;92116:18-1c
+43rd	st|s	92102:3-5;92105:x-17;92113:a-g
+44th	st|s	92102:1-3,7-c,u;92105:o-r,u-w,z-15;92113:7-8,a-e;92115:16-19
+45th	st|sn	92102:1,4-8;92105:o-q,u-15;92113:1-e;92115:16,19
+46th	st|s	92102:3-4,9-c;92105:e,p-15,17;92113:2-8;92115:16-18
+47th	st|s	92102:1-j,1a-1b;92105:h-i,r-t,v-14,1a-1b;92113:1-e;92115:16-1a
+48th	st|s	92102:6-8,f-g,i;92105:14-15;92113:c;92115:16-1a;92120:1o
+49th	st|s	92102:1-3,6-8,d-i;92105:12,14;92113:3-4,9-d;92115:16-1c;92120:1r-1s
 4s commons	dr	92127:2x
 4s ranch	pkwy	92127:4h,4l-4m,4r-4t,4v
-4th	st,ave,pl	91910:0-7;91911:8-h;91932:5-b;91941:18-1b;91950:0-x,1j-1k;92004:1s-1t;92014:1-3;92019:2-9;92024:1-2,4-8;92025:1-b;92029:5d-5e,5g-5k;92036:j-l,r;92055:eu;92065:2-3;92071:2h-2i;92101:2-o;92103:p-16;92114:w-x,1k-1m;92118:3-f
-50th	st	92102:1-2,e-j;92105:10-15,1e;92113:d;92115:16-1c;92120:1r-1s,1w-1x
+4th	st,ave,pl|enw	91910:0-7;91911:8-h;91932:5-b;91941:18-1b;91950:0-x,1j-1k;92004:1s-1t;92014:1-3;92019:2-9;92024:1-2,4-8;92025:1-b;92029:5d-5e,5g-5k;92036:j-l,r;92055:eu;92065:2-3;92071:2h-2i;92101:2-o;92103:p-16;92114:w-x,1k-1m;92118:3-f
+50th	st|s	92102:1-2,e-j;92105:10-15,1e;92113:d;92115:16-1c;92120:1r-1s,1w-1x
 51st	st	92105:q-u,z-10,14-15;92114:5-a;92115:16-1c;92120:1t-1x
 52nd	st,pl	92105:l-p,v-x,11-15,1g;92115:16-1a
 53rd	st	92105:s-x;92114:2-3;92115:17
@@ -56,29 +56,29 @@
 55th	st,pl	92105:l-y;92114:2;92115:19-1c,1e-1i
 56th	st,pl	92105:o-q;92114:6-a,1j;92115:16-1a
 57th	st	92114:9-b
-58th	st,pl	92114:1-5,b-f;92115:12-19,1l
-59th	st	92114:3-7;92115:18-1c
-5th	ave,st,pl	91910:0-4,6-7;91911:8-d;91932:5-8,b-e;91950:0-b,d-f,h,k-n,u,x;92004:1s-1t;92024:1-2,n-p;92025:1-b;92028:1c-1k;92029:5e,5g-5i;92036:j-l;92055:o;92065:1-a;92101:1-o;92103:p-17;92118:3-f
+58th	st,pl|s	92114:1-5,b-f;92115:12-19,1l
+59th	st|s	92114:3-7;92115:18-1c
+5th	ave,st,pl|ew	91910:0-4,6-7;91911:8-d;91932:5-8,b-e;91950:0-b,d-f,h,k-n,u,x;92004:1s-1t;92024:1-2,n-p;92025:1-b;92028:1c-1k;92029:5e,5g-5i;92036:j-l;92055:o;92065:1-a;92101:1-o;92103:p-17;92118:3-f
 60th	st	92105:w-y;92114:4-k;92115:13-1c
-61st	st	92114:1-d
+61st	st|S	92114:1-d
 62nd	st	92114:5-7;92115:19-1c
 63rd	st	92114:3-9;92115:19-1f
 64th	st	92114:5-7;92115:1d
-65th	st	92114:1-c,1s
-66th	st	92114:1-7
+65th	st|s	92114:1-c,1s
+66th	st|s	92114:1-7
 67th	st	91942:19-1a;92114:6-7;92115:19-1f,1u
 68th	st	91942:17-1b;92114:2-9;92115:1b-1f
 69th	st,pl	91941:z-11,14-16;91945:c-q;92114:0-9,c-d,i-j;92115:z-16,1c-1g
-6th	st,ave,pl	91950:0-f,n,s-v;92004:1q,1s-1t;92014:1-2;92025:1-7;92029:5e,5g-5i;92065:1-b;92101:2-o;92103:p-17;92118:1-g
+6th	st,ave,pl|ew	91950:0-f,n,s-v;92004:1q,1s-1t;92014:1-2;92025:1-7;92029:5e,5g-5i;92065:1-b;92101:2-o;92103:p-17;92118:1-g
 70th	st	91942:16-1b,1f;92115:1c-1f,1x
 71st	st	91942:17-1c;92114:6-7;92115:1c-1e
 72nd	st	92115:1d-1e
 73rd	st	91942:19-1d;92115:1d-1f
 76 ravenscroft		92060:62,6g,6o-6q,75,bq,c0-c1;92070:6g,6m,6y-6z,es
-7th	st,ave,pl	91911:1-2;91932:3-c;91950:0-i,k-l,n,r-s,u-v,x-y;92014:1,3-5,l;92024:n-o;92025:1-9;92029:5e,5g-5i;92054:2;92065:1-a;92101:2-g;92103:y-13;92118:3-e
-8th	st,ave,pl	91932:3-c,e;91950:0-10;92004:1t;92014:1,3-6;92024:l,n,u;92025:1-8;92028:1h-1k;92029:5d-5e;92065:1-b;92078:10-11;92101:0,4-g,j-n;92103:10-14;92118:1-e
-9th	st,ave	91932:5-e;91950:1-4,9-d,g-j,l-m,u-w;92004:1s-1t;92014:1-4;92024:5,m-n;92025:1-d;92029:c-h;92064:3e-3f;92065:1-c;92078:z-10;92101:4-g;92103:13,16;92118:3-e
-a	st,ave	91950:2,6-d,i-t,z;92004:1o-1r;92024:1-5;92036:q-t;92040:3e;92055:1-5,d,o,17;92065:5-a;92101:1-b;92102:l-m,o-12,1a-1e;92118:1-a
+7th	st,ave,pl|ew	91911:1-2;91932:3-c;91950:0-i,k-l,n,r-s,u-v,x-y;92014:1,3-5,l;92024:n-o;92025:1-9;92029:5e,5g-5i;92054:2;92065:1-a;92101:2-g;92103:y-13;92118:3-e
+8th	st,ave,pl|ew	91932:3-c,e;91950:0-10;92004:1t;92014:1,3-6;92024:l,n,u;92025:1-8;92028:1h-1k;92029:5d-5e;92065:1-b;92078:10-11;92101:0,4-g,j-n;92103:10-14;92118:1-e
+9th	st,ave|ew	91932:5-e;91950:1-4,9-d,g-j,l-m,u-w;92004:1s-1t;92014:1-4;92024:5,m-n;92025:1-d;92029:c-h;92064:3e-3f;92065:1-c;92078:z-10;92101:4-g;92103:13,16;92118:3-e
+a	st,ave|w	91950:2,6-d,i-t,z;92004:1o-1r;92024:1-5;92036:q-t;92040:3e;92055:1-5,d,o,17;92065:5-a;92101:1-b;92102:l-m,o-12,1a-1e;92118:1-a
 a avenue	ln	92118:2
 a casa		92078:4-5
 a la casa		92091:4k
@@ -110,7 +110,7 @@ abejorro	st	92009:r
 abelia	ave,ct,ln	91906:l-n;92011:b-c;92083:k
 abell	dr	91935:3t-3u
 aber	st	92117:s-u
-aberdeen	st,dr,way	92007:1;92010:1a-1b;92025:v-w;92117:1b-1c,1f-1h
+aberdeen	st,dr,way|e	92007:1;92010:1a-1b;92025:v-w;92117:1b-1c,1f-1h
 abernathy	way	92117:1l-1m
 aberto		92009:24
 abertura		92130:1y-20
@@ -297,7 +297,7 @@ airborne	dr	92084:c
 aire puro		92128:4e-4g
 airflight	dr	92082:8c-8f
 airoso	ave	92009:1o;92120:1s-1x
-airport	rd,dr	92020:2x-30;92054:1,6-9;92058:1-6,a-t;92071:2x-2y
+airport	rd,dr|w	92020:2x-30;92054:1,6-9;92058:1-6,a-t;92071:2x-2y
 airport vista	rd	92071:2o-2p
 airway	rd,ln	92154:m,1h-1i,1p-2o,2q-2u;92173:1p,28
 ajanta	ct	92129:35,49-4b
@@ -377,11 +377,11 @@ alcor		92009:v
 alcorn	st,pl	92115:1g;92154:14-16
 alcott	st,ct	92106:o,u,z-11
 alcyon	ct	92011:d
-alda	dr	92069:7
+alda	dr|N	92069:7
 aldabra	ct	92129:2l-2m,3q,3u
 aldama	ct	92127:4l
 aldea	dr,pl	91913:9-b;92009:24;92057:7-8,14
-alder	dr,ave,pl	92008:12-13;92026:3;92064:3o;92069:6;92116:14-17,1c;92118:1
+alder	dr,ave,pl|we	92008:12-13;92026:3;92064:3o;92069:6;92116:14-17,1c;92118:1
 alder grove	way	91914:s
 alderbranch	pt	92131:2w
 alderbrook	pl,dr	91913:j;92131:2w
@@ -422,7 +422,7 @@ alford	st	91945:w-x
 alfred	ave,ct	92120:1a-1d
 alga	rd,ct	92009:i-x;92011:i;92081:e
 algeciras	st	92107:18
-algiers	ave,st	92027:p
+algiers	st,ave	92027:p
 algonquin	ct	92130:1c
 alhambra	st	91910:d;92107:18-1a
 alhena		92009:u
@@ -513,7 +513,7 @@ alpine oaks	dr	91901:a-f
 alpine ridge	rd	92129:2b-2c
 alpine terrace	rd	91901:f-g
 alpine tl	pl	91901:m
-alpine trail	rd,pl	91901:2-5,m
+alpine trail	rd,pl|n	91901:2-5,m
 alpine view	rd,ln,way	91901:6,a
 alpine village	dr	91901:0-1
 alps	way,ln,ter	92026:36-3b,7o
@@ -564,7 +564,7 @@ altura	dr,pl	92037:e;92056:t-14;92103:i
 alturas	rd,ln	92028:4-i
 alumni	pl	92115:1e-1f
 alva	rd,ln	92028:1;92127:4r-4z
-alvarado	st,rd,ct	91910:0-2;91941:1y-21;91942:1y-20,22-26,28-2d,fb;92004:1s-1t;92028:1-n;92054:e-k;92084:4;92120:1n-1x
+alvarado	st,rd,ct|ew	91910:0-2;91941:1y-21;91942:1y-20,22-26,28-2d,fb;92004:1s-1t;92028:1-n;92054:e-k;92084:4;92120:1n-1x
 alvarado canyon	rd	92120:17-1d
 alvarez		92126:2v-33
 alvarez meadow	ct	92126:35
@@ -705,9 +705,9 @@ andover	ave,rd	92010:s;92019:b-c
 andre	pl	92081:d
 andrea	ave,ter,ct	92008:h;92071:2z;92123:s,2d
 andrea lee	pl	92129:3q
-andreasen	dr	92029:1-a
-andreason	dr	92029:1-8
-andreen	rd,st,ln	91977:11;92082:8g-8i
+andreasen	dr|S	92029:1-a
+andreason	dr|N	92029:1-8
+andreen	rd,ln,st	91977:11;92082:8g-8i
 andreta		92111:1q-1r
 andrew	ave	92024:1-4
 andrew jackson	st	92057:1e-1f
@@ -800,7 +800,7 @@ anton	ln	92114:1v
 antonio	dr	91914:4;91915:m;92084:i;92128:4n
 antrim	way	92126:2u
 anvil lake	ave	92119:1q-1r
-anza	st,ave,dr	91910:7;92019:4-5;92020:1-a;92021:9-b;92027:h;92084:9-c,e-h;92114:27-28
+anza	st,ave,dr|sn	91910:7;92019:4-5;92020:1-a;92021:9-b;92027:h;92084:9-c,e-h;92114:27-28
 anza park	trl	92004:5-8
 anzio	dr	92004:12-13;92129:3t
 apache	dr,st,ave	91910:f;92036:9m;92056:16-17;92064:3r-3s;92117:w-y
@@ -826,7 +826,7 @@ apple tree	dr	92124:2p-2q
 appleby	ln,ct	92064:42
 applegate	st	91913:f-g
 appleridge	dr	92024:7-8
-appleton	st,ct	92057:8;92117:14-18,1b-1c,1f-1h
+appleton	st,ct|e	92057:8;92117:14-18,1b-1c,1f-1h
 applewilde	dr	92078:7-9
 applewood	dr,ln,ct	92021:7;92081:k;92131:46
 approach	rd	92154:2f
@@ -875,7 +875,7 @@ arboleda vista	dr	92082:3h
 arboles	st,dr	92009:l;92028:15;92029:k;92069:4;92120:1m-1n;92131:31
 arbolita	ln	92028:h-i
 arbolitos	dr,ct	91914:i;92064:3v-3y
-arbor	dr,ct,ln	92024:e;92069:a-b;92103:1-7,b-c,f-h
+arbor	dr,ct,ln|w	92024:e;92069:a-b;92103:1-7,b-c,f-h
 arbor cove	cir	92058:17-18
 arbor glen	way	92025:j;92057:18-19
 arbor grove	ct	92121:1k
@@ -1012,7 +1012,7 @@ arredondo	st	92054:2-3;92058:2-3
 arriata		92037:d
 arriba	st	92020:e-f;92065:4g-4k;92122:11-14;92139:1m
 arriba avenida		91932:9
-arrieta	cir	91941:15
+arrieta	cir|We	91941:15
 arrow	ct	92019:k
 arrow glen		92027:5-6
 arrow point	ct	91911:6
@@ -1023,7 +1023,7 @@ arrowhead	ct	91915:o;92056:1a;92071:2g
 arrowwood	dr	92114:1-2
 arroya rosita		92014:44-45
 arroya vista	rd	92064:3o-3p
-arroyo	dr,ct	91902:y;91910:7-a;91941:1c-1d;91950:y-z,15-16;92008:r;92009:v;92024:3-4;92028:3,q-t;92056:i-j;92103:6,q-u
+arroyo	dr,ct|n	91902:y;91910:7-a;91941:1c-1d;91950:y-z,15-16;92008:r;92009:v;92024:3-4;92028:3,q-t;92056:i-j;92103:6,q-u
 arroyo canyon	rd	92025:p
 arroyo dale	ln	92130:3r
 arroyo de viejas		91901:v,11-12
@@ -1071,7 +1071,7 @@ ascenso		92067:51-52;92083:51;92091:52
 ascope		92128:4w
 ascot	dr,ave,st	92009:r;92083:6-7;92115:1m
 ascua		92037:h-i
-ash	st,ave,ln	91910:2-3,6-7;91911:8;92025:1-4;92026:8,j-m;92027:1-i,l;92028:1-2;92029:5m;92054:1;92058:1-2,7-a;92065:4-e;92069:7;92081:o;92101:1-a;92102:s-x;92105:10-12;92114:1
+ash	st,ave,ln|nws	91910:2-3,6-7;91911:8;92025:1-4;92026:8,j-m;92027:1-i,l;92028:1-2;92029:5m;92054:1;92058:1-2,7-a;92065:4-e;92069:7;92081:o;92101:1-a;92102:s-x;92105:10-12;92114:1
 ash creek	pl	92131:36
 ash hollow crossing	rd	92064:3s
 ashberry	rd	92008:1e
@@ -1183,7 +1183,7 @@ audubon	rd,ct	91902:10;92040:2l-2m
 audubon glen		92027:k
 auga vista	dr	91914:8
 august	st,ct	92110:m,1e-1f
-augusta	dr,pl,ct	91915:a-b;92019:h;92057:a-b,18;92064:3x;92069:5-g;92082:3y-3z
+augusta	dr,pl,ct|w	91915:a-b;92019:h;92057:a-b,18;92064:3x;92069:5-g;92082:3y-3z
 augustana	pl	92115:1g
 augustina	pl	91910:6
 augustus	ct	92128:3j
@@ -1249,7 +1249,7 @@ aviara resort	dr	92009:1y-1z;92011:1z
 aviare		91913:g
 aviary	dr,ct	92131:2p-2v,30
 aviata	rd	91914:k
-aviation	rd,dr	92028:1-5,a;92114:1u-1v
+aviation	rd,dr|ew	92028:1-5,a;92114:1u-1v
 avila	ln,ct	91913:f-g;92008:1d;92037:k;92083:f
 avilar	ct	92078:6
 avion	way	92115:1b-1c
@@ -1300,7 +1300,7 @@ azure lado	dr	92056:10
 azurite	pl	92009:m
 azusa	st,ct	91902:g;92110:b-c
 azzuro	ct	92130:3j
-b	st,ave	91950:1-b,g-l,o-p,r-s,u;92004:1o-1r;92024:1-4;92036:o-s;92054:9-a;92055:d,3m-3n;92065:2-b;92081:m-n;92084:11-12;92101:1-b,h;92102:c-x,13;92118:1-a
+b	st,ave|w	91950:1-b,g-l,o-p,r-s,u;92004:1o-1r;92024:1-4;92036:o-s;92054:9-a;92055:d,3m-3n;92065:2-b;92081:m-n;92084:11-12;92101:1-b,h;92102:c-x,13;92118:1-a
 baba	dr	92065:4p
 babauta	rd	92129:2l-2o
 babbling brook	rd	91914:t
@@ -1345,7 +1345,7 @@ bailey	ct,dr	92054:i;92058:3;92069:9
 bailey meadow	rd	92060:x,99-9d
 baileyana	ln	92130:3v
 baily	ave,pl	92105:m-t,1b
-bainbridge	rd,ct	92106:q-t
+bainbridge	rd,ct|ew	92106:q-t
 bairoko	dr	92139:j
 baja	dr,ct,way	92078:b;92115:1d,1i-1n
 baja cerro	cir	92028:7,c-10,1n;92109:o
@@ -1405,7 +1405,7 @@ bamboo	ln	92028:1
 bamburgh	dr,pl	92117:19,1t-1w
 banbury	dr,st,ct	92010:q;92082:7f-7j;92139:1n-1o
 banco		92126:31
-bancroft	st,dr	91941:14-1g;91977:n-13,1e-1f;92102:4-5,d-j;92104:l-q,t-13,17;92113:1-6,8;92116:18-1c
+bancroft	st,dr|s	91941:14-1g;91977:n-13,1e-1f;92102:4-5,d-j;92104:l-q,t-13,17;92113:1-6,8;92116:18-1c
 bancroft glen		92027:4
 bancroft view	dr	91977:2h
 bandak	ct	92069:0-9
@@ -1454,7 +1454,7 @@ barbic	ln,ct	91977:11,2l-2m
 barbour	ave,dr	91913:g-h;92154:r-s
 barbuda		92014:18,43
 barby	pl	92117:u
-barcelona	st,dr	91913:f;91914:3,m;91977:k-11,13,2r;92009:j-m,p-x;92056:19-1b;92081:j;92107:a-b
+barcelona	st,dr|s	91913:f;91914:3,m;91977:k-11,13,2r;92009:j-m,p-x;92056:19-1b;92081:j;92107:a-b
 barclay	ave	92120:1i-1k
 bardaquera	pl	91902:13-14
 bardonia	st	92119:1u-1v
@@ -1462,7 +1462,7 @@ bardsley	ct	92154:7
 bareback	sq	92130:1f
 bareta star ranch	rd	92065:6w-6y
 barger	pl	92065:9-d
-barham	dr	92029:e-f,m-o;92069:7-9;92078:1-f,o
+barham	dr|E	92029:e-f,m-o;92069:7-9;92078:1-f,o
 barhaven	ln	92028:1,b
 bari	ct	91942:1m
 bark	st	92105:1n
@@ -1480,12 +1480,12 @@ barnard	dr,st	92056:10;92110:s-v,12
 barnaville	ln	92069:5
 barnes	st	92054:1-2
 barnes canyon	rd	92121:2q-2u
-barnett	cir,ave,rd	92054:5-6;92058:5-6;92065:c-f;92069:5;92110:r,u-10
+barnett	cir,ave,rd|we	92054:5-6;92058:5-6;92065:c-f;92069:5;92110:r,u-10
 barneveld	st	91977:2j
 barney	st	92139:m
 barnhurst	dr,pl	92117:19,1t-1v
 barnson	pl	92103:r
-barnwell	st,pl	92054:1-5,t
+barnwell	st,pl|sne	92054:1-5,t
 baroda		92130:3y-3z
 barolo	ct	92127:46-47
 baron	dr,ln,pl	92026:9;92126:2v-2x
@@ -1549,7 +1549,7 @@ bates view	ct	92069:1
 bath	ave	91913:f-g
 bathurst	pl	92020:d-f
 batiquitos	dr	92011:1t-22
-batista	st	92111:1x-23
+batista	st|e	92111:1x-23
 battle creek	rd	91913:b-d
 battlefield	rd	92027:4a
 baudouin	pl	91913:i
@@ -1563,7 +1563,7 @@ bavaria	dr	92083:2
 bavarian	dr,way	92129:2c,3n-3q
 baxter	st,ct	92117:1a,1e-1f
 baxter canyon	rd	92081:m
-bay	blvd,pkwy,cir	91910:0-7;91911:0,3-f;92011:1x;92118:9;92139:24
+bay	blvd,pkwy,cir|s	91910:0-7;91911:0,3-f;92011:1x;92118:9;92139:24
 bay berry	pl	92024:4
 bay canyon	ct	92117:r-s
 bay crest	ln	92154:1f-1g
@@ -1639,7 +1639,7 @@ beatraiz		92129:2z
 beatrice	st,ct	92139:r-s,1r
 beatty	pl	92124:1a
 beauchamp	ct	92130:1d
-beaumont	dr,ave,ln	91941:1b-1d;92037:1h-1q;92084:1-5,a-b
+beaumont	dr,ave,ln|ns	91941:1b-1d;92037:1h-1q;92084:1-5,a-b
 beaumont glen		92026:3-4
 beaver hollow	rd	91935:v-13
 beaver lake	dr,ct	92119:1s,27-2c
@@ -1650,13 +1650,13 @@ beckington	ln,way	92139:q,1y
 becky	ln,pl	92069:6;92104:l
 bedel	ct	92129:2j
 bedfont	cir	92126:2w
-bedford	dr,ave,cir	91913:f;92008:z;92029:j;92056:13;92116:15,1f
+bedford	dr,ave,cir|e	91913:f;92008:z;92029:j;92056:13;92116:15,1f
 bedford hill		92127:4g
 bedfordshire	ct	92128:3i
 bedlow	ct	92119:1v-1w
 bee canyon	rd	91917:4z-56
 bee valley	rd	91935:5p-5t
-beech	st,ave,pl	91910:2-3,6-7;91911:8-9;92008:1-5;92020:2-3;92021:1;92025:1-5,a;92026:8-9,e;92028:1-2,6;92029:5m-5n;92101:1-9;92102:s-z,1b-1c,1e-1f;92105:12-13;92114:1
+beech	st,ave,pl|wns	91910:2-3,6-7;91911:8-9;92008:1-5;92020:2-3;92021:1;92025:1-5,a;92026:8-9,e;92028:1-2,6;92029:5m-5n;92101:1-9;92102:s-z,1b-1c,1e-1f;92105:12-13;92114:1
 beech fern	ct	92131:36
 beechglen	dr	91910:a
 beechtree	st,dr,rd	92024:1-2;92040:3k-3o;92078:e
@@ -1667,8 +1667,8 @@ beeler creek	trl	92064:3j-3k
 beethoven	dr	92025:5-a
 begonia	st,way,ct	91901:o-p;92011:9;92027:5-9;92058:9;92121:12
 beija flor		92082:7v
-bel air	dr,ct,ter	92024:i;92027:v;92084:6-a
-bel esprit	cir	92069:6-8
+bel air	dr,ct,ter|ew	92024:i;92027:v;92084:6-a
+bel esprit	cir|w	92069:6-8
 belair	dr	92028:b
 belardo	dr	92124:1g-1h
 belden	st,pl	92029:l;92111:1y-20,23-25
@@ -1748,7 +1748,7 @@ bellver	cir	92028:c
 bellvine	trl	92019:b
 bellvista	dr	92067:40
 bellwood	ave,ct	91977:2g;92081:9
-belmont	ave,pl,ter	91913:e;91950:0-3;92069:3;92084:b;92116:12
+belmont	ave,pl,ter|ns	91913:e;91950:0-3;92069:3;92084:b;92116:12
 belmont park	rd	92057:e-f
 belmont trail	ct	92130:1q-1r
 belmonte		92028:w,1b
@@ -1756,7 +1756,7 @@ belmore	ct	92020:j
 beloit	ave	92111:1w-1x
 belota		91901:t
 belshire	ln	92126:35-36
-belt	st	92113:k-q
+belt	st|e	92113:k-q
 beltaire	ln	92127:4c
 belterra		91914:1
 beltran		92117:y-z
@@ -1790,7 +1790,7 @@ bennington	st,ct	92010:11;92126:2e-2f
 benny	way	92019:8
 benny lee	dr	92064:4h
 benson	ave,pl	92058:1;92114:1p-1y
-bent	ave	92078:1-2
+bent	ave|S	92078:1-2
 bent trail	dr	91914:5
 bent tree	rd,ct,pl	92026:m;92064:3z,4e-4f
 bentley	dr	91977:z
@@ -1823,7 +1823,7 @@ bernadette	ln	92120:1n-1r
 bernadine	pl	92115:16
 bernadotte	ln	92064:3u-3v
 bernardino	ln	92084:y
-bernardo	dr,ave,ln	92025:j-k;92029:c-e,i-y,2p-2q;92056:10;92127:34-37,4h-5n;92128:3a
+bernardo	dr,ave,ln|w	92025:j-k;92029:c-e,i-y,2p-2q;92056:10;92127:34-37,4h-5n;92128:3a
 bernardo center	dr,ct	92127:4b-4j,4x;92128:3b,3g,4j-4w
 bernardo heights	pkwy	92128:4d-4l
 bernardo lakes	dr	92127:2j-2l
@@ -1839,7 +1839,7 @@ bernie	dr	92056:u-w
 bernis	ct	91977:v
 bernita	rd,way	92020:8-e
 bernwood	pl	92130:10
-berry	st,rd	91945:j-n;92082:b,33-34,8t-8u
+berry	st,rd|n	91945:j-n;92082:b,33-34,8t-8u
 berry creek	pl	91913:e
 berry park	ln	91945:1y-1z
 berrydale	st	92021:h
@@ -1887,7 +1887,7 @@ bevis	st	92111:x-y
 bevner	ct	92105:1f
 bewicks	ct	92011:a
 bexley	rd	91935:5p
-beyer	blvd,way	91911:1-2;92154:3-c,o-v;92173:2-19
+beyer	blvd,way|e	91911:1-2;92154:3-c,o-v;92173:2-19
 bia	rd	91905:0-1,k;91906:0
 bia rd 10		91906:0,a0-a8,aa-ae
 bia rd 12		91905:9r,a3-aj
@@ -2131,7 +2131,7 @@ bluestone	st,dr,ct	91977:2t;92040:3p;92127:2x-2y
 bluet	pt	92131:37
 bluewater	rd,ln	91913:l;92011:8
 bluewing	ct	92064:3f
-bluff	dr,pl,ct	92010:y-11;92020:1e;92024:6-7;92025:13;92028:1;92054:0-3;92131:4d
+bluff	dr,pl,ct|we	92010:y-11;92020:1e;92024:6-7;92025:13;92028:1;92054:0-3;92131:4d
 bluff point	ct	91911:g
 bluff view	way	92008:14
 bluffcrest	ln	92024:8
@@ -2150,7 +2150,7 @@ bobbie	ln	91941:16
 bobcat	ln,ct	91901:d;91915:l
 bobcat glen		92029:o
 bobhird	dr	92119:1x-20
-bobier	dr	92083:1-5;92084:1-a,d-e
+bobier	dr|Ew	92083:1-5;92084:1-a,d-e
 bobolink	dr,way	92083:4,b-d,35;92123:24-25
 bobritt	ln,rd	92003:1u-1v,8t-8v
 bobwhite	ln	92020:f
@@ -2194,7 +2194,7 @@ bonair	rd,way,st	92037:2-7;92084:d-i
 bonanza	ave	92009:25;92117:15
 bond	st,ave,ct	92021:2l-2m,40;92109:18-19
 bonillo	dr	92115:15-17
-bonita	rd,st,dr	91902:10,12-1b,1d-1h,1k;91910:0-1,u-10;91942:20;91945:k-r;91977:u-11,13-15;92008:h;92009:m,v;92019:b-c;92021:1;92024:7-b;92029:3;92037:g;92056:15-16;92064:3t-3u;92083:7-8;92114:1g-1k
+bonita	rd,st,dr|sn	91902:10,12-1b,1d-1h,1k;91910:0-1,u-10;91942:20;91945:k-r;91977:u-11,13-15;92008:h;92009:m,v;92019:b-c;92021:1;92024:7-b;92029:3;92037:g;92056:15-16;92064:3t-3u;92083:7-8;92114:1g-1k
 bonita bluffs	ct	91977:2d
 bonita canyon	dr,rd	91902:2,11
 bonita centerway		91902:10;91950:10
@@ -2238,7 +2238,7 @@ borana	st	92111:f-g
 borde		92108:1i-1j
 bordeaux	ave,ter	91913:j;92037:r
 bordelon	st,ct	92124:11,2s-2v
-borden	rd,ct,cir	92010:1b;92026:a-h;92069:1-f
+borden	rd,ct,cir|w	92010:1b;92026:a-h;92069:1-f
 border	ave	92014:1;92019:9
 border pacific	dr	92154:o
 border village	rd	92173:19-1a
@@ -2295,7 +2295,7 @@ boulders pass	rd	91901:i
 boulderview	dr	92057:a
 boulevard	ave,dr,pl	91932:7,b;91941:1x-1z;91942:1x-1z;92020:b;92037:26
 boulton	ave	92128:38-39
-boundary	st,truck trl,ave	91901:0;91935:4z-59;92065:j-p;92102:6-8;92104:j-17;92113:3-7;92116:18-1b;92154:i-j
+boundary	st,truck trl,ave|ws	91901:0;91935:4z-59;92065:j-p;92102:6-8;92104:j-17;92113:3-7;92116:18-1b;92154:i-j
 boundry creek	rd	91934:cc
 bounty	st,way,ct	92064:3y;92120:1k-1o,1s
 bouquet	dr	92069:1
@@ -2345,7 +2345,7 @@ braddock	st,pl	92114:c-e,29
 braddon	way	92021:g
 bradenhall	row	92037:1o
 bradford	st,rd	92019:6;92115:1o,1s-1t
-bradley	ave,st,pl	91911:e-f;92020:1-b;92021:1-b;92056:o-p
+bradley	ave,st,pl|ew	91911:e-f;92020:1-b;92021:1-b;92056:o-p
 bradshaw	ct	92130:1c-1e
 brady	cir,ave,ct	91977:6,2f;92008:g
 brady jane	ln	91901:i-j
@@ -2373,7 +2373,7 @@ brandenburg	ln	92028:1
 branding iron	dr,cir	92081:a-c
 brandiron	st	92065:4d
 brando	dr	92154:t-u
-brandon	rd,cir	92010:p-u;92028:1-3
+brandon	rd,cir|sn	92010:p-u;92028:1-3
 brandywine	ave,st	91911:e-h;92057:10;92117:v-11
 brandywood	st	92114:1-4
 branford	rd	92129:2s
@@ -2452,7 +2452,7 @@ briar ridge	rd	92056:1a
 briarcliff	dr,way	92131:2w,32-34
 briarcrest	pl	92130:3j-3k
 briardale	way	92128:3e-3f
-briarfield	dr	92109:a
+briarfield	dr|we	92109:a
 briargate	pl	92029:j
 briarlake woods	dr	92130:2y
 briarleaf	way	92128:3b-3d
@@ -2535,7 +2535,7 @@ broadlawn	st	92111:13
 broadmoor	dr,pl,ct	91915:a;91942:1n-1q,2m
 broadrick	way,pl	92139:q,1t
 broadview	st,ave	91977:4-a;92123:2l
-broadway	st,ln	91910:0-7;91911:8-i;91941:2e-2f;91945:1w-2f;92004:1o-1r;92021:1-h;92025:1-e,j;92026:9-w,78-7r;92054:g-l;92083:2-5;92084:1-3;92101:1-h;92102:i-v,11-15;92114:1o-1y
+broadway	st,ln|nsw	91910:0-7;91911:8-i;91941:2e-2f;91945:1w-2f;92004:1o-1r;92021:1-h;92025:1-e,j;92026:9-w,78-7r;92054:g-l;92083:2-5;92084:1-3;92101:1-h;92102:i-v,11-15;92114:1o-1y
 brock	ct	91945:29
 brockbank	pl	92115:1f-1i
 brockton	st	92020:4-b
@@ -2574,7 +2574,7 @@ brooke crest	ln	92028:d
 brooke glen		92028:d
 brooke hollow	rd	92028:u-z
 brooke vista	ln	92129:27
-brookes	ave,ter	92103:1-5,7-c,e-g
+brookes	ave,ter|w	92103:1-5,7-c,e-g
 brookfield	way	92010:z
 brookhaven	rd,pass,ct	92081:m-o;92114:1y-2b
 brookhills	rd	92028:11-1d
@@ -2589,7 +2589,7 @@ brookmead	ln	92037:q
 brookmeadow	pl	92114:27
 brookpine	ct	91978:u
 brookprinter	pl	92064:3i-3l
-brooks	st,way	92008:17-1a;92054:1-6
+brooks	st,way|sn	92008:17-1a;92054:1-6
 brooks glen		92029:j
 brooks trail	ct	91915:m
 brookshire	st	92111:z-11
@@ -2597,7 +2597,7 @@ brookside	ln,ct,cir	91913:d-e;91977:2k;92011:6;92024:u-w;92056:0-2;92078:f;92131
 brookstone	dr,ct,pl	91913:7;92064:3i,42-45;92071:3
 brooktree	ln,ter	92081:8-9;92083:8-9;92131:2w
 brookview	ct,ln	92071:2-3;92131:2y-2z
-brookville	dr	92131:2y-2z,39-3a
+brookville	dr|ns	92131:2y-2z,39-3a
 brookwood	ct,pl	92010:1b;92026:m;92056:9
 brosnan	st	92111:s
 brotherton	rd	92025:1-8
@@ -2729,7 +2729,7 @@ burkshire	pl,ave	92007:6;92040:2f-2g
 burley wood	ln	91913:i
 burlingame	dr	92104:u
 burlington	way,pl	92026:i;92126:26
-burma	rd,ln	92028:1-8,13-14;92065:1-3,5r-6b
+burma	rd,ln|n	92028:1-8,13-14;92065:1-3,5r-6b
 burnaby	st	92020:b-c
 burned oak	ln,ter	92026:2u-2x,7u
 burnell	ave	91945:24-25
@@ -2748,7 +2748,7 @@ burrell	way	91916:2v-2y
 burris	dr	92019:c-g
 burro	way	92040:37
 burrock	dr	92071:2s-2t
-burroughs	st	92054:e,g,i;92111:j-m
+burroughs	st|sn	92054:e,g,i;92111:j-m
 burrows	ct	92058:1
 burton	st,ct	92011:5;92111:e-k
 burwell	ln	92019:f-h
@@ -2779,7 +2779,7 @@ buxton	ave	92064:3q
 byrd	st,way	92154:6,z-15
 byron	st,pl	92008:n-o;92106:u-x
 byron lindsay	way	91950:u
-c	st,ave	91910:2-5;91950:5-b,f-l,r-s,u;92004:1o-1r;92024:1-4,9-a;92036:n-r;92055:d,8r,c5,eu;92081:m;92101:1-h;92102:i-y,11-15,17-1a;92118:1-a
+c	st,ave|w	91910:2-5;91950:5-b,f-l,r-s,u;92004:1o-1r;92024:1-4,9-a;92036:n-r;92055:d,8r,c5,eu;92081:m;92101:1-h;92102:i-y,11-15,17-1a;92118:1-a
 cabala		92037:m
 caballero		92008:n,r-t
 caballero canyon	rd	92026:7g
@@ -2802,7 +2802,7 @@ cabo viejo		92014:x
 cabot	dr,ct	92081:b;92126:2k-2n
 cabrena	st	92154:i
 cabrera		92037:1r-1s
-cabrillo	ave,dr	91910:b;92008:q;92009:w;92029:2p;92037:21-23,26;92056:11;92058:7;92070:62;92084:b;92101:e;92106:o;92118:6-9
+cabrillo	ave,dr|ns	91910:b;92008:q;92009:w;92029:2p;92037:21-23,26;92056:11;92058:7;92070:62;92084:b;92101:e;92106:o;92118:6-9
 cabrillo bay	ln	92110:v
 cabrillo memorial	dr	92106:h-i
 cabrillo mesa	dr	92123:t-w
@@ -2866,7 +2866,7 @@ cala lily	st	92071:1o-1p
 calabazo		91910:a
 calabrese	st	92028:3-4,9x
 calabria	st,ct	92025:10;92071:b-h;92122:1z-20
-calac	ln,rd	92027:1e;92082:1e-1f,dm
+calac	ln,rd|N	92027:1e;92082:1e-1f,dm
 calafia		92009:1y;92057:19
 calais	dr	92014:3q-3s
 calamar	dr,ct,cv	92124:38-3a
@@ -2900,7 +2900,7 @@ caliente del sol		91935:v-w
 caliente glen		92029:m
 califa	ct	92119:29
 califia		92069:1-5
-california	st,ave,way	91913:e-f;91932:b-e;92019:s;92024:a;92054:6-n;92083:1-7;92084:1-2;92101:7-8,e,g-s,z-10;92110:j-l,12-13
+california	st,ave,way|we	91913:e-f;91932:b-e;92019:s;92024:a;92054:6-n;92083:1-7;92084:1-2;92101:7-8,e,g-s,z-10;92110:j-l,12-13
 california oak	dr	92081:6-7
 california poppy	st	92029:s
 california riding hiking	trl	91916:2u-2v,6d-6l
@@ -2986,7 +2986,7 @@ cambon	st,ct	91977:2j
 cambria	pl,way	91914:4;92024:8,b-c;92029:g;92120:1j
 cambridge	ave,ct,ln	92007:i-o;92010:19;92040:2g;92056:12;92078:d;92081:j
 cambury	dr,ct	92071:2m-2p
-camden	ave,dr,pl	92008:y;92020:1-7;92069:h;92071:2e-2f;92081:s-t;92127:4i;92131:4b
+camden	ave,dr,pl|ew	92008:y;92020:1-7;92069:h;92071:2e-2f;92081:s-t;92127:4i;92131:4b
 camden yards	way	92020:5
 camel rock		92082:4b,84
 camelas	walk	92127:4k
@@ -3030,7 +3030,7 @@ camiones	way	92173:6,1l
 camito vistana		92129:3w
 camlau	dr	91911:2
 camomile	way	92123:2h
-camp	truck trl,ct	91906:h-i;91977:2i
+camp	truck trl,ct|n	91906:h-i;91977:2i
 camp kettle	dr	92004:2
 campana		92028:9-a;92057:10-13,q1;92128:3b-3d,4r
 campaneo		92130:1b
@@ -3049,7 +3049,7 @@ campo verde	ct	92026:k-l;92067:1q
 campobello	st	92130:19
 campolina	ct	92028:3
 camposeco		92067:1m-1p
-campus	ave,dr,way	92056:z-10;92078:1-2;92103:15-17;92115:1f,1p;92116:18-1a
+campus	ave,dr,way|e	92056:z-10;92078:1-2;92103:15-17;92115:1f,1p;92116:18-1a
 campus point	dr,ct	92037:2k-2l;92093:2m-2v;92121:15-17,2q,2s-2v
 campus view	dr	92078:3
 camrose	ave	92122:18
@@ -3065,7 +3065,7 @@ cana	ln	92028:d
 canada		92021:3p-3v;92078:6;92131:31
 canada del osito		92067:1m-1p
 canadian honker	rd	91906:n,8a-8b
-canal	rd,st	92082:f,m,16,4g,4m-4o,4q-4v,4x,4z-50,7g,7i-7q,7t,8p,bo;92154:i-j
+canal	rd,st|sen	92082:f,m,16,4g,4m-4o,4q-4v,4x,4z-50,7g,7i-7q,7t,8p,bo;92154:i-j
 cananea	st	92084:2-3
 canario	st	92008:14-15
 canarios	ct	91910:8
@@ -3144,7 +3144,7 @@ cantegra glen		92025:s-t
 canter	rd	92027:c
 canter heights	dr	92130:35-36
 cantera		91913:8-b;92084:k-m
-canterbury	dr,ct,pl	91941:17;92010:s;92025:9;92056:1b;92116:15,1c-1h
+canterbury	dr,ct,pl|e	91941:17;92010:s;92025:9;92056:1b;92116:15,1c-1h
 cantero	way	92009:u,23
 cantil	st	92009:1v
 cantilena		92128:56-59
@@ -3154,7 +3154,7 @@ canton ridge	ter	92127:4a-4b
 cantora		92019:k
 canvas	dr	91913:e
 canvasback	dr,ct	91906:8b-8c;92011:a
-canyon	dr,rd,ave	91902:5,e;91913:6;91977:f-h;92008:i,v-w;92021:1;92025:0,n-t;92026:2t-2v;92036:0-5,c-d,u-w;92054:1-5,k;92064:47;92071:23;92075:3-7;92078:9;92082:7g-7z;92084:m;92123:q-x,2o-2p
+canyon	dr,rd,ave|w	91902:5,e;91913:6;91977:f-h;92008:i,v-w;92021:1;92025:0,n-t;92026:2t-2v;92036:0-5,c-d,u-w;92054:1-5,k;92064:47;92071:23;92075:3-7;92078:9;92082:7g-7z;92084:m;92123:q-x,2o-2p
 canyon back	ln	92064:3p
 canyon bluff	ct	92121:1q
 canyon breeze	dr	92126:20-22
@@ -3262,11 +3262,11 @@ carefree	dr	92071:6-8,2t-2v;92114:6-8
 caren	rd	92083:b-d
 carennac	pl	91913:j
 caretta	way	92007:5
-carey	rd	92054:1-2;92058:7-8
+carey	rd|n	92054:1-2;92058:7-8
 careybrook	ln	92114:23
 cargill	ave	92122:26-2b
 carib	ct,dr	92029:1x-1y;92117:18
-caribe cay	blvd	92118:0
+caribe cay	blvd|N	92118:0
 caribou	ct	92010:s;92129:1z-21
 carillo	rd,cir	92004:x-14;92057:6
 carillon	ct	92131:2y-2z
@@ -3304,7 +3304,7 @@ carlton oaks	dr	92071:2a-2m
 carly	ct	91950:x;92114:e
 carmack	way	92071:2n
 carmar	way	92139:s
-carmel	st,vw,ave	91913:f;92010:17;92014:3p-3r;92078:1-5;92084:7;92130:1r-1s,3g
+carmel	st,vw,ave|es	91913:f;92010:17;92014:3p-3r;92078:1-5;92084:7;92130:1r-1s,3g
 carmel brooks	way	92130:13-14
 carmel canyon	rd	92130:3h-3m
 carmel cape		92130:3g
@@ -3375,7 +3375,7 @@ carranza	dr	92127:4q-4t
 carrena		92122:1q
 carrera	ct	91977:o
 carreta	dr,ct	92009:1o;92071:2s-2v
-carriage	rd,cir,dr	92028:h-j,r;92056:n-o;92064:3k-3v;92069:8-9;92081:f-g;92130:1j
+carriage	rd,cir,dr|s	92028:h-j,r;92056:n-o;92064:3k-3v;92069:8-9;92081:f-g;92130:1j
 carriage heights	way,cir	92064:3j-3k,3p
 carriage run	dr	92130:1c-1d
 carriagedale	row	92037:p-s
@@ -3576,7 +3576,7 @@ cayenne creek	rd,pl,ct	92127:48-49,4g-4h
 cayenne ridge	rd	92127:4f-4j
 cayman	way	92081:i
 cayote	ave	92129:3m-3n
-cays	ct	92118:0
+cays	ct|S	92118:0
 cayucos	way,ct	92129:2f,3j,3v
 cayuga	dr	92064:3q
 caywood	st	92117:1e-1f
@@ -3590,7 +3590,7 @@ cecelia	ter	92110:k-n
 cecelia jo	rd	92065:x-y
 cecilia	way	92057:2
 cecilwood	dr	92071:2n-2o
-cedar	st,ave,rd	91906:o;91910:1-2,6-7;91911:8-9;91941:1e-1f;91962:81;92021:1-7;92025:1-5,e;92026:8-9;92029:5m-5n;92036:13-15;92056:s;92065:4-l;92069:5-6;92083:1-3,s;92101:1-9,g;92102:s-x;92105:11-12;92114:0-1;92154:i
+cedar	st,ave,rd|wns	91906:o;91910:1-2,6-7;91911:8-9;91941:1e-1f;91962:81;92021:1-7;92025:1-5,e;92026:8-9;92029:5m-5n;92036:13-15;92056:s;92065:4-l;92069:5-6;92083:1-3,s;92101:1-9,g;92102:s-x;92105:11-12;92114:0-1;92154:i
 cedar bridge	way	92010:z
 cedar brook		92025:a
 cedar glen	way	92025:2;92154:10
@@ -3614,7 +3614,7 @@ cedarwood	rd,way	91902:1f;92008:s;92011:1w
 cedilla	pl	92128:3l-3m
 cedral	pl	91945:1w
 cedro		91910:9;92154:c
-cedros	ave	92014:r;92075:1-8
+cedros	ave|sn	92014:r;92075:1-8
 ceja	pl	92010:v
 celadon	ct	92056:d
 celata	ln,ct	92129:21,23
@@ -3636,7 +3636,7 @@ census tract boundary		92114:1v
 centaurus	way	92126:2g-2h
 centella	st,way	92009:26;92130:3v
 centennial	way,dr	92026:i-j;92081:8
-center	st,dr,ave	91910:0,2-5;91942:28-2g;91945:29;92020:n;92054:a-d;92069:7;92154:1o-1p;92173:1
+center	st,dr,ave|w	91910:0,2-5;91942:28-2g;91945:29;92020:n;92054:a-d;92069:7;92154:1o-1p;92173:1
 center stage glen		92025:6
 centinella	dr	91941:15,2u-2v
 centrada		92128:3h
@@ -3644,7 +3644,7 @@ central	ave,way,plz	91902:1e-1o;91916:6q-6r;91945:1v-26;91977:l-y,2f;92105:u-13,
 central wayside		91977:o-p
 centraloma	dr	92107:11-13
 centre	st,ln	92081:j-l;92103:11-14
-centre city	pkwy	92025:1-t;92026:1,8-l,6y-7d;92029:u
+centre city	pkwy|sn	92025:1-t;92026:1,8-l,6y-7d;92029:u
 centurion	st,pl	92026:9;92154:k;92173:k
 century	way,st	91942:1w;92026:i-j
 century park	ct	92123:2b
@@ -3795,7 +3795,7 @@ charter	ave	92120:1k
 charter oak	dr	92008:y-z
 chartres	pl	91913:d
 charwood	ct	91978:u
-chase	ave,ln,ct	92010:1b;92019:k;92020:1-j;92056:w;92130:1u
+chase	ave,ln,ct|ew	92010:1b;92019:k;92020:1-j;92056:w;92130:1u
 chase creek	ln	92040:2v-2w
 chasewood	dr,way	92111:x-z
 chasin	st	92056:15-16
@@ -3870,7 +3870,7 @@ chetenham	ln	92128:3g-3h,53
 chevauler	dr	91913:i
 cheviot	ct	92126:2v-2w
 chevy	ln	91941:2w
-chevy chase	dr	91941:2d-2f;92127:4c
+chevy chase	dr|s	91941:2d-2f;92127:4c
 cheyenne	ln,ave,way	91915:g;92004:h-i;92026:2-3;92056:j;92064:3z-40;92117:w-x
 chi	st	91942:2c
 chianti	cv	92123:1c-1d
@@ -3950,7 +3950,7 @@ chula vista	st	91910:2,6
 chumash	trl	92084:9
 chunchon	dr	92058:0-1
 chuparosa	ln,way	92004:i;92008:d
-church	rd,ave,sq	91906:0,a0-a8,aa-ae;91910:2-4,7;91945:23-25;92004:5-6;92020:4;92061:0-1,5u-5v;92128:3x-41
+church	rd,ave,sq|n	91906:0,a0-a8,aa-ae;91910:2-4,7;91945:23-25;92004:5-6;92020:4;92061:0-1,5u-5v;92128:3x-41
 churchill	dr,ln,pl	92021:2a;92078:2;92118:b-c
 churchill downs	rd	92057:1m;92067:4a-4b
 churchward	st	92113:1e;92114:1e-1l
@@ -3980,7 +3980,7 @@ cilantro glen		92029:o-p
 cima	dr,ct	92009:k;92078:a-b;92091:26
 cima bella		91911:8;92129:3r-3t
 cima del rey		91910:c
-cimarron	ter,way	92029:9,o-p;92154:1d-1e
+cimarron	ter,way|s	92029:9,o-p;92154:1d-1e
 cimarron crest	dr	92127:4l-4n
 cimbria	way	92040:3d
 cimmaron	ln	91942:26
@@ -4010,7 +4010,7 @@ circa del norte		92067:4j-4w
 circa del sur		92067:4m-4u,4x-4y
 circa oriente		92067:4q-50
 circa valle verde		92021:2q-2v
-circle	dr	91945:24;92020:e;92025:a-b;92029:p-t;92036:10;92054:0-2;92075:6;92109:3;92116:1c
+circle	dr|wen	91945:24;92020:e;92025:a-b;92029:p-t;92036:10;92054:0-2;92075:6;92109:3;92116:1c
 circle hill	rd	92021:42-45
 circle j	dr	92004:3-5,7
 circle p	ln	92026:2t-2u,7m
@@ -4036,19 +4036,19 @@ ciruela		92009:t-u
 cisco		92009:1t
 cita	ave	92029:q-r;92154:c
 citadel	ct,cir,ln	91913:i;92037:1n;92054:1
-citracado	pkwy,cir,ln	92009:1o-1r;92025:3-7,o;92026:0;92029:1-h,j,l,o-s;92061:46,9j-9l
+citracado	pkwy,cir,ln|wn	92009:1o-1r;92025:3-7,o;92026:0;92029:1-h,j,l,o-s;92061:46,9j-9l
 citradora	dr	91977:14-15
 citrine	dr	92009:1w;92078:9
 citron	pl	92027:n
 citronella	ave,st	91945:q-t
-citrus	ave,st,dr	91911:f;91932:1-5;91941:10-11;91945:v-z;92008:8;92027:1-j;92028:13-17;92058:5;92084:1-c;92154:m
+citrus	ave,st,dr|ns	91911:f;91932:1-5;91941:10-11;91945:v-z;92008:8;92027:1-j;92028:13-17;92058:5;92084:1-c;92154:m
 citrus glen	dr,ct	92027:h-i
 citrus hills	ln	92027:1,g
 citrus park	ln	92027:e
 citrus tree	ln	91977:l-m
 citrus view	ct	92126:2k
 citta	way	92108:2j
-city	dr	92078:2
+city	dr|N	92078:2
 city lights	way	92127:29
 city view	ln	92026:6z
 cityscape glen		92027:1
@@ -4063,7 +4063,7 @@ clair	dr	92064:3m-3n
 claire	dr,ave,st	91910:4-6;92057:1b-1d;92064:3i-3n;92154:6
 clairemont	dr,ct	92117:o-1e
 clairemont mesa	blvd	92111:1u-2d;92117:w-1j,2o-2q;92123:2e-2o;92124:2p-36
-clairmont	ave	91950:0-3
+clairmont	ave|Sn	91950:0-3
 clairton	pl	92154:l
 clamagoro	cir	92124:2u
 clamath	st	91977:6-7
@@ -4129,16 +4129,16 @@ cleghorn	way	91901:b
 clematis	st	92105:l
 clemens	ct	92008:1g
 clemente	pl	92008:n;92057:9-c,16;92117:1h
-clementine	st	92054:1-b,h-i
+clementine	st|Sn	92054:1-b,h-i
 clements	st	91905:aw-az
-clemmens	ln	92028:0-5
+clemmens	ln|ew	92028:0-5
 clemson	cir	92037:g
 cleo	st,ct,ln	92027:a-b;92066:ag-ah;92115:1r-1s,1u
-cleveland	ave,st,trl	91950:d-p;92026:5-8;92054:1-d;92084:f-g;92103:a-17;92116:18-1a
+cleveland	ave,st,trl|sn	91950:d-p;92026:5-8;92054:1-d;92084:f-g;92103:a-17;92116:18-1a
 cleveland forest	dr	91906:86
 clevenger canyon	rd	92065:5i-5j
 clews ranch	rd	92130:36-37
-cliff	st,dr,cir	92008:i-j;92010:t-z;92054:0-1;92056:10;92075:1-4;92116:m,1e
+cliff	st,dr,cir|ewn	92008:i-j;92010:t-z;92054:0-1;92056:10;92075:1-4;92116:m,1e
 cliff swallow	ln	92011:i
 cliffdale	rd	92020:f-g
 clifford	st	92105:1b
@@ -4199,9 +4199,9 @@ coach horse	ct	92130:1d
 coachman	ct	92056:v;92064:3j
 coachwood	st	92019:3-4
 coalinga	pl,ct	91913:d
-coast	hwy,blvd,ave	92014:f-n;92037:1-f;92054:1-m;92078:l
-coast highway 101		92024:0-m
-coast hwy 101		92007:k-u;92008:2r;92024:0-m,2s
+coast	hwy,blvd,ave|sn	92014:f-n;92037:1-f;92054:1-m;92078:l
+coast highway 101	|Ns	92024:0-m
+coast hwy 101	|sn	92007:k-u;92008:2r;92024:0-m,2s
 coast oak	trl	91906:b-c
 coastal hills	dr	91914:4-6
 coastline	pl,ave	92008:18-19;92110:y
@@ -4278,7 +4278,7 @@ colinas paseo		92019:o
 colino		91977:2p-2q
 collado	ln	92069:a
 collado corte		91901:q
-college	ave,blvd,st	91945:w;92008:1j-1q;92020:o;92028:1-4,7;92056:4-7,a-10;92057:0-9;92115:x-1j;92120:1g-1r
+college	ave,blvd,st|ew	91945:w;92008:1j-1q;92020:o;92028:1-4,7;92056:4-7,a-10;92057:0-9;92115:x-1j;92120:1g-1r
 college bl		92010:x
 college gardens	ct	92115:1d-1g
 college grove	dr,way	92105:1i-1r;92115:1k-1u
@@ -4305,7 +4305,7 @@ colonia		92126:2e
 colonial	way,ave	92057:1f-1g;92105:i
 colonnades	pl	92128:50-51
 colony	rd,dr,way	91941:1z;91942:1y-22;92024:l-18;92027:r;92057:q;92064:3e-3f,42;92084:m-q;92115:1y
-colorado	ave	91910:4,6-7;91911:8,a;91942:1v-1y;92056:1b;92084:g;92131:30
+colorado	ave|s	91910:4,6-7;91911:8,a;91942:1v-1y;92056:1b;92084:g;92131:30
 colorama	way	92040:2k
 colt	ln,ter,pl	92009:1o-1p;92040:2q;92130:1i
 colter lake	ct	92019:h
@@ -4337,7 +4337,7 @@ como esta	ct	92065:6z
 comondu	ct	92020:7
 compadre	way	92065:6q
 companero	ave	92084:p-q
-compass	cir,way,rd	91914:s;92011:6;92054:3-4;92154:7-8
+compass	cir,way,rd|ns	91914:s;92011:6;92054:3-4;92154:7-8
 compass lake	dr	92119:25-26
 compass point	dr	92126:2m-38
 complex	dr,st	92123:1h-1i,2f-2i
@@ -4384,7 +4384,7 @@ conifer glen		92026:2-4
 conifera		92009:20-21
 conley	st	92064:3l-3m
 conn	pl	92021:7
-connecticut	ave,st	91932:9-e;91942:1i-1j;92020:3;92083:1-3;92084:1-2
+connecticut	ave,st|we	91932:9-e;91942:1i-1j;92020:3;92083:1-3;92084:1-2
 connell	rd	92131:2r-2s
 connemara	dr	92091:54,56-59
 conner	ct,way	92117:u,15-17
@@ -4480,7 +4480,7 @@ cordero	rd	92014:k-p
 cordgrass	ct	92011:1y
 cordial	rd	92021:2c-2f
 cordillera	ct	92010:x;92128:4x-57
-cordoba	ave,way,pl	91977:y-16;92008:k;92014:r;92056:19-1b;92067:1v;92069:6;92081:a-b
+cordoba	ave,way,pl|sn	91977:y-16;92008:k;92014:r;92056:19-1b;92067:1v;92069:6;92081:a-b
 cordobes	cv	92130:16
 cordova	st,dr,ct	91910:9-a;92107:7-a
 cordrey	dr,ln,ct	92029:r-v;92105:i
@@ -4610,7 +4610,7 @@ cottington	ln	92139:1z
 cotton	st	92102:6-7,9-c
 cottonpatch	way	92020:1-3
 cottontail	ln,rd	92003:8f-8r;92037:d-e;92081:b
-cottonwood	ave,st,rd	92011:h-i;92026:i;92037:2d;92054:2-3,7,a;92056:c-d;92069:e;92071:2e-2i,2l-2o;92081:h;92113:11-14;92173:1-4
+cottonwood	ave,st,rd|s	92011:h-i;92026:i;92037:2d;92054:2-3,7,a;92056:c-d;92069:e;92071:2e-2i,2l-2o;92081:h;92113:11-14;92173:1-4
 cottonwood grove	ct	92128:3e
 cottonwood springs	ln	91935:u-y
 cottonwood view	dr	92019:u
@@ -4622,7 +4622,7 @@ coulter creek	rd	92082:89-8b
 coulter ridge	rd	92036:1-2
 couna	way	92065:6n
 country	trl,rd,ln	91902:10-17;92019:t;92025:h-i;92026:l;92028:m,s-y;92065:5;92082:3g-3h
-country club	dr,ln,rd	91911:0-8;91977:2g-2h;92004:n-z,14-15;92026:1-i;92028:s-t;92029:3-s;92036:v-y;92037:1w-24;92054:2-4;92118:4-9
+country club	dr,ln,rd|w	91911:0-8;91977:2g-2h;92004:n-z,14-15;92026:1-i;92028:s-t;92029:3-s;92036:v-y;92037:1w-24;92054:2-4;92118:4-9
 country creek	rd	92064:3u-3v;92069:m
 country crest	dr	92021:d-f
 country day	rd	92064:4g-4j
@@ -4649,7 +4649,7 @@ countryhaven	rd,ct	92024:1-5,k
 countryside	dr,pl	91913:f;92081:g-h;92115:1f-1g
 countryview	ln	92081:e
 countrywood	ln,ct,way	92024:1-4,k;92081:b-c
-county	dr	92021:2a-2e
+county	dr|E	92021:2a-2e
 courage	st	92081:j-k
 courageous	ln	92008:1c
 courier	way	92064:3v
@@ -4732,7 +4732,7 @@ creek vista	dr	92064:3m-3o
 creekbridge	pl	92128:30-32
 creekford	dr	92040:2h-2j
 creeknettle	rd	92078:5
-creekside	dr,ct,ln	91914:7;91915:b-e;91950:y,15;92029:l;92057:6;92064:3o;92071:2k-2l;92078:0;92081:h;92131:3d-3e
+creekside	dr,ct,ln|ns	91914:7;91915:b-e;91950:y,15;92029:l;92057:6;92064:3o;92071:2k-2l;92078:0;92081:h;92131:3d-3e
 creekside entry		92057:6
 creekside village	way,sq	92154:r
 creekstone	ln	92128:35-38
@@ -4747,7 +4747,7 @@ cremona		91915:f
 crenshaw	st	92105:i-m
 creosote	way	92036:1-2
 crescendo	dr,ln	92026:79-7e;92127:23
-crescent	dr,ln	91911:6;92025:6;92028:9-b;92036:12;92078:f;92084:6-a;92103:6,n
+crescent	dr,ln|n	91911:6;92025:6;92028:9-b;92036:12;92078:f;92084:6-a;92103:6,n
 crescent bay	dr	92154:1e-1f
 crescent bend	pl	92028:9-b
 crescent creek	dr	92127:4j-4q
@@ -4756,7 +4756,7 @@ crescent hill	way	92026:7v
 crescent knolls glen		92029:g-h
 crescent moon	dr	92082:8f-8h
 crescent point	rd	92008:14
-crescent ridge	rd	92028:b
+crescent ridge	rd|N	92028:b
 cresita	dr	92115:1d-1e
 crespi	ct	92010:1b
 crespo	dr,st	92037:e-i
@@ -4780,7 +4780,7 @@ crestland	dr	91941:1c-1e
 crestlane	ct	91977:2r
 crestline	rd,dr	91945:p-q;92054:l-m;92060:4g,60-67,8y,94;92064:41
 crestmar	pt	92121:2h
-crestmont	pl,ct	92056:1b
+crestmont	ct,pl	92056:1b
 crestmore	ave	91977:2g
 creston	dr	92114:1h-1j
 crestridge	dr	92054:d-e
@@ -4956,7 +4956,7 @@ cutter	ct	92019:i
 cuvaison		92003:8l
 cuvee	ct	92064:4s
 cuvier	st	92037:21-26
-cuyamaca	st,ave,rd	91911:8-c,e;91945:23;91977:a-g,l;92020:1-f,28-2d,2h-2m;92036:t,v-w;92058:1;92071:2d-2r;92113:4
+cuyamaca	st,ave,rd|n	91911:8-c,e;91945:23;91977:a-g,l;92020:1-f,28-2d,2h-2m;92036:t,v-w;92058:1;92071:2d-2r;92113:4
 cuyamaca college	dr	92019:3d
 cuyamaca forest	rd	92036:4e-4j
 cuyamaca meadows		92036:4z-51
@@ -4986,8 +4986,8 @@ cypress valley	dr	92131:3a-3b
 cypress woods	dr,ct	92131:35-36,3h
 cyprus island	ct	92028:15
 cyrus	way	92056:1a
-d	st,ave	91910:0-7;91950:0-x;92004:1o-1r;92024:0-4;92036:p-q;92065:2-d;92118:1-9
-d hall	dr	92020:1
+d	st,ave|ew	91910:0-7;91950:0-x;92004:1o-1r;92024:0-4;92036:p-q;92065:2-d;92118:1-9
+d hall	dr|W	92020:1
 d orleans		92110:u
 da gama	ct	92026:i
 da nang	dr	92118:f
@@ -5082,7 +5082,7 @@ dardaina	dr	92139:t-u
 darden	rd,ct	92126:23,2v-2w
 dardo		92128:0,3k
 daren glen		92026:k
-darien	dr	92024:1
+darien	dr|S	92024:1
 dario		92126:33-35
 darkwood	rd	92129:3d-3i
 darla	ln	92028:7
@@ -5105,7 +5105,7 @@ dashero	pl	92029:h
 dassco	st,ct	92102:7-8,1d
 dassia	way	92056:1e-1y
 datcho	dr	92117:14-15
-date	st,ave,ln	91910:0,6-7;91911:1-4,8,13;91932:0-4;91941:17-1a,1c;91942:1b;91977:2m-2q;92008:2-3;92025:1-5;92026:d;92029:5l-5o;92056:f-i;92083:f-k;92101:2-9;92102:s-u,w-x,1c-1e;92114:0;92154:8,f
+date	st,ave,ln|snw	91910:0,6-7;91911:1-4,8,13;91932:0-4;91941:17-1a,1c;91942:1b;91977:2m-2q;92008:2-3;92025:1-5;92026:d;92029:5l-5o;92056:f-i;92083:f-k;92101:2-9;92102:s-u,w-x,1c-1e;92114:0;92154:8,f
 date palm	ct	92084:p
 dathe	st	91977:2
 datsun	st	92154:1s-1t
@@ -5226,7 +5226,7 @@ de la breccia		92128:3i-3k
 de la canada		92029:10
 de la cantina		92129:2u
 de la cima		92078:3-6
-de la costa		92009:20;92037:4,1m-1s
+de la costa	|w	92009:20;92037:4,1m-1s
 de la cresta		92029:w-y
 de la cruz		91913:i-k;91941:2t-2u;92173:i-k
 de la cuesta		92027:h
@@ -5540,7 +5540,7 @@ del cruce		92009:x;92067:1v
 del curtidor		92128:4u
 del diablo	st,way	92029:c,i-n;92129:32-35,44-45
 del diamante		92121:17
-del dios	hwy,rd	92029:9-o,1w-2d,2j-2s,2v;92067:i,o,1g-1i,25,2v;92130:1g-1i,30-31
+del dios	hwy,rd|s	92029:9-o,1w-2d,2j-2s,2v;92067:i,o,1g-1i,25,2v;92130:1g-1i,30-31
 del duque		92067:1p;92091:1p-1v
 del escuela		92019:2-5
 del este	way	92056:y;92108:k-l
@@ -5558,7 +5558,7 @@ del humo		92126:29-2a
 del indio		92028:2-3;92065:4u-4y
 del lago	blvd	92028:9-a,f-i;92029:v-y;92071:2j,2m;92078:c-d
 del luz		92021:2e-2f
-del mar	ave,trl	91910:0-7;91911:8,a-b;92003:h-k;92011:8;92014:1-x;92021:3r-3s;92025:o,z;92057:f-g;92081:6;92084:g-k;92106:11-12;92107:13-1d;92130:12-19
+del mar	ave,trl|s	91910:0-7;91911:8,a-b;92003:h-k;92011:8;92014:1-x;92021:3r-3s;92025:o,z;92057:f-g;92081:6;92084:g-k;92106:11-12;92107:13-1d;92130:12-19
 del mar cove		92130:13
 del mar downs	rd	92075:8
 del mar glen		92130:13
@@ -5834,11 +5834,11 @@ disney	ln	92084:89-8g
 dissinger	ave	92139:1r-1s
 distinctive	dr	92108:2b-2h
 distribution	ave,way,st	92078:2;92081:c-e;92121:2n-2q
-ditmar	st	92054:1-c,g-l
+ditmar	st|Sn	92054:1-c,g-l
 diversey	dr	92064:3p
 diversion	dr	91977:y-z,2s
 divine	way	91941:1b
-division	st	91950:0-v,16;92054:c-e;92113:4,6-7,12-16;92114:16,1i-1r
+division	st|e	91950:0-v,16;92054:c-e;92113:4,6-7,12-16;92114:16,1i-1r
 dixie	dr,st,ln	91942:1p-1q;92054:h-j;92109:1c-1d;92127:27
 dixon	pl,dr,way	91911:b-d;92025:0;92056:1g;92107:11-12
 diza	rd	92173:1
@@ -5910,7 +5910,7 @@ don rolando		92025:u-w
 don tomaso	dr	92010:x
 don valdez	dr	92010:1g
 donada		92014:3j
-donahoe	st	91911:0
+donahoe	st|E	91911:0
 donahue	dr,st	92019:i-l;92110:a
 donaire		92154:b
 donaker	st	92129:2c-2h
@@ -5945,7 +5945,7 @@ dorado espuela		91901:l
 doral	ct,way	91902:14;92057:1a
 doral glen		92026:h
 doran	ct,st	91910:0;92154:i
-dorathea	ct,ter	92064:3l
+dorathea	ter,ct	92064:3l
 dorcas	st	92110:b-f
 dorchester	dr,st,pl	91977:29-2a;92010:18;92123:x-z
 doreen	ln,rd	92069:9,l;92120:2a
@@ -5996,8 +5996,8 @@ double peak	dr	92078:9
 double r	rd	92064:42-49
 doubletree	rd	91978:m-p
 doug hill	ct	92127:25-29
-dougherty	st	92028:1-c
-douglas	dr,ave,st	91910:5-6;92020:1-4;92057:4-5,7-9,1e-1h;92058:0-4,6,8,11,16,19;92069:6-8;92084:d
+dougherty	st|ew	92028:1-c
+douglas	dr,ave,st|we	91910:5-6;92020:1-4;92057:4-5,7-9,1e-1h;92058:0-4,6,8,11,16,19;92069:6-8;92084:d
 douglaston gln		92026:n-p
 dovary	rd	91910:2
 dove	st,ln,ct	91906:8b;92009:i-j;92011:h-j;92020:d;92083:5;92103:q-x,z-14,17
@@ -6041,12 +6041,12 @@ drayton hall	way	92128:4u-4w
 drazil	rd	92028:b
 dream	st	92114:1j-1l
 drell	ct	92021:f
-drescher	st	92111:h-l
+drescher	st|w	92111:h-l
 dresden	pl	92037:o
 dressage	dr,ln	91902:1h;92130:3m-3n
 drew	rd,ln	91945:r-s;92027:j-l
 drew view	ln	92113:5
-drexel	dr,ave,ln	91945:f-h,28;91950:0-3
+drexel	dr,ave,ln|sn	91945:f-h,28;91950:0-3
 drifting circle	dr	92081:a-b
 driftwood	cir,ct,ln	92008:1a;92028:7;92037:2d;92056:z;92057:1b;92083:5;92126:2z
 driftwood creek	rd	92021:45-46
@@ -6112,7 +6112,7 @@ dunhaven	st	92110:l-m
 dunhill	st,ct	92056:19;92121:y-z
 dunholme	st	92126:2h-2j
 dunlin	pl,ave	91913:g;92114:3
-dunlop	st	92111:m
+dunlop	st|w	92111:m
 dunning	cir	92154:j
 dunsmore	ct	92024:4
 dunsmuir	ct,st	91913:f;92019:c-d
@@ -6149,7 +6149,7 @@ dye	rd,st	92065:2-3,j-y
 dyer	ln	92127:4e-4f
 dykes	ave	92114:1r
 dylan	st,way	92024:h;92139:1x
-e	st,ave	91910:0-8;91950:2-c,e-f,i-m;92004:1o-1r;92024:0-4;92055:9b;92065:3-7,9,c-d;92084:i;92101:1-h;92102:j-z;92118:1-a
+e	st,ave|w	91910:0-8;91950:2-c,e-f,i-m;92004:1o-1r;92024:0-4;92055:9b;92065:3-7,9,c-d;92084:i;92101:1-h;92102:j-z;92118:1-a
 e 10th	st	91950:g-h,k-n,s-u
 e 13th	st	91950:8-a,m-p
 eads	ave	92037:1z-26
@@ -6192,8 +6192,8 @@ earnscliff	pl	92111:10
 earth	dr	92083:6-8
 earthstar	ct	92127:2x-37
 easement		92078:w
-east	dr,ln,st	91932:b-e;92021:1-3,7;92054:r;92070:7o;92083:1-4;92084:1;92102:2;92110:y-z
-east ridge	ln	92026:2-3,m
+east	dr,ln,st|e	91932:b-e;92021:1-3,7;92054:r;92070:7o;92083:1-4;92084:1;92102:2;92110:y-z
+east ridge	ln|Nw	92026:2-3,m
 eastbluff		92037:w-x
 eastbourne	rd	92128:3b-3e
 eastbrook	rd	92081:m-n
@@ -6240,11 +6240,11 @@ ebony	ave	91932:0-3,9-d
 ebony ridge	rd	92102:1c
 ecclesia	dr	92054:1-2;92058:2
 echeveria		91913:j
-echo	dr,ln,ct	91941:16-17,2d-2h;92009:q;92036:14;92056:14;92069:1;92078:5;92106:90;92147:90
+echo	dr,ln,ct|n	91941:16-17,2d-2h;92009:q;92036:14;92056:14;92069:1;92078:5;92106:90;92147:90
 echo dell	rd	92119:2a-2b
 echo hill	ln	92014:1c
 echo hills	rd	91916:6j-6k
-echo ridge	way,pl,ter	91915:d,s
+echo ridge	way,pl,ter|ns	91915:d,s
 echo valley	rd,ln	91935:o,s;91978:t-u;92026:h-m
 ecke ranch	rd	92024:8
 ecken	rd	92020:6
@@ -6253,7 +6253,7 @@ eckstrom	ave	92111:1y-21
 eclipse	dr,rd,pl	92078:7,e;92129:27-28,3h
 ecloga	ct	92065:6z
 eco		92010:q-t
-ecochee	ave	92117:x-14
+ecochee	ave|w	92117:x-14
 eddie	dr	92083:2-3
 eddie jones	way	92054:2;92058:2
 edding	dr	91945:o
@@ -6343,7 +6343,7 @@ el camino del norte		92024:m-v,1i;92067:w-1y
 el camino del teatro		92037:f-j,1r-1t
 el camino entrada		92064:4b-4f
 el camino pequeno		92019:1
-el camino real		92008:p-1p,1u-1v,27;92009:1p-1t,1x,24-25,27;92010:y-18,1a-1e;92011:1t-1v,21;92014:3s,41-4f,4j-4q;92024:1-t;92054:1-n;92056:8-c,e-j;92057:1-2,6-7;92058:1-5,d;92067:47-4r;92091:4g-4i,4q-4r;92130:34-3b,3e-3f,3h-3l,3r-46,48
+el camino real	|sn	92008:p-1p,1u-1v,27;92009:1p-1t,1x,24-25,27;92010:y-18,1a-1e;92011:1t-1v,21;92014:3s,41-4f,4j-4q;92024:1-t;92054:1-n;92056:8-c,e-j;92057:1-2,6-7;92058:1-5,d;92067:47-4r;92091:4g-4i,4q-4r;92130:34-3b,3e-3f,3h-3l,3r-46,48
 el camino verde		91935:s
 el canario		92037:j-k
 el canto	dr	91977:10-13
@@ -6403,7 +6403,7 @@ el nido	dr	92028:c-g;92067:1a-1c
 el noche	way	92124:1h
 el nopal		92040:31-37;92071:2r-30
 el nora	pl	92065:6t-6w
-el norte	pkwy,vis	92026:1-a,c-n;92027:9-n,p;92069:e-f;92082:7o
+el norte	pkwy,vis|we	92026:1-a,c-n;92027:9-n,p;92069:e-f;92082:7o
 el norte hills	pl	92027:5-6
 el ontono	way	92121:1i
 el paisano	dr	92028:7-c
@@ -6421,7 +6421,7 @@ el penon	way	92117:1a
 el perico	ln	92009:1s-1t
 el pico	dr,ct	92020:h-i;92083:9
 el poquito	ln	92071:2t
-el portal	st,dr	91914:5-6;92024:0-3
+el portal	st,dr|sn	91914:5-6;92024:0-3
 el porvenir	way	92173:u-14
 el potrero		92061:8v-8x
 el prado	ave,ln	91913:f;91945:e-n;92027:e;92058:0;92101:7-i;92103:6
@@ -6476,7 +6476,7 @@ elda		91915:l
 eldean	ln	92054:d
 elden	st,ave	91911:d;91942:2f
 eldenberry	st	92029:t
-elder	ave,st,ct	91910:1-2,6-7;91932:0-3,6-7,9-d;92009:8;92011:8,1y;92028:1-9;92120:1q-1r;92154:e-g,i
+elder	ave,st,ct|ew	91910:1-2,6-7;91932:0-3,6-7,9-d;92009:8;92011:8,1y;92028:1-9;92120:1q-1r;92154:e-g,i
 elderberry	way,ct	92057:1i;92069:8;92130:3r
 elderberry glen		92025:11-12
 elderburry	ct	92126:30
@@ -6542,12 +6542,12 @@ elliott	st	92054:4;92058:4;92106:u-11
 ellis	ln	92028:1-2
 ellison	pl	92116:1e
 ellsworth	ln,cir,st	92071:2d-2g;92110:1f
-elm	ave,st,dr	91910:2-7;91911:8,b-d;91916:2m-2o;91932:0-d;91950:0;91962:81;92010:11-12;92025:1-6;92026:d-h;92029:5l-5m;92054:1-2;92065:2-h,j;92084:f-h;92101:1-5,8,i;92102:s-x,1b-1e;92105:17;92114:0;92154:d-r
+elm	ave,st,dr|ns	91910:2-7;91911:8,b-d;91916:2m-2o;91932:0-d;91950:0;91962:81;92010:11-12;92025:1-6;92026:d-h;92029:5l-5m;92054:1-2;92065:2-h,j;92084:f-h;92101:1-5,8,i;92102:s-x,1b-1e;92105:17;92114:0;92154:d-r
 elm park	ln	92064:3j
 elm ridge	dr	92081:j
 elm tree	ln,dr,ct	91978:t;92028:2-7;92056:1b-1c;92069:6,b
 elma	ln	91942:17
-elman	st	92111:1v
+elman	st|ns	92111:1v
 elmbranch	dr	92024:c
 elmcrest	dr	92119:1r-1t
 elmdale	dr	91977:2v-2w
@@ -6591,7 +6591,7 @@ emden	rd	92129:2j
 emelene	st	92109:1d
 emelita	st	92028:a
 emerado		92009:t
-emerald	dr,st,ave	92009:t;92020:3-e;92027:p-q;92036:10-11;92056:r-s;92067:40;92081:2;92083:1-n,s;92109:6-d,g-h,j-o,1a;92154:1f
+emerald	dr,st,ave|ns	92009:t;92020:3-e;92027:p-q;92036:10-11;92056:r-s;92067:40;92081:2;92083:1-n,s;92109:6-d,g-h,j-o,1a;92154:1f
 emerald city	dr	92082:2t,4g
 emerald cliff	pt	92154:h
 emerald grove	ave	92040:2g-2n
@@ -6604,7 +6604,7 @@ emerald ridge	rd	92028:f
 emerald sea	way	92078:c
 emerald vista	dr	92040:2m
 emeraude glen		92029:d
-emerson	st	91911:0-4;92106:s-w,y-z
+emerson	st|e	91911:0-4;92106:s-w,y-z
 emery	rd,ln	91980:5-7,6u
 emeryville	ct	91913:j
 emet	ct	92117:16
@@ -6649,7 +6649,7 @@ enelra	pl	92117:1f
 energy	way	91911:7-8
 enero	st,way,ct	92154:11-16
 enfield	st	91977:f-g
-engel	st	92029:1-3
+engel	st|N	92029:1-3
 engelmann	rd,ln	92082:3z,79-7c
 engelmann oak	ln,trl	91901:p;92026:7u
 engineer	rd,st	92081:d-e;92111:1a-1b,1z-2b
@@ -6712,7 +6712,7 @@ escaya		91913:j
 escenico	ter	92009:k-l
 escoba	pl	92127:36-37
 escobar	dr	92124:2x-30
-escondido	blvd,ave,expy	92025:1-q;92026:9-e;92028:2,6-13;92081:a-c;92083:9;92084:1-8;92118:3,f;92123:p-q
+escondido	blvd,ave,expy|sn	92025:1-q;92026:9-e;92028:2,6-13;92081:a-c;92083:9;92084:1-8;92118:3,f;92123:p-q
 escuda		91941:12-13
 escuela	st	92009:1q;92026:1;92102:1-2,6-8
 escuela glen		92026:1
@@ -6803,7 +6803,7 @@ eucalyptus heights	rd	92064:4g
 eucalyptus hill		91942:22-23
 eucalyptus hills	dr	92040:35-39
 eucalyptus woods	rd	92069:7-a
-euclid	ave,ln,ct	91950:0-h,j-r;92019:6,i-o;92102:e-f,i;92105:d-15,1d;92114:0-d;92115:16-1a
+euclid	ave,ln,ct|sn	91950:0-h,j-r;92019:6,i-o;92102:e-f,i;92105:d-15,1d;92114:0-d;92115:16-1a
 eugene	pl	92116:z-10
 eugenie	ave	92024:7-8
 eula	ln	92019:k-l
@@ -6813,7 +6813,7 @@ eva	dr	91914:n-o;92064:4f;92130:1b
 eva de luca	way	92082:4a-4b,8i
 evalyn	pl,ct	92064:3l
 evangelico		92130:1b
-evans	st,rd,pl	91911:9;91941:2p-2q;92102:0-2;92103:5;92106:r-t;92113:1-b
+evans	st,rd,pl|sew	91911:9;91941:2p-2q;92102:0-2;92103:5;92106:r-t;92113:1-b
 evanston	dr	92064:3o
 eve	way,ln	92071:2n,2v
 evelyn	st	92114:a-c
@@ -6831,7 +6831,7 @@ everell	pl	92071:2v
 everett	st,ave,pl	92057:1g;92065:6i;92113:l
 everglades	ave	92119:1x-1z
 evergold	st	92131:37-3a
-evergreen	st,dr,ave	91902:w-17;91906:86;91932:0-3;92007:c-d;92008:h;92024:a-b;92028:11;92054:1-2;92060:9b;92064:3x-46;92069:e-f;92084:8-b;92106:a-i,k-t;92110:t-v;92154:f-g
+evergreen	st,dr,ave|n	91902:w-17;91906:86;91932:0-3;92007:c-d;92008:h;92024:a-b;92028:11;92054:1-2;92060:9b;92064:3x-46;92069:e-f;92084:8-b;92106:a-i,k-t;92110:t-v;92154:f-g
 evergreen village	ln	92102:1
 everston	rd	92128:3i
 everts	st	92109:14-1e,1h
@@ -6856,7 +6856,7 @@ exquisito		92130:1c-1j
 eyrie	rd	92116:1d
 ezee	st	92024:6
 ezra	ln	92064:3x
-f	st,ave	91910:0-7;91950:1-7,e-f,i-r,u-x;92004:1o-1r;92024:0-4;92055:5y,9a,et;92065:2-5,7,c,g;92101:1-g;92102:k-q,s-x,12-16,18-1a;92118:1-5,7-b
+f	st,ave|w	91910:0-7;91950:1-7,e-f,i-r,u-x;92004:1o-1r;92024:0-4;92055:5y,9a,et;92065:2-5,7,c,g;92101:1-g;92102:k-q,s-x,12-16,18-1a;92118:1-5,7-b
 faber	way	92115:1e
 fabienne	way	91941:2g
 fabled waters	dr,ct	91977:h-k,2t
@@ -6936,7 +6936,7 @@ fall	pl	92056:o
 fall crest	way	92126:31-32
 fall glen	ct	92126:2u
 fall river	way	92078:c;92129:2l
-fallbrook	st,pl,ln	91902:c;92027:n-o;92028:1-i,8o;92117:s-t
+fallbrook	st,pl,ln|ew	91902:c;92027:n-o;92028:1-i,8o;92117:s-t
 fallbrook oaks	ct	92028:i
 fallen leaf	ln,rd	92028:l;92064:3p
 fallen oak	rd	92028:7-8
@@ -6949,7 +6949,7 @@ falling waters	ct	91915:s
 fallingleaf	rd	92056:m-n
 fallon	cir	92130:10-12
 falls	way	92115:1r
-falls view	ln,dr	92056:0-2;92115:1f-1h
+falls view	ln,dr|ew	92056:0-2;92115:1f-1h
 fallsbrae	rd	92028:15-18
 fallsview	rd,pl	92027:e;92078:q
 fallwood	ave	92126:2h
@@ -7037,7 +7037,7 @@ feldspar	pl,ct	92009:1x;92065:4m
 felice	dr	92026:j;92128:4j-4l
 felicia	ln,way	91977:2r;92019:3b-3c;92069:5-8;92084:s
 felicidad	dr	92028:9-a;92029:b;92084:8;92139:1l
-felicita	rd,ave,ln	91977:4-9;92025:0-g,j-l;92029:b-d,m-u;92057:18;92083:h
+felicita	rd,ave,ln|we	91977:4-9;92025:0-g,j-l;92029:b-d,m-u;92057:18;92083:h
 felinda	way	92056:p
 felino	way	91910:6;92014:3j
 felipe	rd	92065:4s-4t
@@ -7110,7 +7110,7 @@ fiesta	way,ln	92019:2-3;92037:1i-1j;92057:16;92064:3k;92127:42-43
 fiesta glen		92027:k
 fiesta island	rd	92109:f-h;92110:1e-1f
 fifield	st	91910:5
-fig	st,ave,ct	91910:2,5-7;91950:c-e;92025:1-7;92026:8-e;92028:1-7
+fig	st,ave,ct|nswe	91910:2,5-7;91950:c-e;92025:1-7;92026:8-e;92028:1-7
 figtree	st,ct	92131:30,3f-3g
 figueroa	blvd	92109:q-r,18
 filago	ct	92129:2m
@@ -7137,7 +7137,7 @@ fiona	way,pl	92011:1u;92071:2e
 fiore	ter	92122:1g-1h
 fiorenza	ln	92128:3i
 fiori	dr	92084:l
-fir	st,rd,ln	91962:82;92029:2p;92054:1;92101:1-8;92102:s-u,x,1b-1e;92104:y-10;92114:0
+fir	st,rd,ln|w	91962:82;92029:2p;92054:1;92101:1-8;92102:s-u,x,1b-1e;92104:y-10;92114:0
 fir tree	pl	92011:9
 firbrook	ln	92064:3k
 fire	rd,trl	92028:11;92036:4u-4v
@@ -7236,7 +7236,7 @@ florindo	rd	92127:33-36
 florine	dr	91945:v
 florissant	ct	92129:2c
 florita	st	92024:1-2
-flower	st,ln,ave	91910:0,4-6;91916:6v;91950:0;92027:h;92083:3;92154:l-m
+flower	st,ln,ave|e	91910:0,4-6;91916:6v;91950:0;92027:h;92083:3;92154:l-m
 flower fields	way	92010:q-r
 flower hill	way	92078:3
 flower meadow	dr,ct	92126:23-24,37
@@ -7276,7 +7276,7 @@ fonts point	dr	92004:s-t
 fools gold	way	91913:c,i
 footbridge	way	92027:6
 foote path	way	92020:b-c
-foothill	dr,blvd,ave	91962:28-29,2b-2d,2g;91977:2t;92010:13;92025:w;92084:b-s;92109:1d-1g;92173:2-3
+foothill	dr,blvd,rd|w	91962:28-29,2b-2d,2g;91977:2t;92010:13;92025:w;92084:b-s;92109:1d-1g;92173:2-3
 foothill view	way,pl	92026:h-k
 foothills river	ln	92040:3b
 footman	ct,ln	92064:3i-3j
@@ -7304,7 +7304,7 @@ forester	ln	91902:6
 forester creek	rd	92021:j-k
 forestview	ln	92131:32-36
 forge	ln	92028:b
-fork	ave,rd	92010:z-10;92061:3x-3y
+fork	ave,rd|nw	92010:z-10;92061:3x-3y
 formal	ct	92120:21
 formby		92037:1s
 formula	pl	92121:24-25
@@ -7332,7 +7332,7 @@ fortuna vista	ct	92071:22
 fortunada	st	92057:2;92123:12-13
 fortune	way,ln,rd	91941:2l-2m;92078:9;92081:o-p
 fortunella	ct	92027:6
-forty	rd	91901:6h
+forty	rd|S	91901:6h
 forum	st	92111:1t-1z
 forward	st	92037:3-8
 fosca	st	92009:w-x
@@ -7351,17 +7351,17 @@ four gee	rd	92127:4p-4w
 four hundred	rd	92059:3n
 four peaks	st	92010:y-11
 foursome	dr	91941:z;92004:r-u
-foussat	rd	92054:1-7;92058:7
+foussat	rd|n	92054:1-7;92058:7
 foutz	ave	92109:m
 fowler	way,dr	92071:2q;92139:l-m
 fowler canyon	rd	91935:y-10
 fowles	st	92054:2-4
-fox	ave,pl,ln	92026:2v;92117:x-y,14
+fox	ave,pl,ln|w	92026:2v;92117:x-y,14
 fox bridge	ct	92028:i
 fox glen		92029:c
 fox hunt	ln	92128:44
 fox meadow	rd	92127:2q-2r
-fox run	way,ln,pl	91914:7;92082:83-85;92111:u-x;92130:3y
+fox run	way,ln,pl|wens	91914:7;92082:83-85;92111:u-x;92130:3y
 fox valley	dr,way,ln	92127:2p-2r,4j-4k
 foxboro	ave	91911:b
 foxborough	ln,ct,pt	92040:2f-2g;92130:1g
@@ -7397,7 +7397,7 @@ francesco		92129:25
 franche		92122:1y
 francia	way	92057:16
 francine	ter,pl,ct	92064:3k-3l
-francis	st,dr	91942:16;91977:2k-2l;92057:1f;92071:1,2q-2s;92084:8;92102:0-2;92113:0-4
+francis	st,dr|s	91942:16;91977:2k-2l;92057:1f;92071:1,2q-2s;92084:8;92102:0-2;92113:0-4
 francisca		92008:n
 franciscan	way,rd	92011:1s-1t;92057:2-4;92116:b-e
 francisco	dr	91913:7-8;92128:4t-4u
@@ -7428,7 +7428,7 @@ fredricks	ave	92054:3-6;92058:2-7
 freeborn	way	92020:s
 freed manor	ln	92114:1w
 freedom	way,ct	92014:a;92081:k
-freeman	st	92054:1-a,c,g-k;92106:u-y
+freeman	st|sn	92054:1-a,c,g-k;92106:u-y
 freeport	rd,ct	92129:2t,3r-3u
 freesia glen		92026:1
 freeway	ln	92054:0
@@ -7464,7 +7464,7 @@ frolic	way	92028:1-3
 frondoso	dr	92128:4t-4y
 fronsac	st	92131:3f
 front	st	92020:1-6;92101:1,4-g,i-o;92103:p-r,t-16,ba;92173:2,6
-frontage	rd	91911:b-g
+frontage	rd|E	91911:b-g
 frontera	rd	92009:1t;92057:b;92127:30-32;92128:3e-3f
 frontier	dr	92054:1
 frost	ave,st	92008:1e-1g;92123:26-29
@@ -7507,7 +7507,7 @@ fury	ln	91941:30-35;92019:32-3d
 fusco	ln	91901:65-66
 futura	st	92130:3i-3j
 futurity	ln	92028:2-4
-g	st,ave	91910:0-9;91950:2-7,e-f,i,l,n,r;92024:0-3;92057:7-8;92065:3-7;92101:1-g;92102:6,j-x,18-19;92118:1-5,7-b
+g	st,ave|w	91910:0-9;91950:2-7,e-f,i,l,n,r;92024:0-3;92057:7-8;92065:3-7;92101:1-g;92102:6,j-x,18-19;92118:1-5,7-b
 gabacho	dr,st	92009:26;92124:2x-30
 gabaldon		92108:d,28
 gabarda	rd	92128:4i-4l
@@ -7637,7 +7637,7 @@ gascony	rd	92024:f-i
 gaskill peak	rd	91901:11-13
 gaslight	ct	92064:40
 gaston	dr	92126:25-26
-gate	dr,ct	92057:6-7;92064:3i-3n
+gate	dr,ct|s	92057:6-7;92064:3i-3n
 gate eight	pl	91914:s
 gate eleven	pl	91914:s
 gate fifteen	pl	91914:s
@@ -7729,10 +7729,10 @@ gentry	way	91911:0
 geode	ln	92009:n
 george	way	92019:b
 george maria	way	92019:k
-george washington	ave	92027:n
+george washington	ave|E	92027:n
 georgetown	pl,ave	91911:5,f;92110:1e-1f
 georgia	st,ct,ln	91932:7-c;92083:a;92103:y-17;92104:j;92116:18-1a
-georgina	st	91910:0
+georgina	st|e	91910:0
 georgine	rd	92028:5-6
 georgios	way	92065:4n
 gerald	ct	92105:q-r
@@ -7783,7 +7783,7 @@ gillingham	ct	92058:5
 gilman	dr,ct	92037:28-2h;92092:2i,2n
 gilmartin	dr	92114:f-h
 gilmore	st,pl	92026:d;92113:10
-gina	ave,way,ln	92019:1-2;92069:8;92083:2
+gina	ave,way,ln|sn	92019:1-2;92069:8;92083:2
 ginger	way,ave,dr	91915:h,l,r;92011:8;92029:q;92057:11
 ginger glen	trl,rd	92078:a;92130:1l,3q-3r
 ginger snap	ct,ln	92129:2f,3h
@@ -7803,7 +7803,7 @@ givens	st	92154:8
 giverny	way	91913:j
 glacier	ave,rd	92056:f;92120:18-1d
 glacier rock	rd	91916:3e
-glade	st,pl,ln	92029:g;92115:x-10
+glade	st,ln,pl	92029:g;92115:x-10
 gladehollow	ct	92128:3e
 glading	dr	92154:13-14
 gladiola	dr,ln	91906:o-r;91950:0;92019:1
@@ -7814,7 +7814,7 @@ glancy	dr	92173:u-10
 glasgow	dr,ln,ave	92007:g-l;92008:10;92010:p-t;92027:f-g;92069:6;92117:1d-1g
 glasoe	ln	92108:1c
 glass	ct	92154:j
-glaucus	st	92024:1-5
+glaucus	st|Ew	92024:1-5
 gleason	rd	92109:w
 glebe	rd	91945:o-r
 glen	st,ave	91941:18-1d;91942:1e-1f;91977:y-z;92010:y-11;92027:c-d;92078:h;92082:3r-3t;92114:9
@@ -7833,7 +7833,7 @@ glen hollow	ct	92024:g
 glen l curtis	rd	92123:11
 glen lonely	rd	91901:1c,5f
 glen meadow	ln	92027:o
-glen oaks	dr,way,pl	91901:5-8;92071:2f
+glen oaks	dr,way,pl|ns	91901:5-8;92071:2f
 glen tree	rd	92082:4a
 glen verde	dr,ct	91902:11,1e-1g
 glen view	pl	91902:1e-1g
@@ -7846,7 +7846,7 @@ glencreek	cir	92131:31-32
 glencrest	dr,pl	92075:3-6;92078:e-f;92139:5
 glenda	way,ct	92126:27-28,31
 glendale	ave,way	92069:2-3;92102:8-9
-glendon	cir	92071:2s-2t
+glendon	cir|We	92071:2s-2t
 glendora	dr,st	91913:f;92057:9-a;92109:t-u
 glendover	ln	92126:2y-2z
 gleneagles	pl	92081:a
@@ -7894,7 +7894,7 @@ gloria	st,rd,ln	92008:13;92021:j-k;92113:3-6,c
 gloria lake	ave	92119:25-26
 glorietta	blvd,pl	92118:3-h
 glorita		92122:25-27
-glover	ave,ct,pl	91910:0-2,5-7
+glover	ave,ct,pl|n	91910:0-2,5-7
 gloxina	st	92024:2
 gobat	ave	92122:p-t
 goddard	st,way	92078:b,h;92101:v
@@ -8029,7 +8029,7 @@ gracia paseo		91977:z-10
 graciela		92024:c
 gracilior	dr,pl,ct	92026:2f,88-89
 graciosa	rd,ct	92128:4s-4u
-grade	rd,pl	91901:4-u;91977:r;92060:5z-62,6g,6o-6q,75,8t-8u,93-98,bq,c0-c1;92061:8t-93;92070:5z,6g,6m,6q,6y-6z,75,es
+grade	rd,pl|Se	91901:4-u;91977:r;92060:5z-62,6g,6o-6q,75,8t-8u,93-98,bq,c0-c1;92061:8t-93;92070:5z,6g,6m,6q,6y-6z,75,es
 grado cipreso		92009:26
 grado el tupelo		92009:27-28
 grado marbella		92009:1y
@@ -8041,11 +8041,11 @@ grain mill	rd	92078:h
 grainwood	way	92131:3g
 gramercy	dr,rd	92123:2g-2k
 grammer	rd	92084:12-13
-granada	ave,dr,way	91910:a;91977:p-13;92004:4-5;92010:o;92056:8-9;92064:3k,3m-3n;92071:30;92078:c;92083:7-8;92102:d-j;92104:k,r-12
-granados	ave	92075:1-7
+granada	ave,dr,way|s	91910:a;91977:p-13;92004:4-5;92010:o;92056:8-9;92064:3k,3m-3n;92071:30;92078:c;92083:7-8;92102:d-j;92104:k,r-12
+granados	ave|ns	92075:1-7
 granate		92130:3f
 granby	way	92078:m;92126:2y
-grand	ave,ct	91977:4-n;92008:1-a;92014:g-j;92025:1-b,l;92027:c-l;92078:5-b,d-g,w-10;92081:o-s;92109:7-s,18
+grand	ave,ct|ew	91977:4-n;92008:1-a;92014:g-j;92025:1-b,l;92027:c-l;92078:5-b,d-g,w-10;92081:o-s;92109:7-s,18
 grand caribe	cswy	92118:1,5
 grand del mar	ct,way,pl	92130:1c-1h
 grand fork	dr	92071:2t-31
@@ -8073,16 +8073,16 @@ granite creek	rd	92128:3p-3q
 granite crest	ct	92130:1q,1u
 granite hills	dr	92019:7,c-m
 granite house	ln	92071:2f
-granite mountain view	rd	92036:9-f
+granite mountain view	rd|w	92036:9-f
 granite ridge	dr,rd	92026:7p;92123:2o
 granite springs	dr	91915:c-e
 granite view	ln	91977:5
 granite vista	way	91901:6q-6r
 granito	ct	92009:1p;92122:29-2a
 granjas	rd	91911:a
-grant	st,ave,way	91941:2c;91942:2h;92020:4-a;92054:3-6;92058:2;92102:q;92110:1h
+grant	st,ave,way|ne	91941:2c;91942:2h;92020:4-a;92054:3-6;92058:2;92102:q;92110:1h
 granville	dr	92064:3u-3v
-grape	st,ln	91941:26-27;92021:5-8;92025:1-7;92026:a-c;92029:2p;92054:4;92058:4;92069:a-b;92101:1-a;92102:s-z;92104:y-10;92105:1i-1j
+grape	st,ln|wns	91941:26-27;92021:5-8;92025:1-7;92026:a-c;92029:2p;92054:4;92058:4;92069:a-b;92101:1-a;92102:s-z;92104:y-10;92105:1i-1j
 grape arbor	way,ct	92064:3n,4r
 grape fern	ct	92131:33
 grapefruit	dr,ct	92065:4,53;92173:j
@@ -8162,7 +8162,7 @@ greens east	rd	92128:3e-3g
 greensgate	dr	91915:m
 greenshade	rd	92121:1k
 greenstone	ct	92131:3p
-greensview	dr	91915:c
+greensview	dr|S	91915:c
 greentree	rd,dr,ln	92024:h;92037:q;92064:3e
 greenview	rd,way,dr	91977:2g-2h;92009:0;92026:2-j;92027:1,h;92028:2-3;92067:1n
 greenway	rd	92057:a-b
@@ -8173,7 +8173,7 @@ greenwillow	ln	92130:1e-1h
 greenwing	dr	92123:n
 greenwood	pl,ln,st	91902:2-3;92029:g;92054:0-1;92060:9b;92110:11-12
 gregg	st,ct	91942:1m;92064:3k-3r
-gregory	st,ln	91942:2l-2n;91977:16-17;92008:p;92057:7-8;92102:d-g,i-j;92104:j-m,r-s,v-x;92113:1-3,5-8
+gregory	st,ln|s	91942:2l-2n;91977:16-17;92008:p;92057:7-8;92102:d-g,i-j;92104:j-m,r-s,v-x;92113:1-3,5-8
 gremlin	way	91977:g
 grenache rose	way	92065:53-54
 grenada		92003:8q-8r
@@ -8290,7 +8290,7 @@ gwen	st	92114:8
 gwynne	ave	91950:q-r
 gymkhana	rd	92065:6k-6q
 gypsy	ln	92065:c
-h	st,ave	91910:0-e;91913:f-h;92024:0-3;92055:99;92065:1-2,9-i;92118:1-9
+h	st,ave|ew	91910:0-e;91913:f-h;92024:0-3;92055:99;92065:1-2,9-i;92118:1-9
 h and h	ln	92026:c
 ha hana	rd	92040:3k-3o
 haaland glen		92127:2b
@@ -8320,7 +8320,7 @@ hal	st	92102:8
 halago		92037:d-e
 halberns	blvd	92071:2n-2t
 halcyon	rd	92024:1
-hale	ave,pl,dr	91901:7;91910:4;91914:9;92020:8;92025:5;92029:1-7,9-f
+hale	ave,pl,dr|sn	91901:7;91910:4;91914:9;92020:8;92025:5;92029:1-7,9-f
 halecrest	dr	91910:8;92025:9-a
 haley	st,ln	91941:2m;92065:2-3
 half dome	pl	92010:q
@@ -8334,7 +8334,7 @@ halfoak	ter	92128:3b-3c
 halia	ct	92024:e-f
 halifax	st	92120:1w-1x
 halite	pl	92009:1t-1u
-hall	ave,ct	92058:2;92173:0-2
+hall	ave,ct|ew	92058:2;92173:0-2
 hall meadow	rd	92131:2x-2y
 haller	st	92104:k-q,t-w
 halley	st,ct	91911:c;92154:d,g-i
@@ -8387,9 +8387,9 @@ happy hollow	ln	92061:4a
 happy lilac	trl	92026:7w
 harbin	pl	92071:2v
 harbinson	ave	91942:16-1c;92115:1d
-harbison	ave,pl,way	91950:0-f,v;92114:e
+harbison	ave,pl,way|Sn	91950:0-f,v;92114:e
 harbison canyon	rd	91901:2e-2g;92019:1-k,2e-2g
-harbor	dr,ln,way	91950:c;92008:14-16;92054:2-4,c-k;92056:17;92081:f-g;92101:1-f,n-14,2a;92106:5-9,e-o,15-1f;92113:f-r;92136:s-z
+harbor	dr,ln,way|nwse	91950:c;92008:14-16;92054:2-4,c-k;92056:17;92081:f-g;92101:1-f,n-14,2a;92106:5-9,e-o,15-1f;92113:f-r;92136:s-z
 harbor cliff	way	92054:7-8
 harbor crest	way	92056:10
 harbor island	dr	92101:8-b,d-f,i-l
@@ -8442,7 +8442,7 @@ hart	dr	92021:1-5;92116:1c
 hartfell	rd	91906:8c-8e
 hartfield	ave	92130:3m-3v
 hartford	st,ct,pl	91913:6;91941:22;92010:19;92110:l-r;92117:s-t
-hartland	cir	92071:2n-2o
+hartland	cir|ew	92071:2n-2o
 hartley	rd,st,dr	92037:1q-1r;92071:30-31;92102:19-1a
 hartley hill	rd	91963:6n-6q
 hartman	way,dr	92020:d-e;92117:u
@@ -8494,7 +8494,7 @@ havens point	pl	92008:h
 havenview	ln	92056:0-2
 havenwood	dr,ave	92056:f-i;92120:1c-1e
 haverfield	way	92126:35
-haverford	rd	92065:2-d
+haverford	rd|W	92065:2-d
 haverhill	rd,st	92010:10;92020:7-8
 haveteur	way	92123:2f-2i
 hawaii	ave,pl	92026:9-a;92154:7-a
@@ -8517,14 +8517,14 @@ hawksview	pl	91914:7-8
 hawley	rd,blvd,dr	91942:2i;92021:2p-2x,4b-4c;92084:k-m;92116:19-1f
 hawley creek		92021:4c
 haworth	st	92122:1x-1z
-hawthorn	st	92101:1-b;92104:s-10
+hawthorn	st|w	92101:1-b;92104:s-10
 hawthorn glen		92027:o
-hawthorne	st,ave,dr	91910:2;92011:9;92020:4-7;92028:1-5;92036:5;92078:9;92083:2
+hawthorne	st,ave,dr|we	91910:2;92011:9;92020:4-7;92028:1-5;92036:5;92078:9;92083:2
 hawthorne creek	dr	91914:9-b
 haxton	pl	92130:3o
 hay	ct	92021:3h
 haya	st	92102:1
-hayden	dr,way,ln	92021:c-f;92027:1-6;92110:l
+hayden	dr,way,ln|Sn	92021:c-f;92027:1-6;92110:l
 hayden lake	pl	92127:4c
 hayden ranch	rd	92084:i
 haydn	dr	92007:g-h
@@ -8552,7 +8552,7 @@ healis	pl	92129:21-22,3o
 health center	dr	92123:m,r-v
 health sciences	dr	92037:0;92093:0,12
 healy	st,ct,way	92071:2w,2y
-heaney	cir	92071:2k-2n
+heaney	cir|ew	92071:2k-2n
 heard	ln	92065:7
 heartland	ln	92019:h
 heartwood	way,ct	92131:36
@@ -8624,7 +8624,7 @@ hemingway	dr,ave,ct	92008:1f-1g;92027:i-j;92120:1u-1v,1x,26-29
 hemlock	ave,st,way	91932:7-e;92008:1-3;92026:3;92057:2;92113:10-13,15;92154:l-m
 hempden	ct	92020:d
 hemphill	dr,ct,pl	92069:5;92126:25-28,2v
-hempstead	cir	92116:14
+hempstead	cir|Sn	92116:14
 henderson	dr,rd,ct	91942:1o-1r;92059:3e,9c,9q,9u;92083:h;92140:g
 henderson canyon	rd	92004:4-o
 hendricks	dr,ct	92126:26-27,2t
@@ -8638,7 +8638,7 @@ henry	st,ln	91911:1;92103:13-1d;92110:12
 henry silvers	ln	92036:o
 hensen heights	dr	92069:4-5
 henshaw	rd,ct	92056:d-e;92058:2
-hensley	st	92102:0-2;92113:0-1
+hensley	st|s	92102:0-2;92113:0-1
 henson	st,ln	92069:3;92114:1-3
 henson heights	dr	92069:4-5
 hepburn	ct	92124:w
@@ -8697,7 +8697,7 @@ hibiscus	ave,cir,dr	91911:5;91945:1v;92008:4-5,11-13;92064:3v;92081:o-p;92083:m-
 hibiscus glen		92025:6
 hickman	pl	92036:w
 hickok	pt	92154:1b
-hickory	st,ct,way	91902:4;91932:7-8;92011:9;92025:1-9;92057:11;92064:3i-3s,3v-3w;92103:k-n
+hickory	st,ct,way|sn	91902:4;91932:7-8;92011:9;92025:1-9;92057:11;92064:3i-3s,3v-3w;92103:k-n
 hickory nut	pl	91915:g
 hickoryhill	dr	92024:2-4
 hicks	st	92054:f-h
@@ -8822,7 +8822,7 @@ hilda	rd	92110:1e-1f
 hildale	cir	92083:5
 hile	ln	92028:j
 hilger	st	92114:c-g
-hill	st,ave,dr	91950:p-s;92020:d-e;92028:2-5,d-i;92054:1-m;92075:2;92078:2;92083:1-4;92106:w-z;92107:15-19;92173:3
+hill	st,ave,dr|sn	91950:p-s;92020:d-e;92028:2-5,d-i;92054:1-m;92075:2;92078:2;92083:1-4;92106:w-z;92107:15-19;92173:3
 hill country	dr	92064:3f
 hill park	ln	92028:8-9
 hill ranch	dr	92028:1e-1f
@@ -8851,7 +8851,7 @@ hillpark	ln	92028:8-a
 hillpointe	row	92037:1o
 hillridge	ln	91977:p-q
 hillrise	rd	92028:k
-hills	pkwy,dr	91915:d;92071:2h
+hills	pkwy,dr|ws	91915:d;92071:2h
 hills lake	dr	92020:k-m
 hills lane	dr,cir	92020:4-5
 hillsboro	way,st,ct	92010:s;92069:7;92120:1y-1z
@@ -9006,7 +9006,7 @@ hornbean glen		92025:f
 hornbill	ave	92123:24
 hornblend	st	92109:7-k,q-r
 hornbuckle	dr	92071:2m
-horne	st,pl	92054:1-7,9,h-l
+horne	st,pl|sn	92054:1-7,9,h-l
 horned owl	rd	92040:37-38,3c-3d
 horner	st	92120:1z-20
 hornet	way	92106:q-t
@@ -9086,7 +9086,7 @@ hunsaker	st	92054:e-i
 hunt	rd	92021:b-c,g
 huntalas	ln	92084:p
 hunte	pkwy	91914:3,5-a;91915:f-h
-hunter	st,pass,dr	91901:3,2g-2i;92004:i;92058:6;92065:1-b;92103:a-c
+hunter	st,pass,dr|n	91901:3,2g-2i;92004:i;92058:6;92065:1-b;92103:a-c
 hunter green	ct	92126:34
 hunters	rd	91941:2k-2m
 hunters glen	dr,ave	91913:f;92130:2y
@@ -9111,11 +9111,11 @@ hutchison	st	92084:2-8,m-s
 hutton	ave	92139:1s
 huula	dr	92058:v
 huxley	st	92110:1a-1f
-hwy 101		92007:k-u;92024:c-k;92075:1-8
+hwy 101	|s	92007:k-u;92024:c-k;92075:1-8
 hwy 395		92003:8q,8x,8z;92026:u,5k,7h,7n,7y-8q;92028:2,6-13
 hwy 67		92040:2y-42;92064:41-4a;92065:a-11,4e-51
 hwy 76		92003:n-p,1i-1j,8d,8l;92028:s,v,z-2k;92057:1b-1l,1o,8e;92059:2k-2q,2v-35,3a,3d,3m,3u,3y;92061:2p,3a,43-5v,64-6i;92070:6j,6n-6q,79-7a,7c-7g,7i-7o,7s,7u
-hwy 78		92004:u-20;92025:4x;92027:4t,59;92036:2-3,b,e-o,q-10,13,16-1d,9j,9v-at;92056:n-q;92065:1-j,59-5c,5h-5j,64-7y,80-8b;92070:z-19,1e,1g,7o-7p,7v,8b-8f,8h
+hwy 78	|e	92004:u-20;92025:4x;92027:4t,59;92036:2-3,b,e-o,q-10,13,16-1d,9j,9v-at;92056:n-q;92065:1-j,59-5c,5h-5j,64-7y,80-8b;92070:z-19,1e,1g,7o-7p,7v,8b-8f,8h
 hwy 79		91901:26-28;91916:26-3l,41,46;92036:i-l,r-t,v,y-10,12-1f,1h,3m-43,45-4c,65-67;92070:z-19,1e,1g,63,6e,6g-6u,6w-7y,8f,8h;92086:7y,83-8v,8z-ay
 hwy 8		92021:i,k,3k-3w;92040:3p-3s,3v,49
 hwy 80		91905:90,93,aa-bk,bn-bo;91906:a6-ad;91916:78-7h,8b-8e;91931:7b,7d-7r;91934:bi-c7,ca-cq,d8-dh;91962:7u,7x-8j,8s,8z-a5,a7,ay;92021:41
@@ -9124,7 +9124,7 @@ hyacinth	dr,cir,rd	91901:j-n;92011:1v;92057:2;92106:z-10
 hyacinth hills	way	92130:3r
 hyades	way	92126:31
 hyanoak	ct	91901:68
-hyatt	st,ave	92058:z;92111:1z-22
+hyatt	st,ave|e	92058:z;92111:1z-22
 hybeth	dr	91941:1y-1z
 hyde	ter	91915:j
 hyde park	ln,dr	91906:k-n;92119:1w-1x
@@ -9135,7 +9135,7 @@ hyman	pl	92139:1t
 hymettus	ave	92024:6-e
 hypatia	way	92037:j
 hypoint	ave,pl	92027:2,s-u
-i	st,ave,esplanade	91910:0-8;91950:4-9,d-e,g-p,s-t;92024:0-4;92065:6-8;92118:0-9;92135:0
+i	st,ave,esplanade|ew	91910:0-8;91950:4-9,d-e,g-p,s-t;92024:0-4;92065:6-8;92118:0-9;92135:0
 i e	rd	92135:0
 i- 5		92008:n-12,15-1m,1y-22;92009:1n-1x;92011:1n-1x
 i- 8		91942:25;92021:3s-3u
@@ -9181,7 +9181,7 @@ impressionist	dr	91913:j
 inbound	st	92154:o
 inca	rd	92004:g,12;92028:1b
 incapa	rd	92036:4a,9m
-incense cedar	rd,ln	92036:7-b,16
+incense cedar	rd,ln|We	92036:7-b,16
 inception	way	92108:26
 inchon	dr,ct	92054:1-3;92058:2-3;92118:f
 incredible	ln	92082:3d
@@ -9203,7 +9203,7 @@ indian oaks	rd	92065:5i-5j
 indian palms	ct	91915:9
 indian peak	trl,ln	92064:3s-3t,44
 indian ridge	rd	92078:2c-2d
-indian rock	rd	92083:1-3;92084:1-7
+indian rock	rd|Ew	92083:1-3;92084:1-7
 indian spring		92064:41
 indian springs	dr,rd	91935:3s-3t;92064:41
 indian summer	rd,pl,ct	92069:7,f,j
@@ -9211,7 +9211,7 @@ indian trail	rd,way	92028:1t;92064:3j-3k
 indian valley	rd	91935:4e
 indian view	dr	92028:1p
 indian wells	ct	92071:2g
-indiana	ave,st	92020:2;92084:1-3;92103:z-11
+indiana	ave,st|sn	92020:2;92084:1-3;92103:z-11
 indianapolis	ave	92105:p
 indigo	dr,ln,way	92004:h;92019:m-q;92127:2y
 indigo blossom	ln	92121:2y
@@ -9224,7 +9224,7 @@ inez	st,ln	92057:2;92106:z;92127:23
 ingalls	st	92103:13-16
 ingamac		92019:k
 ingelow	st	92106:t-y
-ingersoll	st	92111:o
+ingersoll	st|Ew	92111:o
 ingleside	ave,pl	92026:6;92103:16
 ingleton	ave	92009:p
 inglewood	ct	92084:8
@@ -9268,7 +9268,7 @@ ipanema	ln,pl	92009:t;92084:l
 ipava	dr	92064:3v-40
 ireland	ln	92129:3n-3o
 irene	rd,ct	92021:28;92057:6
-iris	ave,ln,way	91932:5-e;92009:v;92011:a;92026:g-n;92027:h-j;92054:1;92064:3w;92071:1f;92154:5-d,l-m,o,r-v;92173:o,r-v
+iris	ave,ln,way|ns	91932:5-e;92009:v;92011:a;92026:g-n;92027:h-j;92054:1;92064:3w;92071:1f;92154:5-d,l-m,o,r-v;92173:o,r-v
 iris glen		92026:1
 irisdale	ct	92024:j
 irish eyes	ln	92127:4k
@@ -9302,7 +9302,7 @@ isla del campanero		92173:h-i
 isla del carmen	way	92173:h-j
 isla del rey		92065:6k
 isla vista	dr	92105:w-z
-island	ave,ct,way	92058:2-3;92078:c,g;92101:1-h;92102:4,i-z;92109:7-8,20;92135:7-8
+island	ave,ct,way|w	92058:2-3;92078:c,g;92101:1-h;92102:4,i-z;92109:7-8,20;92135:7-8
 island breeze	ln	92154:4-5
 island ketch	ct	92154:1h
 island pine	way	92127:2k
@@ -9331,17 +9331,17 @@ iverson point	way	92058:7
 ives	ct	92111:1w
 ivey ranch	rd	92057:c
 ivey vista	way	92057:14
-ivory	ave,pl,ct	92009:m;92019:1-2,d
+ivory	ave,pl,ct|sn	92009:m;92019:1-2,d
 ivory coast	dr	92126:2b-2d
 ivory gull	way	92078:2
-ivy	st,rd,ln	91911:5;91932:b;91977:m,2j-2r;92011:1y;92025:1-5;92026:a-e;92028:1-5;92054:h-q;92084:1;92101:1-5,7-9,m;92103:5;92104:s-z
+ivy	st,rd,ln|wnse	91911:5;91932:b;91977:m,2j-2r;92011:1y;92025:1-5;92026:a-e;92028:1-5;92054:h-q;92084:1;92101:1-5,7-9,m;92103:5;92104:s-z
 ivy dell	ln	92026:2v
 ivy hill	dr	92131:2y,30-34
 ivy hill dr private street		92131:34
 ivy pass	cir	92065:4p
 ivyglen	dr	92024:e
 ivywood	ct	92069:7
-j	st,ave,pl	91910:0-d;91911:7;91950:0,3-7,c-e,g-t;92024:0-2;92101:0-h;92102:i-l,o-q,t-u,w-z,15-17;92118:1-a;92135:0
+j	st,ave,pl|ew	91910:0-d;91911:7;91950:0,3-7,c-e,g-t;92024:0-2;92101:0-h;92102:i-l,o-q,t-u,w-z,15-17;92118:1-a;92135:0
 j e	rd	92135:0
 jacala	dr	92064:3g
 jacaranda	dr,ave,pl	91910:4;92009:o-s;92026:8-9;92056:r;92101:q,u-w
@@ -9403,7 +9403,7 @@ jamaica	way,ct,ln	92025:0;92081:i;92109:7-8
 jamaica village	rd	92118:0
 jamar	dr,ct	92117:1b,1n
 jamboree	st	92057:19
-james	st,dr,ct	91910:2-5;91977:u-z;92008:g,r,v-y,13-14;92024:z,12;92027:2-4;92065:8;92106:u-w,11
+james	st,dr,ct|e	91910:2-5;91977:u-z;92008:g,r,v-y,13-14;92024:z,12;92027:2-4;92065:8;92106:u-w,11
 james gaynor	st	92028:j-k
 james hill	dr	92040:31
 jamestown	rd,dr,ct	91913:c-d;92117:19,1f-1i
@@ -9421,7 +9421,7 @@ janal	way	92129:3z-41
 janal ranch	rd	91915:b-e
 janan	way	92122:17
 jane	st,ct	92129:2b-2c,3n
-janeen	pl,rd	92064:3s
+janeen	rd,pl	92064:3s
 janemar	rd	92028:4
 janes	ln	92071:2l
 janet	pl,cir,ln	92040:2m;92054:k;92069:a;92115:1a
@@ -9460,7 +9460,7 @@ jarvis	st	92106:s-w,y
 jasmine	st,way,ct	91910:1;91911:5;91950:q-r;92003:1h;92011:9;92021:g-j;92024:x-z;92025:x;92054:h;92056:1b;92064:3w;92081:a
 jasmine crest	ln	92121:31
 jasmine valley	way	92102:1
-jason	st,ct,rd	91910:3;92024:0-2;92028:u;92056:p;92078:4;92082:2q-2r;92154:e-i
+jason	st,ct,rd|we	91910:3;92024:0-2;92028:u;92056:p;92078:4;92082:2q-2r;92154:e-i
 jason glen		92026:k
 jasper	st,ct,way	91911:e-g;92024:1-4;92056:18;92078:2,b
 jasper glen		92029:o
@@ -9477,7 +9477,7 @@ jay tee	ct	92127:45
 jayken	way	91911:e-f
 jaylee	ave	91977:2g
 jaynia	pl	91945:r
-jayton	ln	92024:1,j
+jayton	ln|s	92024:1,j
 jazmin	ct	92124:1h
 jean	ave,dr	92027:1-2;92071:1;92115:1b-1c
 jean ann	ln	92065:j-k
@@ -9547,7 +9547,7 @@ jewel valley	rd,way	91905:e-l,au-b1
 jewell	st,dr,rdg	92081:k;92109:x-1e;92113:5-7
 jewell valley	ln,ct	91905:j-k,ay-az
 jewell vly	rd	91905:e-g
-jewett	st	92111:m-o
+jewett	st|ew	92111:m-o
 jibsail	st	92054:x
 jicama	way,ter	91911:0;92130:3m
 jicarilla	dr	92028:u-v
@@ -9591,7 +9591,7 @@ john jay hopkins	dr	92037:2o-2t;92121:2v-31
 john towers	ave	92020:i-j
 john wayne	ln	92082:7z
 johns view	way	91977:m
-johnson	ave,dr,ct	91941:2h-2j;92020:1-g;92056:13-14;92058:2;92065:9;92103:8-c
+johnson	ave,dr,ct|ns	91941:2h-2j;92020:1-g;92056:13-14;92058:2;92065:9;92103:8-c
 johnson lake	rd	92040:37-3b
 johnston	rd,ln	92029:l-n;92069:1
 johnston glen		92029:k-m
@@ -9656,7 +9656,7 @@ judiann	ln	92084:s
 judicial	dr,ct	92121:1b,2l-2m;92122:2g-2j
 judilyn	dr	92083:9
 judith	ave,pl	92026:h;92154:k-m
-judson	way,st,ct	91911:b-e;91942:19-1a;92027:6-7;92111:k-q,22-23;92115:1f-1g
+judson	way,st,ct|n	91911:b-e;91942:19-1a;92027:6-7;92111:k-q,22-23;92115:1f-1g
 judy	ln,dr	92007:b;92010:r;92071:2p-2r
 judy lee	pl	92115:1t
 juego		92091:10
@@ -9685,7 +9685,7 @@ june lake	dr	92119:27-28,2b-2c
 juneberry	ct	92123:1c-1e
 jungle oaks	dr	92028:10-11
 junior high	dr	91941:24-25
-juniper	st,ln,ave	91910:1;91911:5-6;92008:1-3;92025:1-6,8;92029:2p-2q;92057:2;92064:3e;92081:9;92101:1-b;92104:s-z;92105:12-14,16-17
+juniper	st,ln,ave|nwe	91910:1;91911:5-6;92008:1-3;92025:1-6,8;92029:2p-2q;92057:2;92064:3e;92081:9;92101:1-b;92104:s-z;92105:12-14,16-17
 juniper creek	ln	92126:2b-2d,2p
 juniper field	trl	92065:6i
 juniper park	ln	92121:2z
@@ -9696,7 +9696,7 @@ just	st,ct	92154:b,11-12
 justin	rd,way,pl	92007:d;92027:5,r;92082:8p-8q
 justina	dr	92057:3
 jutland	dr,ct,pl	92117:u,15-1c
-k	st,ave,rd	91910:5,7;91911:0-7;91950:4-8,c-f,i-t;92024:0-2;92101:3-g;92102:2-3,j-z,17-18;92118:0
+k	st,ave,rd|w	91910:5,7;91911:0-7;91950:4-8,c-f,i-t;92024:0-2;92101:3-g;92102:2-3,j-z,17-18;92118:0
 k q ranch	rd	92036:4-5
 kaanapali	way	92154:t-u
 kachina	ct	92127:4y
@@ -9715,8 +9715,8 @@ kal glen		92029:f
 kalamath	dr	92014:6-7
 kalamis	way	92056:1d
 kalapana	st	92064:42-43
-kalbaugh	st	92065:1-5
-kalmia	st,ln,cir	92011:h;92025:1-8,d;92028:1-5;92029:2p;92101:1-9,o;92104:s-w,z-10;92105:1e,1g-1h
+kalbaugh	st|sn	92065:1-5
+kalmia	st,ln,cir|wsen	92011:h;92025:1-8,d;92028:1-5;92029:2p;92101:1-9,o;92104:s-w,z-10;92105:1e,1g-1h
 kalpati	cir	92008:8,14
 kamloop	ave	92117:17-19
 kamone	dr	92028:f
@@ -9858,7 +9858,7 @@ kent hill	way	92064:41
 kentfield	dr,pl,ct	92064:3r,40;92069:3
 kentmere	ter	92154:7-8
 kentner	ct	92010:1b
-kenton	ave	91950:0-3;92114:2
+kenton	ave|ns	91950:0-3;92114:2
 kentucky	st,ave	92020:3;92028:4
 kentwood	dr	92036:7-8
 kenwell	st	92139:f-h
@@ -9884,7 +9884,7 @@ kerry	ln	92130:3t-3v
 kersey	pl	92128:3b
 kershawn	pl	92029:v-w
 kerwood	ct	92130:15-16
-kesling	st,ct,pl	92117:1c,1e-1j
+kesling	st,ct,pl|w	92117:1c,1e-1j
 keston	ct	92111:y
 kestral	dr	92078:8
 kestrel	dr,st,way	92011:1w-1z;92019:e;92129:2l-2m,3g-3k
@@ -9921,7 +9921,7 @@ kickin horse	trl	92036:21-22
 kidd	way	92020:5-6
 kieffer	st	92057:10
 kiel	rd	92028:a
-kihridge	ln	92024:1
+kihridge	ln|S	92024:1
 kika	ct	92129:2p-32
 kilbourn	dr	92037:2e
 kilby	ln	92083:1,d
@@ -10020,7 +10020,7 @@ kline	st	92037:7-b
 klish	way	92014:8-b
 klucewich	rd	91901:t-u
 knabe	ln	92071:2r
-knapp	dr,st	92083:f-h;92084:h-i;92117:1a
+knapp	dr,st|W	92083:f-h;92084:h-i;92117:1a
 knaul	ct	92129:2h
 knight	dr	92126:2r-2t
 knights ferry	xing,dr	91913:i-j
@@ -10093,7 +10093,7 @@ kumquat	way,dr	92040:2m-2o;92058:6
 kunde	ct	92130:3v
 kunklen		92004:1n
 kunkler	ln	92004:1i,1n
-kunyaaw	path,pl,ct	92027:72,77-78;92082:f,m,4d,4h-4i,77,7k,7m-7n,7p-7q,fa,k4
+kunyaaw	path,pl,ct|e	92027:72,77-78;92082:f,m,4d,4h-4i,77,7k,7m-7n,7p-7q,fa,k4
 kupa	dr	92061:4i
 kurdson	way	91977:4-5
 kurenda	way	92083:i
@@ -10104,7 +10104,7 @@ kuutpat	cir	92082:f0
 kyle	ln,pl	92021:h;92084:b-c
 kyrsten	ter	91901:e
 kyrsten terrace	ct	91901:e-h
-l	st,ave	91911:0-7;91950:1,4-6,8-t;92101:5-6;92102:j-z
+l	st,ave|e	91911:0-7;91950:1,4-6,8-t;92101:5-6;92102:j-z
 la alberca	ave	92127:2z-31
 la amapola		92067:4y;92091:4y
 la amatista	rd	92014:3-m
@@ -10139,7 +10139,7 @@ la chapa	rd	92059:3b
 la chica	dr	91911:e-f
 la chula		92067:25
 la chusa	rd	92059:3b,3n
-la cienega	rd	92069:1-4,c
+la cienega	rd|Ew	92069:1-4,c
 la cima	dr	92009:w;92027:n;92109:f-h
 la cintura	ct	92129:2g-2h
 la colina	rd,dr	92027:r-s;92131:37-3a
@@ -10254,7 +10254,7 @@ la pluma	ln,ct	92009:o;92078:a
 la porta	pt	92130:3m
 la portalada	dr	92010:15-1a
 la posada	way,st,rd	91950:h-i;92004:16;92036:t-u
-la posta	rd,truck trl	91906:h-w,11;91962:c,t-w,y,11,17;92024:e-k
+la posta	rd,truck trl|e	91906:h-w,11;91962:c,t-w,y,11,17;92024:e-k
 la pradera	ln	92026:5
 la presa	ave	91977:3-h
 la primavera	dr	92084:8f-8g
@@ -10394,7 +10394,7 @@ lahoud	dr	92007:h-j
 laird	st	91942:28-29
 lairwood	dr	92071:2u-2v
 laja	dr	92064:3g
-lake	dr,blvd,ct	92007:e-m;92024:c-g;92029:5d-5r;92056:z-1g;92111:1w;92119:1q-1t
+lake	dr,blvd,ct|e	92007:e-m;92024:c-g;92029:5d-5r;92056:z-1g;92111:1w;92119:1q-1t
 lake adlon	dr,ct	92119:1s,24-2b
 lake alamor	ave	92119:1q-1r
 lake albano	ave	92119:1q-1r
@@ -10455,7 +10455,7 @@ lake valley	rd	92021:2j-2l
 lake vicente	dr	92040:36-3d
 lake view	dr,ln,ter	91906:8a;91915:s;92021:1;92028:1e;92029:x
 lake vista	dr,cir	92003:1k-1o,8p-8q
-lake wohlford	rd,ln,ct	92027:10,6v-6z,71-73,76;92082:4n,74,76-7u
+lake wohlford	rd,ln,ct|N	92027:10,6v-6z,71-73,76;92082:4n,74,76-7u
 lakecrest	pt	92131:2y-38
 lakedale	rd	92070:c-d
 lakehurst	ave	92117:10-11,15
@@ -10467,7 +10467,7 @@ lakerim	rd	92131:34-35
 lakeshore	dr	91913:j-t;92040:3e-3r
 lakeside	ave,rd,ln	92040:37-3i;92056:0-2;92084:l-m
 laketree	dr	92028:x-12
-lakeview	rd,dr,ave	91942:2m-2n;91977:1-2,x-y;92026:75;92028:b1-b5;92036:r-12;92040:2g-2p,3o-3t;92064:46-4h;92084:l
+lakeview	rd,dr,ave|e	91942:2m-2n;91977:1-2,x-y;92026:75;92028:b1-b5;92036:r-12;92040:2g-2p,3o-3t;92064:46-4h;92084:l
 lakeview granada	dr	92040:3m-3o
 lakewood	st,ave,ct	92010:y-z;92027:0;92054:2;92122:1d,1p-1r
 laky	ln	92065:9
@@ -10537,7 +10537,7 @@ langosta		92009:1x
 langostino		92130:16
 laning	rd	92106:p,r-t
 lanning	rd	92106:o-q
-lanoitan	ave	91950:0-1,d-n
+lanoitan	ave|Sn	91950:0-1,d-n
 lansdale	dr,ct	92130:17-1e,3o
 lansdown	ln	92065:w
 lansford	ln	92126:2x
@@ -10626,7 +10626,7 @@ las palomas		92067:1i-1l
 las perlas		92091:1w
 las planideras		92067:46-4f
 las posadas		92129:2z-31
-las posas	rd	92069:1-5;92078:1-4
+las posas	rd|Ns	92069:1-5;92078:1-4
 las positas		92057:3,1b
 las potras	way	92040:3r
 las pulgas	rd	92055:c0;92058:c0
@@ -10672,7 +10672,7 @@ laura	ln,ct	91935:k;92024:d;92025:a-c;92027:k-u;92120:1h,20-21
 lauralynn	pl	92054:f
 laurashawn	ln	92026:t-10
 lauree	st	92020:7-8
-laurel	st,rd,ln	91906:t,86-87;91911:d-e;91950:0-3;92026:2x-2y,5g;92029:2p;92040:3e-3p;92054:f-k;92058:e-g;92065:5c-5f,5i;92069:3-7;92081:f;92101:1-c,p;92103:8;92104:t-z;92105:17-18,1b,1e-1k
+laurel	st,rd,ln|w	91906:t,86-87;91911:d-e;91950:0-3;92026:2x-2y,5g;92029:2p;92040:3e-3p;92054:f-k;92058:e-g;92065:5c-5f,5i;92069:3-7;92081:f;92101:1-c,p;92103:8;92104:t-z;92105:17-18,1b,1e-1k
 laurel bay	ln	92154:f
 laurel canyon	rd	92040:3m
 laurel country	way	92040:2t
@@ -10693,7 +10693,7 @@ laurie	ln,cir	92008:k;92105:o
 laurinda	st	92105:k
 laurine	ln	92028:1-2
 lauriston	dr	92154:b-c
-lausanne	dr	92026:72;92114:1-4
+lausanne	dr|s	92026:72;92114:1-4
 lava	ct	91941:27
 lavade	ln	91902:1h
 lavala	ln	92021:h-i
@@ -10754,7 +10754,7 @@ leah	ln	92029:8-9
 leahy	ln	92106:t
 leaila	ln	92064:3n
 leaning tree	ln	92064:3p
-leanna	st,ct	91911:0,2
+leanna	st,ct|e	91911:0,2
 leary	st	92124:2v
 lease	rd	92066:ae,aj
 leasespur	rd	92066:aj
@@ -10807,7 +10807,7 @@ lemarand	ave	92115:1t
 lemat	pl	92154:1b-1d
 lemire	dr,ct	91910:3
 lemnos	way	92056:14-15
-lemon	ave,st,pl	91941:27-2s;91945:w,21,23-24;91977:2i;92020:6-e;92027:c-d;92029:k-l;92054:g;92058:d-i;92084:6-9
+lemon	ave,st,pl|s	91941:27-2s;91945:w,21,23-24;91977:2i;92020:6-e;92027:c-d;92029:k-l;92054:g;92058:d-i;92084:6-9
 lemon blossom	ln	92028:k
 lemon crest	dr	92040:3b-3h
 lemon drop	ln	92081:4
@@ -10837,7 +10837,7 @@ leo	st,ct	92026:k;92115:1e-1f
 leoma	ln	91911:1
 leon	st,ave,ln	92028:0-1;92036:c-e;92057:1f-1h;92107:18-19;92154:e-m
 leona	ln	92064:3e-3f
-leonard	ave,st	91950:s-t;92054:3-c
+leonard	ave,st|w	91950:s-t;92054:3-c
 leonardo		91902:k-u
 leone	ave	91905:l
 leoney	ln,ct	91935:v,4a-4b
@@ -10861,7 +10861,7 @@ lester	ave	91945:26-27
 lethbridge	way	92129:2k
 leticia	dr	92037:f-g;92071:2l-2m
 letton	st	92065:1-3
-leucadia	blvd,ave,ct	92024:1-f;92114:2a
+leucadia	blvd,ave,ct|w	92024:1-f;92114:2a
 leucadia scenic	ct	92024:j
 leucadia village	ct,dr	92024:5,g
 leucite	pl	92009:1w
@@ -10870,12 +10870,12 @@ levante	st	91913:9-c;92009:j-v
 levee	dr	92010:z-10
 levenger cyn	rd	92065:e,h
 levita	ct	92064:46
-lewis	st,ct,ln	92008:q;92056:14-16;92081:e;92103:1-7,9-h
+lewis	st,ct,ln|w	92008:q;92056:14-16;92081:e;92103:1-7,9-h
 lewison	dr,ave	92120:1g,1y-1z
 lewiston	st,ct,pl	92120:1g;92128:3u-3w
 lexi	ct	92078:c
 lexine	ln	92025:l
-lexington	ave,cir,dr	92010:t;92019:b-h;92020:1-a;92057:4-5;92084:c
+lexington	ave,cir,dr|Ew	92010:t;92019:b-h;92020:1-a;92057:4-5;92084:c
 leyendekker	ct,rd	92040:2n,3h
 leyte	rd	92118:a-h
 leyte point	dr	92139:1v
@@ -10904,7 +10904,7 @@ lighwave	ave	92123:2l
 ligia	pl	92020:1e
 lila	dr,ln	92021:3;92115:1c
 lila hill	ln	92040:3b
-lilac	rd,dr,ln	91901:i-l;91905:o-p,an-ao;91906:86-87;91911:d-e;91916:6s;91934:ao;91962:28-2i;92003:1i-2a;92011:i;92021:2-3;92026:20-21,2b-2t,33;92036:r-s,3j,9r;92058:3;92059:9l,9p,9u;92065:a-l;92078:9;92082:2t-35,38,3c,3e,3o,7u-9d,9j;92130:1r-1s,3r-3s
+lilac	rd,dr,ln|w	91901:i-l;91905:o-p,an-ao;91906:86-87;91911:d-e;91916:6s;91934:ao;91962:28-2i;92003:1i-2a;92011:i;92021:2-3;92026:20-21,2b-2t,33;92036:r-s,3j,9r;92058:3;92059:9l,9p,9u;92065:a-l;92078:9;92082:2t-35,38,3c,3e,3o,7u-9d,9j;92130:1r-1s,3r-3s
 lilac extension	rd	92059:4,k,u,9k-9m
 lilac heights	ct	92082:3c-3d
 lilac hill	dr	92026:7d-7f;92082:3c-3e
@@ -10939,7 +10939,7 @@ linalda	dr	92021:c
 linares	st,ct	91911:8;92075:1;92129:33-35
 linaza	ln	91977:1
 linbrook	dr,pl	92111:f-i,21
-lincoln	ave,st,pl	91945:9-d,26-2b;91950:r-s;92008:u-x;92020:1-a;92026:1-b;92027:c-n;92054:j-k;92103:a-i;92104:j-x,14;92114:9-d;92127:47
+lincoln	ave,st,pl|ew	91945:9-d,26-2b;91950:r-s;92008:u-x;92020:1-a;92026:1-b;92027:c-n;92054:j-k;92103:a-i;92104:j-x,14;92114:9-d;92127:47
 lincolnshire	st	92128:53
 lind vern	ct	92071:2f
 linda	ln,dr	91910:5;91977:11;92008:k-l;92020:3;92027:o;92028:1-2,f,14;92029:9;92037:1h;92056:t-v;92064:3x;92069:8;92120:1t-1u
@@ -11049,7 +11049,7 @@ littler	dr,ln	92056:n;92119:1u
 littleton	rd,ct	92020:o-q;92058:3
 live oak	trl,rd,dr	91905:m-q;91913:f;92020:4-7;92029:n-o,t;92056:1b;92081:f-g
 live oak creek cr		92028:y
-live oak park	rd	92028:4-n,p-10
+live oak park	rd|s	92028:4-n,p-10
 live oak spring		91905:aj
 live oak springs	rd	91905:l-m,aj;91906:m
 live oaks	dr	92009:1s
@@ -11222,7 +11222,7 @@ lorenzo	rd,dr	91902:u;91913:c;92028:b-d;92057:17
 loreta		92037:k-m
 loreto		91906:b-d
 loreto glen		92027:i-j
-loretta	st,ln	92008:a;92058:8-a,c-h
+loretta	st,ln|n	92008:a;92058:8-a,c-h
 lori	ln,pl,ct	91910:7-8;92021:3q;92069:8
 lori mar	ct	91977:2l
 lorient	ct,pl	91913:i;92130:3f
@@ -11245,7 +11245,7 @@ los alisos	dr,ln	92028:2-v
 los alisos north	ln	92028:r
 los altos	rd,dr,way	91914:5-6;92109:g-h,1f
 los amigos	way	92028:d-e;92040:3c-3e
-los angeles	dr,pl	92083:1-5;92114:3-5
+los angeles	dr,pl|W	92083:1-5;92114:3-5
 los arboles		91978:t-u;92067:4h-4j
 los arboles ranch	rd	92026:6,77-78
 los arbolitos	blvd	92058:2-7
@@ -11480,7 +11480,7 @@ maccool	ln	92071:2o
 macdonald	st	92054:r-t
 mace	st	91911:1-2
 macero	st	92029:h
-machado	st,ct	92028:0;92054:e,h
+machado	st,ct|sn	92028:0;92054:e,h
 machado wya		92083:4-5
 macido		92009:26
 mackenzie	dr	92078:8
@@ -11510,7 +11510,7 @@ madera rosa	way	92124:36-38
 madera verde	pl	92021:i-j
 madero		92009:24-25
 madiera	dr	92056:l
-madison	ave,st,ln	91910:0-1,5,7;91911:8-a;91941:2f-2g,2i-2l;91945:22-24;92008:q-z;92019:e-m;92020:1-8;92021:9-d;92026:8-9;92027:9-a;92057:1-2;92083:8;92115:1a-1e,1i-1n;92116:6-16
+madison	ave,st,ln|ew	91910:0-1,5,7;91911:8-a;91941:2f-2g,2i-2l;91945:22-24;92008:q-z;92019:e-m;92020:1-8;92021:9-d;92026:8-9;92027:9-a;92057:1-2;92083:8;92115:1a-1e,1i-1n;92116:6-16
 madonna		92071:34
 madra	ave,ln	92057:1;92058:0;92120:1k-1q
 madre		92028:s
@@ -11547,7 +11547,7 @@ magna	ln	92040:31;92057:d,1e
 magnatron	blvd	92111:1j
 magnifica		92008:m-n;92131:2q-2x,36-39
 magnifico		92069:6-7
-magnolia	ave,way,rd	91950:n;92008:6-j;92020:1-l,2c-2d;92027:c-f;92054:i;92058:10-13;92064:3v;92065:1-d;92069:4;92071:c,2c-32;92081:g;92109:q-s
+magnolia	ave,way,rd|ns	91950:n;92008:6-j;92020:1-l,2c-2d;92027:c-f;92054:i;92058:10-13;92064:3v;92065:1-d;92069:4;92071:c,2c-32;92081:g;92109:q-s
 magnolia heights	rd	92065:7-9
 magnolia hts	rd	92065:7-9
 magnolia park	dr	92071:2p-2q
@@ -11564,7 +11564,7 @@ mahogany glen		92026:3-4
 mahogany ranch	rd	92065:50-51,53-56
 mahogany vista	ln	92102:1c
 maiden	ln	91942:1d;92014:c-e
-main	st,ave	91911:8,k,m-15,17,19-1f;91913:b;91945:i-z;91950:0,12;92004:1s-1t;92020:1-f;92021:9-k,3j-3m,3t-3w;92028:1-c;92036:i-m,q;92065:1-11;92083:0;92084:1-4;92113:c,e,g-12;92136:s,w-x,11;92154:m;92173:0-1
+main	st,ave|ewsn	91911:8,k,m-15,17,19-1f;91913:b;91945:i-z;91950:0,12;92004:1s-1t;92020:1-f;92021:9-k,3j-3m,3t-3w;92028:1-c;92036:i-m,q;92065:1-11;92083:0;92084:1-4;92113:c,e,g-12;92136:s,w-x,11;92154:m;92173:0-1
 maine	ave	92040:2p-2t
 mainsail	rd	92054:3-4
 maisel	way	92115:1i
@@ -11601,7 +11601,7 @@ malorey	st	91942:23
 malpazo	ct	91902:y
 malta	ave,way,st	91911:f-g;92056:x;92111:1z
 malvern	ct	92120:1l-1m
-mammoth	pl,dr	92029:h,l;92123:o-p
+mammoth	pl,dr|ns	92029:h,l;92123:o-p
 man river	rd	92127:27
 manacor	ct	92124:30
 managua	pl	92009:t
@@ -11614,7 +11614,7 @@ mancilla	ct	92130:16
 manda	pl	92021:c
 mandalay	rd,pl	92115:1g,1x
 mandan	way	92117:v
-mandarin	dr,cv,trl	92028:5-9;92056:1f-1g;92115:14-15,1i
+mandarin	dr,cv,trl|e	92028:5-9;92056:1f-1g;92115:14-15,1i
 mandevilla	ct	92069:7
 mandeville	rd,dr,ct	91911:c;92029:e-g;92071:2m-2n
 mandez	dr	92065:k-l
@@ -11637,7 +11637,7 @@ manila	ave,way,cir	91950:1;91962:23;92126:27,2w
 manion	st	92020:n
 manitou	way	92117:18-19
 manitowoc	way	92110:v
-mankato	st	91910:0-1,3,6
+mankato	st|e	91910:0-1,3,6
 manley	st	92124:1b-1d
 mann	ave	91950:1-3
 mannen	way	92040:3o
@@ -11647,7 +11647,7 @@ manock	cv	92130:3m
 manolito		92069:7
 manomet	st	92113:1c-1e
 manon	st	91942:1m-1o
-manor	dr,way	91910:6;91942:1p-1q,2j-2m;92020:4-5;92021:c-d;92084:f-i;92106:9-a
+manor	dr,way|we	91910:6;91942:1p-1q,2j-2m;92020:4-5;92021:c-d;92084:f-i;92106:9-a
 manor ridge	ln	92130:1d-1g
 manorgate	dr	92130:34-35
 manos	dr	92057:1e;92139:r-v
@@ -11675,7 +11675,7 @@ manzanita view	rd	91901:s-t
 manzanite	rd	91905:0
 manzano	dr,pl	91910:4;92008:1-2
 manzella	dr	92129:3y
-maple	st,ave,dr	91911:3,7,g;91941:16-19,1b-1c;91942:1a-1c;92008:1;92025:1-i;92029:2p;92056:18-1a;92065:1-b;92069:7;92101:3-4,a;92103:1-8;92104:s-t,v-x,z-11;92105:17-18,1b,1g-1h;92130:15
+maple	st,ave,dr|sw	91911:3,7,g;91941:16-19,1b-1c;91942:1a-1c;92008:1;92025:1-i;92029:2p;92056:18-1a;92065:1-b;92069:7;92101:3-4,a;92103:1-8;92104:s-t,v-x,z-11;92105:17-18,1b,1g-1h;92130:15
 maple grove	ln	92131:47-48
 maple leaf	dr,ct	92011:1w-1x;92131:36
 maple tree	rd	92071:2s-2u
@@ -11766,7 +11766,7 @@ marginata	ct	92131:3b
 marglesa		92025:10
 margo	ct	91910:3
 marguarita		92057:2
-marguerita	ln,way	91910:a-b;91941:1c;92056:e;92057:2;92084:0-4
+marguerita	ln,way|n	91910:a-b;91941:1c;92056:e;92057:2;92084:0-4
 marguerite		92021:27
 marguerite canyon	dr	92040:33-35
 marguerite creek	way	92130:3r
@@ -11826,7 +11826,7 @@ markar	rd	92064:46-4f
 markell	ln	92028:3
 marker	rd,ln	92004:v-w;92130:24-25
 markerry	ave	92019:f-g
-market	st,pl	92029:1-3;92084:e;92101:0-h;92102:i-1e;92114:1e-1n
+market	st,pl|w	92029:1-3;92084:e;92101:0-h;92102:i-1e;92114:1e-1n
 marketplace	ave	92113:3
 markham	st	92111:24
 marks	ct	92058:2
@@ -11869,7 +11869,7 @@ marseilles	st	91913:6;92107:18
 marsh harbor	dr	92154:3-5
 marsh wren	st	92011:1y
 marsha	ct	92105:q
-marshall	ave,rd,way	91901:c-o;91977:u;92020:1-k;92054:b,e;92082:5c-5d
+marshall	ave,rd,way|ns	91901:c-o;91977:u;92020:1-k;92054:b,e;92082:5c-5d
 marsolan	ave	92075:6-7
 marson	st	92058:h
 marsopa	dr	92081:7
@@ -12022,7 +12022,7 @@ mcclintock	st	92105:17;92116:18
 mccloud river	rd	91913:j-k
 mccloy	way	92124:w
 mcclure	st	92021:7
-mccormick	rd,ln,st	92082:0,k,9e,dm;92672:1
+mccormick	rd,ln,st|e	92082:0,k,9e,dm;92672:1
 mcdonald	rd,ln	92025:6;92028:7-g
 mcdonald meadows		92028:b
 mcdonough	ln	92106:k-l
@@ -12076,7 +12076,7 @@ meadow terrace	dr	92071:32-33
 meadow view	rd,dr	92020:35;92058:y
 meadow vista	way,pl	92024:2;92026:k
 meadow wood	pl	92024:c
-meadowbrook	dr,ln,pl	91913:8;92027:p-q;92056:1b-1d;92064:3e-3f;92114:1-7,24
+meadowbrook	dr,ln,pl|s	91913:8;92027:p-q;92056:1b-1d;92064:3e-3f;92114:1-7,24
 meadowbrush	cir	92130:1r-1s
 meadowdale	ln	92131:3k
 meadowgate	st	92111:11
@@ -12147,7 +12147,7 @@ melody	ln,rd	91935:3u,3w;91942:1h,1y-20;92019:d-i;92036:0-1,9p-a0;92054:0
 melojo	ln	92124:2u
 melora	ct	91935:3q
 melotte	st	92119:1z-26
-melrose	dr,ave,ln	91910:6-8;91911:8-h;91950:0,8-r;92009:w,1r-1w;92010:v,1w;92021:29-2d,3h;92024:1-3;92056:d-f;92057:d;92078:g-h;92081:1-h,j-q;92083:1-e,h-j;92114:7
+melrose	dr,ave,ln|sn	91910:6-8;91911:8-h;91950:0,8-r;92009:w,1r-1w;92010:v,1w;92021:29-2d,3h;92024:1-3;92056:d-f;92057:d;92078:g-h;92081:1-h,j-q;92083:1-e,h-j;92114:7
 melrose ranch	rd	92027:6q-6t
 melru	ln	92026:o
 melton	ct	92131:32-33
@@ -12192,7 +12192,7 @@ mercato		92009:y
 merced	dr,pl	91935:q;92056:10
 merced lake	ave	92119:1q
 merced river	rd	91913:9-a
-mercedes	rd	92028:1-3
+mercedes	rd|s	92028:1-3
 mercer	st,ln,ct	92122:u-z,1p-1u
 mercia		91902:u
 mercurio	st	92130:19-1a
@@ -12230,7 +12230,7 @@ mertensia	st	92056:1f
 merton	ave,ct	92111:r-s,1z
 merwell	st	92122:1u
 merwin	dr	92008:n
-mesa	dr,rd,way	91910:8-9;91941:1e-1f,2m;91950:0-1;92037:3-4;92054:m-10;92056:z-13,18,1b,1g;92057:10-12,1q;92061:4f,4h-4j,4l,4q,4t-4x;92071:29-2f;92173:2-3
+mesa	dr,rd,way|ns	91910:8-9;91941:1e-1f,2m;91950:0-1;92037:3-4;92054:m-10;92056:z-13,18,1b,1g;92057:10-12,1q;92061:4f,4h-4j,4l,4q,4t-4x;92071:29-2f;92173:2-3
 mesa breeze	way	92058:1-5
 mesa brook	st	92114:8,f-g
 mesa college	dr,cir	92111:20-24;92123:25
@@ -12310,7 +12310,7 @@ midnight star	way	92040:2f,3o
 midori	ct	92075:7-8
 midranch	ln	92040:3h-3i
 midvale	dr	92105:h-m
-midway	dr,st,pl	91901:8-h;92020:b;92027:1-d;92037:3-8;92104:b4;92110:n-12
+midway	dr,st,pl|ns	91901:8-h;92020:b;92027:1-d;92037:3-8;92104:b4;92110:n-12
 midwick	st	92139:1l
 miel		91910:a
 miguel	ave,ln	91902:k-t;92021:41;92024:c;92118:g-h
@@ -12354,7 +12354,7 @@ mill creek	rd	92061:97-98;92130:1j
 mill peak	rd	92120:1j-1k
 mill valley	rd	91913:c-d
 millagra	dr	92028:14
-millan	st,ct	91910:0-3
+millan	st,ct|E	91910:0-3
 millar	ave	92020:1-6
 millar anita	ln	91914:3e;91978:s-t,3e
 millar ranch	rd	91935:o;91978:s-w
@@ -12401,7 +12401,7 @@ miners	trl,ct	91916:6k;92036:e
 minerva	dr	92114:21-22
 ming	ct	92021:36
 minneola	ct,dr,cir	92027:q;92028:1f;92082:37-38
-minnesota	ave	92020:1-3;92028:4-6;92054:3-h
+minnesota	ave|e	92020:1-3;92028:4-6;92054:3-h
 minoa	way	92139:u
 minor	dr	92025:7-8
 minorca	way,cv	92014:q,3x-3y
@@ -12461,8 +12461,8 @@ mirror lake	pl	91913:k
 misaki	way	92028:3
 miss elle	way	91901:e-f
 miss ellie	ln	92040:4d
-mission	rd,ave,blvd	91910:6-7;91911:9-a,c;92003:n-p,17-18,1g,1i-1j,1m,8d,8l;92025:1-b;92026:a;92027:c-o;92028:1-1g;92029:4-8,b-l,2p;92054:0-b,n-v;92057:9,n-t,w,14-1a,1k-1l,1o,8e;92058:d-n,w-14,16;92069:1-h;92070:7g;92071:21;92084:89;92109:8,q-1f;92116:i-1a
-mission bay	dr	92109:8-s,z-1c;92110:n-o
+mission	rd,ave,blvd|esw	91910:6-7;91911:9-a,c;92003:n-p,17-18,1g,1i-1j,1m,8d,8l;92025:1-b;92026:a;92027:c-o;92028:1-1g;92029:4-8,b-l,2p;92054:0-b,n-v;92057:9,n-t,w,14-1a,1k-1l,1o,8e;92058:d-n,w-14,16;92069:1-h;92070:7g;92071:21;92084:89;92109:8,q-1f;92116:i-1a
+mission bay	dr|wen	92109:8-s,z-1c;92110:n-o
 mission bell	ln	91941:1a-1b
 mission bonita	dr	92120:26-28
 mission carmel	cv	92014:o
@@ -12498,7 +12498,7 @@ mission villa	ct	92071:22
 mission village	dr	92108:l-m;92123:l-x
 mission vista	dr	92120:25-29
 mississippi	st	92104:y-17;92116:18-1a
-misson	pkwy	92108:l-o
+misson	pkwy|N	92108:l-o
 missouri	ave,st	92054:2-g;92109:6-m
 missy	ct	92115:1w
 mister b	pl	92082:85
@@ -12523,7 +12523,7 @@ moa	dr	92083:4-5
 moana	dr,pl	92008:n;92106:8-9;92107:a-c
 moana kia	ln	92071:2f
 mobley	st	92123:p-w
-moccasin	ave,pl	92117:w-x,z,1b
+moccasin	ave,pl|w	92117:w-x,z,1b
 mocha	ct	92056:1f
 mocking bird	dr,ln	91941:2m;92123:24-26
 mockingbird	ln,cir	92025:7;92057:1-2;92078:a-b
@@ -12549,7 +12549,7 @@ molino	rd	92071:2u-2v
 molino viejo		92067:4m
 mollendo	blvd	92124:1g
 mollie	st,ln	92071:2q-2r;92110:c
-mollison	ave	92020:1-c;92021:1-i
+mollison	ave|Ns	92020:1-c;92021:1-i
 molly	cir	92054:f
 molly anne	ct	92082:48
 molly woods	ave	91941:2i-2l
@@ -12581,7 +12581,7 @@ monongahela	st	92117:1a-1d
 monroe	ave,st	92008:q-13;92057:1-2;92115:18-1h;92116:c-16,18
 monrovia		92037:i
 monsanto	ct	92129:30
-monserate	ave,ter	91910:7-8;91911:8-e;92028:e-v,10-14
+monserate	ave,ter|s	91910:7-8;91911:8-e;92028:e-v,10-14
 monserate hill	rd,ct,pl	92028:z-14
 monserate nitch	ln	92028:6-9
 monserrat	way	92081:i
@@ -12628,7 +12628,7 @@ monte verde	dr	92024:y;92119:1v-1y
 monte view	ct	92019:39
 monte vista	dr,ave,rd	91910:0;92020:h-i;92037:1y-22;92057:3;92064:3i-3j;92084:a-n
 montebello	st	91910:0-1;92009:y;92129:25-26
-montecito	way,rd	91914:q;92009:1r,1t;92024:b;92028:d,r-s;92057:2-5,1b;92065:5-b,e-t;92103:1-3,6-i,15
+montecito	way,rd|w	91914:q;92009:1r,1t;92024:b;92028:d,r-s;92057:2-5,1b;92065:5-b,e-t;92103:1-3,6-i,15
 montecito glen		92025:3;92130:3q
 montecristo		92127:4b-4d
 montefrio	ct	91910:d;92130:t-13
@@ -12736,11 +12736,11 @@ morehouse	pl,dr	91911:3;92121:1i-1l
 morelia	ct	92075:1
 morella	way	92024:1-2;92056:w
 morelos		92126:29-2d
-morena	blvd,pl	92110:4,6-10,1f;92117:r-18,1a-1b,1d
+morena	blvd,pl|w	92110:4,6-10,1f;92117:r-18,1a-1b,1d
 morena view	dr	91906:8a-8b
 morenci	st	92110:e-f
 morene	st	92064:3l-3n
-moreno	ave,st,way	92040:32-3f,3r;92054:c-g,i-j
+moreno	ave,st,way|sn	92040:32-3f,3r;92054:c-g,i-j
 morera	way	91913:g;92009:s
 moreton glen		92130:3q
 morgan	way,st,rd	92008:m;92020:5-6;92054:f;92083:3
@@ -12784,13 +12784,13 @@ morro hills	rd,pl	92028:1-6,1f
 morro point	dr	91911:6
 morro pt	dr	91911:6
 morrow	way	92103:e
-morse	st,ct	92054:1,3-f;92111:1x
+morse	st,ct|e	92054:1,3-f;92111:1x
 morton	way	92139:t
 morton glen		92025:j
 mosaic	cir,st	91913:i;92057:6-8,2q
 mosaic glen		92029:e
 moselle	st,way	92131:2v-2w,3c
-moss	st	91911:0-7
+moss	st|e	91911:0-7
 moss landing	ave	91913:j-k
 moss tree	ln	92026:2p
 mossberg	ct	92083:c
@@ -12805,7 +12805,7 @@ mound	ave	92120:1i
 moundglen	ln	91977:q
 moundtop	ln	91977:q
 moundview	st,pl	91977:q-r,2r
-mountain	rd,dr,ln	92003:8r-8s;92040:3m-3n;92064:3y-40;92065:m
+mountain	rd,dr,ln|s	92003:8r-8s;92040:3m-3n;92064:3y-40;92065:m
 mountain ash	ave	91914:9-a
 mountain bluebird	ct	92040:35
 mountain circle	dr	92036:9o-a7
@@ -12826,7 +12826,7 @@ mountain rim	dr	92028:4
 mountain shadow	ln,dr	92040:2k;92065:4k
 mountain top	ct,dr	92021:b;92120:1v
 mountain valley	pl,ln	92029:i-j;92040:4b-4c
-mountain view	dr,rd,ct	91901:1;91902:12;91910:1-2;91911:d;91916:21,2o-2p;92003:8y-94;92008:o-p;92021:1-k;92027:k-u;92029:t;92036:6-7;92040:2v;92054:e-h;92064:3x;92065:6y;92083:6;92116:v-1e
+mountain view	dr,rd,ct|enw	91901:1;91902:12;91910:1-2;91911:d;91916:21,2o-2p;92003:8y-94;92008:o-p;92021:1-k;92027:k-u;92029:t;92036:6-7;92040:2v;92054:e-h;92064:3x;92065:6y;92083:6;92116:v-1e
 mountain vista	dr,way	92024:d-m;92054:k
 mountainbrook	rd	92070:1b-1e
 mountainside	dr	92064:3q-3r
@@ -12944,7 +12944,7 @@ muira	ln	92019:k
 muirfield	way,dr	92037:p;92058:8;92067:26;92069:2
 muirfield glen		92026:h
 muirfields	dr	92009:p
-muirlands	dr	92037:8-e,1r-1v
+muirlands	dr|w	92037:8-e,1r-1v
 muirlands vista	way	92037:7-d
 muirwood	dr	92057:7-8
 mulberry	dr,st,ln	91914:r;92058:11-13;92069:3-k;92114:1t-1v
@@ -13002,7 +13002,7 @@ my	way	92154:7
 my last	pl	92019:6
 mycenae	way	92056:1e
 mycorte	dr	92026:7
-myers	st,rd	92054:1-b,d,g-k;92059:6,a,1q,3c,9t,a2
+myers	st,rd|Sn	92054:1-b,d,g-k;92059:6,a,1q,3c,9t,a2
 myers country	ln	92082:7u,7y
 mykonos	ln	92130:11-12
 mynah	pl	92083:5
@@ -13051,8 +13051,8 @@ nantucket park	way	92130:1b,36-37
 naomi	dr	92083:a
 napa	st,ave,ct	91911:b-c,e;92056:10;92110:1h-1i
 napier	st	92110:15-19
-naple	st	91911:6
-naples	st,pl,ct	91911:0-7;92010:r;92057:6;92110:1c-1f
+naple	st|E	91911:6
+naples	st,pl,ct|ew	91911:0-7;92010:r;92057:6;92110:1c-1f
 napoli	st	92028:h;92056:d;92128:3d
 naranca	ave	92019:g-j;92021:9-e
 naranja	st	92010:p;92019:3b-3c;92025:i;92065:b-c;92114:1f-1h
@@ -13062,7 +13062,7 @@ narcisos		92024:f
 narcissa	ct	92026:7p
 narcissus	dr	92106:q
 nardito	ln	92075:6
-nardo	ave,rd	92024:7-b;92075:1-8
+nardo	ave,rd|Sn	92024:7-b;92075:1-8
 narisco		91910:a
 narragansett	ave,ct	92107:i,y-1f
 narwhal	st	92154:7-8
@@ -13142,7 +13142,7 @@ nettle	pl	92028:z-10
 nettle creek	way,ct	91915:e,s
 nettleton	rd,ct	92083:1,3-4
 neva	ave	92123:2b-2e
-nevada	st,ave	92054:1-d,g-l;92084:1-3
+nevada	st,ave|sn	92054:1-d,g-l;92084:1-3
 nevada glen		92029:m
 neville	cir	92058:3
 nevin	st	92154:b
@@ -13242,7 +13242,7 @@ nivel	ct	92128:3c-3e
 nixie	way	92147:96
 nixon	cir,pl	91910:2;92057:1
 noah	way	92117:1g-1j
-noakes	st,rd	91941:2x-2z;92019:1-3
+noakes	st,rd|we	91941:2x-2z;92019:1-3
 nob	ave,cir	92014:1-2,4,6-7,3r-3v;92084:7
 nob hill	dr	92008:m;92026:f
 nobel	dr,ct	92024:5;92037:w-y;92122:y,10-1l
@@ -13252,7 +13252,7 @@ nobleza		92128:39,4i-4j
 noche tapatia		92067:21
 nocturne	ct	91911:3
 noden	st	92020:2
-noeline	ave,pl,way	91977:2b,2e-2h;92114:1,2b-2d
+noeline	ave,pl,way|s	91977:2b,2e-2h;92114:1,2b-2d
 noell	st	92110:i-j,y-10
 nogal	st	92102:2,1a-1d
 nogales	dr,rd	91911:8;92014:3r-3t;92059:au
@@ -13361,7 +13361,7 @@ nugget	ct	92040:33,3e
 numbers	ave	92054:z
 nutby	ln	92026:2p-2r
 nute	way	92117:u
-nutmeg	st,way,pl	92011:1y;92026:c,i-n;92029:2p;92057:12;92101:b-c;92103:1-5,8,q;92104:r-t,v-y;92105:1b,1g-1h
+nutmeg	st,way,pl|nw	92011:1y;92026:c,i-n;92029:2p;92057:12;92101:b-c;92103:1-5,8,q;92104:r-t,v-y;92105:1b,1g-1h
 nye	st	92111:o-s
 nyemii	pass	92082:g,47,4f,4h-4j
 nyemii pass	rd	92082:4g-4i
@@ -13376,7 +13376,7 @@ oak crest	rd	92028:19-1b
 oak fern	ct	92131:33
 oak forest	pl	92027:x
 oak glade	dr,pl	92028:5-7,i
-oak glen	rd,ln,dr	92025:1;92081:k;92082:3r-3x,8m-8v;92117:y-z
+oak glen	rd,ln,dr|w	92025:1;92081:k;92082:3r-3x,8m-8v;92117:y-z
 oak glenn	ct	91945:1y
 oak grove	dr,truck trl,rd	91916:2k-2v;92036:u-x;92065:4w-4y;92066:7j;92086:6u-7h,aa,ae
 oak haven	rd	91901:i
@@ -13384,7 +13384,7 @@ oak heights	rd	92036:9-c
 oak hill	dr,ln	91915:a;92027:c-n,r-t;92070:r-s
 oak holler		92082:31-34
 oak hollow	rd	92065:4s,4u-4w,4y;92082:3b
-oak island	ct,ln	92028:15
+oak island	ln,ct	92028:15
 oak knoll	rd,dr,ct	91914:p;92064:3e-3m;92082:42;92084:c-d
 oak lake	ln	92036:4y
 oak land	rd	92036:c-g
@@ -13461,7 +13461,7 @@ ocana	pl	92124:1b-1c
 ocaso	dr,way	92056:15;92128:3i
 occidental	st	92122:v-x
 ocean	blvd,st,ln	91932:6-a;92008:n-w;92014:9,d-e;92037:5,28-29;92075:1-3;92109:15-1a,1c-1d;92118:0-a
-ocean air	dr	92130:30-36
+ocean air	dr|Ew	92130:30-36
 ocean bluff	way,ave	92024:5;92130:13
 ocean breeze	way,st,ct	91914:5;91935:x;92078:c;92109:1g
 ocean cove	dr	92007:o-p
@@ -13483,7 +13483,7 @@ oceana		92057:10
 oceancrest	dr	92056:10
 oceanic	dr,way	92024:a-b;92056:11-13
 oceano		92056:f-g
-oceanside	blvd	92054:0-d,g-u,y-z,1c-1e;92056:v-1e
+oceanside	blvd|s	92054:0-d,g-u,y-z,1c-1e;92056:v-1e
 oceanview	dr,rd,ct	92011:1i,1s-1u;92021:o;92056:k-m;92084:1-7
 oceanview ridge	ln	92121:1m-1n
 ocelot	ave	91911:b
@@ -13519,7 +13519,7 @@ ogunquit	ave	92064:3q
 ohana	way,ln	92040:33;92084:v
 ohara	ct	92114:e
 ohearn	rd	92028:1-2
-ohio	st,ave,pl	91942:1x,22-23;92025:7-b;92027:c;92104:13-17;92116:18-1a
+ohio	st,ave,pl|e	91942:1x,22-23;92025:7-b;92027:c;92104:13-17;92116:18-1a
 ohm	ct	92122:1q
 ojeda	rd	92084:g-h
 okeefe	st	92173:u-x
@@ -13529,8 +13529,8 @@ ola	ct	91910:17
 olamar	way	92139:g-i
 olas		92009:1y
 old	rd	92082:3s-3t
-old hill	rd	92028:1-2
-old julian	hwy	92065:0-2,4,7,9,52-58,6y-70,74,76;92070:7-9
+old hill	rd|N	92028:1-2
+old julian	hwy|ew	92065:0-2,4,7,9,52-58,6y-70,74,76;92070:7-9
 old mill	rd	91906:b-c;92024:h;92084:l-m
 old mine	rd	91905:0;92066:7p-7s
 old stage	rd	92028:7-f
@@ -13547,7 +13547,7 @@ olinda	st	92027:6-7;92127:2x
 oliphant	st	92106:u-x,z-10
 olite	ct	92037:k
 oliva	rd	92009:26-27;92128:3f-3g
-olive	ave,st,ln	91902:20-21;91910:1;91911:f;91941:15-17;91942:18-1a,23;91945:r-10;91950:8-b,w;91977:w,2g-2k;92008:2-3;92021:0;92028:4-5,7-c;92029:2p;92056:g-h,14,18;92058:d-e;92065:7-m;92069:1-6;92071:2f-2g;92082:81;92083:1-h;92101:c;92103:3-5,8-b;92104:u-v,y;92105:17-1b,1f,1i;92118:7-b;92139:c-j;92173:1
+olive	ave,st,ln|w	91902:20-21;91910:1;91911:f;91941:15-17;91942:18-1a,23;91945:r-10;91950:8-b,w;91977:w,2g-2k;92008:2-3;92021:0;92028:4-5,7-c;92029:2p;92056:g-h,14,18;92058:d-e;92065:7-m;92069:1-6;92071:2f-2g;92082:81;92083:1-h;92101:c;92103:3-5,8-b;92104:u-v,y;92105:17-1b,1f,1i;92118:7-b;92139:c-j;92173:1
 olive crest	dr,way	92024:9-a;92064:3v
 olive green	st	91913:i
 olive grove	dr,pl	92064:3o-3p,3u
@@ -13581,7 +13581,7 @@ olode	ln	92009:n
 olson	dr	92121:2p-2r
 olvera	ave,rd	91977:2y;92114:1f-1l
 olvida	dr	92078:2
-olympia	dr,st,ct	91911:0-2;92010:q-s
+olympia	dr,st,ct|e	91911:0-2;92010:q-s
 olympia fields	row	92128:35
 olympic	pkwy,way,st	91911:4-7;91913:c,j-k;91915:j-l,s;92058:5-7;92115:14-16,1l
 olympic vista	rd	91915:q
@@ -13598,7 +13598,7 @@ onalaska	ave	92123:2b-2e
 onate	ave	92117:1c
 once		92065:a
 onda	pl	92009:1t
-oneida	st,pl,way	91911:0-3;92103:9,11
+oneida	st,pl,way|E	91911:0-3;92103:9,11
 oneonta	ave	91932:4-8,a-c
 onley	dr	92083:6
 onondaga	ave	92117:18-19
@@ -13625,7 +13625,7 @@ ora avo	dr,ter,ln	92084:5-v
 ora belle	ln	92021:2b
 oralane	dr	92020:36-37
 oranado	ln	92014:0-g
-orange	ave,st,ln	91911:0-5,7;91935:v;91942:28-29;91945:s-t;91950:d-j,o,v-x;92020:1-8,b-f;92025:1-g;92028:2-4,7-a;92029:l-n,2q;92057:12;92065:c-m;92082:7t-7u;92083:1;92084:1,3;92104:w-10;92105:11-17;92115:18-1i;92118:1-g
+orange	ave,st,ln|sen	91911:0-5,7;91935:v;91942:28-29;91945:s-t;91950:d-j,o,v-x;92020:1-8,b-f;92025:1-g;92028:2-4,7-a;92029:l-n,2q;92057:12;92065:c-m;92082:7t-7u;92083:1;92084:1,3;92104:w-10;92105:11-17;92115:18-1i;92118:1-g
 orange blossom	way,ct,ln	92024:g-h;92026:b;92064:3q-3r;92082:8s;92130:3p
 orange crest	dr,ct	92040:2n,3d
 orange grove	rd,pl,ln	92021:d;92027:m;92084:4-5
@@ -13673,8 +13673,8 @@ oriskany	rd	92139:i-j,1q
 orizaba	st	92103:k
 orkney	ln	92007:c
 orla	st	92069:8
-orlando	st,ct,dr	91911:0-2;91945:c;92021:1-4;92069:c-d
-orleans	ave	92027:1-5;92110:u-v
+orlando	st,ct,dr|e	91911:0-2;91945:c;92021:1-4;92069:c-d
+orleans	ave|s	92027:1-5;92110:u-v
 orleavo	dr	92084:9-a
 orleck	st,pl,ct	92124:1c-1d,2t-2w
 orma	dr	92106:9
@@ -13756,7 +13756,7 @@ overhill	dr,pl	92065:50;92084:u
 overlake	ave	92120:1m-1o
 overland	ave,rd,trl	91901:s-t,y;91902:5;92024:4;92028:s-v;92064:3s;92123:1a-1k
 overland pass	rd	92064:3s
-overlook	dr,st,ln	91914:6;92019:8;92027:6-7;92057:1c-1e;92078:8;92115:16-17
+overlook	dr,st,ln|ew	91914:6;92019:8;92027:6-7;92057:1c-1e;92078:8;92115:16-17
 overpark	rd	92130:y-10
 overton	ave	92123:2j-2k
 overview	rd	92064:4f
@@ -13770,7 +13770,7 @@ owl	ct	92129:2m
 owl glen		92029:d
 owlinguish	rd	92059:32,3b-3d
 oxbow	ln,cir	92024:1
-oxford	st,ave,ct	91911:0-6,b;91942:17;92007:h-16,6f;92010:10;92056:12;92081:h-j
+oxford	st,ave,ct|e	91911:0-6,b;91942:17;92007:h-16,6f;92010:10;92056:12;92081:h-j
 oxford hill		92127:4g
 ozark	rd	92056:e
 ozland	ave	92082:4f
@@ -13784,7 +13784,7 @@ pacemont	ln	92126:33-34
 pacer	ln	92064:3p
 pacesetter	st	92057:5
 pacheco		92111:1x-1y
-pacific	st,hwy,ave	91945:20-25;92008:1-2;92014:c;92054:0-k;92069:1-4;92075:1-5;92078:0-5;92101:5-6,8-11;92110:5-7,d,n-o,12-1f;92130:3l
+pacific	st,hwy,ave|sn	91945:20-25;92008:1-2;92014:c;92054:0-k;92069:1-4;92075:1-5;92078:0-5;92101:5-6,8-11;92110:5-7,d,n-o,12-1f;92130:3l
 pacific beach	dr	92109:7-m
 pacific canyon	way	92121:2z-30
 pacific center	blvd,ct	92121:1l-1n,2t-2w
@@ -13879,16 +13879,16 @@ palero	rd	92009:1p;92128:3g-3h
 palette	ct	92057:7
 palimo	dr	92026:8o
 palin	st	92113:1d-1e;92114:1f
-palisades	dr,rd,ct	92008:i-1a;92064:3k,3x-3y;92116:15,1h
+palisades	dr,rd,ct|e	92008:i-1a;92064:3k,3x-3y;92116:15,1h
 palito	ct	92127:36-37
 palizada		92067:3z;92091:3z
 pallette	st	92020:2
 pallon	way,ct	92124:15,31-32
 pallux	way	92126:2b-2c
 pallux star	ct	91935:4a
-palm	ave,st,dr	91902:11-15,44;91911:1-4,g;91932:0-d;91941:16-1b;91942:1b-1d;91945:r,25-2d;91950:0-l;91977:2d;92008:7-a;92020:1-3,7-b;92025:8;92029:2p;92054:1;92069:3-4;92084:2-5;92101:d-e;92103:1-2,4-6,9-c,t;92104:s-y;92105:1b,1f-1g;92118:1-5;92154:7,d-j,m-1h,1j
+palm	ave,st,dr|w	91902:11-15,44;91911:1-4,g;91932:0-d;91941:16-1b;91942:1b-1d;91945:r,25-2d;91950:0-l;91977:2d;92008:7-a;92020:1-3,7-b;92025:8;92029:2p;92054:1;92069:3-4;92084:2-5;92101:d-e;92103:1-2,4-6,9-c,t;92104:s-y;92105:1b,1f-1g;92118:1-5;92154:7,d-j,m-1h,1j
 palm beach	st,ln	91915:e;92129:2o
-palm canyon	dr	92004:2-g,i,k-o;92037:q;92083:2-3
+palm canyon	dr|s	92004:2-g,i,k-o;92037:q;92083:2-3
 palm crest	ter	92078:v
 palm glen	dr	92071:2t-2v
 palm hill	dr	92084:u
@@ -13924,7 +13924,7 @@ palo verde lago		91901:11-14
 palo vista	rd	92028:n-p
 paloma	ct,way	91905:g;92009:w;92019:38;92021:3;92024:5-6;92026:f
 paloma bay	ct	92057:3
-palomar	st,dr,ave	91911:0-9;91913:9,c-j;92020:6-8;92027:b-d;92028:10-19;92037:2-6;92069:3-g;92084:b-e
+palomar	st,dr,ave|e	91911:0-9;91913:9,c-j;92020:6-8;92027:b-d;92028:10-19;92037:2-6;92069:3-g;92084:b-e
 palomar airport	rd	92008:1-6,9-c,j;92009:q-r,v-19,1c-1d;92010:v-1e,1k-1o;92011:1-u,1a-1c,1e-1o,1v-1w
 palomar mountain view	rd	92065:5s
 palomar mtn	rd	92060:8t-8u,93-98;92061:8t-93
@@ -13932,7 +13932,7 @@ palomar oaks	way,ct	92008:i-j;92011:j-k,1r
 palomar point	way	92008:j
 palomar vista	dr,rd	92056:f;92060:y;92082:8f-96
 palomarcos	ave	92069:e-g
-palomares	rd,ct	92028:c-i
+palomares	ct,rd	92028:c-i
 palomino	rd,cir,dr	92025:g;92028:2-c;92037:q-s;92057:h;92069:7-8
 palomino mesa	rd,way,ct	92127:46-49,4i
 palomino ridge	dr	92021:2o;92040:2i-2n
@@ -14000,7 +14000,7 @@ para siempre	vis	92065:5l
 paracho		92128:37-38
 paradise	st,dr,rd	91950:8-b,k,10-11;92009:q-r;92026:h-j;92064:3w;92114:e-f,i-m
 paradise cove	way	92058:7
-paradise creek	ln,rd	92082:0-1,a-c,g,k,2s,92,dn,f0,pk
+paradise creek	ln,rd|e	92082:0-1,a-c,g,k,2s,92,dn,f0,pk
 paradise crest view	way	92114:1u
 paradise hills	rd	92114:e-l
 paradise knoll	ct	91950:9
@@ -14009,7 +14009,7 @@ paradise mesa	rd	92114:h
 paradise mountain	rd,ln	92082:4f-4n,4s-5f,5h,7g-7i
 paradise mtn	rd	92082:4n-4p,4r
 paradise park	dr	92040:2h-2j
-paradise ridge	way,rd,ct	91915:d,s;92114:1s-1t
+paradise ridge	way,rd,ct|ns	91915:d,s;92114:1s-1t
 paradise trail	rd	91915:b-c
 paradise valley	rd	91950:10;91977:29-2d;92086:1s,7c-7g;92114:1o-23;92139:10,1o-28
 paradise view	dr	92083:4
@@ -14019,15 +14019,15 @@ paradox	ln	92021:2
 paragon mesa	rd	92064:4b-4i
 paraiso	ave,rd	91914:3;91950:e;91977:3-g,k-o;92028:10
 parakeet	pl	92083:b
-paramount	st,ave,dr	92027:0;92123:1a-1e
+paramount	ave,st,dr	92027:0;92123:1a-1e
 parc		91913:6;92131:3i
 parcell	rd	92060:8v;92061:2,8v
-pardee	st,pl	92102:1-2;92113:0-4,z
+pardee	st,pl|s	92102:1-2;92113:0-4,z
 parianos	dr	91911:c
 paris	way	92139:1v-1w
 parish	rd,ln	92014:3;92128:3h-3i
 pariva	dr	92007:i-j
-park	dr,blvd,ave	91901:1a-1b;91910:2-6;91911:8,d-e;91916:2l;91941:2c-2d;92008:11-1d;92020:1-8;92021:1-2,5-8,m-o;92024:5;92025:2-3,6-7;92026:76;92029:8-a;92036:11-12;92037:c-f;92071:2v-2x;92078:3;92081:n-t,v-w;92083:r-s;92084:2-3;92101:1-3,6,a-f,l;92103:f-k,o-17;92104:s-w;92116:15,18-1b;92118:a;92173:1-3
+park	dr,blvd,ave|enw	91901:1a-1b;91910:2-6;91911:8,d-e;91916:2l;91941:2c-2d;92008:11-1d;92020:1-8;92021:1-2,5-8,m-o;92024:5;92025:2-3,6-7;92026:76;92029:8-a;92036:11-12;92037:c-f;92071:2v-2x;92078:3;92081:n-t,v-w;92083:r-s;92084:2-3;92101:1-3,6,a-f,l;92103:f-k,o-17;92104:s-w;92116:15,18-1b;92118:a;92173:1-3
 park center	dr	92071:6,2r;92081:9-d
 park crest	ln,way,dr	92007:j;92124:1g,2q-2r
 park dale	ln	92024:j-l
@@ -14052,7 +14052,7 @@ park west	ave,ln	92117:y,1e-1f
 parkbrook	st,way,pl	91977:2-9;92114:1-2,2b-2e
 parkcreek	ct	92114:1-2
 parkdale	ave,ct,cv	92067:i;92126:24-25,2q-32
-parker	st,pl,rd	92054:7;92057:6,1e-1g;92058:5-7;92065:g;92084:a;92109:c
+parker	st,pl,rd|e	92054:7;92057:6,1e-1g;92058:5-7;92065:g;92084:a;92109:c
 parker mountain	rd	91913:j-k
 parkett	ln	92020:1-3
 parkhurst	sq	92130:37-38
@@ -14089,7 +14089,7 @@ parus	pt	92129:2l
 parvenu	ln	92028:f-g
 parvo	ct	92128:51
 pasada		92107:m-n
-pasadena	ave,ct	91915:m;91941:27-2b;92028:1-2,4
+pasadena	ave,ct|ns	91915:m;91941:27-2b;92028:1-2,4
 pasadero	dr	92029:b;92128:55-57
 pasall	rd	92061:0-1
 pasar		92126:2q-2r
@@ -14206,8 +14206,8 @@ peachtree	rd,cir,ln	91915:m;92011:1w-1x;92064:3x;92078:3-4
 peachwood	dr,ct	92024:d-e;92064:3i
 peacock	blvd,dr	92056:d-j;92123:25
 peacock valley	rd	91915:n
-peak	rd,way,ct	91941:19;92036:4a-4h,9y-a1
-peak vista	dr	92021:2e,3o;92040:2e-2f,3o
+peak	rd,way,ct|N	91941:19;92036:4a-4h,9y-a1
+peak vista	dr|N	92021:2e,3o;92040:2e-2f,3o
 pear	st	92021:9
 pear blossom	dr,cir,pl	92026:4;92057:8-z
 pear tree	ln,dr,rd	92011:1w-1x;92026:4;92057:8
@@ -14291,7 +14291,7 @@ pennacook	ct	92127:4x
 pennant	way	92122:t-u
 pennington	ln	92139:p-q
 penninsular	dr	92010:14-15
-pennsylvania	ave,ln	91942:1h-1j;92020:2;92025:1-4,6-b;92027:c-d;92103:1-8,a-e,g,3o
+pennsylvania	ave,ln|ew	91942:1h-1j;92020:2;92025:1-4,6-b;92027:c-d;92103:1-8,a-e,g,3o
 penny	ln,pl	92115:1h;92127:4g-4i
 pennyroyal	way	92057:3
 pennywood	rd	92071:2k-2m
@@ -14379,7 +14379,7 @@ peters	dr,way	92083:3;92117:u
 peters stone	ct	92127:4c
 peterson	st	92672:1
 petirrojo	ct	92124:38-39
-petit	st,ct	92111:1w-1y
+petit	st,ct|w	92111:1w-1y
 petite	ln	92040:2n-2p
 petra	dr,way,pl	91901:b;92104:h-j,y
 petree	st	92020:9-f
@@ -14430,7 +14430,7 @@ pickford	rd	92131:39-3a
 pickwick	st	92102:x-y
 picnic	ct	91915:n
 picnic view	ln	92056:0-3
-pico	ave,st,rd	91911:0;92026:2-3,8;92028:1-6;92069:1-3;92084:y-15;92109:p-q,1a-1c
+pico	ave,st,rd|sn	91911:0;92026:2-3,8;92028:1-6;92069:1-3;92084:y-15;92109:p-q,1a-1c
 pico de la loma		92029:3
 picrus	st	92129:3e-3i
 pictor	ln	92019:2-3
@@ -14442,7 +14442,7 @@ piedras oro calle		92024:7
 piel	pl	91977:2j
 pienza	pl	91915:m;92127:2n
 pier view	way	92054:0-9
-pierce	st,ct,pl	92019:k;92020:1-7;92057:1d
+pierce	st,ct,pl|ns	92019:k;92020:1-7;92057:1d
 pierino	dr	92114:k
 pierre	way	92021:b-c
 pietro		91915:d
@@ -14470,7 +14470,7 @@ pinar	pl	92014:l
 pinata	dr	92128:4n-4o
 pincushion	ln	92036:3-4
 pindar	way	92056:15
-pine	st,ave,blvd	91906:o;91911:3;91942:1c-1e,2b;91962:22-29;91978:v;92008:1-3,5-e;92020:a-d;92021:0,3y;92025:1-e;92054:1-2;92065:2-3,5-8,a-l;92103:l-o;92118:0,a-b
+pine	st,ave,blvd|s	91906:o;91911:3;91942:1c-1e,2b;91962:22-29;91978:v;92008:1-3,5-e;92020:a-d;92021:0,3y;92025:1-e;92054:1-2;92065:2-3,5-8,a-l;92103:l-o;92118:0,a-b
 pine blossom	rd	92021:2o
 pine bluff	ln	92139:g-h
 pine cone	dr	92036:7-8;92070:7-8
@@ -14632,7 +14632,7 @@ playa veracruz		92124:2z-32
 player	dr	92119:21
 players	dr	92057:b-c
 playmor	ter	92122:27
-plaza	blvd,dr,st	91910:7;91950:0-j,l-y,13-15;92056:z-14;92075:1-3;92114:d,1p-1w;92115:1j;92123:1e,2f
+plaza	blvd,dr,st|ew	91910:7;91950:0-j,l-y,13-15;92056:z-14;92075:1-3;92114:d,1p-1w;92115:1j;92123:1e,2f
 plaza bonita	rd	91950:t-13
 plaza centro		92122:2g
 plaza crest ridge	rd	92114:g-h
@@ -14702,7 +14702,7 @@ poinsett	rd	92131:32
 poinsettia	ave,dr,ln	91910:1;91911:5;92009:7-9,s;92011:5-9,d;92064:3s;92069:a-c,e;92078:7-9,c;92081:4-e;92083:1-3,p;92106:m-u;92107:l
 poinsettia park	ct	92024:6-7
 poinstteia	ln	92011:d
-point	dr,st,ct	91902:h;91911:f;91942:20-21;92008:a,i;92106:9;92130:2z
+point	dr,st,ct|ws	91902:h;91911:f;91942:20-21;92008:a,i;92106:9;92130:2z
 point alto	st	91941:1c
 point arena	ct	91911:5
 point arguello	dr	91911:g
@@ -14718,7 +14718,7 @@ point fermine	ct	91911:6
 point hueneme	ct	91911:f
 point la jolla	ct,dr	91911:f
 point lobas	cir	92054:5-8;92058:5-8
-point loma	blvd,ave,pl	91911:g;92057:1c;92106:e,12-14;92107:15-1f;92110:13-16
+point loma	blvd,ave,pl|W	91911:g;92057:1c;92106:e,12-14;92107:15-1f;92110:13-16
 point malaga	pl	92057:1b
 point medanas	ct	91911:6
 point mugu	ct	91911:g
@@ -14730,7 +14730,7 @@ point sur	ct	91911:g
 point vicente	ct	91911:6
 point view	ct	91941:17
 point windemere	pl	92057:3
-pointe	pkwy,ave	91977:r-v;91978:j-o;92008:h-1a
+pointe	pkwy,ave|e	91977:r-v;91978:j-o;92008:h-1a
 pointe del mar	way	92014:3k-3o
 pointe mountaintop	cir	91978:2x-2y
 pointed oak	ln	92131:2z-30
@@ -14824,7 +14824,7 @@ porte de merano		92122:15-16
 porte de palmas		92122:14-16
 porte la paz		92122:14
 porteno	ct	92078:a
-porter	rd,st,ln	91941:16-2h;92028:3-8;92036:i;92106:n-t;92114:6
+porter	rd,st,ln|we	91941:16-2h;92028:3-8;92036:i;92106:n-t;92114:6
 porter creek	rd	92130:1j
 porter hill	rd,ter	91942:1d-1e,2c-2d
 porterfield	pl	92019:h
@@ -14938,7 +14938,7 @@ prieto	rd	92028:9-a
 prima vera		92056:f
 primavera	way,ln	91910:b;92009:24-25;92014:4-7,f;92037:2g
 primentel	ln	92009:1y
-primera	st	91945:f-j;92173:1-5
+primera	st|w	91945:f-j;92173:1-5
 primero		92056:i
 primero izquierdo		92091:1s-1u
 primrose	dr,ave,ln	91906:86-87;91910:0;91942:h,n,1p-1r;92011:1z;92020:e-h,o;92024:a;92057:4-5;92064:3y;92083:3-4,l-o;92129:1z-21
@@ -14962,7 +14962,7 @@ princess sarit	way	92071:2u
 princess view	dr,way,ct	92120:1i,1w-22
 princeton	ave,dr	91942:20-21;92056:x;92117:z-10
 pringle	st	92103:11-13;92110:y-10
-printwood	way,ct	92117:1b,1k-1s
+printwood	way,ct|w	92117:1b,1k-1s
 priscilla	st	92129:44
 prism		92078:9
 privada		92029:b-c;92091:45
@@ -14982,7 +14982,7 @@ promise	ln	92040:3c
 promontory	st,dr,pl	92010:10;92021:1;92109:f,z-11,14
 promontory ridge	way	92081:f-g
 propico		92126:1x-1y,32
-prospect	ave,st,pl	91911:0-1,3;91941:28;91950:g-t;92028:4-5;92036:c-k;92037:2-c,25-27;92040:2n-2p;92071:2a-31;92081:a-b;92118:2
+prospect	ave,st,pl|e	91911:0-1,3;91941:28;91950:g-t;92028:4-5;92036:c-k;92037:2-c,25-27;92040:2n-2p;92071:2a-31;92081:a-b;92118:2
 prosperity	dr,ln	92069:4;92115:1g-1h
 prospero		92069:c;92130:3g
 protea	dr	92040:2c
@@ -15049,7 +15049,7 @@ pyramid peak	st	91913:d
 pyramid point	way	92058:7
 pyrenees		92130:1e-1f
 pyrus	pl	92011:1s
-q	ave	91950:1-2,4-6,e-f
+q	ave|n	91950:1-2,4-6,e-f
 quadra	ave	92154:s-t
 quail	rd,st,dr	91906:8b-8c;91911:1,3-e;91916:3f;91935:w;92009:1x;92021:3g;92024:1-2;92026:q-w;92057:2;92061:e,4z-54;92065:i,4o-4q;92102:6-b
 quail canyon	rd	92021:2l-34,47-48
@@ -15101,7 +15101,7 @@ quay	ave	91910:4-6;91950:o-v
 quebec	ct,pl	92025:h;92139:1w-1x
 quebrada	cir,ct	92009:u-v,26;92139:o-q
 queen	ave	91941:2x-30
-queen anne	dr,ln	91911:0-1,4;92082:87
+queen anne	dr,ln|e	91911:0-1,4;92082:87
 queen jessica	ln	92071:2y
 queens	way	92084:h-i
 queensbridge	rd	92082:7s-7u
@@ -15142,7 +15142,7 @@ quillan	st	92111:1r-1s
 quilters	dr	92029:s
 quimby	st	92106:u-10
 quinalt	pt	92131:37
-quince	st,ln,pl	91911:3-4;91941:26;92025:1-c,h;92029:2p;92101:e;92103:1-6,9-c;92104:u-v,y-10;92105:12-13,17-1a,1e,1g-1h
+quince	st,ln,pl|snw	91911:3-4;91941:26;92025:1-c,h;92029:2p;92101:e;92103:1-6,9-c;92104:u-v,y-10;92105:12-13,17-1a,1e,1g-1h
 quinceleaguas		92028:av-aw
 quincy	st	92109:17-18,1c-1d
 quincy canyon	rd	92040:c,f
@@ -15153,7 +15153,7 @@ quinta	st	92009:23
 quinta mar		92009:k
 quintain	dr	92004:k
 quintana		92122:1z;92124:37
-quintard	st	91911:0-3
+quintard	st|e	91911:0-3
 quintero		92037:i
 quinto		92056:i
 quinto creek	pl	91913:b
@@ -15162,7 +15162,7 @@ quitasol	st	92009:25
 quito	ct	92124:1b
 quivira	ct,way,rd	92109:d-j,p
 quixote		92154:v-w
-r	ave	91916:3f;91950:0,2-b;92118:8
+r	ave|ns	91916:3f;91950:0,2-b;92118:8
 r tuttle		92071:a-c
 rab	st	91942:1j
 rabbit hill		92028:h-i
@@ -15180,7 +15180,7 @@ radcliffe	dr,ln,ct	92122:12,1p-1x
 radenz	ave,ct	92111:1q,22-23
 radford	st	92056:j;92120:1e
 radiante		92130:3h-3i
-radio	dr,ct	92114:3-9,1l-1m,1o-1w
+radio	dr,ct|s	92114:3-9,1l-1m,1o-1w
 rae	ln,pl,dr	91950:p;91977:q;92058:0
 raecorte	pl	92026:7,g
 raedel	dr,ct	92154:9-a,j
@@ -15192,7 +15192,7 @@ rag doll	ln	92084:u-x
 ragtime	way	92054:h
 ragweed	st,ct	92129:2g,3d-3j
 rail	ct	92173:1n
-railroad	ave,st	91934:a-d;92071:2d-2g
+railroad	ave,st|s	91934:a-d;92071:2d-2g
 rain brook	dr	92028:7,2y
 rain forest	rd	91910:d
 rain patter	ln	91915:g
@@ -15253,7 +15253,7 @@ ramsey	rd,ln	91901:e;92065:i
 ramsgate	dr,way	92071:2o-2p,2z-31
 ramson	way	91915:h
 rana	ct	92009:u
-ranch	rd,dr,st	91901:j,6e-6m;91910:1;91978:u-v;92010:p;92024:d-e;92027:m-o;92057:1i-1j,1l;92078:9;92082:7u-7x
+ranch	rd,dr,st|w	91901:j,6e-6m;91910:1;91978:u-v;92010:p;92024:d-e;92027:m-o;92057:1i-1j,1l;92078:9;92082:7u-7x
 ranch creek	rd,ln	92064:3r;92082:45,8h-8l
 ranch gate	rd	91914:s-t;92021:7-c
 ranch glen		92026:3
@@ -15326,7 +15326,7 @@ rancho del mar	trl	92130:19-1f
 rancho del oro	dr,rd	92056:5-d,i-o;92057:0-8;92064:3v
 rancho del prado	trl	92127:40
 rancho del ray		92025:1-3
-rancho del rey	pkwy	91910:7;92025:1-3
+rancho del rey	pkwy|ns	91910:7;92025:1-3
 rancho del rio		92067:4u-55;92091:4u
 rancho del sol	way	92025:t-v;92065:4y-4z;92130:1r-1u
 rancho del verde	pl	92025:4,u
@@ -15388,7 +15388,7 @@ rancho rose	way	92057:e
 rancho ryan	rd	92028:b-c
 rancho san diego	pkwy	92019:9,t,35-38
 rancho san martin	dr	92065:4x-4y
-rancho santa fe	rd,ct,ave	92009:d-j,m-n,t-u,y-10;92024:1-d,u-x,25;92065:5a;92069:1-2,c,h-i,k-m;92078:1-g,j-m,o;92083:1
+rancho santa fe	rd,ct,ave|s	92009:d-j,m-n,t-u,y-10;92024:1-d,u-x,25;92065:5a;92069:1-2,c,h-i,k-m;92078:1-g,j-m,o;92083:1
 rancho santa fe farms	rd,dr	92067:1t-1u,1x-1y,3u-44;92091:1s,40-46;92130:1a-1w,3r-3t
 rancho santa fe lakes	dr	92067:3w-40
 rancho santa teresa	dr	92065:6u-6y
@@ -15567,9 +15567,9 @@ redgap	ct	92024:l
 redland	dr,pl	92115:1b,1i-1j
 redlander	way	92040:30
 redlands	pl,st	91902:6-7;92083:4-5
-redondo	dr,ct,st	91941:1c;92003:1l-1o;92057:3-6;92069:0-3;92107:h;92109:7-8
+redondo	dr,ct,st|nw	91941:1c;92003:1l-1o;92057:3-6;92069:0-3;92107:h;92109:7-8
 redwing	st,dr,rd	91911:4;92054:x;92058:x;92078:h-j
-redwood	st,ave,dr	92008:1-3;92019:a-c;92020:a;92025:4-i;92029:2p;92037:2l;92058:5,y-z;92069:2-3;92071:2f-2g;92081:k-l;92101:f;92103:1-2,4-7,a-d,v;92104:r-z;92105:12-15,17-1a,1f-1n
+redwood	st,ave,dr|sw	92008:1-3;92019:a-c;92020:a;92025:4-i;92029:2p;92037:2l;92058:5,y-z;92069:2-3;92071:2f-2g;92081:k-l;92101:f;92103:1-2,4-7,a-d,v;92104:r-z;92105:12-15,17-1a,1f-1n
 redwood creek	ln	92126:2c-2d
 reed	ave,rd,ct	91911:1;92027:9,o-y;92109:7-m
 reedley	ter	92130:1b
@@ -15626,7 +15626,7 @@ rendevous	cir	92127:4o-4q
 rendon valley	rd	92065:4m-4n
 rendova	cir	92118:1
 rene	dr,ct	92154:7,13-16
-renette	ave	92020:1-a
+renette	ave|We	92020:1-a
 renex	pl	92117:1b
 renfro	way	92019:8
 renkrib	ave	92119:1u-1y
@@ -15725,7 +15725,7 @@ rico	ct	92009:25;92111:1w;92120:1o-1q
 rideabout	ln,ct	92129:2e-2f,3h
 rider	pl	92130:1i
 riderwood	ter	92071:2z-30
-ridge	rd,dr,trl	91901:1;91977:2q;92010:10-11;92019:9;92024:2;92028:1-a,k;92036:c;92056:x-z;92081:c-x;92108:2b;92130:36
+ridge	rd,dr,trl|sn	91901:1;91977:2q;92010:10-11;92019:9;92024:2;92028:1-a,k;92036:c;92056:x-z;92081:c-x;92108:2b;92130:36
 ridge canyon	rd	92082:3w-3x
 ridge creek	dr,rd	91902:h;92028:u;92082:8c-8e
 ridge haven	way	92057:1
@@ -15762,7 +15762,7 @@ riding high	way	92127:4m
 riding ridge	rd	92130:1c-1d
 riding trail	dr	92029:5y
 ridley	rd	92129:3q-3r
-rienstra	st,ct	91911:0-4
+rienstra	st,ct|E	91911:0-4
 rienzi	pl	92128:4w
 riesling	dr,ct	92131:2y-31,3e
 rife	way	92129:3j-3l
@@ -15774,7 +15774,7 @@ rigsby	dr	92071:2l
 rihely	pl	92024:6-7
 riley	st,pl	92027:2;92110:w-x,11-13,1g-1h,1j-1n
 rill	ct	92010:12-13
-rim	rd,ct,cir	92010:1a;92026:31;92040:2m,3i-3j;92111:d-f
+rim	rd,ct,cir|wn	92010:1a;92026:31;92040:2m,3i-3j;92111:d-f
 rim of the valley		92082:47-4d
 rim rock	cir,rd	92024:w;92056:1b
 rim view	way	92124:1h
@@ -15828,7 +15828,7 @@ rio verde	dr	92065:6u-6x
 rio viento	ct	92057:8
 rio vista	dr,rd,pl	91902:w-x,12;92028:k;92058:4;92127:4j-4m
 rioja		92130:1h
-rios	rd,ave,ct	91911:h-i;92064:3j-3l;92075:1-8;92128:3e-3j
+rios	rd,ave,ct|ns	91911:h-i;92064:3j-3l;92075:1-8;92128:3e-3j
 rios canyon	rd,ln	92021:3x-4f
 riparian	rd	92064:4b-4e
 rippey	st,ct	92020:9-c,n
@@ -15849,7 +15849,7 @@ ritter	pl,ct	92029:m;92131:2r
 ritva	pl	92139:n-p
 riva	ln	92027:g
 rivawill	ct	92127:45
-river	rd,st,dr	91916:2n-2u;92003:8b-8v;92040:2q-2s;92057:1,18-1q,8e-8f;92058:12-13
+river	rd,st,dr|n	91916:2n-2u;92003:8b-8v;92040:2q-2s;92057:1,18-1q,8e-8f;92058:12-13
 river ash	dr	91910:a
 river dance	way,ct	91901:f,t
 river glen	row	92111:0,c-d
@@ -15914,7 +15914,7 @@ robinhood	ln,dr,rd	91941:2y;92037:2e-2g;92084:g-j,11-12
 robinia	ct	92127:4x
 robinridge	way	92071:2i,2l-33
 robins nest	way	92127:4o-4p
-robinson	ave,pl	92103:1-i,10-11;92104:j-k
+robinson	ave,pl|w	92103:1-i,10-11;92104:j-k
 robinson mews		92103:2,10-11
 robinwood	rd,dr	91902:1f-1i;92056:9,1g;92057:8
 robison	blvd	92064:3g-3j,3t
@@ -16039,7 +16039,7 @@ roeblin	ct	92111:1v
 roecrest	dr	92071:2p
 rogan	rd	91910:2
 rogelio		92131:2q
-rogers	rd,ct,st	91977:12-17;92069:f;92106:t-u
+rogers	rd,ct,st|n	91977:12-17;92069:f;92106:t-u
 rogue	rd	92020:5
 rogue isle	ct	92008:h
 rohn	rd	92025:j
@@ -16111,7 +16111,7 @@ rosario	ln	92084:a
 rosarita	dr	91941:14;92010:t
 roscoe	ct	92123:1l
 roscrea	ave	92117:1d-1f
-rose	st,dr,ct	91950:4-5;92003:8g;92011:1y-1z;92027:1-c,f;92028:n-o;92054:1;92056:9-b,1a-1b;92058:9;92064:3v-3w;92069:6;92083:8-a;92115:1b,1p-1q
+rose	st,dr,ct|ns	91950:4-5;92003:8g;92011:1y-1z;92027:1-c,f;92028:n-o;92054:1;92056:9-b,1a-1b;92058:9;92064:3v-3w;92069:6;92083:8-a;92115:1b,1p-1q
 rose arbor	dr	92078:9
 rose corral	row	92130:13
 rose fern	ln	92065:l
@@ -16136,7 +16136,7 @@ rosefield	dr	91942:1w;92115:1v
 roseglen	ct,pl	91977:2m;92027:r
 rosehedge	dr	91942:1d
 rosehill	ct,rd	92025:b,q
-roseland	dr,pl	92037:0,25-27
+roseland	dr,pl|e	92037:0,25-27
 roselawn	ave,st	91950:c-d;92105:10
 roselle	st,ave,ct	92021:5,b-c;92056:z-13;92121:2v-34
 roselle meadows	trl	92130:1o-1p
@@ -16216,7 +16216,7 @@ royal island	way	92154:1c-1d
 royal lytham	row,sq	92128:3d,4c
 royal lytham glen		92026:l
 royal melbourne	sq	92128:3s-3w
-royal oak	dr,pl	92027:n-o;92056:19;92114:1-3,27
+royal oak	dr,pl|sn	92027:n-o;92056:19;92114:1-3,27
 royal park	ln	92021:29
 royal rim	dr	92026:80-81
 royal st james	dr	92019:o-p
@@ -16290,7 +16290,7 @@ runyan	ln	92064:41
 ruocco	dr	92071:2f-2j
 rupertus	dr	92672:1
 rupp	ct	92071:2i
-rush	dr,ave	92078:3,5;92084:2,g-h
+rush	dr,ave|e	92078:3,5;92084:2,g-h
 rush rose	dr	92009:26
 rushden	ave	92117:1c
 rushings	trce	91901:7-8
@@ -16306,7 +16306,7 @@ russet leaf	ln,ct	92019:h;92129:3n-3r
 russett	ct	92078:9
 russett glen		92029:o-q
 russmar	dr	92123:q-s
-rustic	rd,dr	92025:7,a-b;92139:1r
+rustic	rd,dr|ne	92025:7,a-b;92139:1r
 rustic ranch	rd	92065:5k
 rustic villa	rd	92065:5m-5n
 rustico	dr	92009:24
@@ -16329,7 +16329,7 @@ ryder	rd,ct	92071:2o-2p
 rykers ridge	rd	92065:8
 ryone		92128:3a-3c
 rytko	st	92114:6-7
-s	ave	91950:0
+s	ave|N	91950:0
 s 15		92028:1-2
 s 1st	st	92019:1-6
 s juniper	st	92025:1-l
@@ -16377,7 +16377,7 @@ saddle ridge	rd,dr,ct	91915:g;92040:3o
 saddle rock	rd	92040:3d
 saddle sore	trl	92036:6
 saddle summit	rd	92065:4g-4h
-saddleback	rd,st,ln	91914:p-q;92040:2r;92078:6;92082:5u,8i-8n
+saddleback	rd,st,ln|n	91914:p-q;92040:2r;92078:6;92082:5u,8i-8n
 saddleback mountain	rd	92065:4u
 saddlebred	ln	92029:61
 saddlebrook	ln,dr,way	92019:1,i;92064:44-47;92065:7-8
@@ -16513,7 +16513,7 @@ san diego county road s 1		91948:5-7,2n-3j;91962:1w-2a;92036:3p-4j
 san diego mission	rd	92108:2m-31
 san dieguito	rd,dr	92014:e-g,i-m;92024:5-c;92067:14-19,4g-4k,4v;92091:19,4b-4c,4i;92127:4c-4e,4w-4z;92130:3z,4b-4c,4f-4g,4l-4u
 san dimas	ave,ct	91913:b;92057:2-4;92111:1n-1o
-san elijo	ave,st,rd	92007:d-p;92024:d;92067:1d-1e,1h-1r;92078:1-2,b-c,f-h;92091:1c,1e-1r;92106:3-6
+san elijo	ave,st,rd|s	92007:d-p;92024:d;92067:1d-1e,1h-1r;92078:1-2,b-c,f-h;92091:1c,1e-1r;92106:3-6
 san eugenio		92154:h
 san felipe	rd,st,pl	92009:26-27;92036:5x-64;92066:81-82;92086:5x-83;92114:3,27-2d
 san felipe valley	rd	92066:81-82;92086:6g-83
@@ -16530,7 +16530,7 @@ san guadalupe		92154:1m-1n
 san helena	dr	92056:v-w
 san ignacio	ct	91913:h;92075:e;92086:8x-91;92154:6
 san isidro		92154:1n-1o
-san jacinto	dr,cir,pl	91914:6;92028:1b-1g;92058:1;92078:c-g;92114:1-6,1g
+san jacinto	dr,cir,pl|s	91914:6;92028:1b-1g;92058:1;92078:c-g;92114:1-6,1g
 san jacinto glen		92026:b
 san javier	ct	91913:f;92154:6-7
 san joaquin	dr,st,ct	92057:18;92109:p,1c-1e
@@ -16552,7 +16552,7 @@ san luis obispo	pl	92109:7-8
 san luis rey	ave,dr,rd	92054:1-4,v;92057:1-3;92058:5-7,t-v;92082:30-34;92084:e-g;92109:7-8;92118:8,g-h,2g
 san luis rey mission	expy	92057:1b-1l
 san marco		92129:30-32
-san marcos	blvd,ave,pl	91911:1;92069:1-5;92078:6-o;92104:o-q
+san marcos	blvd,ave,pl|W	91911:1;92069:1-5;92078:6-o;92104:o-q
 san margarita		92154:1h
 san marino	dr,pl	91914:6;92014:r;92078:9-d
 san mario	dr	92075:5-7
@@ -16566,7 +16566,7 @@ san moritz		92064:49-4a
 san nicholas		92037:k-l
 san onofre	ter	92114:1h-1k
 san pablo	dr,ave,ct	91914:6;92004:7-8,z;92014:r;92057:12-13;92069:8;92078:8-j;92154:6
-san pasqual	rd,st,trl	91913:g;91945:k,20-22;92025:7-b,x,3o-3s,3v-3z,5l-5w;92027:d-p,3v,5w-5x;92082:16,7o-7q;92113:3,5-8
+san pasqual	rd,st,trl|s	91913:g;91945:k,20-22;92025:7-b,x,3o-3s,3v-3z,5l-5w;92027:d-p,3v,5w-5x;92082:16,7o-7q;92113:3,5-8
 san pasqual valley	rd	92025:d-g,i-j,4x;92027:1-p,3l,3v-4t,4w-4x,59,5x;92065:59-5c,5h-5j
 san patricio	dr	92075:a-b
 san pedro	ave	92111:1p
@@ -16575,7 +16575,7 @@ san pedro point	ct	91911:f
 san placido	ct	92029:4
 san rafael	rd,pl,dr	91914:7;92004:x-10;92054:e-f;92058:d-g;92109:7-8;92154:6
 san ramon	dr	92009:20;92011:20;92057:11-13;92126:2t-2w
-san raphael	driveway	92130:35
+san raphael	driveway|Ew	92130:35
 san remo	dr,way	92014:3w;92056:k;92071:2p;92084:m;92106:4
 san ricardo	ct	92075:b
 san rio		92078:3
@@ -16597,7 +16597,7 @@ san victorio		92154:h
 san vincente	blvd	91977:2v-2w
 san virigilio		92154:1i-1j
 san vitale		91914:w
-san ysidro	blvd,dr	92004:6;92173:0-d
+san ysidro	blvd,dr|we	92004:6;92173:0-d
 sana		92122:18
 sancado	ter	92028:4-6
 sanchez		92124:1l
@@ -16626,7 +16626,7 @@ sanders	ct	92119:1u
 sandhill	rd,ter,ct	92064:3y-40;92130:1g
 sandhurst	way	92026:7w-83
 sandia	pl	92056:b;92124:1j
-sandia creek	dr,ter	92028:y-1a,aj-b9
+sandia creek	dr,ter|ew	92028:y-1a,aj-b9
 sandleford	way	92139:1x
 sandler	ct	91901:4
 sandmark	ave	92123:2g-2h
@@ -16693,7 +16693,7 @@ santa dominga		92075:4
 santa elena	ct	92075:f
 santa elisabeth	ave	91913:d-e
 santa estella		92075:9
-santa fe	ave,dr	92004:3-4;92014:h-k;92024:0-e;92055:2;92057:2;92058:2;92069:q-v;92075:e-f;92083:1-p;92084:1-r;92091:3q;92109:1a-1r,4d;92121:1x,29-2k,2u-32;92126:2u-2w,2z-32;92127:2m-2n
+santa fe	ave,dr|sn	92004:3-4;92014:h-k;92024:0-e;92055:2;92057:2;92058:2;92069:q-v;92075:e-f;92083:1-p;92084:1-r;92091:3q;92109:1a-1r,4d;92121:1x,29-2k,2u-32;92126:2u-2w,2z-32;92127:2m-2n
 santa fe canyon	pl	92129:1x-1y
 santa fe downs	sq	92014:y,43
 santa fe highlands	dr	92065:7-9
@@ -17030,7 +17030,7 @@ seatac	ln	92028:n
 seattle	dr	91941:24;92020:p-q
 seattle slew	way	92057:g
 seaview	ave,way,pl	92008:z-10;92014:h-l;92054:d;92081:5
-seaward	ave,cir	92011:6;92056:z;92173:0-2
+seaward	ave,cir|ew	92011:6;92056:z;92173:0-2
 seawatch	ln	92011:8,1w
 seawater	ln	92011:8,1w
 seawind	way,dr,ln	91950:o-p;92054:j;92126:27,34
@@ -17323,7 +17323,7 @@ shoen	ln	92065:e,42-46
 shookey	rd	91906:d,98
 shooting iron	trl	92036:7
 shooting star	dr,pl,ct	91901:o-p;92173:g,10-11
-shore	dr	91913:8,k-l;92008:1e-1g;92028:b4;92075:1
+shore	dr|ns	91913:8,k-l;92008:1e-1g;92028:b4;92075:1
 shore crest	rd,dr	92011:9-a
 shore view	ln	92024:3-4
 shoreacres	dr	91915:e-f
@@ -17336,7 +17336,7 @@ shoreline	dr,way	92011:1x;92056:17;92122:1z-20
 shoreline bluff	ln	92110:y-z
 shoreline cove	ct	92117:t
 shorepointe	way	92130:16-19,35
-shores	rd	92109:g-h
+shores	rd|S	92109:g-h
 shoreview	pl	91913:l
 shorewood	dr	92114:24-27
 short	st,way,ct	91935:3w;92021:1;92040:2a,3c;92116:17
@@ -17367,14 +17367,14 @@ siegle	dr,ct	91945:j-l
 siembra		92003:15
 siembre	st	91902:z-11
 siempre viva	rd,ct	92154:n-o,1y-28,2c-2t;92173:23-24
-siena	st	91911:8;92037:n-o;92114:1-6
+siena	st|s	91911:8;92037:n-o;92114:1-6
 sienna	st,ct	92056:12;92129:3n
 sienna canyon	dr,ct	92024:h-i,12
 sienna hills	dr	92127:2u
 sienna ridge	dr,pl	92127:2u,4q
 sienne nord		92131:3i
-sierra	way,ave	91901:k;91910:8,b;91911:0-3,5-7;91977:2f;92009:y-z;92020:d-f;92024:l;92025:1;92029:x-z;92061:42-44,47-49,4c;92071:30;92075:1-9;92081:9;92103:16-17
-sierra alta	way	92021:2h-2j
+sierra	way,ave|sn	91901:k;91910:8,b;91911:0-3,5-7;91977:2f;92009:y-z;92020:d-f;92024:l;92025:1;92029:x-z;92061:42-44,47-49,4c;92071:30;92075:1-9;92081:9;92103:16-17
+sierra alta	way|E	92021:2h-2j
 sierra bonita	st	91977:2s;92028:b
 sierra cielo	ln	91935:4v-52
 sierra crest	ct	92131:38
@@ -17438,7 +17438,7 @@ silver saddle	ln,ct	92064:3n-3o,4k
 silver sage	rd	91915:q
 silver shadow	dr	92078:4-5
 silver shoals	pt	92154:7
-silver spring	way,st	92057:17
+silver spring	st,way	92057:17
 silver springs	dr,pl,ln	91915:c-e;92026:a;92028:a
 silver spur	way,rd,ct	92021:4f;92069:4
 silver stallion	dr	92081:a
@@ -17635,7 +17635,7 @@ sloan canyon	rd	91935:b-c
 sloan cyn	trl,rd	91935:b-h
 sloane	st	92103:4
 sloane canyon	rd	91935:u-15;92019:j,m,o,r-t,15-19,5p
-slope	st,ter	91977:j-l;92071:2d,2m
+slope	st,ter|ns	91977:j-l;92071:2d,2m
 slumbering oaks	trl	92036:w,y-11
 smart	ct	92024:1
 smilax	rd	92069:1-3;92078:3-5;92081:3-5;92083:1-2
@@ -17699,7 +17699,7 @@ sol wood		91905:aj-ao
 solace	ct	92024:1
 solaire		91915:s
 solamar	dr	92011:1r-1s
-solana	cir,dr,st	92014:a-b;92029:v-w;92075:6-7;92114:28-2b
+solana	cir,dr,st|we	92014:a-b;92029:v-w;92075:6-7;92114:28-2b
 solana glen	ct	92026:h;92075:6
 solana hills	dr,ct	92075:1-4,6
 solana point	cir	92075:1
@@ -17878,7 +17878,7 @@ spreckels	pl,ln	92127:2c-2d,4d
 sprig	pl	91906:o;92123:q
 spring	st,rd,pl	91941:15-1d,2j;91942:1b-1d;91962:82-8b;91977:12-13,2h;92111:y
 spring brook	ct	92058:w
-spring canyon	rd,way,st	91977:2f;92057:2-3;92131:2v-3b,3e
+spring canyon	rd,st,way	91977:2f;92057:2-3;92131:2v-3b,3e
 spring creek	dr,ln,rd	92057:f;92069:2;92071:2y-2z
 spring flower	dr	92028:l
 spring garden	pl	92102:x
@@ -17915,7 +17915,7 @@ springwood	ln,dr	92024:9;92065:6k
 sprint	way	91935:3v
 sprinter	ln	91902:1k-1l
 spruance	rd	92101:15-17
-spruce	st,rd,ln	91911:1-3,g;91932:5-6;91962:80;92008:m-n;92025:1-b;92029:2p;92058:z;92064:3r;92069:7;92103:1-5,a-d,v;92104:s-t;92105:1g
+spruce	st,rd,ln|sw	91911:1-3,g;91932:5-6;91962:80;92008:m-n;92025:1-b;92029:2p;92058:z;92064:3r;92069:7;92103:1-5,a-d,v;92104:s-t;92105:1g
 spruce grove	ave,pl	92131:2v-2x,3e
 spruce lake	ave	92119:1q
 spruce run	dr	92131:35-3a
@@ -17982,10 +17982,10 @@ stadden	way	92084:1,8
 stadium	st,ct,pl	92108:l;92122:x-y,1l-1p
 stadler	st	91942:28-29
 stafford	ave,pl	92007:3-j;92107:7
-stage	ter,ct	92028:3,8-k
-stage coach	ln,rd,pl	91963:6s-6u;92028:1-r;92036:9-a;92057:1-3;92064:3z,4b;92129:2a-2b
+stage	ter,ct|n	92028:3,8-k
+stage coach	ln,rd,pl|sn	91963:6s-6u;92028:1-r;92036:9-a;92057:1-3;92064:3z,4b;92129:2a-2b
 stage stop	rd,dr	92064:3f,3o
-stagecoach	trl,way,ln	91901:m;91915:b-c;92004:8;92028:2;92064:4w;92127:4o
+stagecoach	trl,way,ln|s	91901:m;91915:b-c;92004:8;92028:2;92064:4w;92127:4o
 stagecoach run		91901:2-7
 stagecoach springs	rd	91962:9r,9v-a0
 staghorn	rd,ct	92028:w;92036:0-2
@@ -18013,7 +18013,7 @@ stanton	rd	92024:i;92105:16
 stanwell	st,ct,pl	92126:2e-2g,2y
 stanwix	sq	92128:3d
 staples	way	92065:4e-4f
-star	rd,way,ln	91901:9,k-l;91905:l;92004:w;92082:8n-8p;92117:w
+star	rd,way,ln|new	91901:9,k-l;91905:l;92004:w;92082:8n-8p;92117:w
 star acres	ln,rd	91978:w,3h-3i
 star haven	dr	92082:8h-8j
 star jasmine	ln	92024:2
@@ -18064,7 +18064,7 @@ state hwy 54		91977:2e-2x;91978:2y-30,36,3a-3b;92019:1-n,p-t;92021:1-6;92139:24
 state hwy 67		92040:2y-42;92064:41-4a;92065:a-11,4e-51
 state hwy 75		91932:5-6,8-d;92118:1-g,1e;92154:7,d-j
 state hwy 76		92003:n-p,1i-1j,8l;92028:s,v,z-2k;92057:1b-1l;92059:2k-2q,2v-35,3a,3d,3m,3u,3y;92061:2p,3a,43-5v,64-6i;92070:6j,6n-6q,79-7a,7c-7g,7i-7o,7s,7u;92084:89
-state hwy 78		92004:u-20;92025:4x;92027:k-p,3v-4t,4w-4x,59,5x;92036:2-3,b-o,q-10,13,16-1d,9j,9v-at;92056:n-q;92065:1-j,59-5c,5h-5j;92070:z-19,1e,1g,8f,8h
+state hwy 78	|e	92004:u-20;92025:4x;92027:k-p,3v-4t,4w-4x,59,5x;92036:2-3,b-o,q-10,13,16-1d,9j,9v-at;92056:n-q;92065:1-j,59-5c,5h-5j;92070:z-19,1e,1g,8f,8h
 state hwy 79		91901:26-28;91916:26-3l,41,46;92036:r-t,v,y-z,12-16,18-19,1c-1f,1h,3m-43,45-4c,65-67;92070:63,6e,6g-6u,6w-7y;92086:7y,83-8v,8z-ay
 state hwy 905		92154:p
 state hwy 94		91905:ab-b5;91906:7c-7d,7p-aa;91916:8w-8x;91917:48-6n;91935:3l-4a;91941:35;91963:69-7r;91978:36,3a-3k
@@ -18107,7 +18107,7 @@ stella	ct,st	91911:8;92071:27-28,2f;92130:1t-1u
 stella maris	ln	92008:13
 stellar	dr,way	91915:l;92123:x-y
 stellina		92091:53;92129:3o
-stephanie	pl,ln,ct	92019:1;92057:1b-1d;92078:a;92084:1
+stephanie	pl,ln,ct|s	92019:1;92057:1b-1d;92078:a;92084:1
 stephen		92064:3p
 stephens	st	92103:14-16
 stephens port		92028:4
@@ -18192,7 +18192,7 @@ stoney gate	pl	92128:3t-3y
 stoney oak	dr	91978:v
 stoney peak	dr	92128:37,39-3b
 stoney point	way	92058:4-5
-stoney spring	ct,pl	91913:d
+stoney spring	pl,ct	91913:d
 stoneybrae	pl,way	92027:5-7
 stoneys	ln	92021:9
 stonington	way	92026:7u
@@ -18309,7 +18309,7 @@ summerview	ct,way	92056:15;92126:2t
 summerwind	pl	92008:n
 summerwood	ct,ln	91945:28;92131:2w
 summit	dr,ave,ln	91910:e;91916:6r-6t;91917:53,59;91941:16-18,2o-2q;92007:c-g;92019:1,5;92025:a,c-g,k-x,3w-3x;92027:h-j;92028:1-6;92064:3p-3s;92071:30-33;92083:d;92103:17;92108:2b
-summit circle glen		92026:m-o
+summit circle glen	|ns	92026:m-o
 summit cove	ln	92007:d
 summit crest	dr,cir	92071:2u-33;92130:1p-1q
 summit glen		92026:p
@@ -18354,7 +18354,7 @@ sunday	dr	92082:3v-3w
 sunderland	st	92064:3l
 sundevil	rd	92129:2n-2s
 sundial	ter,pl,ct	92011:22;92021:e-f;92057:a
-sundown	ln,dr	91911:b;91941:14-15;92056:y-z;92061:4m
+sundown	ln,dr|sn	91911:b;91941:14-15;92056:y-z;92061:4m
 sundown glen		92026:c-d
 sundowner	ct	92126:e
 sundrift	ct	92056:1e
@@ -18433,7 +18433,7 @@ sunset rose	ct	92019:h
 sunset valley	rd	91901:c
 sunset view	rd,dr	92036:n;92064:3r-3s
 sunset vista	ln	92082:7m-7o
-sunshine	ave,trl,st	92020:1-a;92036:b-e,j;92069:1;92129:3p
+sunshine	ave,trl,st|sn	92020:1-a;92036:b-e,j;92069:1;92129:3p
 sunshine mountain	rd	92069:m
 sunshine peak	ct	92131:3a-3b
 sunshine valley	rd,ln	92065:5d-5e,6x-6y
@@ -18545,7 +18545,7 @@ sycamore trail	rd	92145:46-48
 sycamore tree	ln	92064:3s-3t
 sycamoreview	dr	92024:b
 sycaun	rd	92019:1i-1k
-sychar	rd	92114:1-3
+sychar	rd|s	92114:1-3
 sycuan	rd	92019:l-z,1i-1j,f4-f5
 sycuan oaks	dr	92019:h
 sycuan summit		92019:a
@@ -18560,7 +18560,7 @@ syme	dr	92008:13-14
 symphony	pl	92029:b
 syracuse	ave,ln,ct	92122:y-10,1p-1r
 syrah	ln	92069:2
-t	st,ave	91950:0-2,4-6;92113:10-14,17-1c,ad
+t	st,ave|n	91950:0-2,4-6;92113:10-14,17-1c,ad
 t anchor	dr	92004:6-7
 t h bar ranch	trl	91901:28-29
 tabara		92037:m
@@ -18580,7 +18580,7 @@ tagota	ct	92040:2j
 tahiti	dr	92025:0
 tahoe	st	92020:t
 taia	ln	92040:3a
-tait	st	92054:8-d;92111:1t-20
+tait	st|s	92054:8-d;92111:1t-20
 takishla	pl	92061:8y
 tala		92028:1b
 talavera		92067:1g;92130:1g
@@ -18596,7 +18596,7 @@ tall pines	dr,rd	91915:m;92036:54
 tallow	ct	91911:5
 tallow tree	ln	92127:4r-4s
 tallus glen		92127:2p
-talmadge	dr	91915:i,m;92116:17,19-1a
+talmadge	dr|wen	91915:i,m;92116:17,19-1a
 talmadge canyon	row	92115:19-1b
 talmadge park	row	92115:1b-1d
 talon	way	92123:k
@@ -18634,7 +18634,7 @@ tan tam	dr	92029:s
 tana	way	92065:6y
 tanager	dr,ln	92011:1z-20;92020:d
 tanbark	st,ct	91911:4,g
-tangelo	dr,way,pl	92027:o;92040:3d;92082:82
+tangelo	dr,way,pl|e	92027:o;92040:3d;92082:82
 tangelos	pl	91945:b-c
 tangerine	st,ln	92021:b-c;92028:1f
 tangerine cove	dr	92083:5
@@ -18701,7 +18701,7 @@ tavito		92128:38
 tawanka	dr	92064:3p
 tawny	pl,way,ct	92026:i;92057:7;92064:3n
 taxco	ct	91910:b;92009:29;92084:8;92114:8
-taylor	st,ave,pl	92019:a;92027:d-e,l;92056:4;92058:1;92084:1-e,j-l;92103:17-18;92110:14-18
+taylor	st,ave,pl|new	92019:a;92027:d-e,l;92056:4;92058:1;92084:1-e,j-l;92103:17-18;92110:14-18
 taza	rd	92028:a-i
 tazon		92127:4p
 tea mountain	rd	92021:k-l
@@ -18898,7 +18898,7 @@ thomson	ct	92111:1v
 thor	st	92113:g-i,z
 thoreau	pl	92127:4e-4f
 thorley	way	92078:h
-thorn	st,ln,ave	91932:5-6;92029:2p;92103:1-5,8-e,x;92104:s-z;92105:11-1c,1g,1l-1o;92115:1o-1t
+thorn	st,ln,ave|w	91932:5-6;92029:2p;92103:1-5,8-e,x;92104:s-z;92105:11-1c,1g,1l-1o;92115:1o-1t
 thornbush	rd,ct	92065:4b-4c;92131:3g
 thorne	dr	91942:1e
 thornmint	rd,ct	92127:2z-30,4q
@@ -19128,7 +19128,7 @@ topanga		92009:v
 topaz	ct,way,dr	91911:3;91941:17;92011:e;92019:h;92027:5;92036:5;92056:18;92069:c;92083:6;92123:2j
 topaz lake	ave	92119:23-28
 topazio		92117:u
-topeka	st	92010:y-z;92054:3-9
+topeka	st|w	92010:y-z;92054:3-9
 topgun	ave	92126:f
 topiary	st	92009:1q
 topmast	dr	92011:1r-1s
@@ -19170,7 +19170,7 @@ torrey hill	ln,ct	92130:11-13,3s
 torrey meadows	dr	92129:3o-3r
 torrey mesa	ct	92129:1z,3n
 torrey park	ter	92129:2a-2b
-torrey pines	rd,ter,ct	91915:a;92014:1-2;92037:a-15,2p-2q,2s-2v,2x-36;92058:7;92093:2s-2v
+torrey pines	rd,ter,ct|n	91915:a;92014:1-2;92037:a-15,2p-2q,2s-2v,2x-36;92058:7;92093:2s-2v
 torrey pines park	rd	92037:2x-3h
 torrey pines scenic	dr	92037:s
 torrey point	rd	92014:4-5
@@ -19242,7 +19242,7 @@ tradicion		92009:v
 tradition	st	92128:3r-3t
 trafalgar	rd,ln	92010:1a;92019:1i-1k
 tragar		92129:2f-2g
-trail	dr,ct	91914:4-5,o-p;91935:u
+trail	dr,ct|ns	91914:4-5,o-p;91935:u
 trail blaze	ct	91902:14
 trail blazer	dr	92029:5y-60
 trail crest	dr,pl,ct	92131:39-3b
@@ -19268,7 +19268,7 @@ tranquil	way,ct	92024:4-5;92057:1e
 tranquility	ln	92065:7d
 tranquility glen		92027:6
 tranquilo	ln	91911:0;92122:13,26-29
-transit	st	92054:2
+transit	st|S	92054:2
 transite	ave	92154:d-e
 transmitter	rd	92115:w-x
 transportation	ave	91950:o-t
@@ -19307,7 +19307,7 @@ treewood	st	92114:1-3
 trelawney	ln	92028:u
 trellis	st,ln,way	91915:h,m-n;92026:1,f
 tremaine	way	92154:h-i
-tremont	st	91911:1-4;92054:1-e,g-l;92102:17-18
+tremont	st|sn	91911:1-4;92054:1-e,g-l;92102:17-18
 trenchard	st	92071:2s
 trent	st,way,pl	91941:30;92055:3;92058:3-4;92127:4e-4f
 trento	pl	92130:3t
@@ -19334,7 +19334,7 @@ trevors	ct	92040:2n
 treyburn	way	92131:35
 triana	st	92071:1r;92117:1d-1h
 trias	st	92103:16-19
-tribal	rd	92082:1y,28
+tribal	rd|W	92082:1y,28
 tribal store	rd	92082:a
 tribeca	cir	92123:2f-2g
 tribul	ln	92011:22
@@ -19370,8 +19370,8 @@ trojan	ave	92115:1b-1n
 troon	way	91902:14
 tropea	st	92057:8,1c-1d
 trophy	dr	91941:y-z
-tropicana	dr	92054:1,x
-tropico	dr	91941:14-16,2j-2o
+tropicana	dr|se	92054:1,x
+tropico	dr|s	91941:14-16,2j-2o
 trotting horse	rd	92057:g
 trousdale	dr,pl	91910:2-3;92029:j
 trouville	ln	91913:e
@@ -19412,7 +19412,7 @@ tularosa	ln	92078:9
 tule	ct	92011:i
 tule jim	ln	91905:l
 tule springs	rd	91916:3r
-tulip	st,ln,way	92011:a;92025:1-g;92058:2;92105:i-o,15
+tulip	st,ln,way|Sn	92011:a;92025:1-g;92058:2;92105:i-o,15
 tulipan	way	92010:r;92111:o;92154:c
 tulipanes		92024:f
 tulipero		92009:1y-27
@@ -19489,7 +19489,7 @@ twin mountain	cir	92126:2l
 twin oak	ln	92021:0;92036:0,4w
 twin oaks	ave,cir,rd	91910:1-3,5,7;91911:b;92036:9r-9s
 twin oaks crest	dr	92069:11-13
-twin oaks valley	rd	92069:1,4-8,a-11,7o-7x,84,8q;92078:1-3,6-8;92084:r,7v-88;92096:3
+twin oaks valley	rd|Ns	92069:1,4-8,a-11,7o-7x,84,8q;92078:1-3,6-8;92084:r,7v-88;92096:3
 twin palm	cir	92028:5
 twin peaks	rd,pl	92064:3e-43
 twin pond	ter	92128:32
@@ -19511,7 +19511,7 @@ tyrolean	rd,way	92126:25,33-34
 tyrone	st	92020:3-6
 tyson	st	92054:1-2
 tzena	way	92024:e-f
-u	ave	91950:0-3
+u	ave|Sn	91950:0-3
 udall	st	92106:l,u-10;92107:l,11-12,14-15
 ufano	dr	91935:r,44
 uhl	st	92105:1m
@@ -19536,11 +19536,11 @@ union plaza	ct	92054:d
 union square	ln	92105:14
 uniontown	rd	92117:1f
 unity	ln,way	92078:1;92083:1
-university	ave,dr,pl	91941:2c;91942:1x-2c;92083:h-m;92103:1-i;92104:j-10;92105:11-1k;92115:1l-1w
+university	ave,dr,pl|w	91941:2c;91942:1x-2c;92083:h-m;92103:1-i;92104:j-10;92105:11-1k;92115:1l-1w
 university center	ln	92122:2g-2h
 uno	ct	92084:8
 uno verde	ct	92075:f
-upas	st,ln	92025:1-f;92029:2p;92103:1-j;92104:j-y
+upas	st,ln|swn	92025:1-f;92029:2p;92103:1-j;92104:j-y
 upland	st,dr	91941:18-19;91977:2n-2o;92084:1;92114:1o
 upper boiling spr	rd	91948:7,b
 upper hillside	dr	92037:h-m
@@ -19567,7 +19567,7 @@ utopia	rd,way	92064:3q-3t;92128:3h,4t-4u
 uvada	pl	92116:1d
 uvalde	ct	92124:30
 uvas	st	92102:1b-1c
-v	ave	91950:4-9
+v	ave|S	91950:4-9
 vaca	pl	92124:38
 vacation	rd	92109:e
 vacaville	ave	91913:h
@@ -19592,7 +19592,7 @@ valdosta	ave	92126:27-2a
 vale	way	92115:1i,1k,1m-1n
 vale blossom	ct	92010:y
 vale terrace	dr,pl	92084:8-i
-vale view	dr	92081:4-b
+vale view	dr|e	92081:4-b
 valecrest	ln	91977:l
 valemont	st	92106:y
 valencia	st,ave	91910:9,d;91945:1x;91977:q,2e-2k;92008:i;92009:y;92025:b-c;92054:f-g;92067:1n-1q;92078:9-a;92082:82,8e-8g;92083:1-2;92114:1-c;92115:19-1b
@@ -19651,7 +19651,7 @@ valleda	ln	92024:e-g
 vallejo	ave,ct,st	92071:30;92117:17
 vallejo mills	st	91913:d-e
 vallery	ct	92130:1g
-valley	pkwy,rd,ave	91902:x-11;91911:2-3,13-14;91950:u-x;92008:h-i,t-12;92025:1-b;92027:c-z;92028:2s-2u;92029:9-a,c-d,f-o,2v;92056:j-m;92059:2s-2u;92067:i,o;92075:5-9;92084:4-a;92113:s
+valley	pkwy,rd,ave|ew	91902:x-11;91911:2-3,13-14;91950:u-x;92008:h-i,t-12;92025:1-b;92027:c-z;92028:2s-2u;92029:9-a,c-d,f-o,2v;92056:j-m;92059:2s-2u;92067:i,o;92075:5-9;92084:4-a;92113:s
 valley bend	st	91913:h
 valley center	rd	92027:6q-7d;92082:70-8y,91-9k,9m,9o
 valley centre	dr	92130:z-12
@@ -19675,7 +19675,7 @@ valley rim	rd	92019:j-k
 valley rim glen		92026:l
 valley springs	rd	92064:3w
 valley stream	rd	92082:87-8a
-valley view	trl,blvd,dr	91914:7-8;91941:27-2a;91962:26-2e;91977:y;92019:j-m;92026:n;92036:9-d,v;92082:3d-3e;92083:2
+valley view	trl,blvd,dr|n	91914:7-8;91941:27-2a;91962:26-2e;91977:y;92019:j-m;92026:n;92036:9-d,v;92082:3d-3e;92083:2
 valley view glen		92026:p
 valley village	dr	92021:5-8
 valley vista	rd,way,dr	91902:y-12;92054:s;92082:48,7j
@@ -19723,7 +19723,7 @@ vann	ct	92020:g-h
 vanpaepeghem	ln	92028:g
 vantage	way,ct,pl	92014:o-p;92028:b;92081:d-e
 vantana		92131:39
-vaquero	ct	91910:c-d;92037:e-f;92058:6
+vaquero	ct|we	91910:c-d;92037:e-f;92058:6
 vaquero glen		92026:e-g
 varela	way	92057:1
 varese		92091:56
@@ -19803,7 +19803,7 @@ verley	ct	92117:18
 vermarine	ct	92009:1v
 vermel	ave	92029:j-k
 vermillion	way	92114:1
-vermont	st,ave,ct	92020:2;92025:1-j;92065:g-q;92103:y,10-15
+vermont	st,ave,ct|we	92020:2;92025:1-j;92065:g-q;92103:y,10-15
 vern	dr	92028:m-o
 verna	way,dr	91941:1f-1g;92026:2f
 vernal	ln	91916:2i-2j
@@ -19899,7 +19899,7 @@ vicki	pl	92026:5
 vickie	dr	92109:1f-1h
 vicksburg	dr	92021:e
 victor	st,ave	92021:a-c
-victoria	dr,way,cir	91901:e-10;92010:r;92026:8p-8q;92028:16-18;92057:2;92067:52;92069:h;92084:4;92091:52;92114:23
+victoria	dr,way,cir|wen	91901:e-10;92010:r;92026:8p-8q;92028:16-18;92057:2;92067:52;92069:h;92084:4;92091:52;92114:23
 victoria estates	ln	92064:40-41
 victoria glen		92025:e
 victoria heights	pl	91901:x-10
@@ -19926,7 +19926,7 @@ viento suave		92078:c-g
 viento valle		92025:3x,5q-5s
 viesta		92037:o-p
 vietta	ter	92126:38
-view	st,ln,dr	92008:i;92019:d;92020:g-h;92026:2q,82-84;92028:1-4;92054:m-n;92115:16-17
+view	st,ln,dr|nesw	92008:i;92019:d;92020:g-h;92026:2q,82-84;92028:1-4;92054:m-n;92115:16-17
 view crest	ct	91977:2s
 view crest glen		92026:l-m
 view park	way	91913:g-i
@@ -19978,7 +19978,7 @@ villa toscana		92003:8g,8j-8m
 villa verde	rd	92029:m
 villa view	ln	92021:d
 villa zapata		91901:n
-village	dr,rd,way	91901:0;91911:4;92008:5,10;92019:d-f;92026:1-4,l-m;92054:o;92057:a-b,1f-1h;92078:8;92083:0,4;92101:h-j;92130:1n-1p,3l
+village	dr,rd,way|w	91901:0;91911:4;92008:5,10;92019:d-f;92026:1-4,l-m;92054:o;92057:a-b,1f-1h;92078:8;92083:0,4;92101:h-j;92130:1n-1p,3l
 village center	dr	92024:3-6,m
 village center loop	rd	92130:1n-1p
 village glen	dr	92123:2i-2k
@@ -20007,9 +20007,9 @@ vinca	way	92114:d
 vincennes		92131:3i-3j
 vincente	way	92037:4-5
 vincetta	dr,ct	91942:1i,29-2a
-vine	st,dr,ln	91906:85;92025:2-8;92028:1-9,b-c;92029:2p;92040:2p-2x;92054:5-9;92084:k;92101:i;92103:e-g
+vine	st,dr,ln|ns	91906:85;92025:2-8;92028:1-9,b-c;92029:2p;92040:2p-2x;92054:5-9;92084:k;92101:i;92103:e-g
 vine wood	dr	92036:11
-vinewood	dr,st	92029:1-7;92036:z-11
+vinewood	dr,st|ns	92029:1-7;92036:z-11
 vineyard	rd,ave,way	91901:0;91914:u;92064:4x;92069:2,5-8;92081:j
 vineyard crest	pl	92040:3j-3k
 vinley	pl	92120:1l
@@ -20029,13 +20029,13 @@ vireo	ct,st	92011:1u;92069:h;92672:0
 virgin islands	rd	92003:1v-1w
 virginia	way,ave,ln	91950:q-r;92020:l-m;92027:9;92037:a-f;92078:7-8;92115:19-1a;92173:0-4
 virginian	ln	91941:2k
-virgo	st,pl	92105:v-w;92126:32
+virgo	st,pl|we	92105:v-w;92126:32
 visalia	row,ct	91913:c;92118:h-k
 visayan	st	91950:2
 vision	dr	92121:17-18
 viso		92082:7s
 vispera	pl	92009:1t
-vista	way,ave,ln	91902:11;91910:0,3-4,6,17;91911:8-b;91941:10-11,16-18,28-2a,31;91945:v-z;91950:r;91977:2k-2m;92019:h-j;92021:1;92026:3-d;92054:1,3-d,k-r,z-10;92056:q-r,v-14;92083:2-k;92084:1,3-y;92116:19-1e;92118:9;92173:2-z
+vista	way,ave,ln|ews	91902:11;91910:0,3-4,6,17;91911:8-b;91941:10-11,16-18,28-2a,31;91945:v-z;91950:r;91977:2k-2m;92019:h-j;92021:1;92026:3-d;92054:1,3-d,k-r,z-10;92056:q-r,v-14;92083:2-k;92084:1,3-y;92116:19-1e;92118:9;92173:2-z
 vista bonita	dr,ln	92025:15;92083:b
 vista calaveras	st	92056:14
 vista canada		92067:1t;92091:1t
@@ -20156,7 +20156,7 @@ vue de ville	ct	92109:d
 vue du bay	ct	92109:e
 vuelo		92009:1s;92128:3h-3i
 vuelta	ct	92009:l;92091:11
-vulcan	ave,st,pl	92021:d,g-h;92024:0-k;92027:b
+vulcan	ave,st,pl|ns	92021:d,g-h;92024:0-k;92027:b
 vvia valle	vis	92029:b,z
 w 14th	st	91950:0-4,7
 waaash	rd	92082:f0
@@ -20207,7 +20207,7 @@ wallingford	rd,ct	92126:23,2y-30
 wallsey	dr	92119:1w-1x
 wally	way	92021:g
 walmar	ln	92109:n
-walnut	ave,st,dr	91910:4-5;91911:0-1,b,g;92008:1-3,5-7;92040:39-3b;92056:q;92065:c-l;92084:l;92101:j;92103:1-4,6,9-b,d-h;92130:15
+walnut	ave,st,dr|w	91910:4-5;91911:0-1,b,g;92008:1-3,5-7;92040:39-3b;92056:q;92065:c-l;92084:l;92101:j;92103:1-4,6,9-b,d-h;92130:15
 walnut glen		92027:1-2
 walnut grove	ave	91913:b
 walnut hills	dr	92078:1-5
@@ -20259,7 +20259,7 @@ warwick	ave,cir	92007:4-6;92056:19
 warwood	ct	92019:l
 wasa	ct	92061:4h
 wasatch	row,pl	92069:9;92139:p
-washington	ave,st,pl	91942:2e-2f;91945:h-y;92008:r-u;92019:b-f;92020:1-b;92025:1-b;92027:c-v;92029:c-d,t;92036:o-t;92054:3-b;92065:1-h;92070:62;92084:1-3;92103:1-i;92110:l-m
+washington	ave,st,pl|ew	91942:2e-2f;91945:h-y;92008:r-u;92019:b-f;92020:1-b;92025:1-b;92027:c-v;92029:c-d,t;92036:o-t;92054:3-b;92065:1-h;92070:62;92084:1-3;92103:1-i;92110:l-m
 washington heights	rd,pl	92019:7-8,a-c
 washingtonia	dr	92078:1-6,62
 wasp	way	92106:r-s
@@ -20327,14 +20327,14 @@ weber	ct	91977:2l
 weber creek	rd	91913:b
 webster	ave	92113:s-z
 wedgemere	rd,ct	92020:i-k;92027:r
-wedgewood	dr,ave,pl	91913:i;92027:p-q;92056:k-l;92114:1
+wedgewood	dr,ave,pl|n	91913:i;92027:p-q;92056:k-l;92114:1
 weekend villa	rd	92065:9-i
 weeping willow	rd,way	91915:r-t;92028:l;92058:10
 weers	st	92020:d
 weiser	ave	92111:23
 weiss	way	92026:l
 weisser	way	91911:4
-weitzel	st	92054:2-5,8
+weitzel	st|sn	92054:2-5,8
 welch	pl	91911:f
 welcome	vw,way	92026:7x-81;92065:4f
 weld	blvd	92020:h-o
@@ -20398,7 +20398,7 @@ westgate	pl	92105:12
 westhaven	dr	92008:11-12
 westhill	rd,ter,vis	92040:2h-2l,37-38
 westin	way	92078:b
-westinghouse	st	92111:h-l
+westinghouse	st|e	92111:h-l
 westknoll	dr,ln	92037:1i;92109:1h-1i
 westlake	st,dr	92024:5-6;92069:2
 westland	ave	92104:l-m
@@ -20424,7 +20424,7 @@ westview pkwy	dr	92129:39-3a
 westward	ct	92131:2v-2w
 westward ho	cir	92021:i
 westway	dr	92037:2c
-westwind	dr	92020:1-5
+westwind	dr|Ns	92020:1-5
 westwood	rd,dr,pl	92008:k,w;92026:e;92056:e,k;92083:k-l;92139:n
 wetherley	st	91941:27-28
 wethersfield	rd	92071:2k-2l
@@ -20529,7 +20529,7 @@ whiting	ct	92109:7-8
 whiting woods	dr	92026:f
 whitman	st,way	92008:1f;92103:m-n;92110:s
 whitmore	st	92102:4-5
-whitney	st,ct	91910:0-2,6;92111:r-s,1x
+whitney	st,ct|e	91910:0-2,6;92111:r-s,1x
 whitsett	dr	92020:b-g
 whittaker	ln	92040:3e
 whittier	st	92106:u-y;92107:15-16
@@ -20619,7 +20619,7 @@ williams valley	ct	92026:89
 williamsburg	ln	91941:1b-1c;91942:1b-1c
 williamston	st	92084:8
 willie baker	way	91978:2y
-willie james jones	ave	92102:1-3;92113:1-5,b-c
+willie james jones	ave|S	92102:1-3;92113:1-5,b-c
 willis	rd,ct	92020:4,j-l
 willits	rd	91901:m-o
 willman	way,ct	92028:1h
@@ -20709,7 +20709,7 @@ windridge	cir,dr	92020:d-e;92078:7-9
 windrift	way	92056:p-z
 windriver	st	92078:i
 windrose	way,cir,ct	91910:4;92011:22;92127:4e-4f
-winds	rdg	91901:g
+winds	rdg|W	91901:g
 windsock	st	92154:2c
 windsong	ln,rd	92026:c-f;92069:a-b,d;92126:23-24
 windsor	rd,dr,cir	91910:6;91911:6;91941:27-28;92007:c-g;92010:r;92029:7;92056:z;92084:6-7;92109:1e-1f
@@ -20761,14 +20761,14 @@ winston	dr	92114:7-b
 winter	ln,rd	91915:f;92056:o
 winter creek	ln	92082:42
 winter gardens	blvd,dr	92021:27-28;92040:29-2q,3c-3g
-winter haven	rd,ln	92028:7-q
+winter haven	rd,ln|w	92028:7-q
 winter hunt	ln	92130:1h
 winter view	pl,ct	92021:c,27
 wintercreek	pl	92071:1
 wintercrest	dr	92040:3c-3d
 wintergreen	dr,pl,ln	92008:o-u;92028:o;92040:3d;92069:4
 wintergreen glen		92026:h-i
-winterhaven	rd,ct	92028:7,m-p
+winterhaven	rd,ct|W	92028:7,m-p
 winterhawk	ln	92024:2
 winters	ct	92069:3
 winters hill		92084:u
@@ -20778,7 +20778,7 @@ winterwood	ln	92126:23-24
 winthrop	st,ave	92010:s;92117:1f-1i
 wipple	st	92054:2;92058:2
 wire mountain	rd	92054:1;92055:1
-wisconsin	ave,st,ln	91942:1x;92020:1-4;92028:1-2,7-9;92054:0-f
+wisconsin	ave,st,ln|sen	91942:1x;92020:1-4;92028:1-2,7-9;92054:0-f
 wisecarver	ln,truck trl,rd	91935:v-12,4t,4y-56
 wishbone	way	92024:t-u,z-10
 wishing star	dr,way	91915:f,o
@@ -20853,7 +20853,7 @@ woodlands	way	92054:p
 woodlark	ct,ln	91911:f;92028:h
 woodlawn	ave,dr	91910:0-7;91911:8,a;92036:8;92126:2i
 woodley	pl	92024:8-a
-woodman	st	91977:u;92114:1-c,s;92139:d,j-r,u
+woodman	st|S	91977:u;92114:1-c,s;92139:d,j-r,u
 woodmeadow	ln	92065:2-4
 woodmont	st,pl	92064:3n
 woodmoss	ct	92024:k
@@ -20872,8 +20872,8 @@ woods hill	ln	92065:53-54
 woods valley	rd,ct	92082:3u-4l,7g,7j-7l
 woodshadow	ln	92024:1
 woodshawn	dr	92114:1z-21
-woodside	ave,ter,way	92014:a;92024:8;92026:6;92040:33-3h;92071:2z-3b
-woodson	dr,ct	92065:4f-4h,4j-4m,4s,59
+woodside	ave,ter,way|n	92014:a;92024:8;92026:6;92040:33-3h;92071:2z-3b
+woodson	dr,ct|ns	92065:4f-4h,4j-4m,4s,59
 woodson crest	rd	92065:4h-4k
 woodson ridge	rd	92065:4e
 woodson view	ln,rd	92064:4i-4j;92065:4r
@@ -20912,7 +20912,7 @@ wren haven	way	92127:4o
 wright	rd,ave,pl	92008:i-j;92110:z;92118:0;92135:0
 wright canyon	rd	92040:6o;92065:6p
 wrightwood	rd	92003:8s-8v
-wshington	ave	92027:r-t
+wshington	ave|E	92027:r-t
 wueste	rd	91915:e-m
 wulff	st	92069:8-a
 wunderlin	ave	92114:1o-1w

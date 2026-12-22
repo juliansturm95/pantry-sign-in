@@ -1,16 +1,16 @@
 104th	st	32827:10
-10th	st,ave	32703:0-2;32820:5-b,e-u;32824:a,2l,2o,2r;34761:1-3;34786:0-2;34787:0-2
-11th	st,ave	32703:0-2,4-6;32820:7,b,g;32824:9-g,2n-2r;32833:50-57;34761:1-2;34786:1-2;34787:1-4,6,8-9
-12th	st,ave	32703:0-3,5-6;32833:4z-57;34761:1-2;34786:1-2
-13th	ave,st	32703:0-6;32833:4y,51-57;34761:1-3
-14th	ave,st	32703:0,3;32833:1,4x-57
-15th	st,ave	32703:0-3;32833:4y-57;34761:0-3
-16th	ave,st	32703:0-2;32833:0,4y-57;34761:0-3
-17th	st,ave	32703:0-4;32805:a-c;32833:51-54;34761:1-3,b
-18th	st,ave	32703:0-2;32805:5-f;32833:53-54
-19th	st	32703:0-2,f;32805:5-e
-1st	st,ave,ct	32703:0-6,a-b,d-e,10;32810:1g;32820:50-52,55,59;32824:1-h,2j-2o;32833:50-55;32836:34;34761:1-5;34786:0-5;34787:0-2
-20th	st	32703:1-2;32805:6-f
+10th	st,ave|w	32703:0-2;32820:5-b,e-u;32824:a,2l,2o,2r;34761:1-3;34786:0-2;34787:0-2
+11th	st,ave|ew	32703:0-2,4-6;32820:7,b,g;32824:9-g,2n-2r;32833:50-57;34761:1-2;34786:1-2;34787:1-4,6,8-9
+12th	st,ave|ew	32703:0-3,5-6;32833:4z-57;34761:1-2;34786:1-2
+13th	ave,st|w	32703:0-6;32833:4y,51-57;34761:1-3
+14th	ave,st|e	32703:0,3;32833:1,4x-57
+15th	st,ave|ew	32703:0-3;32833:4y-57;34761:0-3
+16th	ave,st|we	32703:0-2;32833:0,4y-57;34761:0-3
+17th	st,ave|we	32703:0-4;32805:a-c;32833:51-54;34761:1-3,b
+18th	st,ave|ew	32703:0-2;32805:5-f;32833:53-54
+19th	st|ew	32703:0-2,f;32805:5-e
+1st	st,ave,ct|ew	32703:0-6,a-b,d-e,10;32810:1g;32820:50-52,55,59;32824:1-h,2j-2o;32833:50-55;32836:34;34761:1-5;34786:0-5;34787:0-2
+20th	st|w	32703:1-2;32805:6-f
 21st	st,ave	32805:7-c;32833:53-54
 22nd	st,ave	32805:6-e,m;32833:53-54
 23rd	st	32805:7-f
@@ -20,18 +20,18 @@
 27th	st	32805:5-6,g-h;32806:3-4
 28th	st	32805:7-h
 29th	st	32805:4-p;32855:8
-2nd	st,ave	32703:0-3;32810:1f-1h;32820:50,55-59;32824:1-d,2j-2o;32833:50-54;34761:3-5,2x-2y;34786:1-b;34787:0-2
+2nd	st,ave|we	32703:0-3;32810:1f-1h;32820:50,55-59;32824:1-d,2j-2o;32833:50-54;34761:3-5,2x-2y;34786:1-b;34787:0-2
 30th	st	32805:6-8,c-e,i
 31st	st	32805:7,a-b
 32nd	st	32805:7-8
 33rd	st	32805:6-7;32839:e-q,t,4a-4g
 34th	st	32805:9-c,x-14;32811:15-1a;32839:c-f
-35th	st	32805:a-c,y,13;32811:17-1a;32839:d-e,h-i,t-u
+35th	st|w	32805:a-c,y,13;32811:17-1a;32839:d-e,h-i,t-u
 36th	st	32805:a-c;32811:17-1b;32839:d-e,g-l,t-w
 37th	st	32805:8-c,z-12;32839:d-j,t-x
 38th	st	32805:a-c;32839:d-f,t-w
 39th	st	32805:b-c;32839:b-e,t-w
-3rd	st,ave	32703:0-2;32810:1f-1g;32820:54-59;32824:1-4,7-e,2k-2r;32827:10;32833:2-5,50-54;32836:2f-2h;34761:4-5,2x-2y;34786:1-4;34787:0-2
+3rd	st,ave|we	32703:0-2;32810:1f-1g;32820:54-59;32824:1-4,7-e,2k-2r;32827:10;32833:2-5,50-54;32836:2f-2h;34761:4-5,2x-2y;34786:1-4;34787:0-2
 40th	st	32839:c-l,s-u
 41st	st	32839:c-g
 42nd	st	32839:c-f
@@ -40,14 +40,14 @@
 43rd	st	32839:a-f
 44th	st	32839:d-f
 45th	st	32839:d-f
-4th	st,ave	32703:0-d;32810:1f-1g,1i-1k;32820:0,2-6,m-v,55-57,59;32824:0-n,2l-2r;32833:51-54;32836:2d-2e;34761:2x-2y;34786:1-3;34787:2-3
+4th	st,ave|wes	32703:0-d;32810:1f-1g,1i-1k;32820:0,2-6,m-v,55-57,59;32824:0-n,2l-2r;32833:51-54;32836:2d-2e;34761:2x-2y;34786:1-3;34787:2-3
 527a		32809:i-m;32824:0-h
 528a		32809:0-1d,1f-1h,1l-1n;32812:q-18;32819:1e-1l;32839:b-c,19
-5th	st,ave	32703:0-4;32810:1k;32820:53-59;32824:1-5,7-b,2l-2r;32827:y;32833:0-3,50,52-54;32836:2d-2f,37;34761:2x-2y;34786:1-4;34787:1-2
-6th	st,ave	32703:0-8;32820:4-t;32824:1-5,e-g,2k-2r;32833:0-1;34734:2s,2u;34761:2x-2y;34786:0-7,2q-2r;34787:0-2
-7th	ave,st	32703:0-4;32824:1-4,2k-2r;32833:0-6;32836:2e;34734:5-b;34761:0,5-b;34786:1-4
-8th	st,ave	32703:0-4,8;32820:5-7,e-l,q-u;32824:a-b,2l-2r;32827:s-11;32833:0-2;32836:2e-2f,39;34734:2p,2r,2t;34786:1-3;34787:0
-9th	st,ave	32703:1-9;32820:7-b,u-v;32824:9-a,2k-2l,2n-2s;32833:2-3,5-6;32836:2e-2f;34786:1-2;34787:0-g
+5th	st,ave|wens	32703:0-4;32810:1k;32820:53-59;32824:1-5,7-b,2l-2r;32827:y;32833:0-3,50,52-54;32836:2d-2f,37;34761:2x-2y;34786:1-4;34787:1-2
+6th	st,ave|enw	32703:0-8;32820:4-t;32824:1-5,e-g,2k-2r;32833:0-1;34734:2s,2u;34761:2x-2y;34786:0-7,2q-2r;34787:0-2
+7th	ave,st|ew	32703:0-4;32824:1-4,2k-2r;32833:0-6;32836:2e;34734:5-b;34761:0,5-b;34786:1-4
+8th	st,ave|ew	32703:0-4,8;32820:5-7,e-l,q-u;32824:a-b,2l-2r;32827:s-11;32833:0-2;32836:2e-2f,39;34734:2p,2r,2t;34786:1-3;34787:0
+9th	st,ave|e	32703:1-9;32820:7-b,u-v;32824:9-a,2k-2l,2n-2s;32833:2-3,5-6;32836:2e-2f;34786:1-2;34787:0-g
 a		32824:2j-2k
 a d mims	rd	32818:2b-2h;34761:g,2h-2i
 a park	ter	32819:21-25
@@ -110,7 +110,7 @@ adair oak	dr	32829:1b-1h
 adair park	pl	32804:b
 adalina	pl	32827:2c-2d
 adalyn	ave	32817:2o-2p
-adams	dr,ave	32712:1-2;32751:1-4,g-k;32820:58-59
+adams	dr,ave|e	32712:1-2;32751:1-4,g-k;32820:58-59
 adams ridge	rd	32703:k-m
 adano		32712:k
 adanson	st	32804:8,18-1f;32810:1h
@@ -167,7 +167,7 @@ alabama woods	ln	32824:6-9
 alabaster	ave	32833:n-r
 alachua	st	32822:23-24
 aladdin	dr	32818:1r-1u
-alafaya	trl	32826:h-w,z-10,13-16,18,1a,1d;32828:0-g,j-z,1e-1f,1o;32831:w-x,14
+alafaya	trl|ns	32826:h-w,z-10,13-16,18,1a,1d;32828:0-g,j-z,1e-1f,1o;32831:w-x,14
 alafaya bay	ln	32817:v
 alafaya club	dr	32817:v-w
 alafaya commons	cir	32826:z
@@ -190,7 +190,7 @@ alba	dr	32804:6-a
 albaca	dr	32837:o-p
 albania	ave	32810:26-27
 albany	ave	32805:4-5,a
-albatross	st	32712:0
+albatross	st|we	32712:0
 albemarle	rd	32810:2c-2f,2h
 albert	st	32806:u-w
 albert lee	pkwy	32789:i-l,n-o
@@ -214,7 +214,7 @@ aldama	ct	34761:5-6
 aldane	ct	34761:a-c
 alden	rd	32803:b-o;32804:b-c
 aldendale	st	32836:39-3a
-alder	ave,dr	32807:0-b,e
+alder	ave,dr|Sn	32807:0-b,e
 alder berry	blvd	34761:s
 alder branch	loop	32824:3a-3g
 alder tree	dr	32703:a-b
@@ -251,7 +251,7 @@ alicia	ct	32822:14
 aliso ridge	rd	34734:2i-2j
 alison daphne	cir	32833:3
 alissa	ct	32808:y
-alister	ct,cir	32837:o
+alister	cir,ct	32837:o
 alizar		32839:1g
 all american	blvd	32810:x-11,1q-1r,1t
 all childrens	way	32818:k-l
@@ -338,7 +338,7 @@ amberly	ave,ter,ct	32822:i,1o;32833:m-o
 ambleside	dr	34786:p-q,2n-2o
 ambrose cove	ln,way	32819:2a
 ambrosia	ct	32703:r
-amelia	st	32801:0-6;32803:4-n,s-13;32805:7-e,h-m,s-u;32808:1c-1d;32835:1m-1r
+amelia	st|we	32801:0-6;32803:4-n,s-13;32805:7-e,h-m,s-u;32808:1c-1d;32835:1m-1r
 amelia island	way	32828:3x-3y
 amelia pond	dr	34786:3t-3u
 america	st	32801:0-3;32805:7,a;32811:18-1h
@@ -384,7 +384,7 @@ ancient oak	dr	34761:i-l
 ancilla	blvd	34786:3s-3x
 ancora	cir	32821:2t
 andalucia	ct	32836:2a
-anderson	st,rd,pl	32801:0-c;32803:c-u,w;32805:5-e;32806:w-10;32812:x-1c;34761:0-1
+anderson	st,rd,pl|we	32801:0-c;32803:c-u,w;32805:5-e;32806:w-10;32812:x-1c;34761:0-1
 andes	ave	32807:2-5
 andiamo		34786:34-36
 andora	st	32807:1i-1k
@@ -461,13 +461,13 @@ apache	trl	32751:g-h
 apex	ct	32703:k
 apley	cir	32703:c
 apoka vineland	rd	32818:s,10
-apollo	dr	32703:0-3
+apollo	dr|Ns	32703:0-3
 apollo bond	dr	34787:45
 apollos corner	way	32829:1n-1p
-apopka	blvd,rd,ave	32703:8-v,24-29;34787:1-3
+apopka	blvd,rd,st	32703:8-v,24-29;34787:1-3
 apopka hills	cir	32703:3-4
 apopka ridge	cir	32703:10-11
-apopka vineland	rd	32818:m-o,q-1m,21,28;32819:1b-27;32821:3k-3l,3p-3u,3z-4f;32835:5-6,h-s,u,10,13-1a;32836:28-3k;34786:i-s,14-16,1e-1g,1m-1n
+apopka vineland	rd|Sn	32818:m-o,q-1m,21,28;32819:1b-27;32821:3k-3l,3p-3u,3z-4f;32835:5-6,h-s,u,10,13-1a;32836:28-3k;34786:i-s,14-16,1e-1g,1m-1n
 apopka woods	ln	32824:a
 apopkavineland	rd	32818:7,a,l-p
 appalachee	ave	32792:8
@@ -575,13 +575,13 @@ arpana	dr,ct	32839:q,1g-1i
 arrabida	ln	32836:2g
 arrena	rd	34787:45
 arrezzo	way	32821:28-29
-arrington	st,ave	34760:0,2-3;34787:0
+arrington	st,ave|Ns	34760:0,2-3;34787:0
 arrow	rd,ln	32808:q,s;32812:1a-1b
 arrow head	cir	32825:2c-2d
 arrowhead	blvd,way	32830:m;34787:4o-4s
 arrowsmith	ave	32809:b-e
 arrowwood	pt	32828:3q
-arthur	ave,st	32804:a-f
+arthur	st,ave	32804:a-f
 artisan	st	32824:2-5,7
 artist point	ct	32703:o
 aruba	dr,cir	32712:2-3;32806:a-b
@@ -636,7 +636,7 @@ astor village	ave	32835:1s
 astoria	pl	32808:1k
 astoria arbor	ln	32824:f
 astro	st	32792:1y-20
-astrolyn	st,dr	34787:44
+astrolyn	dr,st	34787:44
 astronaut	blvd	32837:32-34
 athena	pl	32808:1m
 athens	ct	32703:k-l
@@ -647,7 +647,7 @@ atlantic	ave	32824:2g-2h
 atlantic coastline	loop	34787:f
 atlantic puffin	st	34787:28-29
 atlantis	dr,ct	32703:c-j;32827:v-w
-atlas	dr,rd	32703:0-3;32833:4r
+atlas	dr,rd|ns	32703:0-3;32833:4r
 atlas cedar	dr	34761:s-t
 atlin	dr	32837:3a-3b
 atmore	ter	34761:w-x
@@ -682,7 +682,7 @@ aural	ln	32712:4
 aurelio	ln	32827:39-3a
 aurelius	dr	34787:n
 auriga	dr	32828:u
-aurora	dr	32703:0-3
+aurora	dr|ns	32703:0-3
 aurora ridge	dr	32798:f-h
 austen falls	ln	32828:15-16
 austin	rd	32806:c
@@ -715,7 +715,7 @@ ava lake	dr	32810:2g-2j
 ava pointe	dr	32822:1d-1e
 avalon	rd,blvd	32806:4-6;34787:0-3,5-k,m-45
 avalon lake	dr	32828:3c,3j,3l-3m
-avalon park	blvd	32828:3-4,a,g,j-k
+avalon park	blvd|n	32828:3-4,a,g,j-k
 avalon park w	blvd	32828:y-11,13
 avalon reserve	blvd	32828:g,3z-40
 avalone	dr	32703:1-3
@@ -896,7 +896,7 @@ barrios	ave	32811:t-u
 barronwood	rd	34761:a-b
 barrow	st	32712:2
 barrowood	st	32835:27
-barry	ave,st	32808:4-6
+barry	st,ave	32808:4-6
 barrymore	ct	32835:t-u
 bart	st	32810:u
 bartholomew	st	32709:6w-73
@@ -931,12 +931,12 @@ battler	st	32828:0
 bauer	aly	34787:2m-2n
 bavarian	way	32703:a
 baxter	st,ave,rd	32806:5-7,f-k;32820:3-4
-bay	st,dr,ct	32712:1-3;32801:2;32819:2d-2k;32830:6;32836:5-8;34761:1-3;34787:0-h
+bay	st,dr,ct|esw	32712:1-3;32801:2;32819:2d-2k;32830:6;32836:5-8;34761:1-3;34787:0-h
 bay bridge	cir	32703:6-9
 bay cedar	dr	32835:25-26
 bay clover	dr	34787:j-l
 bay club	way	32835:20
-bay cove	ct	32819:2h;34787:6
+bay cove	ct|e	32819:2h;34787:6
 bay harbour	blvd	32836:2f-2g
 bay hill	blvd	32819:2b-2g,2i-2k
 bay isle	dr	32824:3z-40
@@ -1034,7 +1034,7 @@ beasley	ct	32807:5-6
 beasley bay	aly	34787:4o
 beatles	ln	32822:1h
 beatrice	dr	32810:a-m
-beatty	dr	32822:24
+beatty	dr|S	32822:24
 beau	ln	32808:1o
 beau barton	pl	32807:1l-1m
 beau repos	dr	32832:36
@@ -1151,7 +1151,7 @@ ben rogers	ct	32828:3k
 benan	ct	32712:b
 benavente	ave	32827:3t-3u
 benbow	ct	32703:h;32837:37
-bend	sq	32807:1p-1q
+bend	sq|S	32807:1p-1q
 bending branch	ct	32824:3z
 bending brook	way	32807:g
 bending oak	trl	34787:6-a
@@ -1220,9 +1220,9 @@ berry oak	dr	32712:16-18
 berrywood	dr	32812:1c
 berthann	ln	32751:5
 bertson	ct	32703:4
-berwick	dr,ct	32792:4-7;32828:3z
+berwick	dr,ct|n	32792:4-7;32828:3z
 berwood	dr	32810:1j-1k
-berwyn	rd,ave	32806:9-f
+berwyn	ave,rd	32806:9-f
 beryl	pl	32835:7
 bess	ln	32808:u
 bessie	st	34786:3-7
@@ -1280,7 +1280,7 @@ bimini	dr	32806:g-i;32827:v-w
 bindu	st	32828:g-h,46
 binfield	ct	32837:39-3a
 bingham	ct	32837:35
-binion	rd	32703:0-v
+binion	rd|Sn	32703:0-v
 binnacle	way	32827:2d-2i
 biography	way	32832:35-38
 bipe	ln	32822:23-24
@@ -1448,7 +1448,7 @@ bluewater	cir	32828:3p-3v
 bluff	ct,ln	32712:3;32821:2t
 bluff oak	st,ct	32712:5,h-m
 bluffton	way	34787:a
-bluford	ave	34761:0-a
+bluford	ave|Sn	34761:0-a
 blumberg	ln	32827:3g
 bo jeremy	dr	32822:w-y
 boardman	st	32804:6-9
@@ -1456,7 +1456,7 @@ boardwalk	dr	32826:3a-3b
 boat hook	loop	34786:1w,29
 boathouse	dr	32812:1d-1e
 bob cat	ct	32712:d
-bob white	st	32712:0
+bob white	st|ew	32712:0
 bobby	st	32807:1h-1j
 bobby jones	rd	32808:1k
 bobcat bend		32830:l
@@ -1570,7 +1570,7 @@ boxeney	dr,ct	32837:h
 boxwood	dr	32703:c-d
 boy scout	rd,blvd	32703:f-o;32712:6
 boyce	ave	32824:2i-2o
-boyd	st,ave	32803:p;34787:0-6
+boyd	st,ave|Sn	32803:p;34787:0-6
 boyer	st	32810:1r
 boyla	ct	34786:2b
 boylston	way	32818:1r-1s
@@ -1593,7 +1593,7 @@ bradford	ct	32806:m-y
 bradleigh	dr	34787:2i-2m
 bradley	ave	32839:11-12,14-1a
 bradleys landing	st	32827:2d-2e,2s
-bradshaw	rd,ave,ter	32703:0-9;32712:2;32806:9
+bradshaw	rd,ave,ter|Sn	32703:0-9;32712:2;32806:9
 bradwater	ct	32828:3q
 bradwell	dr	32837:c-e
 brady	ln	32814:1h
@@ -1655,7 +1655,7 @@ breckenridge	cir	32818:1j-1k
 breda	ln	32827:3c-3d
 breda center	loop	34787:3z-40
 breeders cup	ct	34734:10
-breeze	way,ct	32807:1u-1v;32824:a,3x
+breeze	way,ct|sn	32807:1u-1v;32824:a,3x
 breeze cove	ln	32819:28-2a
 breezeway	dr	32712:3-4
 breezewind	dr	32839:q
@@ -1678,7 +1678,7 @@ brenton	pt	32829:1r
 brentwood	dr	32712:8-9;32822:23-27
 brerton	ave	32839:1g-1i
 brescia	way	32819:1x-1y
-breskin	dr,ave	32839:1l-1m
+breskin	ave,dr	32839:1l-1m
 bressler	aly	34786:3t
 bresslyn	blvd	32825:2y
 brett	ct	32828:5
@@ -1706,7 +1706,7 @@ brickell	ct	32809:1u
 brickton	ct	32837:3u
 brickyard pond	ln	34786:36-38
 bridel	ct	32819:2d
-bridge	dr	32839:1a-1b
+bridge	dr|N	32839:1a-1b
 bridge creek	blvd	34761:1-6
 bridge house	rd	34786:32-35
 bridgeford	dr	32812:v-x
@@ -1796,7 +1796,7 @@ broadway	ave,st,ct	32803:0,3-6,8;34734:10-11;34761:6-7
 broadwing	dr	32837:3v
 broakfield	cir	32837:3l-3m
 brocatel	ct	32822:28-29
-brock	st	32789:8-9;34760:0-b;34787:1
+brock	st|n	32789:8-9;34760:0-b;34787:1
 brockbank	dr	32809:1r-1v,1z-24
 brocksport	cir	34734:2s-2t
 brockton	dr	32812:1e-1f
@@ -1837,7 +1837,7 @@ brookhill	cir,ct	32810:1o-1r
 brookline	dr,ct	32819:1h-1k,2i-2j
 brookmyra	dr	32837:11-16
 brooks field	dr	34787:6-7
-brookshire	ave,rd	32792:m-p
+brookshire	rd,ave	32792:m-p
 brookstone	ct	32826:18
 brookswood	way	32808:1i
 brookvale	dr	34786:2e
@@ -1848,7 +1848,7 @@ brookway	st	32817:25
 broome	ave,st	32811:7,a,1b
 broomshedge	trl	34787:1x-20
 brosche	rd	32807:1g-1k
-brown	ave,rd	32709:15-1c,5n,5t-5u;32801:0-3;32806:n-s
+brown	ave,rd|Sn	32709:15-1c,5n,5t-5u;32801:0-3;32806:n-s
 brown bark	dr	32822:1n
 brown burrow	st	32829:2n-2s
 brown deer	ct	32712:e
@@ -1866,7 +1866,7 @@ brush cherry	pl	34761:h
 brushwood	way	34787:40
 bruton	blvd	32805:b-m,o-x;32811:n,x
 bruun	pl	32825:2x
-bryan	ave,rd	32789:f-i;32801:0;32807:22-24
+bryan	ave,rd|s	32789:f-i;32801:0;32807:22-24
 bryanston	dr	32827:2n-2o
 bryce canyon	ave	34786:2a-2b
 bryces	ct	32712:c-d
@@ -1879,7 +1879,7 @@ bryston	dr	32822:12-13
 buccilli	st	32829:2e-2g
 buchan	rd	32805:2-5
 buchanan bay	cir	32839:i-l
-buchanon	ave,ct	32809:0-4,8-a
+buchanon	ave,ct|we	32809:0-4,8-a
 bucher	rd	32751:7
 buck	rd,aly	32805:4;32817:2s-30
 buck hill	pl	32817:u-w
@@ -1909,7 +1909,7 @@ bud wood	st	34734:2l-2m
 budapest	way	32822:1x-1z
 budworth	cir	32832:2z,3p-3x
 buena	pl	34786:2f-2h
-buena vista	ave,dr,way	32818:9-e;32830:6,a,d-h,j;32835:0-5
+buena vista	ave,dr,way|nsw	32818:9-e;32830:6,a,d-h,j;32835:0-5
 buenavista woods	blvd	32836:28-2e
 buford	st	32835:1m-1r
 bugenhagen	dr	32832:33-34
@@ -1919,9 +1919,9 @@ bull dolphin	ln	32822:1m-1p
 bull grass	dr	32825:2x
 bull run	dr	32712:0
 bullfrog	ct	32828:3c
-bulova	dr	32703:0-1
+bulova	dr|sn	32703:0-1
 bulrushes	ct	32828:6
-bumby	ave	32803:0-h,n-o;32806:9-p,s-x,11-15
+bumby	ave|Sn	32803:0-h,n-o;32806:9-p,s-x,11-15
 bunchberry	way	34761:y-z
 bunche	st	32805:b,10-13
 bungalow	ave	32789:9-a
@@ -2038,11 +2038,11 @@ calathea	dr	32818:d-e
 calcutta	ave	32817:w-x
 calderdale	ave	34786:3i-3m
 calderwood	ct	34761:0
-caldwell	st	32712:1-2
+caldwell	st|W	32712:1-2
 caledonia	ave	32712:12-19
 calendula	dr	32839:18-1a
 calera	aly	34786:3t
-calhoun	ave,pl	32751:0-4;32801:4
+calhoun	ave,pl|sn	32751:0-4;32801:4
 calibre bend	ln,trl	32792:12-13
 calico	ct	32822:s
 calidore	ct	34787:3x
@@ -2076,7 +2076,7 @@ cambridge	blvd	32789:2-5
 cambridge pointe	ln	32829:20,2f
 cambridge village	ct	34761:g-i
 camden	rd	32803:l-o
-camden commons	dr	34786:35-36
+camden commons	dr|ns	34786:35-36
 camden gardens	st	32827:2j
 camden loop	way	34786:35-36
 camden park	dr	34786:33-3b
@@ -2123,7 +2123,7 @@ candice	ct	32832:2m
 candle berry	rd	32825:9-a
 candle ridge	ct,dr	32822:w
 candlenut	cir	32712:h-m
-candler	ave	32818:d-e;32835:2-5
+candler	ave|n	32818:d-e;32835:2-5
 candlewood	ln	32809:1n-1q
 candlewyck	dr	32807:d-f
 candy cane	ln	32703:m
@@ -2157,7 +2157,7 @@ canterbury	rd	32789:d-e
 canterclub	trl	32712:n-r
 canterlea	dr	32818:1s-1u
 cantina	aly	34787:2n
-canton	ave,st	32789:0-b;32803:9-j
+canton	ave,st|we	32789:0-b;32803:9-j
 cantora	ct	32837:3a-3b
 cantrell	ct	32835:1z
 cantua	ln	32835:1s
@@ -2177,7 +2177,7 @@ cape horn	ct	32835:25
 cape sable	dr	32825:2-3
 cape sound	cv	32825:3f-3g
 capehart	dr	32807:0-3;32822:4-8
-capen	ave	32789:1-7
+capen	ave|Ns	32789:1-7
 caper	st	32837:3c-3d
 capesterre	dr	32824:g-i
 capetown	dr	32817:10-12
@@ -2336,7 +2336,7 @@ castelven	dr	32835:1q-1r
 castillo	ct	32822:1v-1x
 castinango	st	32817:28-2a
 casting	ct	32825:4
-castle	st	32809:0-4
+castle	st|We	32809:0-4
 castle harbor	dr	32827:u-w
 castle oak	ave,ct	32808:q-w,1k
 castle pines	ln	32839:11
@@ -2425,12 +2425,12 @@ cedrela	st	32811:1h
 cegala	ln	32814:n
 celadon	st	34787:9-b
 celebration	st	32803:s
-celeste	st	32703:0-1
+celeste	st|We	32703:0-1
 celestial	st	32709:6y-73
 celia	ln	32803:0-2
 cemetery	rd	32757:19-1e,1g-1k,1s;32777:1s;34761:3i-3j;34787:3d,3h-3j
 centennial	dr	32808:18-1q
-center	st,ave,ln	32789:1-2;32806:n-q,u-v;32808:12-13,1c-1d;34761:2-e;34787:0-3,8
+center	st,ave,ln|ns	32789:1-2;32806:n-q,u-v;32808:12-13,1c-1d;34761:2-e;34787:0-3,8
 center grove	st	32839:b
 center key	rd	32792:16-17
 center lake	dr	34786:35-37
@@ -2440,7 +2440,7 @@ centergate	ln	32814:16
 centerline	dr	32827:3w-3x
 centerport	st	32827:15-16
 centerwalk	dr	32792:1t-1u
-central	blvd,ave	32703:0-h;32712:4-5;32751:3-7;32801:0-f;32803:g-v;32805:6-i,k-n,v-10;32811:1c-1d,1j-1k,1o;32835:1m-1o;34787:0-2,6
+central	blvd,ave|wsen	32703:0-h;32712:4-5;32751:3-7;32801:0-f;32803:g-v;32805:6-i,k-n,v-10;32811:1c-1d,1j-1k,1o;32835:1m-1o;34787:0-2,6
 central florida	pkwy,blvd	32821:1c-1n,1p-1y;32824:1-9;32826:a;32837:9-l,n-o,13-14,17
 central park	ave	32807:i-k
 central port	dr	32824:2s-2z,31
@@ -2454,7 +2454,7 @@ cerate	ct	32822:28
 cerberus	dr	32712:l-o
 ceres	dr	32822:23-25
 cerulean	way	34734:g-13
-cervidae	dr	32703:0-3
+cervidae	dr|Ns	32703:0-3
 cesare	st	32839:13
 cestius	rd	34787:k-l
 ceylon	dr	32806:c-f
@@ -2600,7 +2600,7 @@ cherry valley	way	32828:8-c
 cherrybark	rd	32703:c-d
 cherryhill	dr	32822:y-10
 cherrystone	ln	32825:2h
-cherrywood	ln,dr	32803:n
+cherrywood	dr,ln	32803:n
 chervil	ct	32837:3c
 cheryl	st	32819:1r
 ches	ct	32819:1p-1r
@@ -2646,7 +2646,7 @@ chichester	st	32803:8-f
 chickadee	dr	32703:k-l
 chickamauga creek	ct	32837:x
 chickapee	trl	32751:6-8
-chickasaw	trl	32817:i,t-10;32822:11-13;32825:1-p;32829:q-1d,1l,1n-1s
+chickasaw	trl|Sn	32817:i,t-10;32822:11-13;32825:1-p;32829:q-1d,1l,1n-1s
 chickasaw berry	rd	34761:1
 chickasaw farms	ln	32825:2d-2e
 chico	ave	32818:w-x
@@ -2685,10 +2685,10 @@ chrishire	way	32822:1j
 christammy	ct	32835:o
 christana	ave	32703:2-3
 christian	way	32808:1o-1q
-christiana	ave	32703:0-2,6-7,9-c
+christiana	ave|sn	32703:0-2,6-7,9-c
 christina	ct	32810:1q
 christine	ave,st	34761:6
-christmas	rd	32709:0,2-4,a,c
+christmas	rd|ns	32709:0,2-4,a,c
 christmas cemetery	rd	32709:6j-6n
 christmas school	rd	32709:7-8
 christopher	st	34787:f-k
@@ -2696,7 +2696,7 @@ christor	pl	32803:5
 christy	ave	32803:c-h
 chukar	dr	32810:1k
 chuluota	rd	32820:e-q,t-1d
-church	st,dr	32712:18-19;32801:0-1,3-8,d-e,h-i;32803:m-r,u-v;32805:5-p,w-y;32811:1b,1f,1j-1k;32835:1l-1n
+church	st,dr|We	32712:18-19;32801:0-1,3-8,d-e,h-i;32803:m-r,u-v;32805:5-p,w-y;32811:1b,1f,1j-1k;32835:1l-1n
 churchill	st	32817:37-38
 churchill downs	cir	32825:l-m
 chutney	dr	32825:0-3
@@ -2717,8 +2717,8 @@ cinnamon	dr	32825:0-1
 cinnamon bark	ln	32835:3-4
 cinzel	aly	34787:2m
 circe lake	ct	32826:h
-circle	ct,dr	32751:1-3;34787:a
-circle key	dr	34761:0-1
+circle	ct,dr|n	32751:1-3;34787:a
+circle key	dr|wens	34761:0-1
 cirque	cir	32817:y-z
 cirrus	ct	32835:b
 citadel	dr	32839:12-13,1j-1m
@@ -2726,7 +2726,7 @@ citation	dr	32822:19
 citra	cir	34786:34-37
 citron	ct	32819:28
 citron oaks	dr	32836:2z-31
-citrus	cir,ave,st	32712:e;32733:23;32792:15-1k,1z-24;32798:k-n,w-14;32805:6-a;34787:7
+citrus	cir,ave,st|sn	32712:e;32733:23;32792:15-1k,1z-24;32798:k-n,w-14;32805:6-a;34787:7
 citrus blossom	dr	32824:i
 citrus bowl	pl	32805:0
 citrus chase	dr	32836:29-2c
@@ -2776,7 +2776,7 @@ clarion	dr	32808:16,1b-1e
 clarion hammock	dr	32808:1f-1g
 clarion oaks	dr	32808:1f-1g
 clark	st	32703:l-t;32751:0-6;32806:e,t
-clarke	rd	34761:0-4,9-b,e
+clarke	rd|ns	34761:0-4,9-b,e
 clarks summit	ct	32828:e
 clarksdale	ct	32812:19
 clarkson	dr	32828:3z-43
@@ -2785,7 +2785,7 @@ claude	ave	32807:1l
 clay	st,ave	32789:2-f,h-i;32803:v,x;32804:u-x
 claymont	cir	34786:36-38
 claystone	way	32757:1o-1p
-clayton	st	32757:e,1t-1x;32804:5-9
+clayton	st|s	32757:e,1t-1x;32804:5-9
 clear	way	32805:s-u
 clear cloud	aly	34787:2q
 clear cove	ln	32805:p-s
@@ -2808,8 +2808,8 @@ clementon park	ct	32835:q
 clemson	ave,rd	32808:u-v;32818:o-p
 clemwood	dr,pl,st	32803:7,s-11,13
 cleobury	dr	32832:28-29
-cleveland	st,ave	32703:0-c;32810:1k-1r;32819:18-19,1d-1e,29
-cliff	dr,ave	32712:p;34761:1-3
+cleveland	st,ave|ew	32703:0-c;32810:1k-1r;32819:18-19,1d-1e,29
+cliff	dr,ave|W	32712:p;34761:1-3
 cliffdale	st	34761:m-p
 clifford	dr,ln	32804:7;32805:1-2
 cliffwood	ct	32751:3
@@ -2852,7 +2852,7 @@ clubview	dr	32822:t-u
 cluster	dr	32808:18
 clydebank	ct	32712:11
 clydesdale	pl,dr	32751:8;32822:1n
-co rd 13		32820:4-f;32833:0-e,3q
+co rd 13	|ns	32820:4-f;32833:0-e,3q
 co rd 15		32809:m-q;32812:q-18;32822:1t,24-27;32827:2b-2d,2g,2i-2q;32832:2l,2o-2p,2r-2w,2y-2z,34-3o,3r-3s,3u-40,42-45
 co rd 351		34787:4w
 co rd 419		32820:e-q,t-1d
@@ -2929,7 +2929,7 @@ colie	aly	34787:9
 colina	ct	34787:4m
 coliseum	st	32828:5-6
 colleen	dr	32809:g-i
-college	ave,dr,pt	32751:0-b;32789:c-d;32811:18-1e
+college	ave,dr,pt|sn	32751:0-b;32789:c-d;32811:18-1e
 college knight	ct	32826:q-r
 college park	trl	32826:38-39
 college park business center	rd	32804:f
@@ -2938,7 +2938,7 @@ collie	ln	32751:8-9
 collier	blvd	32811:4-6
 collingswood	dr	32827:s
 collins	ave	32712:8
-colonial	dr,pointe	32709:3t,5l-81;32801:0-5;32803:4-1f;32804:3-i,k-r;32807:1f-1l,1n-28;32808:s-1q;32817:n,29-39;32818:1r-26,28-29;32820:4c,4g-5k;32825:2z;32826:3a-4b;32828:c-e;32833:4c-4d;34760:4w;34761:2g-3b,3d;34787:3c-4d,4f-4n,4q-4v,4x,4z
+colonial	dr,pointe|ew	32709:3t,5l-81;32801:0-5;32803:4-1f;32804:3-i,k-r;32807:1f-1l,1n-28;32808:s-1q;32817:n,29-39;32818:1r-26,28-29;32820:4c,4g-5k;32825:2z;32826:3a-4b;32828:c-e;32833:4c-4d;34760:4w;34761:2g-3b,3d;34787:3c-4d,4f-4n,4q-4v,4x,4z
 colonial grand	blvd	32837:3w-3z
 colonial lakes	dr	32826:3y
 colonial pointe	dr	34787:3y
@@ -2955,11 +2955,11 @@ colorado woods	ct	32824:6
 colour	pl	32703:a
 colt	ct	32810:1h
 colton	dr	32822:g-o
-columbia	st,dr	32789:6;32805:5-c,g-h,u-13;32806:0-4;32811:13-19
+columbia	st,dr|w	32789:6;32805:5-c,g-h,u-13;32806:0-4;32811:13-19
 columbia school	rd	32820:6;32833:6-8
 columbine	dr	32818:i
 columbo	cir	32804:3
-columbus	st	34761:0-1
+columbus	st|Ew	34761:0-1
 coluso	dr	34787:1-3,d-f
 colwyn	ct	32812:y-z
 colyer	st	32805:8-a,d-e
@@ -2986,18 +2986,18 @@ companero	ave	32804:k-l
 compass	dr,ct	32810:1v-27
 compass flower	way	34761:i-k
 compass rose	st	34787:4b-4c
-compton	ave,st	32806:0-1,4,p-q
+compton	ave,st|we	32806:0-1,4,p-q
 compton shore	ln	32829:2h
-comstock	ave	32789:1-8
+comstock	ave|We	32789:1-8
 cona reef	ct	32810:1g-1h
 conan	ln	32818:20
 conch	ct	32819:1g
 conch key	ct	34761:0-1
-concord	st,ave,dr	32703:i;32801:0-6;32803:4-n,12-15;32805:5-a,c-d,r-u;32808:6,19-1d,1j-1k,1m-1p;32835:1m-1n
+concord	st,ave,dr|we	32703:i;32801:0-6;32803:4-n,12-15;32805:5-a,c-d,r-u;32808:6,19-1d,1j-1k,1m-1p;32835:1m-1n
 concord landing	dr	32839:18-19
 concourse	pkwy,rd	32703:p;32751:6-8
 condel	ct,dr	32812:t-14
-condor	st,rd	32835:0-1,1m-1o
+condor	rd,st	32835:0-1,1m-1o
 conejo	ter	32835:1r
 conestoga	cir,trl	32808:6;32830:i
 confetti	dr	34786:3y
@@ -3007,7 +3007,7 @@ conifer	dr	32832:3x-40
 coniston	way	34786:32-33
 conjunction	way	32712:14-15
 conley	st	32805:6-c;32811:18-1a,1g
-connecticut	ave	32712:3-4
+connecticut	ave|E	32712:3-4
 connecticut woods	ct	32824:3e
 connel	ln	32822:14-15
 conner	trl	32808:1m
@@ -3030,7 +3030,7 @@ continental gateway		32821:42
 contoura	dr	32810:1e-2e
 contreau	ct	32703:d
 conure	st	32712:4-6
-conway	rd,cir	32807:5-8;32809:1y-20;32812:8-j,l-s,v-14,18,1a-1c,1e-1p,21-23,27
+conway	rd,cir|S	32807:5-8;32809:1y-20;32812:8-j,l-s,v-14,18,1a-1c,1e-1p,21-23,27
 conway gardens	rd	32806:g-1a;32812:h-i
 conway isle	cir	32809:e-h
 conway lakes	dr	32812:1u
@@ -3052,7 +3052,7 @@ cooper industrial	pkwy	32703:5-6
 cooper oaks	ct	32703:5
 coopers green	ct	32819:1r
 coot	st	32822:23-27
-copeland	dr,cv	32806:0-3;34787:1
+copeland	dr,cv|w	32806:0-3;34787:1
 copeland cove	ct	34787:1
 copenhagen	way	34787:8-b
 coplay	ln	32806:5
@@ -3096,7 +3096,7 @@ corkfield	ave	32832:25-2c
 corkmore	ct	32824:s
 corkwood	ln	32808:1c
 corley	ave	34786:1x
-corliss	pl,dr	32808:m
+corliss	dr,pl	32808:m
 cormack	ln	32827:3o
 cormorant	way,dr	32819:1g-1h;32836:2f
 cornelia	ct,ave	32807:1l-1p;32811:6-7;32835:1y
@@ -3153,7 +3153,7 @@ cote	ct	32836:28
 cotswold	dr	32825:f-k
 cottage	ct	34787:4v
 cottage grove	ct	32822:t-u
-cottage hill	rd	32805:0-5
+cottage hill	rd|Sn	32805:0-5
 cottoneaster	ct	32837:3b
 cottontail	ln	32751:9-a
 cottontail curl		32830:f
@@ -3162,7 +3162,7 @@ cottrell	way	32836:2u
 cougar	way	32817:o
 coulson	aly	32814:k
 councill	ct	32811:17-18
-country	ln,ct	32703:f-h;32712:2-3;32804:7-e;34787:4q-4t
+country	ln,ct|e	32703:f-h;32712:2-3;32804:7-e;34787:4q-4t
 country bay	ct	32819:2k
 country chalet	ct	32703:h
 country club	dr	32789:4-6;32804:8-9,b-k
@@ -3185,14 +3185,14 @@ countrybrook	ln	32820:4s
 countrymen	ct	32703:c-d
 countryplace	dr	32826:3u-3v
 countryridge	pl	32835:d-e
-countryside	cir,way,ct	32804:7-l
+countryside	cir,way,ct|n	32804:7-l
 countrywind	dr,ct	32703:b-d,o
 counts crest	cir	32712:8-9
 county down	ct	32822:26
 county line	rd	32765:c,f-h,35-38;32817:2y-34
 countyline	ct	34787:1-4
 couperin	blvd	32818:1y
-court	ave	32801:0-1
+court	ave|sn	32801:0-1
 courtland	st	32804:6-b,g-j
 courtlea cove	ave	34787:5-6
 courtlea creek	dr	34787:4
@@ -3204,7 +3204,7 @@ courtney chase	cir	32837:a-c
 courtney lee	ct	32812:1a
 courtown	ct	32824:o
 courtyard	ln	32825:9
-cove	dr,trl,rd	32789:k,t;32812:14-1f,1h-1n;32830:f
+cove	dr,trl,rd|n	32789:k,t;32812:14-1f,1h-1n;32830:f
 cove colony	rd	32751:1,j
 cove lake	dr	32836:2s-2u,34
 covedale	dr,ct	32818:o,23-25
@@ -3220,7 +3220,7 @@ covington	st	32811:14-16
 covington cove	way	32829:1k-1m
 cowan	ct	32835:26
 cowden	ct	34761:z
-cox	rd,dr	32833:5-6
+cox	dr,rd	32833:5-6
 coyote	trl	32808:1h-1i
 cozy cove	cir	32804:k-l
 crab apple	ln	32824:15
@@ -3282,10 +3282,10 @@ crescent park	blvd	32812:10-13
 crescent pointe	ct	34786:p
 crescent ridge	rd,ct	32810:1n,1v-1x
 cresswell	st	34761:k
-crest	ave,ct	32712:9;34787:0-1,9-a
+crest	ave,ct|Ew	32712:9;34787:0-1,9-a
 crest pines	dr	32828:7-8
 crest springs	ln	32828:3h-3i
-crested	ct,cir	32837:u-v
+crested	cir,ct	32837:u-v
 crested plume	dr	34787:41
 crestgate	cir	32819:2e-2f
 cresthaven	ave	32811:g
@@ -3340,7 +3340,7 @@ crooked stick	ct	32828:2
 croomia	ct	34761:0
 crooms	ave	32805:c-g
 cropping	st	34787:1s
-cross	st	34760:0-3;34787:0
+cross	st|Ns	34760:0-3;34787:0
 cross country	rd	34787:1-b
 cross creek	dr	32839:1i
 cross cut	ct	34761:1w-1x
@@ -3365,12 +3365,12 @@ crosswicks	dr	32819:2a-2b
 crosswind	cir	32825:f
 croton	dr	32807:0-1
 crow	st	32819:1c
-crown	rd,ct	32703:l;32821:2t;34761:l
+crown	rd,ct|e	32703:l;32821:2t;34761:l
 crown hill	blvd	32828:d,f-m
 crown isle	cir	32712:b-d
 crown jewel	ct	32792:v-w
 crown park	cir	34787:a-c
-crown point	rd	34761:1-h;34787:0-d
+crown point	rd|ew	34761:1-h;34787:0-d
 crown point cross	rd	34787:5-8,a
 crown point pines	cir	34787:d,f-i
 crown point woods	cir	34761:h-i
@@ -3385,7 +3385,7 @@ croyle	dr	32811:d
 crozier	ct	32817:2t
 crushed pepper	ave	32817:28-29
 cruxbury	dr	34786:3f-3h
-cruzan	ct,cir	32818:1h
+cruzan	cir,ct	32818:1h
 crystal	st,dr	34734:x-11;34761:7
 crystal bay	ln	32828:6-a
 crystal bell	st	32824:k-l
@@ -3396,7 +3396,7 @@ crystal creek	blvd	32837:t-x
 crystal falls	way	32824:m
 crystal glen	blvd	32837:32-34
 crystal key	pl	32824:3y
-crystal lake	dr,ave,st	32803:0-8;32806:0-5,8-10
+crystal lake	dr,ave,st|Se	32803:0-8;32806:0-5,8-10
 crystal oak	ct	32806:u
 crystal point	dr	32825:2v
 crystal river	dr	32828:3r-3t
@@ -3413,7 +3413,7 @@ cullowhee	ct	32817:2n
 culpepper	ct	32836:2t
 cultivation	way	34787:1v-1y
 culver	rd	32817:k;32825:b-d,i
-cumberland	ave	34761:0-4
+cumberland	ave|sn	34761:0-4
 cumberland park	dr	32821:27-28
 cumbie	ave,st	32804:d-g
 cumbria	ct	32712:10
@@ -3450,7 +3450,7 @@ cyclops	dr	32703:0
 cyers	ln	32822:28-2a
 cygnus	dr	32828:3s-3t
 cynthia	st	32811:16-17
-cypress	st,ln,ct	32751:0;32789:0,9;32805:a-c;32811:y-1a,1g-1h;32824:1-6,8-9;32832:2n;34747:4d-4e;34787:0-2,4-5,7
+cypress	st,ln,ct|ew	32751:0;32789:0,9;32805:a-c;32811:y-1a,1g-1h;32824:1-6,8-9;32832:2n;34747:4d-4e;34787:0-2,4-5,7
 cypress bay	ct	32822:17-19
 cypress chase	dr	34786:1q
 cypress cove	dr	32819:2j-2l
@@ -3534,7 +3534,7 @@ daney	st	34734:2l-2m
 danforth	dr	32818:s-u;34786:2d-2g
 dangler	rd	34787:4v-4z
 daniel webster	dr	32792:20-22
-daniels	st,rd,ave	32801:4-7;34760:0-5,a;34787:0-2,4-7,e,j-k,u-x
+daniels	st,rd,ave|ns	32801:4-7;34760:0-5,a;34787:0-2,4-7,e,j-k,u-x
 daniels cove	dr	34787:d-e
 daniels landing	cir	34787:3o-3v
 daniels pointe	dr	34787:2-4
@@ -3592,7 +3592,7 @@ davidson	st	32804:e
 davies	st	32712:19-1a
 davis	dr,ct	32703:0-7;32803:4
 davisson	ave	32804:1a-1f;32810:1f-1j
-davy	dr,st	32808:17
+davy	st,dr	32808:17
 davy jones	ct	32827:2q
 dawberry	ct	32819:25
 dawley	ave	32806:k-q,s-w
@@ -3625,7 +3625,7 @@ de sol		32819:1d-1e
 deacon	dr,cir,ct	34786:1o-1s,2p
 deacon jones	blvd	32810:0-1,8
 deacon winn	ct	32828:7
-dean	rd	32817:b,d,i-1n;32825:0-t
+dean	rd|Ns	32817:b,d,i-1n;32825:0-t
 dean acre	dr,ct	32825:2p-2r
 dean chase	blvd	32825:2s-2t
 dean cove	ln	32825:2q-2r
@@ -3677,7 +3677,7 @@ deergrass	ln	32821:2x-2y
 deermeadow	dr	32703:o
 deerock	dr	32811:c-e
 deerterrace	ave	32837:3l
-deerwood	ave	32825:1-8
+deerwood	ave|Sn	32825:1-8
 defiance	ave	32839:1l-1m
 degraw	dr	32712:b-d
 dekleva	dr	32712:8-c
@@ -3692,7 +3692,7 @@ delamere	ct	32808:11
 delaney	ave,st	32801:4-9;32806:4,9-10
 delaney park	dr	32806:4-c
 delano	ln	32821:1j-1l
-delaware	st	34761:0
+delaware	st|ew	34761:0
 delaware woods	ln,ct	32824:1,3d-3e
 delcrest	dr,ct	32817:q-t
 delegates	dr	32837:2m-2q
@@ -3736,7 +3736,7 @@ deneef	st,cir	32703:0,1g,2w
 denham	ct	32825:v
 denise	ave	32810:1i-1k
 denmark	ln	34787:1,e
-denning	dr	32789:1-e
+denning	dr|ns	32789:1-e
 dennis	ave	32807:7-b
 dennison	ct	32821:3c
 densdale	ln	34787:9
@@ -3769,7 +3769,7 @@ dess	dr	32818:f
 destin beach	ln	32827:3u-3v
 destination	pkwy	32819:r-s,14,1o
 detmar	dr	32789:1-3
-detroit woods	ct,ln	32824:3l
+detroit woods	ln,ct	32824:3l
 devereaux	ct	32837:10-11
 devie	ct	32822:r
 deville	ct	32817:29
@@ -3806,7 +3806,7 @@ dietrich ranch	rd	32833:2-5
 dietz	ct	32807:4
 dijon	dr	32808:13-16
 dill	rd,dr	32820:0-6,9,d,i,m-o,u;32837:l
-dillard	st	34787:0-a
+dillard	st|Sn	34787:0-a
 dillon	cir	32807:2-3;32822:3
 dillsbury	ct	32836:25
 dimal	ct	32822:27
@@ -3827,7 +3827,7 @@ disraeli	ln	32809:1t
 distribution	ct	32822:1b-1c
 diversified	way	32804:i-q
 divine	cir	32828:5-7
-division	ave,st	32801:0,2;32805:0-r;34734:e-i;34761:e;34787:0-2
+division	ave,st|Sewn	32801:0,2;32805:0-r;34734:e-i;34761:e;34787:0-2
 divot	ct	32808:1f
 dix	aly	32806:k
 dixie	hwy,pkwy,ave	32703:4-5;32712:3-o;32789:6-g;32830:c;32833:e
@@ -3860,12 +3860,12 @@ dolce	st	32819:1w-1x
 dole	cir	34786:2l
 dolive	dr	32803:d-f
 dollanger	ct	32819:2j
-dollins	ave	32805:0-6,8-a;32839:1h-1j
+dollins	ave|Sn	32805:0-6,8-a;32839:1h-1j
 dolomite	st,dr	32839:13-14
 dolores	dr	32808:1d
 dolphin	dr,cir	32822:1l-1m;32833:1o-1p;34787:9-a
 domenico paul	way	32810:p
-domi fitz	cir,ct	32805:y
+domi fitz	ct,cir	32805:y
 dominguin	st	32817:1y-2b
 dominica	dr	32812:q
 dominico	st	32825:30-31
@@ -4157,7 +4157,7 @@ eclipse lily	way	32832:30
 econ	cir	32817:n-o
 econ landing	blvd	32825:p,r-t
 econ woods	ln	32826:3u-3z
-econlockhatchee	trl	32817:i-v,y-17;32825:0-t;32829:12,1b-1f,1h-1i,1k
+econlockhatchee	trl|ns	32817:i-v,y-17;32825:0-t;32829:12,1b-1f,1h-1i,1k
 edberg	ct	32824:3n
 edelman	ln	32827:2b
 eden	dr	32703:e
@@ -4182,7 +4182,7 @@ edgewater	dr,ct	32804:7-1d;32810:1d-24
 edgewater commerce	pkwy	32810:1v-1w
 edgewater shores	ct	32810:1z-20
 edgeway	dr	34787:c
-edgewood	dr,st	32703:1-2
+edgewood	st,dr	32703:1-2
 edgewood forest	dr	32827:27-28
 edgewood ranch	rd	32835:0-i
 edgeworth	dr	32819:1s-1y
@@ -4220,7 +4220,7 @@ egret shores	dr	32825:p-q
 egret tower	dr	32837:3u-3w
 eider	dr	32825:29
 eiffel	dr	32808:m-o
-einbender	blvd,rd	32825:32-33
+einbender	rd,blvd	32825:32-33
 einstein	way	32826:s-t
 el marra	dr	34761:k-p,y
 el paso	ave	32806:e-f
@@ -4264,11 +4264,11 @@ elkhorn	ct	32792:3
 elkmont	rd	32808:1b-1c
 elkwood	ln,ct	32825:4-5
 ella	ln	34786:21-22
-ella j gilmore	st	32703:0,3-6
+ella j gilmore	st|w	32703:0,3-6
 ellen	dr,ln	32712:e-n;32789:6;32806:w-z
 ellendale	dr	32792:3-9
 ellenwood	way	32825:2v
-ellerbee	st,rd	34787:3y-40
+ellerbee	rd,st	34787:3y-40
 ellesmere	pl	32836:2f
 ellicott	way	32828:n
 elliotts	ct	32836:2g-2h
@@ -4339,7 +4339,7 @@ enclair	st	32828:8-a
 enclave	dr	32837:3h-3k
 encore at aviation	way	34787:3c-3i
 encourte green		32712:9-b
-end	ave,st,dr	32789:i-l,r-s;32803:s;32837:o-p
+end	ave,st,dr|enw	32789:i-l,r-s;32803:s;32837:o-p
 enders	st	32814:16-1a
 endicott	ct	34786:2p
 endmere	ct	32835:2f
@@ -4365,7 +4365,7 @@ ensenada	dr	32825:5-g
 enterprise	st	34761:2-4
 entrada	dr	32837:3l-3m,3w-3x
 environs	blvd	32818:q-r,1v
-eola	dr,pkwy	32801:0-6;32803:4,6,8-9;32806:c-i
+eola	dr,pkwy|Sn	32801:0-6;32803:4,6,8-9;32806:c-i
 epcot resorts	blvd	32830:c,f,h-j,l
 epic	ave	32832:36-3a
 epperstone	ct	32712:10
@@ -4412,7 +4412,7 @@ estella	way	32809:1n
 estelle	dr	32803:5-8
 estep	ct	34761:r
 ester	ct	34761:r
-esther	st,ave	32703:3;32806:0-5,c-f,k-l,w-x;32812:z-12
+esther	st,ave|ew	32703:3;32806:0-5,c-f,k-l,w-x;32812:z-12
 estill	ct	32804:18
 estrella	dr	32789:c;32837:3z-40
 ethan	ln	32814:10-18
@@ -4431,7 +4431,7 @@ euston	rd	32789:n-t
 evander	dr	32812:14-15
 evanescent	way	32836:2n
 evangeline	ave	32809:7-e
-evans	st,trl,ln	32712:3-4;32803:4;32804:0-4;32833:4v-4z
+evans	st,trl,ln|ew	32712:3-4;32803:4;32804:0-4;32833:4v-4z
 evans trojans	way	32808:v
 evanston	st	32808:6
 eve	ct	32810:z
@@ -4467,7 +4467,7 @@ faber	dr	32822:4-a
 faberge	dr	32828:44-45
 fabian	ave	32807:e-h
 fable	st	32817:2j-2k
-fabry	cir,way	32817:o-p
+fabry	way,cir	32817:o-p
 facet	ct	32836:2s-2u
 facilities	way	32830:c
 faculty	dr	32807:22
@@ -4475,7 +4475,7 @@ fahey	ct	32824:5
 fair meadows	ct	32837:3l
 fair oak	ct,st	32808:q,1k
 fair weather	way	32808:18
-fairbanks	ave	32789:1-n,q-s;32804:7-d
+fairbanks	ave|We	32789:1-n,q-s;32804:7-d
 fairbluff	rd	32798:o-q
 faircloth	ct	32703:f
 fairfax	ave,st	32789:4-5;32812:1j
@@ -4491,7 +4491,7 @@ fairview	ave,st	32789:c-d;32804:d-e,17-1c
 fairview shores	dr	32804:h-j,1b
 fairview vista	pt	32804:15
 fairvilla	rd	32808:4-a
-fairway	ln,dr	32712:b-c;32792:9-c,f;32804:u-z
+fairway	ln,dr|n	32712:b-c;32792:9-c,f;32804:u-z
 fairway cove	dr	32835:1t-1v
 fairway glen	dr	32824:3p-3q,3x
 fairway hill	ct	32835:1t
@@ -4540,7 +4540,7 @@ fallwood	cir	32812:14-16
 falmouth	dr	32812:1d-1f
 fambridge	rd	32837:3c
 fan tail	ln	32827:39-3a
-fanfair	ave	32811:0-4
+fanfair	ave|s	32811:0-4
 fangorn	rd	32825:34-36
 fanning springs	way	32828:r
 far view	cir	32792:11
@@ -4569,7 +4569,7 @@ fawnhaven	ct	32828:40
 fawnlake	trl	32828:o-q
 fawnway	ct	32819:1g
 fawnwood	dr	34761:w-y
-fawsett	rd	32789:0-2,h-m
+fawsett	rd|we	32789:0-2,h-m
 faxton	ct	32812:m
 fayann	st	32812:1b-1h
 faye	st	32712:1-5
@@ -4605,7 +4605,7 @@ fern rock	rd	32825:30
 fernandez	ln	32703:x
 fernando	st	32825:2x-31
 fernbrook	ct	32822:1r
-ferncreek	ave	32803:0-f;32806:c-1e
+ferncreek	ave|sn	32803:0-f;32806:c-1e
 ferndell	rd	32808:8-g
 ferndell park	dr	32836:2s
 fernhill	dr,ct	32808:1h,1l-1n
@@ -4647,7 +4647,7 @@ fighting irish	ln	32836:2f-2h
 figman	way	32827:2t
 figwood	ln	32808:1c-1g
 fiji	cir	32808:1d
-fillmore	ave	32809:0-3,6,8-b
+fillmore	ave|Ew	32809:0-3,6,8-b
 filly	ct	34786:3n
 fincastle	way	32822:23
 finch	st	32803:y-14
@@ -4775,7 +4775,7 @@ fordson	ln	34786:24-25
 fordwell	dr	32828:3q-3r
 forecastle	ct	32807:1r-1t
 foreland	pl	32812:17-1b
-forest	ave,st,cir	32703:0-7;32789:f-g;32803:0-3,9-l;32806:w-11;32826:42;34786:0-7
+forest	ave,st,cir|sn	32703:0-7;32789:f-g;32803:0-3,9-l;32806:w-11;32826:42;34786:0-7
 forest city	rd,ter	32810:s-t,1n-2k
 forest club	dr	32804:k-p
 forest grove	blvd	32808:1m-1n,1p-1q
@@ -4801,13 +4801,13 @@ forrest crest	ct	34761:3
 forrest park	dr	32808:q-r
 forrestal	ave,pl	32806:13-1a;32839:13
 forssmann	ave	32827:3s
-forsyth	rd	32792:r-15;32807:0-s
+forsyth	rd|ns	32792:r-15;32807:0-s
 forsyth creek	ct	32712:5
 forsyth oak	ct	32807:1v
 forsythia	dr	32827:3c
 fort apache	ct	32822:1c
 fort bravo	ct	32822:1b
-fort christmas	rd	32709:0-j,l,14-1d,5s-62,64-6a,6e-6i
+fort christmas	rd|Ns	32709:0-j,l,14-1d,5s-62,64-6a,6e-6i
 fort clatsop	cres	34787:4a-4b
 fort clinch	ave	32822:2b-2d
 fort collins	ct	34761:3-4
@@ -4896,7 +4896,7 @@ franconia	dr	32812:1t-1u
 frank	st	32826:i-j,40
 frank hubbard	rd	32835:24-25
 frankel	st	32825:2t
-franklin	st,rd,cir	32757:1e-1g;32776:3;32789:p-q;32801:7;34761:0-5
+franklin	st,rd,cir|W	32757:1e-1g;32776:3;32789:p-q;32801:7;34761:0-5
 frantz	ct	32792:1b
 frasier	st	34787:3w-3x
 fraternity	ct	32826:l
@@ -4930,7 +4930,7 @@ frisco	ct,cir	32712:0;32808:19-1a
 fritwell	ct	34761:g-i
 frodsham	way	34787:2h
 froggatt	st	32835:1o-1p
-frontage	rd	32812:1f-1k,1z-26
+frontage	rd|N	32812:1f-1k,1z-26
 frontier	ln,way,dr	32830:2,c;32839:d-e,1m
 frost	dr	32820:56-59
 frubisher	ct	32837:39
@@ -4942,12 +4942,12 @@ fullers cross	rd	34761:j-o;34787:1,3-4,8-c,e-g
 fullers oak	loop	34787:h-i
 fullerwoood	ave	32832:2h
 fulmer	rd	32809:g-h
-fulton	ct	32835:2d-2e;32836:2s-2t
+fulton	ct|sn	32835:2d-2e;32836:2s-2t
 furey	dr	32822:f-h
 furlong	way	34734:w-z
 furman	ave	32826:3w-3y
 futures	dr	32819:21-23,2g-2h
-g h washington	st	32703:0
+g h washington	st|Ew	32703:0
 gables commons	dr	32821:28-2a
 gabor	ave	32827:3m-3s
 gabriel	ave,st	32751:0-2
@@ -5005,7 +5005,7 @@ gannon	ln	32821:2s
 gantry	ln	32818:20
 garbelia	ave	32817:n-o
 garbella	ave	32817:n-o
-garden	ave,pl,plz	32789:8-a;32803:7-a;32805:1-2;34787:0,a-b
+garden	ave,pl,plz|w	32789:8-a;32803:7-a;32805:1-2;34787:0,a-b
 garden arbor	ln	32824:e-f
 garden cove	ct	32835:1-2
 garden heights	dr	34787:5-b
@@ -5026,7 +5026,7 @@ gardenview	ct	32822:1q
 gardenwood	rd	32837:2x-2z
 gardner	st	32792:1z-21
 garfield	ave	32789:1-5
-garland	ave	32801:0-a
+garland	ave|Ns	32801:0-a
 garnet	ave	32810:2c-2f
 garnet pointe	ln	32824:3-4
 garni	ct	32837:3f
@@ -5088,7 +5088,7 @@ gene	st	32789:c-e
 general	dr	32824:2s-31
 general electric	rd	32703:t-u,w
 genesee	ln	32821:2u
-geneva	st,pl,way	32703:a;32801:5;34761:0-3
+geneva	st,pl,way|we	32703:a;32801:5;34761:0-3
 genevieve	st	32825:30
 genie	st	32828:f-g
 genius	dr	32789:1-6,8-a
@@ -5099,7 +5099,7 @@ genre	aly	32832:39
 gentian	st	32822:23-28
 gentry	ct	34734:7
 geoffrey	dr	32826:r-t
-george	ave,st	32751:1-5;32806:f
+george	ave,st|we	32751:1-5;32806:f
 george desalvia	way	32807:1
 george martin	rd	32757:10-11
 george mason	ave	32792:u,21
@@ -5119,7 +5119,7 @@ gerda	ter	32804:i-l
 germaine	dr	32789:c
 geronimo	trl	32751:h-l
 gershwin	st	32818:29-2a
-gertrude	ave	32801:0-4
+gertrude	ave|Ns	32801:0-4
 getty	way	32835:u
 gettysburg	cir	32837:3h-3k
 gevon	pl	32810:1c
@@ -5222,7 +5222,7 @@ glenside	ln	32803:k
 glensprings	ave	34787:a
 glenview	cir,ln,ct	32792:18;32821:1b;34787:6,9-a
 glenwick	dr	34786:d-h
-glenwood	ave,dr,cir	32703:e;32792:k-n;32803:0-3,9-a
+glenwood	ave,dr,cir|ns	32703:e;32792:k-n;32803:0-3,9-a
 gliton	st	34787:4f
 glitter	ct	32836:28
 global	cir	32821:41
@@ -5290,13 +5290,13 @@ goldeneye	dr	32810:1v-1w
 goldenglow	dr	32828:12
 goldenmoss	loop	34761:4-5
 goldenpointe	blvd	32807:21-23
-goldenrod	rd	32792:u-1c;32807:0-e,g-o;32822:3-9,e-1c,1o-1p,1s-1u,27
+goldenrod	rd|sn	32792:u-1c;32807:0-e,g-o;32822:3-9,e-1c,1o-1p,1s-1u,27
 goldenwood	dr	32817:1f-1n
 goldfish	cir	32825:2z-30
 goldleaf	st	32835:27
 goldsboro	ct	32811:1b
 goldwater	ct	32751:7-k
-goldwyn	ave	32805:0-1,5-b
+goldwyn	ave|Sn	32805:0-1,5-b
 golf	pt	32712:a-d
 golf club	pkwy	32808:1c-1m
 golf course	dr	32712:b-g
@@ -5319,7 +5319,7 @@ goostry	pt	32832:3r
 gopher	ln	32829:2e-2f
 gopher tortoise	ter	34787:l-m
 gorden	ln	32821:1b
-gore	st,ave	32801:0;32803:k-m;32805:5-p;32806:0-6,b-r;32811:18-1a
+gore	st,ave|we	32801:0;32803:k-m;32805:5-p;32806:0-6,b-r;32811:18-1a
 gorgona isle	dr	34786:3o-3s;34787:3r
 gorham	ave	32817:1b-1c
 gorst	rd	34787:r
@@ -5337,7 +5337,7 @@ grace hopper	ave	32803:m-q
 gracehill	ln	34786:3k
 graceland	ct	32812:u-v
 graduate	dr,ct	32826:q-r,3d
-graham	ave	32803:0-3
+graham	ave|ns	32803:0-3
 gramercy	dr,ct	32818:o,24-26
 grammar	ln	32832:3c-3d
 gramont	ave	32812:1d-1f
@@ -5347,7 +5347,7 @@ gran paradiso	dr	32832:2z-30
 gran paseo	dr	32825:5-c
 gran via		32825:g
 granada	blvd,dr,ct	32789:2-5;32803:1;32819:23-27;32836:22-2f
-grand	st	32805:3,5-i
+grand	st|w	32805:3,5-i
 grand bank	ln	32825:3k-3m
 grand bend	ct	32837:s
 grand brook	cir	32810:j-l
@@ -5392,7 +5392,7 @@ granger	ave	32827:3n-3u
 granite bay	dr	32832:2t
 granleigh	st	32837:3m
 granlund	st	34787:4c
-grant	st,blvd	32804:y-16;32805:5-6,8-i;32806:0-5,8-e,i-z;32812:10-12,1h-1i;32822:1j-1m
+grant	st,blvd|ew	32804:y-16;32805:5-6,8-i;32806:0-5,8-e,i-z;32812:10-12,1h-1i;32822:1j-1m
 grantham	ct	32835:r
 granville	dr,ln	32789:6-8,d-f;32803:e-f
 grapeland	trl	32807:1u-1v
@@ -5544,7 +5544,7 @@ grizzly	ct	32712:a
 gronau	ct	32825:2r
 groome	dr	32810:11-12
 gross	ct	32810:1j
-grossenbacher	dr	32712:0-3
+grossenbacher	dr|We	32712:0-3
 grosvenor	ln	32835:1t-1u
 grosvenor pointe	cir	34786:1p,2q-2r
 grosvenor shore	dr	34786:1p
@@ -5588,7 +5588,7 @@ gulf winds	ct	32712:h
 gulfstream	rd,ct	32805:o-z
 gulfstream bay	ct	32822:15-16
 gulfview	dr	32751:f-h
-gulley	ave	34760:0-5;34787:4-6
+gulley	ave|ew	34760:0-5;34787:4-6
 gullfloss	ter	34787:4n
 gullstrand	ave	32827:3w
 gumwood	ct	32818:h-i
@@ -5608,7 +5608,7 @@ gwynne	ave	32810:1f-1g
 gypsum	ln	32826:13
 gypsy	ln	32807:1e
 h c kelley	rd	32831:1y-26
-h pounds	dr	34761:l-o
+h pounds	dr|E	34761:l-o
 haas	rd,ave	32703:9;32712:7-t
 habbersham	dr	32818:21
 haber	ct	32827:2l-2m
@@ -5662,14 +5662,14 @@ hammock moss	dr	32820:i-m
 hammock preserve	loop	34787:1-2
 hammock view	dr	34787:m-o
 hammocks	dr	34761:8
-hammon	dr	32703:0-i
+hammon	dr|wen	32703:0-i
 hampden	pl	32789:1-2
-hampshire	ave,ct	32833:1l-1o;34786:1p-1q
+hampshire	ave,ct|s	32833:1l-1o;34786:1p-1q
 hampshire bay	cir	34787:3w-40
 hampshire oaks	dr	32825:2s
 hampshire village	ct	32822:15
 hampstead	st	34786:38-39
-hampton	ave,dr	32803:0-k;32812:19-1c
+hampton	ave,dr|ns	32803:0-k;32812:19-1c
 hampton crossing	dr	34787:4g
 hampton park	pl	32803:3
 hancock hill	ct	32822:15
@@ -5684,7 +5684,7 @@ hanks	ave	32814:f-g
 hanley	aly	32814:9
 hanlon terrace	aly	34787:32-33
 hannah	ln	32826:l-m
-hannibal	sq	32789:2-4
+hannibal	sq|Ew	32789:2-4
 hanover	ave	32789:9
 hansel	ave,ct	32809:d,1f-1r
 hansrob	rd	32804:p-u
@@ -5707,7 +5707,7 @@ harbor point	blvd	32835:2-6,1y-1z
 harbor sail	way	34787:4m
 harbor shore	ln	34787:3o-3p
 harbor view	dr	32817:2e-2f
-harbour	dr,ct	32806:11-13;34761:8
+harbour	dr,ct|we	32806:11-13;34761:8
 harbour gardens	ct	32806:2
 harbour island	rd	32809:3-d
 harbour lights	ct	32817:18
@@ -5717,7 +5717,7 @@ harbour town	ct	32819:1p
 harbour villa	rd	32821:34-35
 harcourt	ave	32809:1o-1q;32839:1k-1n
 hardenton	st	34786:26
-harding	st,ave	32789:b-d;32805:5-6;32806:0-2,4-6,c-n;32812:k
+harding	st,ave|Ew	32789:b-d;32805:5-6;32806:0-2,4-6,c-n;32812:k
 hardman	dr	32806:7,c
 hardrock	cir	32819:1o-1p,1r
 hardwick	ave,ct	32825:7-a,2w
@@ -5755,7 +5755,7 @@ harrow	ave	32839:2-3
 harrowgate	way	34787:47-49
 harry	st	32712:w-y
 harston	ave	32814:f-g
-hart	blvd,ln	32804:g-h;32818:5-e;32835:0-5
+hart	blvd,ln|Ns	32804:g-h;32818:5-e;32835:0-5
 hart branch	cir	32832:2s-2w
 hartford	pl	32808:k-l
 hartford maroon	rd	32827:2r-2v
@@ -5768,17 +5768,17 @@ hartsdale	dr	34787:1
 hartwig	ct	32824:2
 hartz	aly	32814:k
 hartzog	rd	34787:2s-3z
-harvard	st,ave	32804:0-3,5-e,l;32826:i
+harvard	st,ave|We	32804:0-3,5-e,l;32826:i
 harvest	st	32824:44-45
 harvest hill	ln	32824:t
-harvey	st,ct,cir	32712:e;32809:1t-1v,24
+harvey	st,cir,ct	32712:e;32809:1t-1v,24
 harwell	st	32801:a
 harwich	st	32808:1a-1b
 harwick	dr	32818:1y-20
-harwood	st,ave	32801:3;32803:4-b,e-g;32805:s;32835:1o-1q
+harwood	st,ave|ew	32801:3;32803:4-b,e-g;32805:s;32835:1o-1q
 haskell	ave	32807:7-8
 haskill hill	rd	32712:n-q
-hastings	st,ave,cir	32808:6-p;32835:0-5
+hastings	st,ave,cir|Ns	32808:6-p;32835:0-5
 hastings beach	blvd	32829:2e-2j
 hata	st	32827:2e
 hatchee	ct	32837:40
@@ -5822,7 +5822,7 @@ hawksmore	dr	32818:1s-1u
 hawksnest	blvd	32835:1z-21
 hawkstone	dr	34786:3i-3j
 haws	ln,ct	32814:12-16
-hawthorne	ave	32703:0-k;32806:o-t
+hawthorne	ave|Sn	32703:0-k;32806:o-t
 hawthorne cove	dr,ct	34761:9-d
 hawthorne groves	blvd	32835:2
 hawthorne hills	pl	32835:3
@@ -5838,7 +5838,7 @@ hays	ct	32712:4
 haywood	ct	32825:2i
 hayworth	dr	34787:48-49
 hazard	st	32804:1-2
-hazel	st,dr,ct	32803:4;32804:0-6;34787:0
+hazel	st,dr,ct|we	32803:4;32804:0-6;34787:0
 hazelgrove	dr	32818:19-1a
 hazelhurst	ave	32804:m-s
 hazelnut	ct	34787:4
@@ -5920,7 +5920,7 @@ hennis	rd	34787:0-7
 henrich	dr	32818:1t-1u
 henry	st,ave	32712:19-1b;34787:0
 henry balch	dr,ct	32810:a-f,1j
-henschen	ave	34760:0-5;34787:3,5
+henschen	ave|we	34760:0-5;34787:3,5
 henson	rd	32832:41-43
 henton	ln	32805:9-d
 herb hudson	ct	32703:5-6
@@ -5960,7 +5960,7 @@ heronwood	aly	34787:2u
 herricks	loop	32835:22-24
 herring gull	ct	34761:5
 herringridge	dr	32812:x-y
-herriot	ave	34760:4-5
+herriot	ave|W	34760:4-5
 hershey	way	32822:1x-1z
 hertha	ave	32826:q-t,40-41
 heswall run		32832:3q
@@ -5968,7 +5968,7 @@ hewett	dr	32807:5-6
 hewlett	rd	32820:51-58
 heywood	dr	32826:3x-3z
 hialeah	st,dr	32808:d-h,1p-1q
-hiawassee	rd	32703:j-n,p;32810:1l;32818:4-1k;32835:0-y,11,16-1a
+hiawassee	rd|ns	32703:j-n,p;32810:1l;32818:4-1k;32835:0-y,11,16-1a
 hiawassee bent	cir	32818:1z
 hiawassee meadows	dr	32818:1u-1v
 hiawassee oak	dr	32818:1y-20
@@ -6043,7 +6043,7 @@ high tech	ave	32817:3a-3d
 highbanks	cir	34787:g-h
 highbrooke	blvd	34761:0-5
 highgate	blvd,st	32837:32-33;34787:7-b
-highland	ave,rd	32703:0-f;32712:n-s;32789:e-g;32801:2,4-6;32803:7-a;32804:b;34786:6;34787:0-5
+highland	ave,rd|swn	32703:0-f;32712:n-s;32789:e-g;32801:2,4-6;32803:7-a;32804:b;34786:6;34787:0-5
 highland acres	dr	32703:a-c
 highland woods	ct	32836:2s
 highmoor	ct	32818:10
@@ -6069,7 +6069,7 @@ hills	pl,st	32805:1-2,8
 hillsborough	dr	32712:0;32776:0
 hillsdale	dr	32818:2g-2h
 hillshire	dr	32828:m-n
-hillside	ave,dr	32712:8;32803:0-6,l;32810:1h,2e
+hillside	ave,dr|n	32712:8;32803:0-6,l;32810:1h,2e
 hilltop	loop	32712:p-s
 hilltop park	ct	32703:1,9
 hillview	ln	32819:1g
@@ -6102,14 +6102,14 @@ hogue	ave	32712:g-h
 holbrook	dr	32817:2m-2o
 holcomb	ct	32836:2t
 holcomb creek	st	34787:g-h
-holden	ave	32789:9-a;32839:0-m
+holden	ave|W	32789:9-a;32839:0-m
 holden ridge	ave	32839:1a
 holdenbury	ln	34786:3j-3l
 holiday acres	rd,dr	32833:2-3
 holiday hill	ln	32808:1p-1q
 holiday isle	dr	32812:26
 holland	dr	32825:u-z
-hollenbeck	st,dr	32806:0-1,i
+hollenbeck	st,dr|we	32806:0-1,i
 holley	st	32817:k
 hollie	ct	32751:1
 hollis	dr	32822:e-i
@@ -6194,7 +6194,7 @@ hopewell	dr	34761:0-1,x
 hopi	dr	32839:y-z
 hopkington	ct	34786:3q
 hopkins	cir,ct	32804:0
-horatio	ave	32751:1-k
+horatio	ave|E	32751:1-k
 horgen	ave	32822:19
 horizon	cir,st,ct	32809:e;34786:1y-20;34787:a
 horizon creek	ct	32828:d
@@ -6230,12 +6230,12 @@ huber	dr	32818:1j-1k
 huckleberry	ave	32819:1p
 huckleberry finn	dr	32828:3g-3i
 huddleston	ln	32712:9-d
-hudson	st,ter,ct	32808:6-8,c-g,1p-1q;32818:1q;32835:0-6
+hudson	st,ter,ct|ns	32808:6-8,c-g,1p-1q;32818:1q;32835:0-6
 huelva	st	34787:40
 huggins	dr	32703:i
 hughes	st	32828:16
-hughey	ave,st,pl	32703:8-9;32801:0-8;32806:9-b
-hull	ave,cir	32806:g;34760:0-5
+hughey	ave,st,pl|sn	32703:8-9;32801:0-8;32806:9-b
+hull	ave,cir|we	32806:g;34760:0-5
 hull island	dr	34787:5-c
 hullbridge	ct	32837:3a
 hulton	st	32836:39
@@ -6250,7 +6250,7 @@ hunter	ave	32804:a-b
 hunter grove	dr	32828:3w-3x
 hunter jumper	ln	32712:1i
 hunter leigh	pt	32835:l
-hunterdon	dr,way,ct	32835:20-21
+hunterdon	dr,ct,way	32835:20-21
 hunterman	ln	34787:c-e
 hunters creek	blvd	32837:k-15
 hunters glen	dr	32837:d
@@ -6290,7 +6290,7 @@ hyanis	ct	32828:3h
 hyde park	ave,cir	32808:1h-1j;34787:6-c
 hydra	ln	32816:1b
 hydrus	dr	32828:u
-hyer	ave	32801:0-7;32803:3-9;32806:b
+hyer	ave|ns	32801:0-7;32803:3-9;32806:b
 hyland oaks	dr	32818:1w-1x
 hyland springs	dr	34761:8-9
 hypatia	aly	34787:4o
@@ -6315,7 +6315,7 @@ idlegrove	ct	32822:y
 idlewild	ct	32808:1i
 ilene	ct	32806:16-17
 iliad	ct	34761:1
-illiana	st,ct,ave	32806:0-2,4,d-f,n-o,s
+illiana	st,ct,ave|ew	32806:0-2,4,d-f,n-o,s
 illingworth	ave	32806:t-v
 illinois	st,ave	32703:1-3;32789:a-c;32803:c-r;32833:e,55
 illinois woods	ln	32824:3h-3k
@@ -6374,7 +6374,7 @@ inside	loop	32825:2u-32
 inspiration	way	32811:6
 insular	ln	32827:2c-2d
 integra cove	blvd	32821:1w-1x
-interlachen	ave	32789:0-8
+interlachen	ave|sn	32789:0-8
 interlaken	rd,way	32703:a;32804:0
 interlude	ln	32824:5-7
 intermodal	way	32824:32-38
@@ -6386,7 +6386,7 @@ inverson	st	32825:2y
 investors	row	32837:n-s
 inwood	ct	32837:35
 inwood landing	ct,dr	32812:12,16-17
-iona	st,ave	32835:1n
+iona	ave,st	32835:1n
 iowa	pl	32803:f
 iowa woods	cir	32824:2-7,3l
 ipsden	dr	32837:k-m
@@ -6396,7 +6396,7 @@ irene	st	32805:4-6;32808:4-5
 iris lake	dr	32824:3i
 irise	ct	32807:l
 irish peach	dr	34787:t-w
-irlo bronson memorial	hwy	34747:29-2f
+irlo bronson memorial	hwy|W	34747:29-2f
 irma	ave	32801:6;32803:1,7-8
 irma shores	dr	32817:13-14
 irmalee	ln	32703:g-h
@@ -6448,12 +6448,12 @@ isreal simpson	ct	32789:6-7
 italics	aly	32832:3b
 ithaca	way,ct	32826:s,3w
 ivan	ct	32807:o-p
-ivanhoe	blvd,rd,plz	32804:0-l
-ivanhoe bv		32804:3
+ivanhoe	blvd,rd,plz|nsw	32804:0-l
+ivanhoe bv	|N	32804:3
 ivel	dr	32806:u-v
 iverson	dr	32832:2s
 ives	ave	32806:o-q
-ivey	ln,ct	32811:0-a,g-m,18
+ivey	ln,ct|Sn	32811:0-a,g-m,18
 ivey hill	ct	32819:2j
 iveyglen	ave	32826:14-17
 iveywood	ave	32810:2c-2d
@@ -6469,11 +6469,11 @@ j r	st	32839:p
 j t smith	ln	32757:1z
 j w jones	rd	34787:3-7
 jabot	ln	32837:3y-3z
-jacaranda	st,dr	32822:2b;32836:0
+jacaranda	st,dr|N	32822:2b;32836:0
 jack nicklaus	pkwy	34786:1r
 jack pine	pl	32828:9
 jack rabbit run		32830:8
-jackson	st,ave,cv	32703:0,b-l;32709:61-62;32751:1-2;32789:6-8;32801:0;32805:3,5-c,k-n;32811:16-17;32820:57-59;34787:3-6,32
+jackson	st,ave,cv|w	32703:0,b-l;32709:61-62;32751:1-2;32789:6-8;32801:0;32805:3,5-c,k-n;32811:16-17;32820:57-59;34787:3-6,32
 jackson woods	ct	32824:a
 jackwood	ct	32818:1s
 jacob grace	ct	34786:3j-3k
@@ -6503,7 +6503,7 @@ jamajo	blvd	32803:7-c
 jamber	dr	34761:v-y
 jamela	dr	34761:8-b
 jamerson	pl	32807:17-1b
-james	ave,pl,dr	32712:0-5;32751:1;32801:0-1;34787:2
+james	ave,pl,dr|we	32712:0-5;32751:1;32801:0-1;34787:2
 james bay	dr	32827:3a-3b
 james creek	rd	32709:2n-2q
 jamestown	dr	32792:1-9,u
@@ -6542,10 +6542,10 @@ jean marie	dr	34787:i-j
 jeanette	st	32712:g-h
 jeannine	ct	32807:1f
 jecenia blossom	dr	32712:d-e
-jeff	rd,dr	32712:b-e
+jeff	dr,rd	32712:b-e
 jeff fuqua	blvd	32827:2k,2z-30
 jeffcoat	st	32703:7-d
-jefferson	st,ave	32801:0-1,5-f;32803:g,i-l,o-v;32805:6-8,a-c,y-z,11-15;32820:58-59;34760:0-3
+jefferson	st,ave|ew	32801:0-1,5-f;32803:g,i-l,o-v;32805:6-8,a-c,y-z,11-15;32820:58-59;34760:0-3
 jefferson commons	cir	32826:1-3,5-8,a-b,d-h,j-l,38-3a
 jeffey james	way	32712:4-5
 jellison	st	32825:29-2a
@@ -6561,7 +6561,7 @@ jeremy joseph	aly	34787:28
 jericho	pl	32712:y
 jernigan	ave,ct	32805:4-5,7-8;34761:b-c
 jerry	pl	32818:26
-jersey	st	32806:0-1,3-5,g-h,k-t,w-z
+jersey	st|Ew	32806:0-1,3-5,g-h,k-t,w-z
 jersey woods	ln,ct	32824:1
 jervey	st	34786:3o-3p
 jespersen	st	32712:15-16
@@ -6602,7 +6602,7 @@ joel	ct	32825:33
 joeline	ct	32789:g
 johio bay	dr	34761:o
 johio shores	rd	34761:o-z
-john	st	32808:5-d;32835:0-5
+john	st|Ns	32808:5-d;32835:0-5
 john adams	way	32817:2s-2t
 john alden	way	32818:1s-1u
 john bruce	ave	32811:o-r
@@ -6612,17 +6612,17 @@ john lewkowicz	ln	32803:m-o
 john paul	dr	32810:q-r
 john wesley	way	32825:8
 john wycliffe	blvd	32832:34,3e
-john young	pkwy	32804:7-b,f,i,k-p,t-v,11-1a;32805:1-7,b-v;32808:b,g-i;32819:27-2p;32837:2r-3p,3r-45;32839:r,w-1d,1f-1h,1n-1o
+john young	pkwy|Sn	32804:7-b,f,i,k-p,t-v,11-1a;32805:1-7,b-v;32808:b,g-i;32819:27-2p;32837:2r-3p,3r-45;32839:r,w-1d,1f-1h,1n-1o
 johnny	st,dr	32817:u-x
 johns	rd,ct	32703:5-6,8,c,k-m;32822:15
 johns cove	ln	34787:9-g
-johns lake	rd,dr	34787:4q
+johns lake	dr,rd	34787:4q
 johns lake overlook		34787:4f-4h
 johns landing	way	34787:5-7
 johns point	dr	34787:8-a
 johnson	st,ct	32751:0-2;32801:3;32805:10-12
 johnson manor	st	34761:c
-joiner	st	34787:0-1
+joiner	st|Ew	34787:0-1
 jolly	ave	32712:g-i
 jomatt	loop	34787:3t-3x
 jon jon	dr,ct	32822:u-y,1y
@@ -6630,7 +6630,7 @@ jonathan	dr	32825:2x-2y
 jonathan charles	dr	32818:1a-1b
 jonathan lukas	ct	32820:4t
 jonathan manor	dr	32819:2h
-jones	ave	32703:t,1m;32757:1m-1n,1p,1s,1x-2f;32798:1e-1l,1n
+jones	ave|w	32703:t,1m;32757:1m-1n,1p,1s,1x-2f;32798:1e-1l,1n
 jonotey	dr	32751:5
 jonquil	dr	32818:20
 jordan	ave	32809:7-e
@@ -6658,7 +6658,7 @@ juel	st	32814:9-a
 juergensen	dr	32810:o-r
 jujube	dr	32810:x-y
 jules	ave	32703:2s
-julian	st,ave	32789:6-8
+julian	ave,st	32789:6-8
 juliana	pl	32807:c
 julie	ln	32839:18-1a
 julio	ln	32807:c-e
@@ -6699,7 +6699,7 @@ kalamba	st	32807:1u-1v
 kalani	st,cir,ct	32822:22
 kalch	ct	34761:o
 kalega chase	ct	32825:2v
-kaley	st,ave	32805:5-e;32806:0-q,v-z;32812:10-12,1f-1i
+kaley	st,ave|Ew	32805:5-e;32806:0-q,v-z;32812:10-12,1f-1i
 kaleywood	ct	32806:h
 kalihna	ct	32828:4c
 kalmia	dr	32807:1h-1k
@@ -6761,7 +6761,7 @@ keego bend		32837:38
 keel	ct	32835:1z
 keeley	ct	32837:37
 keelford	way	32824:42-43
-keene	rd	32703:0-g
+keene	rd|ew	32703:0-g
 keeneland	cir	32819:1c-1f
 keenes pheasant	dr	34786:1g-1h
 keenespointe	dr	34786:1p
@@ -6770,15 +6770,15 @@ kehoe	blvd	32825:4
 keith	pl	32808:1d-1f
 kelcher	ct	32807:1x
 kelland	ave	32809:1v
-keller	rd	32751:3-4,9-b;32810:0-b
+keller	rd|ns	32751:3-4,9-b;32810:0-b
 kellogg	ave	32827:3x-3y
 kelly	pl,rd	32757:1i-1j;32789:a
 kelly miller	ct	32811:15-16
-kelly park	rd	32712:0-1d
+kelly park	rd|We	32712:0-1d
 kellygreen	dr	32828:5
 kellys	cv	34761:7
 kelsall	dr	32832:2b-2c
-kelsey	st,rd	32806:0-1
+kelsey	rd,st	32806:0-1
 kelso	blvd	34786:b-e
 kelton	ave	34761:a-c
 kelvington	dr	32810:t-w
@@ -6799,7 +6799,7 @@ kenlyn	ct	32808:1n
 kenmore	cir,ln	32839:5,1i-1j,1n
 kenmure	cv	32836:2f
 kennebec	ct	32817:2v
-kennedy	blvd,ave,cir	32751:0-6;32810:0-b,k-s;32812:16-19
+kennedy	blvd,ave,cir|we	32751:0-6;32810:0-b,k-s;32812:16-19
 kennesaw	ct	32826:w
 kenney	ave	32803:5-6
 kennington	ct	32824:39
@@ -6821,7 +6821,7 @@ kent state	ave	32826:3s-3t,4t
 kentmere	ct	34786:32
 kenton	ct	32837:3e-3f
 kentshire	blvd	34761:u-z
-kentucky	ave	32751:7;32789:8-b,i-m
+kentucky	ave|ns	32751:7;32789:8-b,i-m
 kentucky blue	cir	32703:1;32712:0-4,q
 kentucky derby	dr	32825:m
 kentucky woods	ln	32824:4-9
@@ -6889,7 +6889,7 @@ kimmy	ln	32836:34-35
 kindel	ave	32789:c-f,l-m
 kinder	ct	32837:k
 kindling	ct	34761:4-5
-king	st,ave	32798:1e-1m;32803:4-5;32804:0-6
+king	st,ave|we	32798:1e-1m;32803:4-5;32804:0-6
 king arthur	cir	32751:g-k
 king cole	blvd	32811:17-1c
 king edward	dr	32826:13-18
@@ -6903,7 +6903,7 @@ kingcrest	cir	32712:k-l
 kingdom	rd	32824:1o
 kingfish	st	32812:1g-1i
 kingfisher	dr	32806:r,u
-kings	way,ct	32789:1-4;32810:1g
+kings	way,ct|ew	32789:1-4;32810:1g
 kings canyon	dr	32712:11
 kings cote	ave	32835:1t
 kings cove	ct	32807:7
@@ -6942,12 +6942,12 @@ kirby smith	rd	32832:2s-3v
 kirk	st,ave	32808:5-6,8-e;32835:5
 kirkhill	st	34761:2-3
 kirkland	blvd	32811:14-1b
-kirkman	rd	32808:5-6;32811:0-1d,1g;32819:1e-1p,1u-23
+kirkman	rd|Sn	32808:5-6;32811:0-1d,1g;32819:1e-1p,1u-23
 kirkstone	ln	34786:1p
 kirkwood	dr	32810:z
 kislin	pl	32807:1k-1m
 kissam	ct	32809:p-q
-kissimmee	ave	34761:0-6
+kissimmee	ave|n	34761:0-6
 kitimat	ct	32837:s
 kitlanselt	way	32828:42-43
 kittanning	ave	32836:2h
@@ -6958,7 +6958,7 @@ kiwano	way	34786:1y
 kiwi	cir	32789:7
 klamath	loop	32712:u-w
 kline	st	32807:1q
-klondike	ave,st	32811:0-2;34787:7-9
+klondike	ave,st|sn	32811:0-2;34787:7-9
 knave	dr	32810:i
 knight	ave	32826:i-j
 knight land	ct	32824:2-5
@@ -6975,7 +6975,7 @@ knott	dr	32712:13-15
 knotting hill	dr	32835:h
 knotty pine	ave,ln	32792:v-x,1z;32825:2e-2f
 knottypine	ave	32792:v-x,1z-20
-knowles	ave	32789:1-6
+knowles	ave|Ns	32789:1-6
 kocher	way	32827:3n-3o
 kodsi	ct	34787:j
 koger	st	32812:17-19
@@ -7000,7 +7000,7 @@ kristin	ct	32818:1t-1u
 krueger	st	32839:0-4
 krystal rose	ln	32703:0
 kuenz	pl	34761:8
-kuhl	ave	32801:7-8;32806:c-i
+kuhl	ave|S	32801:7-8;32806:c-i
 kumquat	loop	34786:1h-1i
 kunze	ave	32806:p-q
 kurt	ct	32703:l
@@ -7029,7 +7029,7 @@ la palma	ct	32822:1t-1u
 la ploma	ct	32825:2k
 la quinta	dr	32809:a-d
 la salle	ave	32803:8-9
-la vista	rd,dr	32808:18-1b
+la vista	dr,rd	32808:18-1b
 labella	ln	32812:m-n
 labelle	st	32809:1l-1m
 labrador	ln	32818:1c-1g
@@ -7054,7 +7054,7 @@ lady frances	way	32807:24-25
 lady jo	way	32807:p
 lady slipper	cir	32825:g-h
 lady victoria	blvd	32826:42-45
-lafayette	st,ave,ct	32789:m-q;32807:h;34761:0-1;34787:0,2-3
+lafayette	st,ave,ct|ew	32789:m-q;32807:h;34761:0-1;34787:0,2-3
 lago	ct	32836:2e
 lago bella	dr	32832:2y-30
 lago de oro		32822:21-22
@@ -7067,10 +7067,10 @@ laguna bay	dr	32821:32
 laguna beach	cir	32824:41-44
 lahinch	ct	32826:j
 lainie	ln	32818:2b-2c
-lake	ave,st,dr	32703:0-f;32712:3-7,e;32751:1-8;32757:1h-1n,21;32789:k-l;32798:k-l;32801:0-3,5-6;32806:y-z;32809:1x-24;32818:q-s;32835:1-3;32836:28-2g;34786:3-6
+lake	ave,st,dr|sn	32703:0-f;32712:3-7,e;32751:1-8;32757:1h-1n,21;32789:k-l;32798:k-l;32801:0-3,5-6;32806:y-z;32809:1x-24;32818:q-s;32835:1-3;32836:28-2g;34786:3-6
 lake abbotts	dr	34787:3w
 lake adaair	blvd	32804:7-a
-lake adair	blvd	32804:7-a
+lake adair	blvd|sn	32804:7-a
 lake albert	dr	34786:22-24
 lake alden	dr	32712:h-m
 lake alma	dr	32712:i-k
@@ -7112,7 +7112,7 @@ lake burden	cir	34786:2b-2c
 lake burden view	dr	34786:1p-1t
 lake burkett	dr	32817:2j
 lake burnett shore	ct	34787:4b
-lake butler	blvd,rd	34786:x-y,1e,1g-1l,32-3o;34787:3o-3s
+lake butler	blvd,rd|ws	34786:x-y,1e,1g-1l,32-3o;34787:3o-3s
 lake buynak	rd,ct	34786:10-11,3h
 lake calabay	dr	32837:18-1b
 lake cane	dr	32819:1u
@@ -7125,12 +7125,12 @@ lake charity	dr	32751:2h-2i
 lake christie	dr	32809:j-l
 lake claire overlook	dr	34787:47-48
 lake clarice	dr	34786:3o-3p
-lake colony	dr	32751:0-d
+lake colony	dr|ew	32751:0-d
 lake como	cir	32803:5-6
 lake conway	dr	32809:1
 lake conway woods	blvd	32812:14-15
 lake cora	rd	32712:o-q
-lake cortez	dr	32703:0-3
+lake cortez	dr|ns	32703:0-3
 lake cottage	ln	32836:2w-2y
 lake cove pointe	cir	34787:3-7
 lake coventry	ct	34734:2i-2j
@@ -7139,10 +7139,10 @@ lake crowell	cir	32836:28-2b
 lake cypress	cir	32828:3c,3m
 lake daniel	dr	32804:e-f
 lake darby	pl	34734:1-2
-lake davis	dr	32806:7-b
+lake davis	dr|s	32806:7-b
 lake dawn	dr	32792:25-27
 lake debra	dr	32832:l-n;32835:8-p
-lake destiny	rd	32751:1-3,5-b;32810:0-5
+lake destiny	rd|Sn	32751:1-3,5-b;32810:0-5
 lake district	ln	32832:2o-2v
 lake doe	blvd	32703:2-a,h
 lake dot	cir	32801:6
@@ -7156,17 +7156,17 @@ lake emerald	dr	32806:9-a
 lake estelle	dr	32803:8
 lake eve	dr	32810:28-29
 lake fair	ln	32789:3-4
-lake faith	dr,cir	32751:1-5
+lake faith	dr,cir|W	32751:1-5
 lake fischer	blvd	34734:2i-2l
 lake fischer cove	ln	34734:k
 lake florence	blvd	32818:2c-2g
 lake floy	cir	32819:1z-21
 lake forest	dr	32821:26-29
-lake formosa	dr	32803:4-a
+lake formosa	dr|Sn	32803:4-a
 lake fountain	dr	32839:j
 lake francis	dr	32712:7-m
 lake gandy	cir	32810:24-27
-lake gatlin	rd	32806:0-1
+lake gatlin	rd|e	32806:0-1
 lake gatlin woods	ct	32806:1d
 lake gem	cir	32806:18-19
 lake george cove	dr	32812:u-w
@@ -7187,7 +7187,7 @@ lake hiawassee	dr	32835:7
 lake hickory nut	dr	34787:2i-2m
 lake highland	dr	32803:3-f
 lake hill	cir,pl	32703:3;32818:i
-lake holden	pt,ter	32805:8-9;32806:r-s
+lake holden	pt,ter|W	32805:8-9;32806:r-s
 lake holden hills	dr	32839:18-1b
 lake hope	dr	32751:2h-2i
 lake horseshoe	dr	32818:1r-1t
@@ -7223,7 +7223,7 @@ lake lucy estates	dr	32818:l
 lake luntz	dr	34787:3r
 lake lynda	dr	32817:y-z
 lake mabel	dr	32836:2g-2k
-lake mann	dr	32805:5-9,x-10
+lake mann	dr|nw	32805:5-9,x-10
 lake mar	ln	32806:v
 lake margaret	dr	32806:c-10;32812:10-1k;32822:1k
 lake marion	dr	32712:e-m
@@ -7250,7 +7250,7 @@ lake ola	dr,cir	32757:1x-25
 lake olivia	ln	34786:d
 lake opal	dr,ct	32703:4,e
 lake orange	dr	32837:n-r
-lake orlando	pkwy	32808:11-1d
+lake orlando	pkwy|sn	32808:11-1d
 lake page	ln	32703:k
 lake park	ct	32805:e-h
 lake park estates	blvd	32818:28-2b
@@ -7259,7 +7259,7 @@ lake pembroke	pl	32829:1s-1u,2c
 lake pickett	rd,ct	32820:12,41-5l;32826:h-p,3w-42
 lake piedmont	cir	32703:c
 lake pineloch	blvd	32806:r-t
-lake pleasant	rd,ct	32703:0-c,e-h,j-l;32712:3-9
+lake pleasant	rd,ct|Sn	32703:0-c,e-h,j-l;32712:3-9
 lake pointe	dr	32822:1n-1q
 lake pointe village	cir	32822:1m-1n
 lake preserve bv		32824:3y-3z
@@ -7273,7 +7273,7 @@ lake roper	ct	34786:3m
 lake rose	dr	32835:1-2
 lake sandy	cir	32819:2n-2o
 lake sarah	dr	32804:z-14
-lake sawyer	dr,ln	34786:3g,3i-3l
+lake sawyer	dr,ln|s	34786:3g,3i-3l
 lake serene	dr	32836:29-2b
 lake shadow	cir	32751:a-e
 lake sharp	dr,ct	32817:1b-1d,2k
@@ -7289,9 +7289,9 @@ lake spier	dr	32789:i
 lake square	cir	32821:3h-3i
 lake standish	blvd	32712:7-8
 lake star	rd	34787:4s-4t,4v-4w
-lake sue	ave,dr	32789:1-9,1x;32803:i-p
+lake sue	ave,dr|ew	32789:1-9,1x;32803:i-p
 lake sunset	dr	32805:m-s
-lake sybelia	dr	32751:1-e
+lake sybelia	dr|Ns	32751:1-e
 lake telfer	dr	32817:10
 lake tennessee	dr	32812:16-18
 lake tibet	ct	32836:2f
@@ -7331,15 +7331,15 @@ lakefield	ct	32810:1l
 lakefront	blvd	32789:4-6
 lakehaven	cir	32828:5-6
 lakehurst	dr,ave	32789:f-g;32819:1m-1p
-lakeland	ave	32805:2-7
-lakemont	ave,ct,cir	32789:5-6,c-d;32792:1-k,o-q;32803:i-k;32814:f-l,n-p
+lakeland	ave|ns	32805:2-7
+lakemont	ave,ct,cir|ns	32789:5-6,c-d;32792:1-k,o-q;32803:i-k;32814:f-l,n-p
 lakemoor	dr	32828:q-r
 laken	ln	32804:1
 laken cove	ln	32804:g
 lakers	ct	32828:3r-3u
 lakes	way	32828:3q-3t
 lakescape	ct	32828:5-6
-lakeshore	dr	32703:2-3;34761:0-7;34787:4v
+lakeshore	dr|nes	32703:2-3;34761:0-7;34787:4v
 lakeshore grove	dr	34787:3m-3o,4h-4i
 lakeshore pointe	dr	34787:2f-2h
 lakeshore reserve	dr	32837:33-35,39,3b
@@ -7348,7 +7348,7 @@ lakeside estates	dr	32703:9-b
 lakeside reserve	ln,ct	32810:13-14
 lakeside village	ln	34786:38
 lakeside woods	dr	32810:24-27
-lakeview	ave,st,dr	32703:4-6;32712:o;32789:4-5,8-d;32804:3-6;34761:0,7;34787:0-8
+lakeview	ave,st,dr|sn	32703:4-6;32712:o;32789:4-5,8-d;32804:3-6;34761:0,7;34787:0-8
 lakeview crossing	dr	34787:29-2a
 lakeview park	rd	34787:3x-3y
 lakeview point	ct	34786:3l
@@ -7358,7 +7358,7 @@ lakewalk	dr	34787:1e
 lakeway	dr	32839:p,16-19
 lakeway branch	dr	32839:o-p
 lakewind	trl	32751:1
-lakewood	ave,dr	32789:3-5;32803:0-3,6;34761:0-k,10
+lakewood	ave,dr|ns	32789:3-5;32803:0-3,6;34761:0-k,10
 lakewood plaza	dr	32819:1w
 lakewood pointe	dr	32817:p,r-w
 lakner	way	32822:1x-1z
@@ -7384,8 +7384,8 @@ lanai view	ct	34786:2r
 lanark	ct	32806:5
 lanarkshire	pl	32712:4-5
 lancashire	ln	32812:15-17
-lancaster	rd,dr	32806:9-f;32809:0-b
-lancelot	ave	32835:0-4
+lancaster	rd,dr|we	32806:9-f;32809:0-b
+lancelot	ave|ns	32835:0-4
 lancer	cir	34761:7-8
 lancer oak	dr	32712:0-5
 lancewood	st,ct	32817:m,2p-2r
@@ -7395,7 +7395,7 @@ lander	rd	32792:4-6
 landgrove	ct	32819:28
 landing	dr	32808:19
 landlubber	st	32812:11-12,9d
-landmark	dr	32817:16-1a
+landmark	dr|n	32817:16-1a
 lando	ln	32806:f-h,o-q,s-u
 landover	cir	32821:1c
 landowne	ct	32817:2p
@@ -7403,7 +7403,7 @@ landrace	ln	32807:1p
 landrum	dr	34787:8-9
 landstar	blvd	32824:38-39,3b-45
 landstar park	dr	32824:a
-landstreet	rd	32809:i-m;32824:0-r;32827:w-z,1z
+landstreet	rd|ew	32809:i-m;32824:0-r;32827:w-z,1z
 landtree	pl,cir	32812:t-y
 landview	ct	32828:a
 lane lista	ct	32825:2e
@@ -7415,14 +7415,14 @@ langefield	st	32832:2x-2z
 langford	way	32822:20-22
 langholm	dr	32789:3-6
 langhurst	ct	32835:28
-langley	cir	32835:l-m
+langley	cir|S	32835:l-m
 langley park	ct	32835:t
 langstaff	dr	34786:3e-3m
 langston	ct	32804:7-8
 lanier	ct	32792:j
 lanikai beach	dr	32827:3x-3z
 lanner	dr	32837:3r
-lansbrook	ct,dr	34761:1-2
+lansbrook	dr,ct	34761:1-2
 lansdale	ct	32818:2d
 lansdowne	st	32833:5a-5j
 lansing	st	32833:57-5a
@@ -7475,7 +7475,7 @@ laughing gull	st	34787:29
 laughlin	rd	32757:v,x,14-19;32798:z-13
 laura	pl	32803:o-p
 laureate	blvd	32827:20,23,25-2l;32832:2p
-laurel	rd,ave,dr	32703:0;32789:f-j;32803:8-9;34787:0
+laurel	rd,ave,dr|we	32703:0;32789:f-j;32803:8-9;34787:0
 laurel berry	dr	32827:2p-2q
 laurel blossom	cir	34761:l-p
 laurel branch	ln	32817:14
@@ -7520,7 +7520,7 @@ lawnview	dr	32812:1n
 lawrence	st	32805:v-10
 lawson	dr	32806:y-11
 lawson palm	ct	32712:e-f
-lawsona	blvd,ct	32801:0-3,f
+lawsona	blvd,ct|Sn	32801:0-3,f
 lawton	rd	32803:v-10
 lawyer	ct	32818:1t
 laxness	st	32827:3q
@@ -7553,8 +7553,8 @@ lechale	dr	32837:3z
 lecon branch	ct	32825:2v
 ledgement	ln	34786:31-35
 ledgewood	way	32821:1e
-lee	ave,rd,st	32789:c-r;32805:1-5,7-q,v-x;32810:6-q;34761:0-3;34786:1
-lee ann	dr	32808:1h-1j
+lee	ave,rd,st|sn	32789:c-r;32805:1-5,7-q,v-x;32810:6-q;34761:0-3;34786:1
+lee ann	dr|w	32808:1h-1j
 lee lan	dr	32809:1p-1r
 lee shore	loop	32820:r-w
 lee vista	blvd	32812:1g-1k;32822:1l-1o,1q-1z,23-27,2b-2d;32829:28-2c,2e-2m,2o,2q-2v
@@ -7624,7 +7624,7 @@ leslie ann	ln	34761:h-k
 leslyn	ct	32806:18-19
 lesser	dr	32818:1j-1l
 lessing	ave	32827:3m-3o,3r-3s
-lester	rd	32712:0-l,s
+lester	rd|We	32712:0-l,s
 leston	ct	32817:p
 leswood	st	32825:2j-2k
 letha	st	32811:1f-1g
@@ -7635,7 +7635,7 @@ leu	rd	32803:m-n
 levalley	ct	32819:2h
 levy	ct	32822:25
 lew gem	ct	34787:4h
-lewis	dr,ave,ct	32712:0-3;32789:9-d;32805:x-y
+lewis	dr,ave,ct|we	32712:0-3;32789:9-d;32805:x-y
 lewis and clark	ave	34787:1p-1q
 lewis garden	ct	34786:1c
 lewis green	way	32824:3a
@@ -7705,14 +7705,14 @@ lincroft	ave	32814:s-t
 linda	st,ln	32803:k-l;32807:c
 lindahl	aly	32827:2a-2b
 lindale	ave	32814:t-v
-linden	dr	32807:0-1
+linden	dr|Ns	32807:0-1
 lindenhurst	dr	32836:23-24
 lindenwood	ln	32792:c-d
 lindrick	ct	32826:3x
 lindsay	ct	32821:1d-1e
 lindy	cir	32827:15-16
 lindzlu	st	34787:d-i
-line	dr	32703:0-3
+line	dr|ns	32703:0-3
 linehart	dr	34787:a
 liner	ave	32703:n-o
 linger	ln	32821:2x
@@ -7771,7 +7771,7 @@ live pine	cir	32703:4-5
 liveoak leaf	ct	32712:9
 liverpool	blvd	32807:22-25
 livewood oaks	dr	32818:1r-1s
-livingston	st,ave	32801:0-6;32803:4-v;32805:7-c,k-l,s;32811:1b-1g;32835:1g,1m-1q,1t-1z
+livingston	st,ave|ew	32801:0-6;32803:4-v;32805:7-c,k-l,s;32811:1b-1g;32835:1g,1m-1q,1t-1z
 livorno	dr	32836:2a
 liz anne	ct	32807:22-23
 lizshire	ln	32822:17,1j
@@ -7891,7 +7891,7 @@ lorenza	ln	32827:3b-3c
 lorenzo	ave	32818:1r-1s
 loretta	ln	32821:1c
 loring	pl	32812:17-1b
-lorna doone	blvd	32805:0-1
+lorna doone	blvd|N	32805:0-1
 lorne	ct	32712:12
 lorraine	way	32812:1c
 lorry	ln	32822:v
@@ -7950,7 +7950,7 @@ luan	dr	32808:14
 luau	dr	32822:21-25
 lucaya	cir	32824:a-d
 lucca	st	32819:1w-1x
-lucerne	ter,cir,way	32703:9-a;32801:0-8;32806:9-f,h-m;32819:1d
+lucerne	ter,cir,way|swn	32703:9-a;32801:0-8;32806:9-f,h-m;32819:1d
 lucien	way	32751:m-q
 lucier	ct	32792:1b
 lucile	way	32835:2-5
@@ -7991,7 +7991,7 @@ luzon	dr,pl	32809:1m-1r;32839:1m
 lycastle	cir	32826:41
 lyda	ln	32839:1j-1m
 lyle	st	32807:1m-1n;34761:0-1
-lyman	ave,st	32789:0-8;34761:5-7
+lyman	ave,st|we	32789:0-8;34761:5-7
 lyme bay	dr	32839:k-m
 lymington	cir	32826:44-45
 lynah	ave	32703:k
@@ -8039,7 +8039,7 @@ macon	pkwy	32833:5l-5s
 madeira	ave,ct	32825:0-4;32836:28-2r
 madeira key	pl,way	32824:b-c
 madeline	ave	32789:p-q
-madison	ave	32805:5-6;32820:54-59
+madison	ave|n	32805:5-6;32820:54-59
 madison banks	st	32827:2s-2t
 madison dock	rd	32828:3q-3r
 madison ivy	cir	32712:c-f,h-l
@@ -8060,7 +8060,7 @@ magic	way	32809:1o
 magna	ct	32804:e
 magna carta	st	32821:1h
 magnetite	loop	32757:1b-1d
-magnolia	ave,st,rd	32703:0-2,5-9;32712:1a;32751:1-6;32789:c-i;32792:1c-1d;32801:0-6,a;32803:7-a;32804:a;32806:z-10;32809:1f-1g;34761:0-1;34786:1-7;34787:4-9
+magnolia	ave,st,rd|nsew	32703:0-2,5-9;32712:1a;32751:1-6;32789:c-i;32792:1c-1d;32801:0-6,a;32803:7-a;32804:a;32806:z-10;32809:1f-1g;34761:0-1;34786:1-7;34787:4-9
 magnolia bay	ct	32751:d
 magnolia blossom	ct	32712:8-b
 magnolia cove	dr	32712:a
@@ -8074,7 +8074,7 @@ magnolia pointe	ln,cir	32810:13-1w
 magnolia ridge	loop	34787:3v-44
 magnolia terrace	ave	32810:1u-1v
 magnolia woods	blvd	32832:2q-2r
-magruder	ave	32805:1-7
+magruder	ave|ns	32805:1-7
 maguire	rd,blvd	32803:3-7,v-14;34761:0-6,8-h,k,o-r,t;34786:s,u-y
 maguire park	st	34761:0-a
 mahalia	pl	32805:w-y
@@ -8089,13 +8089,13 @@ maidenmoor	rd	34787:b
 maidstone	rd	32826:41
 mailer	blvd	32828:3v-43
 mailler	st	32818:1z-22
-main	st,ln	32703:0-6;32801:7-8;34786:0-c
-maine	ave,st	32712:2-5;34761:3
+main	st,ln|ew	32703:0-6;32801:7-8;34786:0-c
+maine	ave,st|N	32712:2-5;34761:3
 maine woods	ct	32824:3l
 maineline	blvd	32712:5
 mainsail	ct	32807:1r-1s
 maior		32808:v,1g-1h,1l
-maitland	ave,blvd	32751:1-g;32810:i
+maitland	ave,blvd|nw	32751:1-g;32810:i
 maitland center	pkwy,cmn	32751:a,m-r
 maitland center commons	blvd	32751:a
 maitland crossing	way	32810:p-r
@@ -8126,7 +8126,7 @@ malean	dr	32712:2
 maleberry run		34787:1z
 malibu	st	32811:18-1a
 malik	cres	32810:19
-mallaig	st,ct	32712:y
+mallaig	ct,st	32712:y
 mallard	pkwy,cir	32789:4-m;32833:5q-5r
 mallard cove	blvd	32837:3o-3r
 mallard crossing	st	32837:3r
@@ -8189,7 +8189,7 @@ manteo cr		32837:11-12
 mantilla	ave	32811:k-m
 mantis	loop	32703:2-3,6
 manuscript	st	34787:1q-1r
-maple	st,ct,ave	32703:9-a;32751:8;32836:39;34787:0-8,a-e
+maple	st,ct,ave|Ew	32703:9-a;32751:8;32836:39;34787:0-8,a-e
 maple arch	ln	34787:42
 maple creek	dr	32828:9
 maple forest	dr	32825:6-9
@@ -8273,7 +8273,7 @@ markel	dr	34787:c-e,g
 market	st	34734:10-11
 market place	rd	32822:1w
 markham	pl	32814:14
-marks	st,ter	32801:0-1;32803:0-k,n-t,16;32811:1c
+marks	st,ter|Ew	32801:0-1;32803:0-k,n-t,16;32811:1c
 marlake	dr	32839:1m
 marlberry	dr	32819:1k-1s
 marlboro	st	32806:n-q
@@ -8316,10 +8316,10 @@ marsh reed	dr	34787:5-9
 marsh wren	ct	34761:i-k
 marshall	st	32811:18-19
 marshall farms	rd	34761:8-d;34787:3b-3i
-marshall lake	rd,dr	32703:1-2,4-8,h
+marshall lake	rd,dr|w	32703:1-2,4-8,h
 marshfield	ct	32822:t
 marston	dr	32812:y-z
-martin	st,blvd	32712:0-7;32806:t-12;32825:a-c
+martin	st,blvd|w	32712:0-7;32806:t-12;32825:a-c
 martin brower	rd	32824:1
 martin l king	dr	32805:b-c
 martin place	blvd	32712:5-6
@@ -8343,7 +8343,7 @@ mary ann	ln	32810:1h
 mary church	ct	32811:t-u
 mary ellen	ct	34787:4
 mary jean	ave	32809:d-f
-mary jess	rd	32809:2;32839:1-5
+mary jess	rd|W	32809:2;32839:1-5
 mary lou	dr	32825:2t-2y
 mary lynn	ct	32807:1n-1q
 mary paula	dr	32712:5-6
@@ -8425,8 +8425,8 @@ mc culloch	rd	32765:c,f-h,35-38;32816:3w;32817:2y-34
 mc cullough	ave	32803:8
 mc fall	ave	32805:4-5,8
 mc jordan	ave	32801:0-3
-mc key	st	34761:1-3
-mc kinley	ave	32811:1-3
+mc key	st|W	34761:1-3
+mc kinley	ave|S	32811:1-3
 mc rae	ave	32803:s-t;32804:s-t
 mcallister	way	32837:z
 mcarthurwood	dr	32712:b
@@ -8434,7 +8434,7 @@ mcbeth	ave,dr	32751:p
 mccawley	ct	32809:1i-1j
 mccormack	pl	34786:2o
 mccormack mcrae	way	32836:2f
-mccormick	rd,pl	32703:0-9,c-m;34786:2o
+mccormick	rd,pl|We	32703:0-9,c-m;34786:2o
 mccormick woods	dr	34761:x-z
 mccoy	rd	32809:a-q,13;32812:t-13,17,1b-1k,26;32822:1q-2e
 mccoy village	ct,rd	32712:3-4
@@ -8449,15 +8449,15 @@ mcdoughall	ct	32809:7
 mcewan	ln	32812:v-w
 mcewan view	cir	32812:v
 mcfadden	ln	32827:3w
-mcgee	ave	32703:0-5,7,9-b
+mcgee	ave|S	32703:0-5,7,9-b
 mcgregor	way	32751:9
 mcintosh	way	32751:o
 mcintyre	ave	32789:6-8
 mcjordan	ave	32801:0-2
 mckean	cir	32789:a-b
 mckenna	dr	32819:2n
-mckey	st	34761:0-1
-mckinley	ave	32811:0-1
+mckey	st|we	34761:0-1
+mckinley	ave|Ns	32811:0-1
 mckinney	rd	34787:4m-4p,4u-4z
 mckinnon	rd,sq	34786:3b-3e;34787:8-9
 mclaren	aly	34787:2l
@@ -8609,12 +8609,12 @@ micco	dr	32839:1g-1i
 micelli	dr	34787:4g
 michael	trl,ter	32839:e-h
 michael callin	aly	32828:3m
-michael gladden	blvd	32703:0-2
+michael gladden	blvd|We	32703:0-2
 michael tiago	cir	32751:j-k
 michel	rd	32828:4g-4h
 michelle	ave	32810:1j
 michener	trl	32828:41-42
-michigan	st,ave,ct	32789:c-j;32805:5-r;32806:0-l,o-v,z;32812:10-1c,1e-1i;32822:1j-1k,qj
+michigan	st,ave,ct|Ew	32789:c-j;32805:5-r;32806:0-l,o-v,z;32812:10-1c,1e-1i;32822:1j-1k,qj
 michigan woods	ct	32824:3i
 mickleton	loop	34761:4-5
 mid florida	dr	32824:3-b
@@ -8659,7 +8659,7 @@ millenia lakes	blvd	32839:1b,1i
 millenia palms	dr	32839:1c,1e
 millenia plaza	way	32839:16,18-1b
 millenia waters	dr	32839:1f
-miller	st,ave,ct	32789:c-h;32805:5-h;32806:0-6;34761:1-4;34787:0-1
+miller	st,ave,ct|we	32789:c-h;32805:5-h;32806:0-6;34761:1-4;34787:0-1
 millers	rd	32830:c-e
 millholland	st,way	34760:0-1;34787:0
 millican	dr	32817:r
@@ -8667,7 +8667,7 @@ millington	st	32832:3w-3x
 millinockett	ln	32825:29-2i
 millpool	ct	32822:z
 millrace	ct	32822:z
-mills	ave,rd,st	32792:1w-1z;32801:0-2,4-8,b-c;32803:3-l,n-o,t-x;32806:9-b,f-p;32810:1u-1v
+mills	ave,rd,st|ns	32792:1w-1z;32801:0-2,4-8,b-c;32803:3-l,n-o,t-x;32806:9-b,f-p;32810:1u-1v
 millstone	st	34786:21
 millwood	pl	34787:3-5
 milner	blvd	32809:1s
@@ -8692,10 +8692,10 @@ minoso	st	32811:14-16
 minshull	pt	32832:3o
 mint	dr	32837:q-r
 minto	ct	32837:39
-mintwood	st,ct	32837:3a
+mintwood	ct,st	32837:3a
 minute man	ct	32821:1j-1k
 minutemen	loop	34787:25-27
-mira	blvd	32817:15
+mira	blvd|N	32817:15
 mira valle	ln	34787:2l
 miracle	rd	32808:1f-1g
 miramar	rd	32811:1a-1b
@@ -8706,7 +8706,7 @@ mirror lake	dr	32828:3r-3u
 misarden	ln	34786:3r
 miscindy	pl	32806:l-p
 mishawaka	ln	32817:2f-2g
-mission	rd	32808:5-6;32811:0-5
+mission	rd|N	32808:5-6;32811:0-5
 mission bay	blvd	32817:x-y
 mission club	blvd	32821:1u-1v
 mission lake	dr	32817:w-y
@@ -8768,10 +8768,10 @@ monica rose	dr	32703:5-6
 monico	ct	32806:t
 monier	way	32835:28
 monika	cir	32812:x
-monitor	ave	32818:b-e;32835:3
+monitor	ave|n	32818:b-e;32835:3
 moniz	ave	32827:3x
 monk	ave	32712:a
-monkton	rd,dr	32837:j
+monkton	dr,rd	32837:j
 monmouth	way	32792:6-7
 monopoly	ct	32824:8
 monorail	way	32830:e
@@ -8833,7 +8833,7 @@ morehead	ave	32826:i
 morehouse	dr	32836:2c-2d
 morelyn crest	cir	32828:x-y
 morey	ct	32836:2u
-morgan	st	34787:0-1
+morgan	st|we	34787:0-1
 morgan stanley	ave	32789:d-e
 morgana	ct	34787:2i-2j
 morgans mill	cir	32825:j
@@ -8855,9 +8855,9 @@ morosgo	ct	32825:7
 morrilton	ct	32837:l
 morris	ave,dr	32803:6-b,d;32833:4g-4i
 morristown	ave,st	32806:f
-morse	blvd	32789:1-b
+morse	blvd|we	32789:1-b
 mortier	ave	32812:1d-1f
-morton	ave,rd	32789:d-e
+morton	rd,ave	32789:d-e
 morton jones	rd	34734:2j-2q
 morvern	ct	32809:13-14
 mosaic	ln	34787:29
@@ -8925,7 +8925,7 @@ murcott blossom	blvd	34787:3x-3z,48-4b
 murcott harvest	loop	34787:49-4d
 murdock	blvd	32817:k-n;32825:8-j
 murfield	cir	32712:7
-muriel	st	32806:0-4,c-f,m
+muriel	st|Ew	32806:0-4,c-f,m
 murphy	st	32805:5,8
 murray lee	ln	32806:1c
 murry	dr	32811:1-2
@@ -8945,7 +8945,7 @@ myakka crown	dr	32828:44
 myers	dr	32825:2t
 myrica	rd	32810:1h-1i
 myrna	st	32839:n-o
-myrtle	st,ave	32703:0-2;32807:c-h;34787:8-9
+myrtle	st,ave|We	32703:0-2;32807:c-h;34787:8-9
 myrtle bay	dr	32829:1c-1e
 myrtle cove	ct	32825:7
 myrtle creek	ln	32832:2m-2p
@@ -8976,10 +8976,10 @@ nana	ave	32809:7-c
 nancy	st	32806:o-w
 nancy ann	ter	34761:j-k
 nancy drew	aly	34787:2p
-nancy lee	ave,ln	32712:1;32807:0-1
+nancy lee	ave,ln|w	32712:1;32807:0-1
 nancy lou	rd	32703:3-4
 nandina	dr	32807:1p-1q
-nanette	st,dr	32839:1-3
+nanette	dr,st	32839:1-3
 nansen	ave	32817:n-o
 nantes	ct	32808:m
 nantucket	ln	32808:1b-1c
@@ -8990,14 +8990,14 @@ naples	dr	32789:s;32804:7-b
 napoleon	st	32825:25-28
 napoli	ct	32822:1x
 narcissus	ln	32825:a-b
-narcoossee	rd	32822:1n-1o,1r-27;32827:2b-2d,2g,2i-2q;32832:2l,2o-2p,2r-2w,2y-2z,34-3o,3r-3s,3u-40,42-45
+narcoossee	rd|n	32822:1n-1o,1r-27;32827:2b-2d,2g,2i-2q;32832:2l,2o-2p,2r-2w,2y-2z,34-3o,3r-3s,3u-40,42-45
 narcoossee park	dr	32822:2a
 narcossee	rd	32832:3w
 narroline	dr	32818:10-11
 narrow gauge	ct	34787:a
 nash	st	32833:59-5b
 nashua	ln,ave	32809:1m-1o;32817:27-28
-nashville	ave	32805:0-2,4-5,d-e,h-u;32839:x-17
+nashville	ave|Sn	32805:0-2,4-5,d-e,h-u;32839:x-17
 nassau	ave,cir	32808:1e;32822:1q-1w
 natalen	rd	32792:j-k
 natalie	st	32807:1e
@@ -9024,7 +9024,7 @@ navale	ln	32827:3c
 navarre	ave	32822:f-g
 navel tree	ct	32818:22
 nawadaha	blvd	32818:1v-1x
-nay	ave,st	34761:a
+nay	st,ave	34761:a
 neal	dr	32810:u,1o
 neal sibert	dr	32712:b-c,22
 nealwood	ave	32806:v-w
@@ -9070,8 +9070,8 @@ new amsterdam	way	32818:f-g
 new blossom	ln	34787:3z
 new broad	st	32814:16-1d
 new cambridge	rd	32810:1j-1k
-new england	ave	32789:0-8
-new hampshire	st,ave	32703:1-2,4-5;32712:1-3;32804:0-3,7-j;32808:v-w,10-13
+new england	ave|We	32789:0-8
+new hampshire	st,ave|wes	32703:1-2,4-5;32712:1-3;32804:0-3,7-j;32808:v-w,10-13
 new hampshire woods	ln	32824:3h
 new hampton	ct	32822:14
 new haven	ct	32812:v,1i
@@ -9088,7 +9088,7 @@ new town	ave	32835:d
 new vickor	rd	34761:k-l
 new victor	rd	34761:k-l
 new world	ct	32818:f
-new york	ave	32789:0-6,a-e;32803:e-g;32833:c-e
+new york	ave|ns	32789:0-6,a-e;32803:e-g;32833:c-e
 new york woods	cir	32824:3j-3l
 newark	way	32803:p-r
 newberry	st	32806:o-p
@@ -9101,8 +9101,8 @@ newcastle	dr	32806:b-d
 newchapel	dr,ct	32837:g,3a
 newcomb	ave,ct	32826:s-t,3w-3x
 newcomer	ln	32825:29-2a
-neweii	st	34787:3
-newell	st	34787:0-3
+neweii	st|W	34787:3
+newell	st|ew	34787:0-3
 newfield	dr	32837:3h-3j
 newhall	ave	32810:1g-1h
 newhearth	cir	34787:4
@@ -9131,7 +9131,7 @@ nieuport	ln	32805:d-f
 nieves	cir	34787:3y-40
 night hawk	ln	32818:a
 night heron	dr	34787:46-48
-nightingale	st	32712:0
+nightingale	st|we	32712:0
 nightwind	cir	32818:1r-1v
 nikki	ct	32822:19-1a
 nile	st	32839:14-15
@@ -9149,7 +9149,7 @@ nipinicket	ct	32818:x
 nisswa	pl	32836:2p
 nita	ct	32833:56
 nittany	ln	32832:3d
-nixon	st	34760:0-4
+nixon	st|Ns	34760:0-4
 noble	pl	32801:c-f
 noble blossom	st	32824:u
 nobleman	ct	34786:p
@@ -9176,7 +9176,7 @@ norm	ct	32821:33
 norma	dr	32807:5-6
 norman	st	32825:9-c
 norman h cutson	dr	32821:1j-1l
-normandale	ave	32835:0-5
+normandale	ave|Ns	32835:0-5
 normandy	pl	32811:1c
 normie	dr	32839:1k-1l
 norne	ln	32757:1y
@@ -9206,7 +9206,7 @@ northwich	dr	34786:1w-1x
 northwind	rd	32751:2-4,j
 northwood	cir,blvd	32789:5-8,s-u
 northwood terrace	dr	32789:i;32803:i
-norton	ave	32805:0-4
+norton	ave|Sn	32805:0-4
 norvale	ct	32808:1n
 norwalk	pl	32808:1b-1c
 norway maple	ct	34761:r
@@ -9222,7 +9222,7 @@ nova	dr	32703:q-r
 novella eliza	ln	32712:m
 novick	dr	32837:3o
 nowak	dr	32804:s-u
-nowell	st	32808:5-e;32835:0-5
+nowell	st|Ns	32808:5-e;32835:0-5
 noya	ln	32712:4
 nugent	st	32833:5j
 numilla	dr	32839:q-r
@@ -9231,14 +9231,14 @@ nutmeg	st	32833:5b-5d
 o leary	ct	32712:5-6
 o shea	ct	32712:5-6
 oahu	ct	32812:1h
-oak	st,pl,ln	32703:0-3,7-b,q-r;32712:e-f,1c;32751:4-5;32757:1j-1n,6m;32789:9;32792:1d;32798:l;32803:i;32804:7-9;32806:v-x;32812:10;32814:14-15;32836:3b;34761:3,c-e;34787:0-5
+oak	st,pl,ln|ew	32703:0-3,7-b,q-r;32712:e-f,1c;32751:4-5;32757:1j-1n,6m;32789:9;32792:1d;32798:l;32803:i;32804:7-9;32806:v-x;32812:10;32814:14-15;32836:3b;34761:3,c-e;34787:0-5
 oak alley	dr	32703:v
 oak apple	ct	34787:49
 oak arbor	cir	32808:14-1a
 oak bluff	dr	32827:v-x,2b-2f
 oak branch	st	32811:1
 oak chase	dr,ct	32819:1r;32828:7-9
-oak cluster	ter,trl	32808:1i;32810:1i
+oak cluster	trl,ter	32808:1i;32810:1i
 oak commons	way	32832:2i-2j
 oak cove	ln	32806:1a
 oak crossing	rd	32837:2o
@@ -9271,7 +9271,7 @@ oak park	way,rd	32819:28-2c;32822:n-u,1n
 oak promenade	ln	32819:1c,1v
 oak quarry	dr	32832:2r-2s
 oak reserve	ln	32792:1-2,5-8
-oak ridge	rd	32809:0-1d,1f-1h,1l;32819:1e-1l;32839:b-c,19
+oak ridge	rd|We	32809:0-1d,1f-1h,1l;32819:1e-1l;32839:b-c,19
 oak run	ct	32703:2
 oak spring	dr	32828:6,4f-4g
 oak terrace	dr	32839:1g-1i
@@ -9295,7 +9295,7 @@ oakford	way	32811:6
 oakham	ct	32818:18
 oakhurst	ave	32789:f-h;32792:j-l
 oakington	st	34787:l-q
-oakland	ave,pl	32703:4;32819:28-2c;34760:0-5,48,4d;34761:0-2;34787:3-6,46-49,4d
+oakland	ave,pl|ew	32703:4;32819:28-2c;34760:0-5,48,4d;34761:0-2;34787:3-6,46-49,4d
 oakland park	blvd	34787:8
 oakland pointe	cir	34760:0-1
 oakleaf	ave,st	32833:5d-5g
@@ -9333,9 +9333,9 @@ oberly	pkwy	32833:5d-5t
 oberry hoover	rd	32817:g;32825:2-g
 obispo	ave	32807:4-5
 observation	trl	34786:3c
-observatory	dr,ct	32818:9-e;32835:0-5
+observatory	dr,ct|ns	32818:9-e;32835:0-5
 ocala woods	ln	32824:9-a
-ocean	ave	32703:1-5
+ocean	ave|sn	32703:1-5
 ocean hill	dr	34787:4r-4s
 ocean pine	cir	32828:3t-3w
 ocean view	blvd	34761:o
@@ -9369,7 +9369,7 @@ oglesby	ave	32789:i-o,q
 oglethorpe	pl	32804:2
 ogletree	ct	32812:z-10
 ohara	ct	32812:m
-ohio	ave,st,dr	32789:2-5;32803:m-n;32805:0-3,6-a;34761:0-3
+ohio	ave,st,dr|wns	32789:2-5;32803:m-n;32805:0-3,6-a;34761:0-3
 ohio woods	ln	32824:3j-3l
 okada	ct	32818:m
 okaloosa	ave	32822:7-9,d
@@ -9420,14 +9420,14 @@ opal	dr	32822:l-m
 opal creek	st	32827:28
 operc	dr	34786:k-l
 opilana	st	32837:l
-orange	ave,st,cir	32703:0-2,5-8,c-e,n-u;32712:0,12,14-15;32751:1-3;32789:6-g;32792:1c-1d;32801:0-a;32803:v-x;32804:b-u;32806:9-12,14-1d,1g;32809:1e-2e,2v;32810:0,1q-1r;32824:1o-1r,2e-2u,2w-2y,30,32-3b,3m,3o,3q-3r,3v;32836:34-37;34761:5-6;34787:0,8-9
+orange	ave,st,cir|snw	32703:0-2,5-8,c-e,n-u;32712:0,12,14-15;32751:1-3;32789:6-g;32792:1c-1d;32801:0-a;32803:v-x;32804:b-u;32806:9-12,14-1d,1g;32809:1e-2e,2v;32810:0,1q-1r;32824:1o-1r,2e-2u,2w-2y,30,32-3b,3m,3o,3q-3r,3v;32836:34-37;34761:5-6;34787:0,8-9
 orange arbour	trl	34761:b
 orange bay	ave	32819:1r-1s
 orange belt	loop	34787:6-7
-orange blossom	trl	32703:0-l,p-q,t,24-25;32712:3-q,s-y,11-17;32757:y-z,11-1x;32798:14,17;32804:9,b-c,e-t,14-1a;32805:0-t;32809:1n-1r,1w-2i;32810:1b-1m,1p-23,26-2a;32837:1y,2k-2r,2x-3n,3p-45;32839:x-1m,1p-1q;38209:25-27
+orange blossom	trl|snw	32703:0-l,p-q,t,24-25;32712:3-q,s-y,11-17;32757:y-z,11-1x;32798:14,17;32804:9,b-c,e-t,14-1a;32805:0-t;32809:1n-1r,1w-2i;32810:1b-1m,1p-23,26-2a;32837:1y,2k-2r,2x-3n,3p-45;32839:x-1m,1p-1q;38209:25-27
 orange bluff	ave	32712:s
 orange center	blvd	32805:k-w
-orange country club	dr	34787:u-10
+orange country club	dr|W	34787:u-10
 orange cove	dr,ln	32819:1p-1s;34787:7
 orange crest	dr	34786:3u-3v
 orange gate	dr	32819:1x-1z,2h
@@ -9436,7 +9436,7 @@ orange harvest	loop	34787:4c-4d
 orange hill	ct	32819:1p
 orange isle	dr	34786:3m-3p
 orange knoll	dr	32812:1u
-orange lake	blvd,dr,cir	32817:12-13;34747:3q-47,4h-4i
+orange lake	blvd,dr,cir|e	32817:12-13;34747:3q-47,4h-4i
 orange orchard	dr	34787:1i-1l
 orange peel	ct	32806:q-r
 orange season	ln	34787:b
@@ -9465,11 +9465,11 @@ oren	ct	32712:1r
 oriente	st	32825:2h
 orinoco	dr	32837:l
 oriole	ave	32803:e-h
-orion	ct,blvd	32809:1q;32816:15-16
+orion	ct,blvd|n	32809:1q;32816:15-16
 orionvista	way	34787:4-5
 oriskany	dr	32820:z-10
 orkney	ave	32809:13-14
-orlando	ave,st,rd	32751:1-i;32789:1-g;32803:g;32804:0-3;32820:e-m;34761:0-5,2r
+orlando	ave,st,rd|snew	32751:1-i;32789:1-g;32803:g;32804:0-3;32820:e-m;34761:0-5,2r
 orlando central	pkwy	32809:g-i,o
 orlando west	dr	32808:q-r
 orleans	ave,dr	32828:47;32830:m
@@ -9481,13 +9481,13 @@ orsota	cir	34761:o-p
 orta	ct	34786:1p
 ortega	st	32833:5b-5h,5l-5t
 ortisi	dr	32822:14-16
-ortman	dr	32805:0-4;32811:2-3
+ortman	dr|Ns	32805:0-4;32811:2-3
 ortona	ct	32818:1y
 orwell	ave	32809:7-c
 orwood	rd	32810:13-14
 osage	dr	32757:1v-1w
 osborne	st	32833:5d-5e
-osceola	ave,ct,dr	32757:1v-1w;32789:1-2,4-c;32801:0-3,5,8;32806:9-w;34747:t
+osceola	ave,ct,dr|S	32757:1v-1w;32789:1-2,4-c;32801:0-3,5,8;32806:9-w;34747:t
 oshkosh	ct	32818:m
 osman	ave	32806:i-j
 ospre glen	dr	32820:4v
@@ -9541,7 +9541,7 @@ owl ridge	ct	32712:g
 owls perch	ct	34787:47
 owltree	way	34761:5-6
 ownby	ct	32837:33
-oxalis	ave,dr	32807:0-i
+oxalis	ave,dr|Sn	32807:0-i
 oxford	st,rd,ct	32789:b-c;32803:5,r-v
 oxford moor	blvd	34786:1j-1n
 oxfordshire	pl	32824:39
@@ -9561,7 +9561,7 @@ pacific heights	cir	32835:23-24
 pacific loon	st	34787:29
 pacific pines	ct	32832:2o
 pacifica	dr	32817:15-16
-packwood	ave	32751:1-4
+packwood	ave|e	32751:1-4
 paddington	way	32837:33
 paddle	ct	32828:3j
 paddock	st	32833:5a-5t
@@ -9569,7 +9569,7 @@ padgett	cir,ct	32839:7,1k-1m
 padova	ct	32836:2d
 padstow	pl	32832:3q-3r
 padua	ln	32827:3a
-page	ave,st	32806:1-2,4-5,d-g,i-v,z
+page	ave,st|e	32806:1-2,4-5,d-g,i-v,z
 page leigh	cir	32703:i
 pageant	way	32808:19
 pago	st	32822:20-21
@@ -9593,13 +9593,13 @@ palazzo	ct	32836:2a
 pale cedar	sq	34787:42
 pale horse	dr	32818:1h
 palencia	st,ct	34787:3z-40
-palermo	ave,ct	32789:h-k;32806:s;32825:0-3
+palermo	ave,ct|sn	32789:h-k;32806:s;32825:0-3
 pales	ct	32822:24-25
 palio	ct	34761:5-6
 palisades	dr	32808:1g
 palisades beach	ave	32829:2g-2h
 pallida hickory	way	34787:2r
-palm	dr,ave,st	32703:o-r,19;32757:1g;32789:c-h;32792:1c-1d;32798:1e-1f;32803:7-9,i-l,n;32804:a;32836:1y-1z,24-2f;34761:4-7;34786:1-4;34787:0,4-9,c
+palm	dr,ave,st|n	32703:o-r,19;32757:1g;32789:c-h;32792:1c-1d;32798:1e-1f;32803:7-9,i-l,n;32804:a;32836:1y-1z,24-2f;34761:4-7;34786:1-4;34787:0,4-9,c
 palm bay	ct	32825:6
 palm beach	dr	32712:g-h
 palm bluff	dr	32712:b-c
@@ -9625,7 +9625,7 @@ palmdale	dr	32819:27
 palmer	ave,st	32789:0-h;32792:i-j;32801:4-d;32803:k-l,w-x,z
 palmera	st,dr	32792:1t;32811:6-8
 palmerston	cir	34761:h-i
-palmetto	st,ave,ct	32703:0;32751:2-3;32789:b-d;32792:19-1d;32801:1-3;32824:1-3,5;34787:0-2
+palmetto	st,ave,ct|enw	32703:0;32751:2-3;32789:b-d;32792:19-1d;32801:1-3;32824:1-3,5;34787:0-2
 palmetto dunes	ct	32832:2q
 palmetto groves	way	32824:z
 palmetto park	dr	34787:1c-1f
@@ -9670,7 +9670,7 @@ paper birch	ln	32824:3f
 pappy kennedy	st	32811:15-16
 paprika	dr	32837:k-m
 papyrus	ln	32821:34
-par	st	32804:0-6,a
+par	st|We	32804:0-6,a
 parable	way	34787:4k-4m
 paradi	ln	32825:4-6
 paradise	ln	32808:1m-1n
@@ -9682,7 +9682,7 @@ parc corniche	dr	32821:1q-1s
 parcel	ln	32824:1-2
 parco orienta		32832:2w
 paris	pl	32818:x-z
-park	ave,cir,pl	32703:0-d;32712:3-b;32751:h;32789:0-m;32810:2-3;32819:27-2g;32827:2k;32835:1p,1s;34786:33-3i;34787:0-8,b-d
+park	ave,cir,pl|ns	32703:0-d;32712:3-b;32751:h;32789:0-m;32810:2-3;32819:27-2g;32827:2k;32835:1p,1s;34786:33-3i;34787:0-8,b-d
 park center	dr	32835:f-j,l
 park central	dr	32839:1e-1f
 park commons	dr	32832:2u,2x
@@ -9742,7 +9742,7 @@ parkwyn	st	34787:4g-4h
 parliament	rd	32751:9
 parma	ct	32811:1a
 parnborough	ct	32826:3u,43
-parramore	ave	32801:0-6;32805:2-n
+parramore	ave|Sn	32801:0-6;32805:2-n
 parrish	ave	32835:2-5
 parrot	dr	32825:28-29
 parry	ln	32833:a,4i
@@ -9873,7 +9873,7 @@ penlon	ct	32807:7
 penn	pl	32789:5-6
 penn station	ct	32821:3l
 pennington	dr	32804:s-w
-pennsylvania	ave,st	32789:0-g;32806:0-1;34761:3;34787:1-5
+pennsylvania	ave,st|sn	32789:0-g;32806:0-1;34761:3;34787:1-5
 penny	way	32832:3j-3k
 penny lane	dr	32836:2h,2u
 pennyroyal	ln	34761:2-3
@@ -9913,7 +9913,7 @@ perrihouse acres	ln	32836:2w
 perrine	dr,pl	32808:p,11,1j-1m,1p-1q
 perry woods	ct	32824:3r
 perseus	loop	32816:z
-pershing	ave,pl	32805:0;32806:7-b,h-x;32812:y-11,14-15;32822:19,1j-22
+pershing	ave,pl|e	32805:0;32806:7-b,h-x;32812:y-11,14-15;32822:19,1j-22
 pershing oaks	pl	32806:o-p
 pershing park	dr	32822:u-v
 pershing pointe	pl	32822:15-17
@@ -9939,7 +9939,7 @@ pethrick	dr	32824:39-3b
 petit	ct	32712:k
 petite	promenade	32832:37
 petrillo	way	34787:2w-2z
-petris	ave	34760:0-1;34787:0-1
+petris	ave|W	34760:0-1;34787:0-1
 petroff	ave	32812:1b-1e
 petunia	ln	32821:1m-1n
 pewter	ct	32837:o
@@ -9947,7 +9947,7 @@ peyton	pl	32818:1z-20
 pga	blvd	32839:11,1j-1m
 pharr	ave	32805:4
 pheasant run	dr	32808:19-1a
-phelps	ave	32789:1-a,f
+phelps	ave|Ns	32789:1-a,f
 phifer	ln	32824:3w-3x
 phil c peters	rd	34787:4n-50
 phil ritson	way	34787:4a,4i-4n
@@ -10001,7 +10001,7 @@ piedmont oaks	dr	32703:9-b
 piedmont park	blvd	32703:i-l
 piedmont wekiwa	rd	32703:4-i
 pier point	ct	32835:1
-pierce	ave	32809:0-4,7-b
+pierce	ave|Ew	32809:0-4,7-b
 pierce arrow	dr	32712:1c-1d
 piermont	ct	32817:17
 pigeon	cir	32825:4-5
@@ -10019,7 +10019,7 @@ pinch shot	dr	34787:2i-2j
 pinckney	dr	32808:14
 pinder	ct	32811:t-u
 pindo palm	ln	32824:14
-pine	st,ave,ct	32703:a-f;32712:0-1,d;32757:1j-1l,1y;32789:f-h;32792:1d-1e;32801:0-a,d-e;32803:o-t;32805:5,a-d,k-n;32811:1c;32824:1-l;32836:37-39;34761:5-b;34786:0-2;34787:2-3,5-8,d
+pine	st,ave,ct|ew	32703:a-f;32712:0-1,d;32757:1j-1l,1y;32789:f-h;32792:1d-1e;32801:0-a,d-e;32803:o-t;32805:5,a-d,k-n;32811:1c;32824:1-l;32836:37-39;34761:5-b;34786:0-2;34787:2-3,5-8,d
 pine acres	ln	32835:e
 pine arbor	dr	32825:0-2
 pine barrens	dr	32817:2f
@@ -10041,10 +10041,10 @@ pine grove	ave	32803:9
 pine harbor point	cir	32806:c
 pine haven	ct	32819:26
 pine hawk	ln	32822:25-26
-pine hills	rd,cir	32808:6-e,p-1i;32810:1j-1l;32811:0-5
+pine hills	rd,cir|Ns	32808:6-e,p-1i;32810:1j-1l;32811:0-5
 pine hollow	ct	32822:24-25
 pine island	pl	32810:1t-1u
-pine isle	dr	32833:1,5-6
+pine isle	dr|n	32833:1,5-6
 pine key	ct	34761:0
 pine lake	rd	32808:d-g
 pine lily	st	32827:2n-2o
@@ -10079,7 +10079,7 @@ pineknot	ct	34761:1u
 pineleaf	way	32829:2q-2r,2t
 pinellas	dr	32812:1a-1b
 pinelli	st	32803:8-9
-pineloch	ave,st	32806:0-4,d-f
+pineloch	ave,st|ew	32806:0-4,d-f
 pineloch industrial	dr	34787:a
 pinemount	dr	32819:21-24
 pinenut	dr	32712:u-w
@@ -10127,11 +10127,11 @@ pixie	ln	32836:2z
 place picardy		32789:d-g
 place vendome		32789:d-e
 placid	way	32826:14-17
-plainfield	dr	32812:k-m
+plainfield	dr|S	32812:k-m
 plainview	dr	32824:z-13
 planck	rd	32712:u-10
 planetree	st	32827:57-5b
-plant	st,rd	34787:0-f
+plant	st,rd|We	34787:0-f
 plantain	dr	32818:20
 plantation	dr,ln	32810:24-29;32824:3i
 plantation cove	dr	32810:14-16
@@ -10147,7 +10147,7 @@ platts	ave	32832:29
 playa	ct	32812:14-17
 player	cir	32808:14-17
 players	pt	32712:x-y
-plaza	dr,ct	32803:7-9;32816:16,3j
+plaza	dr,ct|ew	32803:7-9;32816:16,3j
 plaza terrace	dr	32803:s-v
 pleach	st	34787:3y-41
 pleasance	cir	34786:2p
@@ -10193,11 +10193,11 @@ point owood	ct	32828:3n
 point reyes	ct	32817:14
 point rock	dr	34787:4i-4n
 point sylvan	cir,ct	32825:b,31-34
-pointe	dr,ct	32826:l,3s;32828:3q
+pointe	dr,ct|W	32826:l,3s;32828:3q
 pointe allyson	way	32825:4-5
 pointe ridge	ct	32808:h
 pointe venezia	dr	32836:22-25
-pointe villas	blvd	34787:c-d
+pointe villas	blvd|W	34787:c-d
 pointe vista	cir	32839:1g-1i
 pointer	pl	32789:4
 pointview	ct,cir	32836:23-2w
@@ -10205,7 +10205,7 @@ polana	st	32835:s
 polaris	st	32819:1c-1f
 polk	st	32805:8-c
 polkan ridge	blvd	32712:s
-pollard	st	34760:0-2,4-5;34787:1
+pollard	st|ns	34760:0-2,4-5;34787:1
 polo	ct	32818:1c
 polvadero	ln	32835:s
 polynesian	ln	32836:2b-2h
@@ -10232,15 +10232,15 @@ ponderosa	dr	32822:14-19
 ponderosa pine	ct	32825:8-9
 pondview	dr	32825:32-33
 pondwood	ct	32810:1m
-ponkan	rd	32712:0-1d,1j-1m;32757:1h;32798:1e-1i
+ponkan	rd|We	32712:0-1d,1j-1m;32757:1h;32798:1e-1i
 ponkan meadow	dr	32712:p-t
 ponkan oaks	ln	32798:u
-ponkan pines	rd,dr	32712:n,s-y
+ponkan pines	rd,dr|n	32712:n,s-y
 ponkan summit	dr	32712:o-s
 pontederia	ct	32703:m
 pontiac	ct	32808:g
 pontoon	rd	34787:3o-3p
-pony	ct	32822:t,1n
+pony	ct|ns	32822:t,1n
 pop ash	dr	32828:l
 popcorn tree	ct	32828:3x
 pope	rd	32810:1f-1u
@@ -10287,7 +10287,7 @@ post oak	ct	34761:m-n
 post office	blvd	32824:2z-30;32827:2w-2y,30;32862:2v-2z
 postell	ave	34760:4-5
 postrio	way	34761:6-7
-pot o gold	ln,dr	32809:1u-1x
+pot o gold	dr,ln	32809:1u-1x
 potanow	trl,ct	32837:z,41-42
 potomac	ct	32807:h
 pounce	ave	32703:f
@@ -10299,7 +10299,7 @@ powder ridge	trl	34786:2c-2g
 powderhorn	ln	32825:27
 powell	dr	32822:27-29
 power center	ln	32839:19
-powers	dr	32808:k-l;32818:5-1j;32835:0-4
+powers	dr|N	32808:k-l;32818:5-1j;32835:0-4
 powers pointe	cir	32818:1r-1s
 powers ridge	ct,dr	32808:10-11
 powhaton	trl	32825:d-e
@@ -10332,7 +10332,7 @@ presidential	ln	32703:b
 presidents	dr	32809:1w-2a
 preslar	ct	34786:24
 prestbury	dr	32832:28-2c
-preston	st	32804:0,7-9,x
+preston	st|we	32804:0,7-9,x
 prestwick	ct	32825:e
 prevo	dr	32712:3
 price	ave	32806:w-z
@@ -10341,7 +10341,7 @@ priest	ct	32826:3u
 prim	dr	32803:8-r
 prima	ct	32817:q
 prime	ct,ave	32803:7;32809:g
-primrose	dr,ct	32803:0-9,d-e,s-t;32806:8-f
+primrose	dr,ct|Sn	32803:0-9,d-e,s-t;32806:8-f
 prince	st	32809:2-3,7-9
 prince charles	ln	32792:2-3,u
 prince george	way	32836:3a
@@ -10350,7 +10350,7 @@ prince harry	dr	32836:2m-2n
 prince john	rd	32792:q-s
 princess carol	ct	32807:o
 princess diana	blvd	32818:w-x
-princeton	st,ct	32803:4-a;32804:0-o,q;32808:v,10-13,15
+princeton	st,ct|We	32803:4-a;32804:0-o,q;32808:v,10-13,15
 princeton oaks	st	32808:10-11
 princewood	dr,ct	32810:a-b
 principal	row	32837:k-p
@@ -10443,7 +10443,7 @@ quiet meadows	trl	34786:2f
 quiet oak	ln	32819:1c
 quiet vista	dr	34787:4i-4j
 quiet waters	loop	34761:o
-quill	st,ave	32805:7
+quill	ave,st	32805:7
 quincy woods	ln	32824:a
 quinella	st	32833:5a-5t
 quinlan	st	32833:5b-5s
@@ -10454,7 +10454,7 @@ quinton	way	32757:1l
 quinwood	ln	32751:8-a
 quisqualis	dr	32822:2b-2c
 quito	ave	32807:8
-r 434		32828:d,f,j-z,1e-1f,1o;32831:w-x,14
+r 434	|S	32828:d,f,j-z,1e-1f,1o;32831:w-x,14
 r d	ave	32822:1h-1k
 r j cove	ct	32822:21
 rabama	pl	32812:1c-1d
@@ -10521,7 +10521,7 @@ ranelagh	dr	32835:1r-1s
 ranfanelli	ct	32818:20
 range	dr	32810:25-26
 rangeley	ct	32835:q
-ranger	blvd	32792:0-9
+ranger	blvd|Sn	32792:0-9
 rangewood	blvd	32818:e
 ranier	dr	32810:1p-1q
 rankin	ave	32810:g
@@ -10554,7 +10554,7 @@ raymar	dr	32839:17-1b
 raymond	st	32757:21-23;32803:1f-1g
 razorback	ct	32819:1g
 razorbill	ct	32828:1
-reading	dr,way	32789:1-3;32804:b-p
+reading	dr,way|we	32789:1-3;32804:b-p
 reagans reserve	blvd	32712:c-d
 real	ct	32808:17-18
 reams	rd	34786:2y-2z,35-3u,3x-3y
@@ -10668,7 +10668,7 @@ renaissance	ct	32826:3d
 rendale	dr	32805:i
 rendezvous	dr	32817:g-h
 renee	ave	32825:c-h
-renegade	rd,dr	32818:q-r
+renegade	dr,rd	32818:q-r
 renlee	pl	32803:w-x
 renoir	dr	32818:1g-1h,1w
 renova	ct	32825:2e
@@ -10686,7 +10686,7 @@ residence east	way	32828:v
 resort	dr	32817:h
 resort village	dr	32821:29
 resource	ave	32835:b
-rest haven	dr,ave	32806:n-p
+rest haven	ave,dr	32806:n-p
 restful	st	32792:21-22,26-27
 reston	rd	32837:k
 retreat	ave	32817:h,32
@@ -10732,7 +10732,7 @@ rickenbacker	dr	32803:3-6
 rickover	pl	34787:k-m
 riddle	dr	32789:q-s
 ridenhour	cir	32809:7
-rider	blvd,pl	32817:v-y
+rider	pl,blvd	32817:v-y
 ridge	ter,ave,ct	32712:3;32803:n-p;32810:1q-1s;32817:28
 ridge bloom	ave	32829:2t
 ridge club	loop	32839:1l-1m
@@ -10756,13 +10756,13 @@ ridgetop	rd	32837:3t
 ridgeview	dr	32712:7,9
 ridgeway	dr	32819:1f-1m
 ridgewind	way	34786:l-p
-ridgewood	st,ave,dr	32751:e-i;32789:d-e;32801:2-3;32803:4-g,l-m;32805:14-15;32835:1o-1q;34786:5-7
+ridgewood	st,ave,dr|ew	32751:e-i;32789:d-e;32801:2-3;32803:4-g,l-m;32805:14-15;32835:1o-1q;34786:5-7
 riding	rd	32839:1k-1l
 ridley	ave	32814:t
 riffle	ln	32818:25-27
 rigby	st	34786:25
 riggs	way	34786:3p-3s
-riley	ave,st	32805:f-i
+riley	st,ave	32805:f-i
 ring	rd	32811:1-6
 ring neck	rd	32808:18-1a
 ringhaver	dr	32824:2r-2u
@@ -10771,7 +10771,7 @@ ringwood	ave	32837:3h-3k
 rinker	way	32836:29
 rio	ln,dr	32805:j-v;32810:2
 rio cove	ct	32825:g-h
-rio grande	ave	32804:7,i-w;32805:0-v;32809:1l-1o;32839:y-1d,1i-1m
+rio grande	ave|Sn	32804:7,i-w;32805:0-v;32809:1l-1o;32839:y-1d,1i-1m
 rio pinar lakes	blvd	32822:m-r,23-24
 rio vista	ave	32805:x-10
 riomar	ave	32828:5-6
@@ -10836,7 +10836,7 @@ riverwoods	cir	32825:4-6
 riviera	dr	32808:1j-1n
 riviera pointe	dr	32828:41-42
 riviera shore	ct	32817:2a
-rivo alto	ave,dr	32809:1u-1v
+rivo alto	dr,ave	32809:1u-1v
 rixey	st	32803:16-18,1b
 roaming brook	dr	32712:14
 roan	rd	32712:1h
@@ -10860,7 +10860,7 @@ robin	rd,ct	32712:5;32803:b-h;32814:i-n
 robin cherney	way	32828:3j
 robin e	ln	32712:5-7
 robinhood	dr,ct	32751:6-9
-robinson	st,rd,ave	32703:8-b;32757:w;32798:v-z;32801:0-f;32803:g-v;32805:7-e,k-l,y-15;32811:1c-1e,1k;32835:2,1m-1q;34787:3c-3m
+robinson	st,rd,ave|we	32703:8-b;32757:w;32798:v-z;32801:0-f;32803:g-v;32805:7-e,k-l,y-15;32811:1c-1e,1k;32835:2,1m-1q;34787:3c-3m
 robyns glenn	rd	34761:2-4
 rochelle	ln	32712:z-11
 rock coast	dr	34787:4i-4m
@@ -10890,7 +10890,7 @@ rockledge grove	ct	32828:3z,42
 rockmont	ct	32804:9
 rockport	st	32836:33-34
 rockwell	rd	32808:j-k
-rockwood	ave,way,dr	32703:m-o;32789:1-2;32839:4-5,1h-1m
+rockwood	ave,way,dr|ew	32703:m-o;32789:1-2;32839:4-5,1h-1m
 rocky	trl	32808:1o-1q
 rocky point	rd	32712:f
 roclair	ave	32804:0
@@ -10920,7 +10920,7 @@ rolling oak	dr	32818:1b-1c
 rolling tide	ct	32712:6
 rollingridge	ct	32835:25-26
 rollingwood	trl	32751:b
-rollins	st	32803:4-a;32804:1-4
+rollins	st|E	32803:4-a;32804:1-4
 rollman	rd	32837:s-u
 roma	ct	32825:c
 romaine	ct	32825:w
@@ -10945,7 +10945,7 @@ rory oak	cir	32703:10-14
 rosa		32836:29-2b
 rosa vista	ave	32810:2e
 rosalie	ct	32825:2m
-rosalind	ave	32801:0-5;32806:z-10
+rosalind	ave|Sn	32801:0-5;32806:z-10
 rosamond	dr	32808:1e-1h
 roscoe	ct	32805:d
 roscomare	ave	32806:b-f
@@ -10995,7 +10995,7 @@ rosemere	cir,ct	32835:6-8,2f
 rosemist	ct	34761:8
 rosemont	ave,ct	32807:5
 rosette	st	32835:1m-1n
-rosevear	st	32804:0
+rosevear	st|we	32804:0
 rosewalk	ct	32825:2n
 rosewind	trl	32751:1
 rosewood	way,dr	32806:1b;32808:13
@@ -11015,7 +11015,7 @@ rotterdam	dr	32703:s
 rotuma	st	32837:3c-3d
 rouen	ave	32789:s-t
 roughbeard	rd	32792:5-7
-round lake	rd	32712:y-10,14-1w;32757:1d-1e,1h,1s-1x;32798:s-14,18-1e
+round lake	rd|n	32712:y-10,14-1w;32757:1d-1e,1h,1s-1x;32798:s-14,18-1e
 round tree	ct	32819:1f
 roundabout	ln	32818:s-t
 roundelay	ln	32789:g
@@ -11110,7 +11110,7 @@ rutherford	rd	32757:1l-1n
 ruthie	dr	32818:1r-1s
 ruthwind	ct	32822:24
 rutland	ct	32812:1i
-rutledge	ave,st	32817:m-n
+rutledge	st,ave	32817:m-n
 ruxton	dr	32712:s-t
 ryan	ave,ct	32712:5-6;34760:1
 ryan chase	ct	32810:1u
@@ -11149,7 +11149,7 @@ saddleridge	dr	32835:d-e
 saddlewood	dr	32818:14-17
 saddleworth	cir	32826:18-1a
 sadie	ln	34787:9-a
-sadler	ave,rd	32712:y,17-1e;32757:1e-2h;32798:z;34760:0-5
+sadler	ave,rd|we	32712:y,17-1e;32757:1e-2h;32798:z;34760:0-5
 sadler oaks	way	34787:a
 safeharbour	dr	34761:5-6
 saffell	loop	32712:t
@@ -11255,7 +11255,7 @@ sand arbor	cir	32824:i-s
 sand cay	dr	34787:2u-2v
 sand dollar key	dr	34761:0-1,5-6
 sand hill	blvd,cir	34747:41-46
-sand lake	rd,pointe	32809:0,2-3,5,7-p,1s,23;32819:q-11,17-18,1b-1j,1p-1x,1z-2c;32836:28-2c
+sand lake	rd,pointe|w	32809:0,2-3,5,7-p,1s,23;32819:q-11,17-18,1b-1j,1p-1x,1z-2c;32836:28-2c
 sand lake commons	blvd	32819:21-22
 sand lake reserve	dr	32819:1z
 sand lake shores	dr,ct	32836:2c-2f
@@ -11263,7 +11263,7 @@ sand lime	rd	34787:4-5,c-d
 sand meadow	ln	32824:3u
 sand oak	loop	32712:r-t
 sand pebble	way	32824:3d
-sand pine	dr,ave	34761:c-d
+sand pine	ave,dr	34761:c-d
 sand pines estates	blvd	32819:1o-1q
 sand wedge	loop	32712:5
 sandal creek	way	32824:3d
@@ -11283,7 +11283,7 @@ sandhill crane rn		32828:1-2
 sandhurst	dr	32817:16-19
 sandlewood	trl,cv	32789:1-4
 sandlwood isle	way	34761:y
-sandpiper	st	32712:0-d
+sandpiper	st|Ew	32712:0-d
 sandpiper ridge	dr	32835:1-4
 sandpoint	blvd	32819:22-2h
 sandridge	ct	32817:2y
@@ -11406,7 +11406,7 @@ savona	way	32827:2z-31,38-39
 savory	dr	32825:2e
 savoy	dr	32808:m-o
 saw palmetto	ln	32828:m
-sawdust	ct,cir	34761:1d-1e
+sawdust	cir,ct	34761:1d-1e
 sawgrass	dr,ct	32712:k;32792:d
 sawgrass bluff	dr	34787:46
 sawgrass oak	st	32824:3h-3i
@@ -11502,7 +11502,7 @@ seabridge	dr	32839:12-14
 seabrook	ave	32805:t-v
 seabury	way	32818:1r-1s
 seafarer	way	32817:19
-seaflower	st	32712:0-1
+seaflower	st|We	32712:0-1
 seaford	ave,rd	32820:53-58
 seagrape	dr	32792:y-10
 seagull	ct	32822:27
@@ -11554,9 +11554,9 @@ selkirk	dr	32792:4-7
 sellinger	ln	32808:1p
 selma	ave	32825:b-h,z
 selten	way	32827:2p,2r,2t
-seminole	st,dr,ave	32703:p;32789:5-9;32792:1b-1d;32804:7-8;32812:z-12,1v-20;32822:1r-1t;32833:0-3;32835:1t;34734:v-11;34787:2-5
+seminole	st,dr,ave|n	32703:p;32789:5-9;32792:1b-1d;32804:7-8;32812:z-12,1v-20;32822:1r-1t;32833:0-3;32835:1t;34734:v-11;34787:2-5
 semon	dr	32828:f-h
-semoran	blvd	32703:9-r;32792:1-6,8-f;32807:0-n;32812:1g-1k,1w-1y;32822:g-27
+semoran	blvd|Sne	32703:9-r;32792:1-6,8-f;32807:0-n;32812:1g-1k,1w-1y;32822:g-27
 semoran commerce	pl	32703:1-3
 semoran park	dr	32792:8-9
 seneca	trl	32751:0-5
@@ -11609,14 +11609,14 @@ shade tree	loop	32810:15
 shader	rd	32804:o-r,t;32808:s-18
 shadeview	aly	34786:20
 shadow	ln	32751:0
-shadow bay	dr	32825:1-3
+shadow bay	dr|Sn	32825:1-3
 shadow bend	ct	34787:3m
 shadow box	ct	32819:25
 shadow creek	dr	32832:2r-2t
 shadow crest	pl	32811:17-18
 shadow leaf	ct	32825:2t
 shadow moss	rd	34787:8
-shadow oak	walk,ln	32809:1u
+shadow oak	ln,walk	32809:1u
 shadow pinar	ct	32825:2k-2l
 shadow pond	ter	34787:v
 shadow view	cir	32751:h-p,s-t
@@ -11678,7 +11678,7 @@ shay lynn	ct	32810:2a
 shea	st	32814:1h
 sheaf	rd	32703:x
 sheba	rd	32832:3z-40
-sheeler	ave,rd	32703:1-r
+sheeler	rd,ave	32703:1-r
 sheeler hill	rd	32703:c
 sheeler hills	dr	32703:a-c
 sheeler oaks	dr	32703:9-c,i-k
@@ -11725,7 +11725,7 @@ shetland	trl	32808:1c-1d
 shiloh	ln	32789:h-i
 shilpa	ct	32817:38
 shimmering sand	dr	34761:9-b
-shine	ave	32801:0-2;32803:3-a;32806:m-s
+shine	ave|sn	32801:0-2;32803:3-a;32806:m-s
 shingle creek	dr	32821:1h-1i
 shining willow	trl	32808:s
 shinoak	dr	32837:q
@@ -11742,9 +11742,9 @@ shocklach	dr	34787:3x-40
 shonan gold	dr	34787:46-4a
 shongi	ave	34787:1-2,44
 shonnora	dr	34734:g
-shore	dr,rd,ct	32804:g-h;32819:1j;32839:18-1a
+shore	dr,rd,ct|ns	32804:g-h;32819:1j;32839:18-1a
 shore breeze	ln	32810:1n
-shore golf club	blvd	32832:2l-2m,37
+shore golf club	blvd|N	32832:2l-2m,37
 shore line	dr	32819:1o
 shore walk	dr	34787:4c
 shorebird	ln	34787:4a-4e
@@ -11781,7 +11781,7 @@ shute	st	32805:p-r
 sibley	cir	32836:2p
 sickle	st	32812:10
 siddington	dr	32832:2w
-side	dr	34787:a-c
+side	dr|W	34787:a-c
 sidley	ln	32832:2f-2g
 sidney	ave	32810:q-u
 sidney hayes	rd	32824:2i-2r
@@ -11838,7 +11838,7 @@ silver river	trl	32828:q-r
 silver rose	ct	32808:11-12
 silver spruce	dr	32808:1k
 silver spur	ln	32822:s
-silver star	rd	32804:f-q,12-13;32808:q-1f,1i-1q;32818:19-1a,1r-2d,2f-2h;34761:0-i,2e-2f
+silver star	rd|ew	32804:f-q,12-13;32808:q-1f,1i-1q;32818:19-1a,1r-2d,2f-2h;34761:0-i,2e-2f
 silver strand falls	dr	32824:3o,3r
 silver surfer	aly	34787:32-33
 silver valley	ct	32712:i
@@ -11863,7 +11863,7 @@ silverwood	dr	32808:y
 simeon	rd	34787:5-7,9,b
 simmons	rd	32812:18-1e
 simms	ave	32812:24
-simon	ave	32712:0-4
+simon	ave|We	32712:0-4
 simonton	ave	32806:f-j
 sinclair	st	32835:v
 sindlesham	ct	32837:39-3a
@@ -11906,7 +11906,7 @@ sky vista	ct	32818:2g
 skybolt	ct	32825:e
 skye	ct	32712:f
 skylane	dr	32819:1x-1z
-skylark	st	32712:0
+skylark	st|ew	32712:0
 skysail	st	34787:4h
 skyview	dr	32809:22-27
 skyway	ln	32828:3m
@@ -11930,7 +11930,7 @@ slough	ct	34761:h-i
 slover	ave	32807:0
 smathers	ave	32825:a-c
 smiley	ave	32792:m-n
-smith	st	32804:1-3,5-g;34787:0-4
+smith	st|we	32804:1-3,5-g;34787:0-4
 smith bennett	rd	32836:2i-31
 smithfield	dr	32837:p-t
 smithies	st	32827:2i-2k
@@ -11961,7 +11961,7 @@ snowshoe	ct	32835:3
 snowy egret	ln	34787:43
 snowy owl	ln	34787:3w
 snowy plover	ave	34787:29
-snyder	rd,dr	32822:22-23
+snyder	dr,rd	32822:22-23
 soaring heights	cir	32837:h-i
 sobrado	dr	32837:3o,3w
 soccer	ln	32821:3a
@@ -11975,7 +11975,7 @@ softwind	trl	32751:1
 soho	st	32835:o,w-y
 sol	ave,ct	32812:1l-1m;32822:23
 solana	ave	32789:b-c
-solandra	dr	32807:0,2-3,7-a
+solandra	dr|ns	32807:0,2-3,7-a
 solar	dr	34787:k
 solaya	way	32821:36-37
 solden	pl	32819:1c
@@ -12017,7 +12017,7 @@ soter	ln	34786:1m,1o,1t
 sound shore	dr	34787:32-33
 sour orange	dr	32828:3o
 sourwood	dr	34761:e-h
-south	st,ln	32712:a-m;32801:0-j;32803:k-w;32805:2-3,5-e,k-n,u-y;32810:1b;32811:1c-1h;34787:0,4-7
+south	st,ln|we	32712:a-m;32801:0-j;32803:k-w;32805:2-3,5-e,k-n,u-y;32810:1b;32811:1c-1h;34787:0,4-7
 south virginia	ave	32789:0-4
 southbridge	st	34786:1r
 southern	way	34786:3q
@@ -12162,12 +12162,12 @@ spring mill	dr	34787:a
 spring oak	cir	32828:6-9
 spring park	dr	34787:1y-20
 spring rain	dr	32819:1v-1w
-spring ridge	cir,blvd,dr	32712:k-l;34787:d-g
+spring ridge	cir,blvd,dr|ew	32712:k-l;34787:d-g
 spring river	dr	32828:4-5
 spring run	ave	32819:1c-1k
 spring shores	dr	34787:2t-2u
 spring stone	ct	32832:2r
-spring vale	rd,dr	32825:2k-2m
+spring vale	dr,rd	32825:2k-2m
 spring villas	cir	32819:20-22
 spring west	rd	32818:7
 springdale	rd	32804:5-7;32805:5-6
@@ -12182,7 +12182,7 @@ springwater	st	32822:1p
 springwood	dr	32839:7-9,19-1a
 sprint	blvd	32703:k-l
 sproston	pt	32832:3p
-spruce	st,ave	32789:g-i;32804:0-3;32824:a-f
+spruce	st,ave|ew	32789:g-i;32804:0-3;32824:a-f
 spruce creek	ln	32828:8,3w
 spruce pine	rd	34761:1-3
 spruce ridge	dr	32808:i-k
@@ -12199,7 +12199,7 @@ st andrews	blvd,cir	32792:1-4,6,26-27;32835:26-29
 st anne	ave	32709:7-a
 st armand	ct	32835:r
 st augustine	dr	32825:s-u
-st brides	cir,ct	32812:w-z,19-1d
+st brides	cir,ct|nswe	32812:w-z,19-1d
 st catherine	ave	32709:4-d
 st charles	ln	32822:1f,1l
 st charles prado		32822:1l-1m
@@ -12284,13 +12284,13 @@ starleigh	rd	34787:48-49
 starlight cove	rd	32828:8
 starling	rd	32789:3-5
 starlite	dr	32810:1z-21
-starr	st,dr	32818:2b-2c;34760:0-2;34787:2-5
+starr	st,dr|Ns	32818:2b-2c;34760:0-2;34787:2-5
 starry	st	32833:54-5h,5j-5t
 starry night	ct	32824:3q
 starview	dr	32712:1d
 starwood	dr	34787:3f
 state	ln	32801:3
-state hwy 13		32833:1m-1p,1r;32834:1y
+state hwy 13	|S	32833:1m-1p,1r;32834:1y
 state hwy 15		32751:1-i;32789:1-g;32801:0-4,c-j;32803:3-x,10-12,14-17;32807:5-8;32812:8-j,l-s,v-14,18-1k;32822:18-19,1b-1c,1k-24,26-27
 state hwy 414		32751:1-a,d-f;32810:i
 state hwy 416		32804:f-q,12-13;32808:q-17
@@ -12313,17 +12313,17 @@ state hwy 530		34747:29-2f
 state hwy 535		32821:3k-3l,3p-3u,3z-4f;32836:3f-3k
 state hwy 536		32821:27,29-2a
 state hwy 537		34787:0-a
-state hwy 545		34787:6,9-d
+state hwy 545	|N	34787:6,9-d
 state hwy 551		32792:u-1b;32807:0-e,g-o;32822:3-9,e-19,1o-1p,1s-1u,27;32827:36-37
 state hwy 552		32812:18-1i;32822:1j-20
 state hwy 600		32751:1-i;32789:1-g;32801:0-5;32803:4-l,n-o,t-x;32804:3-b;32805:0-t;32809:1n-1r,1w-2i;32837:1y,2k-2r,2x-3n,3p-45;32839:x-1m,1p-1q;38209:25-27
-state rd 13		32820:7-d
+state rd 13	|N	32820:7-d
 state rd 50		32820:4z-59
-state rd 545		34787:6,b-d
+state rd 545	|N	34787:6,b-d
 staten	ave	32804:r-t
 statenville	ct	34761:6
 statham	dr	32712:z-11
-station	st	32703:0,3-4;32712:3
+station	st|We	32703:0,3-4;32712:3
 stationside	dr	34787:9-c
 statler	ave	32809:3,1m-1o
 staunton	ave	32789:i-l
@@ -12332,7 +12332,7 @@ steamboat	ct	32828:1
 stearman	ct	32825:d
 stebbins	ave,ct	32808:l,1o-1p
 stedman	ln	32839:1k
-steele	st	32804:0-1
+steele	st|Ew	32804:0-1
 steeplechase	blvd	32818:27-2a
 steer lake	rd	32835:22-2g
 stefan	ave	32826:5;32828:46
@@ -12428,12 +12428,12 @@ stony creek	ct	32807:7
 storey grove	way	34787:2t-2u
 storey park	blvd	32832:3v
 stormway	ct	32712:e-f
-story	rd	34761:1-6;34787:0-f
+story	rd|ew	34761:1-6;34787:0-f
 story partin	rd	32833:1-7
 story time	dr	32832:3a-3c
 storys ford	rd	32832:41
 storytelling	way	34787:2s-2t
-stovin	ave	32789:0-1
+stovin	ave|We	32789:0-1
 stowe	st	32835:v
 strachey	ct	34761:z
 strada	dr	32822:27-29
@@ -12473,7 +12473,7 @@ studio	dr	32830:2
 stull	ave	32810:1j-1k
 sturbridge	cir,ct	32812:1a-1b
 sturgeon	ct	32835:19
-sturtevant	st	32806:0-1
+sturtevant	st|W	32806:0-1
 stuttgart	aly	34787:46-47
 stutzmans	ct	32703:0-l
 stymie	pl	32789:0;32804:0
@@ -12493,12 +12493,12 @@ sugar apple	dr	34761:s
 sugar bend	dr	32819:21-26
 sugar brook	ct	32819:26
 sugar citrus	dr	34787:49-4a
-sugar cove	ct,dr	34761:h-i
+sugar cove	dr,ct	34761:h-i
 sugar loaf	way	32808:18
 sugar magnolia	dr	34761:s-u
 sugar palm	ct	32835:2d-2e
 sugar pine	rd	32703:b-e
-sugar plum	ln	32712:7
+sugar plum	ln|N	32712:7
 sugar run	dr	32821:3l
 sugar view	ct	32819:26
 sugarbin	st	32822:1y-20
@@ -12520,7 +12520,7 @@ sully	dr	32818:27-2a
 sulston	st	32827:2a
 sumba	ave	32837:q-r
 sumerset	st	32810:1h
-summelin		32806:l
+summelin	|S	32806:l
 summer	st,ln,way	32703:z-13;32789:g-h;32804:17;34787:0-2,4-7
 summer breeze	rd	32822:d-e
 summer glen	dr	32818:0-p
@@ -12542,7 +12542,7 @@ summergrove	ave	32812:19
 summerlake groves	st	34787:1z-20,23-26,29,2q-2r
 summerlake pointe	blvd	34787:25-27
 summerland	ave	32789:d-k
-summerlin	ave	32801:0-7;32803:3-8;32806:8-i,l,n-o,w-13
+summerlin	ave|sn	32801:0-7;32803:3-8;32806:8-i,l,n-o,w-13
 summeroak	st	32835:19-1a
 summerow	ln	32839:3-4
 summerport	trl,ln	34786:3f-3h,3t-3u
@@ -12555,7 +12555,7 @@ summerton	dr	32824:3n-3o,3q-3r
 summerville	pl	32819:2d-2f
 summerwalk	sq,dr	32792:10,18-1u
 summerwood	ave	32812:14-15
-summit	st,dr	32712:0-5;32810:1r-1s
+summit	st,dr|We	32712:0-5;32810:1r-1s
 summit ash	way	32703:1
 summit centre	way	32751:2k;32810:2e-2g,2i-2l
 summit chase	ave	32703:h-i
@@ -12649,7 +12649,7 @@ sunwood	ln	32807:8-b
 superior	ct	32810:z
 superior commerce	blvd	32703:6
 sura	blvd	32809:0-1
-surf	ave	32703:c-d
+surf	ave|E	32703:c-d
 surf bird	st	34787:29
 surfside	way	32805:t-w
 surge	ct	32828:a
@@ -12724,10 +12724,10 @@ swiss	ln	32808:8
 swissco	dr	32822:1t-1u
 switch grass	cir	34761:j-l
 swoffield	dr	32812:1l-1n
-swoope	ave	32751:1-2;32789:1-2,4-8
+swoope	ave|wens	32751:1-2;32789:1-2,4-8
 swordfish	ln	32822:26-27
 swyear	ct	32818:1u
-sybelia	ave,pkwy	32751:1-5
+sybelia	ave,pkwy|w	32751:1-5
 sycamore	dr,st,loop	32712:1c-1d;32789:j-l;34787:17-18
 sycamore tree	dr	32828:3w
 sycamore woods	dr	32832:32-33
@@ -12754,9 +12754,9 @@ tacoma	st	32833:58
 tacon	dr	32837:1e
 taeda	dr	32832:32-34
 taft	ave	32804:g,p-t
-taft vineland	rd	32824:0-a;32837:b-j,m-p,s,12,15
+taft vineland	rd|W	32824:0-a;32837:b-j,m-p,s,12,15
 tagabo	ct	32828:a
-tahoe	st	32712:0-1
+tahoe	st|w	32712:0-1
 takoma	st	32811:1-4
 talapo	ln	32837:41
 talaria	dr	34786:1p-1r
@@ -12793,16 +12793,16 @@ tambourine	dr	32837:3z-40
 tamera	ct	32712:q
 tami	way	32822:29-2a
 tammany	ct	32808:1k
-tampa	ave	32805:0-8,c-d;32839:10-13,1j-1k,1m
+tampa	ave|Sn	32805:0-8,c-d;32839:10-13,1j-1k,1m
 tampico	dr	32812:t-u
 tamworth	ct	32839:19-1a
 tanager	dr	32803:a-h
 tanbier	dr	32818:25-27
 tandori	cir,ct	32837:n-q
-tangelo	ct	32751:1;34787:7
+tangelo	ct|e	32751:1;34787:7
 tangelo tree	dr	32836:2b-2c
 tangelo twist	aly	34787:4b,4d
-tangerine	ave,pl,ct	32751:1-2;32792:1b-1d;32803:k-l;34787:7
+tangerine	ave,pl,ct|e	32751:1-2;32792:1b-1d;32803:k-l;34787:7
 tangerine blossom	way	34787:4g
 tangerine dream	ct	34787:4d
 tangerine reserve	ct	32757:1m-1n
@@ -12814,7 +12814,7 @@ tango	ct	32817:2k
 tangora	st	32825:31
 tanja king	blvd	32828:3i-3q,3s,3x-44,48
 tanja king bv		32828:43-44
-tanner	rd	32820:g-u;32826:s-1d;32833:e-g
+tanner	rd|Ns	32820:g-u;32826:s-1d;32833:e-g
 tannery	ct	32817:r-s
 tansy	dr,ct	32819:2a-2e
 tanzanite	dr	32757:1e-1g
@@ -12852,7 +12852,7 @@ tavolini	ter	34786:2i
 tawny meadow	aly	34787:2r-2t
 tawnyberry	st	32832:2m-2o
 taylor	st,ave	32751:0-2;32789:h-i;32792:i-l;32806:p-r;34761:0-2
-taylor creek	rd	32709:7-y,12-1h,3m,3u;32833:1b-1g
+taylor creek	rd|s	32709:7-y,12-1h,3m,3u;32833:1b-1g
 tayside	ct	32712:10
 tcu	blvd	32817:s-11
 tea rose	dr,way	32824:3q-3r;32828:3u
@@ -12918,7 +12918,7 @@ terraza	ct	32836:29
 terre cia	ave	32807:c-g
 terrell	rd	32757:t,1g-1t
 terrina	ct	32818:10
-terry	ave	32801:0-2,4;32805:0-5
+terry	ave|sn	32801:0-2,4;32805:0-5
 terry brook	dr	32792:v
 terry lynn	dr	32808:8
 tesla	aly	34787:4p
@@ -12929,7 +12929,7 @@ teton	ct	32810:1q
 teton stone run		32828:o-r
 tettenhall	ln	34786:1x
 tex wheeler	ave	32709:6e-6p
-texas	ave	32804:7-9,c,k-l;32805:0-2,6-7;32809:1n;32839:13-1c,1h-1m
+texas	ave|Sn	32804:7-9,c,k-l;32805:0-2,6-7;32809:1n;32839:13-1c,1h-1m
 texas woods	cir	32824:3q-3r
 thalia	dr	32807:2-3,6-9
 thames	way	32807:1m-1o
@@ -12951,14 +12951,14 @@ theta	ct	32810:s
 thetford	cir	32824:f-j
 thicket	trce,ln	32819:26;34787:40-44
 thicket branch	aly	34786:1z
-thistle	ln,ave	32751:0-9;32825:2c-2d
+thistle	ln,ave|Ns	32751:0-9;32825:2c-2d
 thistledown	dr,ave	32804:14-19
 thistlehill	dr	32792:v-w
 thomas	st	32805:13
 thomas jefferson	way	32809:5-6,1v
 thomas square	dr	34787:1j-1l
 thomassa	ct	32812:14-17
-thompson	rd,ave,st	32703:0-4;32712:4-d;32751:1-7;32805:11-12
+thompson	rd,ave,st|Ns	32703:0-4;32712:4-d;32751:1-7;32805:11-12
 thor	ave	32703:h-j
 thoreau park	dr	32839:18-19
 thornbriar	ln	32822:16-18
@@ -12967,7 +12967,7 @@ thornebrooke	dr	34761:6
 thornhill	cir	34786:1v-1w
 thornhill grand	cir	32820:50-52
 thornlea	rd	32817:19-1a
-thornton	ave,ln	32801:0-3;32803:6-b;32806:n-q
+thornton	ave,ln|sn	32801:0-3;32803:6-b;32806:n-q
 thornton heath	dr	32824:43
 thoroughbred	dr	34734:g-j
 thorpe	rd,st	32804:1c;32824:0-d
@@ -12977,7 +12977,7 @@ three rivers	dr	32828:m-n
 three trees	ct	32807:l
 thriller	ln	32832:36-37
 thrippence	ln	32822:26-27
-thrush	st	32712:0
+thrush	st|ew	32712:0
 thunder	trl	32751:6-b
 thunder gulch	ct	32824:4
 thunderbird	trl	32751:h-m
@@ -13012,7 +13012,7 @@ tiger	way	34787:1k
 tigerwood	ct	32818:i
 tigris	dr	32712:16-17
 tikimber	ln	32825:2s-2t
-tilden	rd,ave,st	32703:6-c;34787:0-3,3u-4b
+tilden	rd,ave,st|we	32703:6-c;34787:0-3,3u-4b
 tilden oaks	trl	34787:8-9
 tildens grove	blvd	34786:1e-1i
 tildenville school	rd	34787:1-2,6-d
@@ -13149,7 +13149,7 @@ towerpine	rd	32839:19-1a
 towerpines	rd	32839:18-19
 towhee	trl	32810:21-22,24
 town	cir,dr	32751:8-9,b;32819:28
-town center	blvd	32824:2,4;32837:k-l,r-1f,1l,1o
+town center	blvd|We	32824:2,4;32837:k-l,r-1f,1l,1o
 town loop	blvd	32837:3m-3x,42-45
 towne	ct	32818:28
 towne commons	blvd	34787:4b
@@ -13170,7 +13170,7 @@ tradewinds	trl,ln	32805:q-w;32819:1e-1f,1m-1n
 traditions	dr	34787:1-2
 trafalgar	dr,ct	32751:8;32837:o
 trafford	way	32810:15-16
-trail	cir	32837:31
+trail	cir|S	32837:31
 trail blazer	blvd	32839:m
 trail bridge	ct	34787:2
 trailer	ln	32822:2a-2b
@@ -13206,9 +13206,9 @@ treefern	ct	32837:n
 treetop	ct	32832:3e
 trellis	ct	32809:5
 trellis vine	loop	34786:1v-1x
-tremaine	st	34787:1-4
+tremaine	st|W	34787:1-4
 tremayne	dr	32757:1o-1q
-tremont	st,dr	32811:1-2
+tremont	dr,st	32811:1-2
 trent	st	32807:24-25
 trento	st	32807:1j
 trentonian	ct	32812:16-17
@@ -13249,7 +13249,7 @@ tropic isle	dr	32712:f
 tropical	dr	32839:d-e
 tropical kingbird	st	34787:29
 trot	st	32810:u
-trotters	dr	32751:0-5,8-9
+trotters	dr|wes	32751:0-5,8-9
 trotwood	dr	32839:1j
 troubador	st	32839:p-q
 trout	rd,ln	32836:2g-2h,2u-2w
@@ -13269,7 +13269,7 @@ trussell	trl	32712:17
 trussway	blvd	32824:2g-2h
 trust	ln	32751:c
 tryon	pl	34786:o-r
-tubb	st	34760:0-6;34787:0
+tubb	st|Ns	34760:0-6;34787:0
 tuckahoe	ct	32829:2b
 tuckaseegee	trl	32751:a-b
 tuckaway	ct	32826:l
@@ -13375,13 +13375,13 @@ udine	ave	32819:1z-22,24-25
 uintah	ave	32805:r
 uleta	ln	32827:3c-3d
 ullswater	ln	34786:32
-ulysses	dr	32703:0-3
+ulysses	dr|s	32703:0-3
 unbridled	dr	32826:41-43
 uncle jack	ct	32828:6
 underbrush	ln	32819:26
 underhill	dr,ct	32803:4-w
 underhill loop	dr	32825:1
-underwood	st	32806:0-1
+underwood	st|W	32806:0-1
 undine	way	32818:1r-1s
 union	st,rd	32703:s;32712:r-s;32798:r-s,v-y
 union club	dr	34787:b-e
@@ -13397,7 +13397,7 @@ university garden	dr	32792:23-26
 university park	dr	32792:1-3
 unkaterri	ln	32806:u
 uno		32817:u-v
-uona	st,ave	32835:1n
+uona	ave,st	32835:1n
 upland	ln	32712:m-n
 upper carrel	cir	32827:2e-2g
 upper harden	ave	32827:3f-3m
@@ -13449,7 +13449,7 @@ valhalla	way	34786:1v-1w
 valiant	ct	32818:1y-20
 valley	dr	32703:m-n
 valley creek	ct	32825:i
-valley forge	st,rd	32806:h-i
+valley forge	rd,st	32806:h-i
 valley oak	rd	32808:t,1j-1k
 valley pine	cir	32712:d-e
 valley ridge	ct	32818:2e
@@ -13462,12 +13462,12 @@ valmora	dr	34787:43
 valor	st	32810:e
 van	rd	32822:1u-1w
 van aken	dr	32808:1g
-van buren	ave	32811:0-2
+van buren	ave|sn	32811:0-2
 van ness	st	32810:e-h,1g
 van sheffield	dr	32826:j
 vance	ave	32810:1g-1k
 vanda	aly	32703:o
-vanderbilt	st	32804:0-3
+vanderbilt	st|Ew	32804:0-3
 vandergrift	dr	34761:4,7
 vanderlin	st	32810:1h-1i,26
 vandermeer	ave	34760:0-1;34787:0
@@ -13501,7 +13501,7 @@ vennetta	way	34786:3l-3p
 venta	ct	32810:1h
 ventana	ln	32825:2k
 ventnor	dr	34786:1x-1z
-ventris	ave,ln,st	32751:1-6
+ventris	ave,ln,st|e	32751:1-6
 ventura	ave,pl	32804:8-9;32805:3-6;32822:11-13
 ventura club	cir	32822:z-10
 ventura cove	dr	32822:11
@@ -13554,7 +13554,7 @@ via vittoria	way	32819:29-2c
 viburnum	ln	32828:3y-3z
 vic kay	ct	34787:d-e
 vicarage	ct	32818:1y
-vick	rd,ave	32712:3,5-m,o-p;34760:0,3-4;34787:3-4
+vick	rd,ave|w	32712:3,5-m,o-p;34760:0,3-4;34787:3-4
 vickers	ct	32818:2c
 vickers lake	dr	34761:b-e
 vickers ridge	dr	32829:2t-2u
@@ -13596,8 +13596,8 @@ villa tuscany	way	32821:5j
 villa view	cir	32821:2g
 villa vista	dr	32824:3o
 villafuerte	pt	32835:s
-village	ln,cir,way	32792:1-p;32807:c-d;32822:1n-1o;34747:3d,3g-3j
-village center	dr	32837:u-13
+village	ln,cir,way|n	32792:1-p;32807:c-d;32822:1n-1o;34747:3d,3g-3j
+village center	dr|E	32837:u-13
 village green	rd	32818:f,27-2d
 village lake	rd	34786:2y-2z
 village lakeview	ave	34786:3t-3u
@@ -13615,7 +13615,7 @@ vine	st,ct	32703:6;32806:j-v
 vineland	rd,ave	32811:x-12,16-1j,1s-1t;32819:x-y,1h,1j-1u;32821:28-2h;34787:5-g
 vineland oaks	blvd	32835:29-2a
 vineyard	dr	32821:2x-2y
-vining	st	34787:0-2
+vining	st|We	34787:0-2
 vinsetta	cir	34787:a-b
 vintage	dr	32835:2b-2c
 vintage village	ln	34761:b,k
@@ -13680,7 +13680,7 @@ volume	aly	34787:4q
 volusia	dr	32822:14-17
 von bampus	dr	32809:1u-1x
 vonderay	rd	32825:b-e
-votaw	rd	32703:1-5,8-q;32712:k-n
+votaw	rd|e	32703:1-5,8-q;32712:k-n
 vulcan	rd	32703:l-p
 w 14th	st	32703:2-6
 wabash	rd	32807:1n-1o
@@ -13712,14 +13712,14 @@ waldorf	ct	32817:27-28
 waldstrasse	ct	32824:2m
 wales	ct	34761:n
 walk view	ct	32703:3
-walker	rd,st,ave	32703:y-13;32789:h-i;34760:1-4;34787:a
+walker	rd,st,ave|ns	32703:y-13;32789:h-i;34760:1-4;34787:a
 walker pond	rd	34787:3c-3g
 walkers cay	ave	32822:26-27
 walkers grove	ln	34787:7,9
 walkerton	ct	34787:g
 walkup	dr	32808:6-7
 wall	st	32801:0-1
-wallace	rd,st,dr	32807:1n;32809:0-3,7-d;32819:1w-2d
+wallace	rd,st,dr|ew	32807:1n;32809:0-3,7-d;32819:1w-2d
 walledin	ln	32839:1k
 wallington	dr	32810:u-w
 wallrock	ct	34761:2
@@ -13760,7 +13760,7 @@ warrior	rd	34787:3c-3h
 warwick	pl	32803:6-7;32806:9-e,m
 warwick hills	dr	32826:h-k
 warwick shore	xing	32829:2e-2h
-washington	st,ave	32703:0-d,g-k;32712:3;32789:a-c;32798:u-z;32801:0-1,3-f;32803:g-v;32805:1,4,7-m,p-r,u-z,12-15;32810:0-1;32811:1c-1g,1i-1l;32819:1b-1e;32820:54-59;32835:1l-1s;34761:1
+washington	st,ave|wesn	32703:0-d,g-k;32712:3;32789:a-c;32798:u-z;32801:0-1,3-f;32803:g-v;32805:1,4,7-m,p-r,u-z,12-15;32810:0-1;32811:1c-1g,1i-1l;32819:1b-1e;32820:54-59;32835:1l-1s;34761:1
 washington woods	ln	32824:2
 washinton	ave	32712:1-2
 wassee	ct	32818:1a-1d
@@ -13867,7 +13867,7 @@ weathervane	way	34761:2
 weaver	ave	32832:3n
 webb	ct	32821:1h
 weber	st	32803:0-2,8-p
-webster	ave,st	32789:1-d;32804:a-d
+webster	ave,st|we	32789:1-d;32804:a-d
 wechsler	cir	32824:4-7
 wedge	ct	32817:u
 wedgewood	cir	32808:1o
@@ -13893,9 +13893,9 @@ wekiva village	ln	32703:l-m
 wekiva walk	way	32703:n-p
 wekiwa	cir,dr	32703:s;32712:g-i
 wekiwa oaks	dr	32703:l
-wekiwa springs	rd	32703:0-4;32712:4-d,h-i,o-p
-welbourne	ave	32789:1-5
-welch	rd	32712:0-n
+wekiwa springs	rd|Ns	32703:0-4;32712:4-d,h-i,o-p
+welbourne	ave|we	32789:1-5
+welch	rd|Ew	32712:0-n
 welch hill	cir	32712:7-c
 welch ridge	ter	32712:c-e
 weldon	pl	32811:18-19
@@ -13934,8 +13934,8 @@ wesley manor	ct	32821:2a
 wesleyan	blvd	32826:3r-3t
 wesmere	pkwy	34761:0-8
 wessex	pl,st	32803:7-8,s-v
-west	rd,ave,st	32703:k-n,1g-1h;32712:0;32751:0-5;34761:0,2-3,5-6,k,m-n
-west crown point	rd	34787:0-c
+west	rd,ave,st|snwe	32703:k-n,1g-1h;32712:0;32751:0-5;34761:0,2-3,5-6,k,m-n
+west crown point	rd|Ns	34787:0-c
 westbay	ct	34787:4x-4y
 westborough	ln	32818:1w
 westbrook	dr	32821:1j,2z-30
@@ -13971,7 +13971,7 @@ westminster abbey	blvd	32835:26-2a
 westminster abby	blvd	32835:26-2a
 westmont	dr	32835:1t-1u
 westmoor bend		32835:0-2
-westmoreland	dr	32804:7-t,w-10;32805:0-f,h-v,x-10
+westmoreland	dr|ns	32804:7-t,w-10;32805:0-f,h-v,x-10
 weston	ln,ct	32810:m,q-s,1q
 weston lane	ct	32810:1q
 weston oaks	dr	32808:1n
@@ -13996,7 +13996,7 @@ westwood	blvd,rd	32808:10-12;32821:1p-1x,32-3b
 westyn	cv	34761:q-u
 westyn bay	blvd	34761:2-7,n,u
 wetar	st	32837:3e
-wetherbee	rd	32824:0-m,12,14-1r,3k;32837:h
+wetherbee	rd|Ew	32824:0-m,12,14-1r,3k;32837:h
 wethersfield	dr	32819:21-24
 wetland	trl	32817:2u
 wetlands east	dr	32828:3f
@@ -14146,7 +14146,7 @@ wiles	way	32828:2-4
 wiley	dr	32824:10,13-15;32827:15
 wilford	ave	32814:s
 wilfred	dr	32803:a-d
-wilkens	st,rd	32712:15-16
+wilkens	rd,st	32712:15-16
 wilkes	ave	32809:6
 wilkinson	st	32803:6-d
 wilkow	dr	32821:1w
@@ -14157,7 +14157,7 @@ willamette	cir	32826:19-1b
 willard	ave	32789:9-j
 willet	ave	32703:3-5
 willett	dr	34787:6-7
-william	ave	32712:0-3
+william	ave|We	32712:0-3
 william and mary	ct	32821:30
 william carey	dr	32832:2t
 william sharkey	st	32818:2f
@@ -14221,13 +14221,13 @@ winchester	dr	32789:g-i
 winchester isle	rd	32829:1n-1o
 wincrest	ct	32812:1i
 wincrest lake	cir	32824:j-n
-wind	st	32812:1b-1e
+wind	st|E	32812:1b-1e
 wind drift	rd	32809:g-i
 wind harbor	rd	32809:g-i
 wind song	way	32712:1h-1j
 wind view	ln	34787:4h-4j
 wind willow	rd	32809:g-j
-windbourne	st,ct	32837:39
+windbourne	ct,st	32837:39
 windbreak	rd	32819:25
 windchime	ln,ct	32837:q,3z-41
 windcrest lake	cir	32824:j-n
@@ -14336,7 +14336,7 @@ winter garden vineland	rd	32836:2c-37,3b,3e-3f;34786:15-18,1c-1h,1j,1m-1n,1p-27,
 winter green	way	34787:c-d
 winter nellis	cir	34787:2-5
 winter oaks	ln	32812:18
-winter park	rd,st	32789:h-r;32803:i,r;32804:0-8
+winter park	rd,st|ew	32789:h-r;32803:i,r;32804:0-8
 winter ridge	cir	32835:0-1
 winter rose	dr	32808:12
 winter run	dr	32839:1h-1j
@@ -14431,7 +14431,7 @@ woodhill	ave	32825:l-n
 woodhill park	dr	32818:1z-22
 woodknot	ct	32835:21
 woodlake	dr	32810:1v-1x
-woodland	st,dr,ave	32703:j-l,n;32789:f-h;32806:4-6,b-f;34787:0-5,7
+woodland	st,dr,ave|sn	32703:j-l,n;32789:f-h;32806:4-6,b-f;34787:0-5,7
 woodland forest	rd	32836:2i
 woodland lake	dr	32828:3-4
 woodland spring	ct	32828:4e
@@ -14509,7 +14509,7 @@ wye oak	dr	32703:x
 wyland	ct	34786:2p
 wyldewoode	ln	32806:10-12;32808:q
 wyman	ct	32809:7
-wymore	rd	32751:0-1,5-7,b;32789:1-a
+wymore	rd|Ns	32751:0-1,5-7,b;32789:1-a
 wyndam bay	pl	32703:o-q
 wyndcliff	cir,dr,ct	32817:17-19,2x-2y
 wyndham	ln	32808:q-s
@@ -14534,7 +14534,7 @@ yacht basin	ave	32835:1z
 yachtmans	ct	32812:18,cc
 yacobian	pl	32824:10-11
 yakima	trl	32837:40
-yale	st	32804:0-e,k
+yale	st|We	32804:0-e,k
 yam	st	32833:5s
 yamala	ct	32826:12
 yamato	ct	32837:1b
