@@ -136,11 +136,16 @@
     return log + Math.log(a[L - 1] + (L > 1 ? a[L - 2] : 0) + 1e-300);
   }
 
-  // Looks at one strip in several ways (views: lists of steps), lets each suggest readings, and picks the one that fits them all best.
-  function settle(starts, views, plan, set) {
+  // Every reading that one of the looks at a box suggests.
+  function suggest(starts, plan, set) {
     const found = new Map();
     for (const steps of starts) for (const c of read(steps, plan, set).slice(0, set.keep)) { const e = found.get(c.text); if (!e || e.say < c.say) found.set(c.text, c); }
-    const ranked = [...found.values()].map(c => ({ text: c.text, score: c.say + set.weigh / views.length * views.reduce((s, v) => s + fit(v, c.text, set), 0) })).sort((a, b) => b.score - a.score);
+    return [...found.values()];
+  }
+
+  // Looks at one strip in several ways (views: lists of steps), lets each suggest readings, and picks the one that fits them all best.
+  function settle(starts, views, plan, set) {
+    const ranked = suggest(starts, plan, set).map(c => ({ text: c.text, score: c.say + set.weigh / views.length * views.reduce((s, v) => s + fit(v, c.text, set), 0) })).sort((a, b) => b.score - a.score);
     const top = ranked[0].score, sum = ranked.reduce((s, r) => s + Math.exp(r.score - top), 0);
     return { text: ranked[0].text, sure: 1 / sum, others: ranked.slice(1).filter(r => Math.exp(r.score - top) > 0.05 && !/\d[a-z]+\d|^\d+[a-rt-z] /.test(r.text)).slice(0, 3).map(r => r.text) };
   }
@@ -152,12 +157,13 @@
     const first = parse(firstText), sum = first.reduce((s, x) => s + x[1], 0);
     for (const c of 'abcdefghijklmnopqrstuvwxyz') first.push([c, sum * 1e-4]);
     for (const w of ['ms', 'mr', 'mrs', 'mister']) first.push([w, sum * 1e-3]);
-    return { known: 0.98, stages: { first: list(first), last: list(parse(lastText)) }, start: [['first', 0.93], ['last', 0.07]],
+    return { known: 0.99, stages: { first: list(first), last: list(parse(lastText)) }, start: [['first', 0.93], ['last', 0.07]],
       next: { first: [['last', 0.85], ['first', 0.15]], last: [['last', 0.6], ['first', 0.4]] }, end: { first: 0.02, last: 0.9 } };
   }
 
-  function streetPlan(streetText) {
-    const street = list(parse(streetText).map(([w, n]) => [w, Math.pow(n, 0.4)])); street.phrases = true;
+  // `streets` is a stored list, or pairs of [street, how much of it there is].
+  function streetPlan(streets) {
+    const street = list((typeof streets === 'string' ? parse(streets) : streets).map(([w, n]) => [w, Math.pow(n, 0.4)])); street.phrases = true;
     const kind = list(Object.entries({ ave: 30, avenue: 4, dr: 20, drive: 5, st: 12, street: 4, rd: 10, road: 4, ln: 8, lane: 4, ct: 7, court: 3, pl: 6, place: 3, blvd: 7, way: 2, cir: 2, ter: 2, apt: 6, fl: 1, unit: 1, a: 1, b: 1, c: 1, d: 1 }));
     const side = list(Object.entries({ n: 4, s: 4, e: 2, w: 3, north: 1, south: 1, east: 0.5, west: 0.5 }));
     return { known: 0.98, stages: { number: figures(), side, street, kind }, start: [['number', 0.97], ['street', 0.03]],
@@ -167,5 +173,5 @@
   const tidy = s => s.replace(/(^|\s)([a-z])/g, (m, a, c) => a + c.toUpperCase()).replace(/\bMc([a-z])/g, (m, c) => 'Mc' + c.toUpperCase());
 
   const SET = { gap: 0.003, trust: 0.7, bonus: 8, figure: 8, width: 40, keep: 12, weigh: 1 };
-  return { ABC, fold, blend, list, figures, read, fit, settle, namePlan, streetPlan, tidy, SET };
+  return { ABC, fold, blend, list, figures, read, fit, suggest, settle, namePlan, streetPlan, tidy, SET };
 });

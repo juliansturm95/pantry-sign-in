@@ -1,8 +1,8 @@
 // Reads one photographed sign-in sheet from start to finish.
 (function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory(require('./grid.js'), require('./cells.js'), require('./reader.js'), require('./words.js'));
-  else root.Sheet = factory(root.Grid, root.Cells, root.Reader, root.Words);
-})(typeof self !== 'undefined' ? self : this, function (Grid, Cells, Reader, Words) {
+  if (typeof module === 'object' && module.exports) module.exports = factory(require('./grid.js'), require('./cells.js'), require('./reader.js'), require('./words.js'), require('./places.js'));
+  else root.Sheet = factory(root.Grid, root.Cells, root.Reader, root.Words, root.Places);
+})(typeof self !== 'undefined' ? self : this, function (Grid, Cells, Reader, Words, Places) {
   'use strict';
   const { at } = Grid;
 
@@ -72,10 +72,10 @@
   const space = s => s.replace(/([a-z]{2})(?=[A-Z][a-z])/g, (m, a, i) => /(^|\s)(Mac|De|La|Le|Di|Du|Van)$/.test(s.slice(0, i + 2)) ? m : m + ' ')
     .replace(/^(\d+)(?=[A-Za-z]{2})(?!(st|nd|rd|th)\b)/i, '$1 ');
 
-  const SURE = 0.8, FAIR = 0.6;
+  const LOOKS = 4;
 
   // Reads one box in stages. `quick` is the small reader and `slow` the large one, which takes about six times as long,
-  // so it is asked only when the small one is unsure. Each box can be seen cleaned up or as photographed.
+  // so for the numbers it is asked only when the small one is unsure. Each box can be seen cleaned up or as photographed.
   function looker(page, r, c, [quick, slow]) {
     const clean = Cells.strip(page, r, c, 48); if (!clean) return null;
     const raw = Cells.asIs(page, r, c, 48), seen = [];
@@ -88,15 +88,26 @@
     } };
   }
 
-  // The words that fit every look at the box best. It asks for more looks until the answer is clear.
-  async function settle(l, plan, index) {
-    for (;;) {
-      const views = l.seen.map(x => Words.fold(x.q, index)), starts = [];
-      if (views.length > 2) for (const strip of new Set(l.seen.map(x => x.strip))) { const v = views.filter((_, i) => l.seen[i].strip === strip); if (v.length > 1) starts.push(Words.blend(v, v.map(() => 1))); }
-      const r = Words.settle([...starts, ...views], views, plan, Words.SET);
-      if (l.seen.length > 3 || r.sure >= (l.seen.length > 2 ? FAIR : SURE)) return { value: Words.tidy(r.text), sure: r.sure, others: r.others.map(Words.tidy) };
-      await l.more();
-    }
+  // Has both readers look at the box both ways, and lists what the word lists make of each look.
+  async function study(l, plan, index) {
+    while (l.seen.length < LOOKS) await l.more();
+    const views = l.seen.map(x => Words.fold(x.q, index)), starts = [...views];
+    for (const strip of new Set(l.seen.map(x => x.strip))) { const v = views.filter((_, i) => l.seen[i].strip === strip); if (v.length > 1) starts.push(Words.blend(v, v.map(() => 1))); }
+    return { views, starts };
+  }
+  const shown = r => ({ value: Words.tidy(r.text), sure: r.sure, others: r.others.map(Words.tidy) });
+
+  async function readName(l, plan, index) {
+    const { views, starts } = await study(l, plan, index);
+    return shown(Words.settle(starts, views, plan, Words.SET));
+  }
+
+  // An address is also held against the real streets and house numbers of the area, if there is a list of them.
+  async function readAddress(l, { plan, places }, zips, index) {
+    const { views, starts } = await study(l, plan, index);
+    if (!places) return shown(Words.settle(starts, views, plan, Words.SET));
+    const r = Places.settle(places, Words.suggest(starts, plan, Words.SET), views, zips, Words.SET);
+    return { ...shown(r), zips: r.zips };
   }
 
   // Says quickly whether a picture is good enough, before the slow reading starts.
@@ -107,7 +118,7 @@
     return { ok: true, warn: light < 75 ? 'dark' : crisp < BLUR ? 'blur' : null, crisp, light, outline: outline(found) };
   }
 
-  // engine = { readers, figure(shape) -> ten chances, names, streets(area) }. progress(share) is called as rows are read.
+  // engine = { readers, figure(shape) -> ten chances, names, streets(area) -> { plan, places } }. progress(share) is called as rows are read.
   async function read(photo, engine, today, progress) {
     const { page, table } = locate(photo), out = { rows: [] };
     const { readers } = engine, reader = readers[0], places = [];
@@ -137,7 +148,7 @@
         plain[kind] = l && l.clean.heightShare > 0.3 ? space(reader.text(l.seen[0].q).text) : '';
         row[kind] = { value: plain[kind], sure: 0, others: [] };
         if (!/[a-z0-9]{2}/i.test(plain[kind])) continue;
-        if (kind === 'name') row.name = await settle(l, engine.names, reader.index); else places.push([row, l]);
+        if (kind === 'name') row.name = await readName(l, engine.names, reader.index); else places.push([row, l]);
       }
       const z = await look(4);
       if (z && z.clean.heightShare > 0.3) { await z.more(); row.zipSteps = z.seen.map(x => reader.digitSteps(x.q)); } else row.zipSteps = null;
@@ -151,10 +162,15 @@
     const areas = new Map();
     for (const { value } of Reader.zips(out.rows.map(r => r.zipSteps))) if (value) areas.set(value.slice(0, 3), (areas.get(value.slice(0, 3)) || 0) + 1);
     const main = [...areas].sort((a, b) => b[1] - a[1])[0], streets = await engine.streets(main && main[1] > 2 ? main[0] : '');
+    const known = streets.places ? Reader.zipChances(out.rows.map(r => r.zipSteps), [...streets.places.size.keys()]) : [];
     done = 0;
-    for (const [row, l] of places) { row.address = await settle(l, streets, reader.index); if (progress) progress(0.7 + 0.3 * ++done / places.length); }
-    const strips = Cells.dateStrips(page, 48), qs = [];
-    for (const s of strips) qs.push(await reader.probs(s));
+    for (const [row, l] of places) {
+      const r = row.address = await readAddress(l, streets, known[out.rows.indexOf(row)] || new Map(), reader.index);
+      row.zipHint = r.zips && r.zips.size ? { zips: r.zips, sure: r.sure } : null;
+      if (progress) progress(0.7 + 0.3 * ++done / places.length);
+    }
+    const wide = Cells.dateStrips(page, 48), close = Cells.dateStrips(page, 48, true), qs = [];
+    for (const r of readers) for (const s of [...wide, ...close]) qs.push(await r.probs(s));
     out.date = reader.date(qs, today);
     out.datePhoto = datePhoto(page);
     return out;

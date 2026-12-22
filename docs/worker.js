@@ -16,10 +16,13 @@ function load() {
   return engine;
 }
 
-// Street names come from the page, one part of the country at a time.
+// Streets come from the page, one part of the country at a time: with house numbers where there is a list, or only common names.
 const plans = new Map(), asked = new Map();
 function streets(area) {
-  if (!plans.has(area)) plans.set(area, new Promise(ok => { asked.set(area, ok); postMessage({ type: 'streets', area }); }).then(Words.streetPlan));
+  if (!plans.has(area)) plans.set(area, new Promise(ok => { asked.set(area, ok); postMessage({ type: 'streets', area }); }).then(text => {
+    if (!text.includes('\t')) return { plan: Words.streetPlan(text), places: null };
+    const places = Places.load(text); return { plan: Words.streetPlan(Places.weights(places)), places };
+  }));
   return plans.get(area);
 }
 

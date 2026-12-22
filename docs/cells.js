@@ -268,14 +268,18 @@
     return { data: small, tall: bh / (rowH * scale), wide: bw / (rowH * scale), pieces: keep.size, others: list.length - keep.size };
   }
 
+  // Bands above the table where the date may be, in row heights: wide ones to find it, then closer ones to see it larger.
+  const WIDE = [[-4.6, -2.75], [-4.9, -3], [-4.3, -2.6], [-3.5, -1.5], [-3.9, -2], [-3.2, -1.3]];
+  const CLOSE = [-4.4, -4.1, -3.8, -3.5, -3.2, -2.9, -2.6].map(y => [y, y + 1.3]);
+
   // The strip above the table where the date is written, at a few heights since people write high or low.
-  function dateStrips(page, height) {
+  function dateStrips(page, height, close) {
     const { rows, cols, big, scale } = page, top = rows[0], out = [];
     const y0 = at(top, at(cols[5], 0)), xl = at(cols[0], y0), xr = at(cols[5], y0), rowH = at(rows[1], (xl + xr) / 2) - at(top, (xl + xr) / 2);
     // The printed line under the date is skipped over, so it isn't taken for part of a figure.
     const under = page.level.map(p => Grid.makeLine(p)).filter(l => l.x1 > xl + (xr - xl) * 0.55 && at(l, l.x0) < at(top, l.x0) - rowH * 0.5);
-    for (const [from, to] of [[-4.6, -2.75], [-4.9, -3], [-4.3, -2.6], [-3.5, -1.5], [-3.9, -2], [-3.2, -1.3]]) {
-      const start = 0.66;
+    for (const [from, to] of close ? CLOSE : WIDE) {
+      const start = close ? 0.7 : 0.66;
       const left = xl + (xr - xl) * start, W = Math.round((xr + 10 - left) / ((to - from) * rowH) * height), data = new Uint8Array(W * height).fill(255);
       const f = (to - from) * rowH / height;
       for (let j = 0; j < height; j++) for (let i = 0; i < W; i++) {

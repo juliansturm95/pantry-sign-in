@@ -151,7 +151,8 @@
   }
 
   // ZIP codes are read together: ones seen clearly on these sheets help with the scrawled ones.
-  function zips(list) {
+  // `hints`, if given, says for each row which ZIP codes its address could be in: { zips: Set, sure }.
+  function zips(list, hints = []) {
     const first = list.map(steps => steps && best(Array.isArray(steps[0][0]) ? steps[0] : steps));
     const count = new Map(), area = new Map();
     for (const f of first) if (f && f.chance > 0.6) {
@@ -164,13 +165,26 @@
     for (let i = 0; i < 100; i++) { const z = main + String(i).padStart(2, '0'); if (ZipList.real(z)) words.add(z); }
     return list.map((steps, i) => {
       if (!steps) return { value: '', sure: 1 };
+      const hint = hints[i], fits = hint ? w => hint.zips.has(w) ? 0 : Math.log(1 - 0.99 * hint.sure) : () => 0;
       const own = first[i], set = new Set(words);
       if (own.word.startsWith(near) && ZipList.real(own.word)) set.add(own.word);
       const mine = w => (count.get(w) || 0) - (w === own.word && own.chance > 0.6 ? 1 : 0);
-      const r = rank(steps, [...set], w => Math.log(mine(w) + (w.startsWith(main) ? 0.3 : 0.06)), 0.75);
+      const r = rank(steps, [...set], w => Math.log(mine(w) + (w.startsWith(main) ? 0.3 : 0.06)) + fits(w), 0.75);
       const fit = likelihood(steps, r[0].word) / 5, off = [...own.word].filter((c, k) => c !== r[0].word[k]).length;
       if (fit < -5) return { value: '', sure: 0.2 }; // Nothing like a ZIP code, such as a dash through the box.
       return { value: r[0].word, sure: r[0].chance * (off > 1 && own.chance > 0.3 ? 0.6 : 1) };
+    });
+  }
+
+  // How likely each of the area's ZIP codes is for every row, before looking at the addresses.
+  function zipChances(list, known) {
+    const got = zips(list).map(z => z.value), count = new Map(), area = new Map();
+    for (const z of got) if (z) { count.set(z, (count.get(z) || 0) + 1); area.set(z.slice(0, 3), (area.get(z.slice(0, 3)) || 0) + 1); }
+    const main = [...area].sort((a, b) => b[1] - a[1])[0];
+    return list.map((steps, i) => {
+      const s = known.map(z => Math.log((count.get(z) || 0) - (got[i] === z ? 1 : 0) + (main && z.startsWith(main[0]) ? 0.3 : 0.1)) + (steps ? 0.75 * likelihood(steps, z) : 0));
+      const top = Math.max(...s), e = s.map(v => Math.exp(v - top)), sum = e.reduce((a, b) => a + b, 0);
+      return new Map(known.map((z, k) => [z, e[k] / sum]));
     });
   }
 
@@ -191,5 +205,5 @@
     return full.length ? { word: full[0][0], chance: full[0][1] / all } : { word: '00000', chance: 0 };
   }
 
-  return { create, likelihood, rank, number, zips, best };
+  return { create, likelihood, rank, number, zips, zipChances, best };
 });

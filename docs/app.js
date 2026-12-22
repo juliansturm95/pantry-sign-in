@@ -20,21 +20,23 @@
 
   /* Reading */
   // The page fetches the reader's parts itself, because some hosts don't let a background script load its own.
-  const PARTS = ['vendor/ort.wasm.min.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'words.js', 'sheet.js', 'worker.js'];
+  const PARTS = ['vendor/ort.wasm.min.js', 'ziplist.js', 'grid.js', 'cells.js', 'reader.js', 'words.js', 'places.js', 'sheet.js', 'worker.js'];
   const get = async (f, kind) => { const r = await fetch(f); if (!r.ok) throw new Error('missing ' + f); return r[kind](); };
   // The models are kept as text (base64), a kind of file that every host will serve.
   const model = async name => { const t = atob(await get('model/' + name + '.txt', 'text')), b = new Uint8Array(t.length); for (let i = 0; i < b.length; i++) b[i] = t.charCodeAt(i); return b.buffer; };
-  let parts, worker = null, waiting = [];
+  let parts, worker = null, waiting = [], renew = () => {};
   const fetchParts = () => parts = parts || Promise.all([Promise.all(PARTS.map(f => get(f, 'text'))), get('vendor/ort-wasm-simd.wasm', 'arrayBuffer'),
     model('words'), model('second'), model('figures'), get('model/letters.txt', 'text'), get('lists/first.txt', 'text'), get('lists/last.txt', 'text')]).catch(e => { parts = null; throw e; });
   const ask = m => { if (worker) worker.postMessage(m, m.gray ? [m.gray] : []); else waiting.push(m); };
 
-  // Street names of the city that a ZIP code belongs to, or common ones from everywhere.
+  // The streets and house numbers around the city that a ZIP code belongs to, or common street names from everywhere.
   async function streetsFor(area) {
+    const list = name => get('lists/' + name + '.txt', 'text');
     try {
-      const line = (await get('lists/areas.txt', 'text')).split('\n').find(l => area && l.split(' ').includes(area));
-      return await get('lists/streets' + (line ? '-' + line.split(' ')[0] : '') + '.txt', 'text');
-    } catch (e) { return '1 main,park,oak'; }
+      const line = (await list('areas')).split('\n').find(l => area && l.split(' ').includes(area));
+      if (line) return await list('places-' + line.split(' ')[0]);
+    } catch (e) { /* No internet, and this city's list was never fetched: the common names will do. */ }
+    return list('streets').catch(() => '1 main,park,oak');
   }
 
   async function startWorker() {
@@ -150,7 +152,7 @@
     s.state = 'done';
     s.found = r.rows.length; s.guess = r.date; s.date = null; s.datePhoto = picture(r.datePhoto);
     for (const x of r.rows) {
-      const row = { id: next++, sheet: s.id, photo: picture(x.photo), zipSteps: x.zipSteps, zip: '', unsure: {} };
+      const row = { id: next++, sheet: s.id, photo: picture(x.photo), zipSteps: x.zipSteps, zipHint: x.zipHint, zip: '', unsure: {} };
       for (const k of ['fam', 'diaper', 'name', 'address']) row[k] = x[k].value;
       row.fam = Core.tidyFam(row.fam); row.diaper = Core.tidyDiaper(row.diaper);
       for (const k of ['fam', 'diaper']) if (x[k].sure < SURE) row.unsure[k] = true;
@@ -164,7 +166,7 @@
   // ZIP codes on all the sheets help one another, so they are worked out again as sheets come in.
   function readZips() {
     const used = rows.filter(inUse);
-    Reader.zips(used.map(r => r.zipSteps)).forEach((z, i) => {
+    Reader.zips(used.map(r => r.zipSteps), used.map(r => r.zipHint)).forEach((z, i) => {
       const r = used[i];
       if (r.touched) return;
       r.zip = z.value; if (z.sure < SURE) r.unsure.zip = true; else delete r.unsure.zip;
@@ -237,15 +239,22 @@
       for (const s of done) s.dateSet = true;
       datesOk = true; view = days().length > 1 ? 'all' : days()[0]; draw(); scrollTo(0, 0);
     };
+    // Other days that would fit the handwriting, one tap away.
+    const others = list => {
+      const with_ = list.filter(s => s.guess && s.guess.scores), now = list[0].date;
+      if (!with_.length) return null;
+      const best = with_[0].guess.days.map((d, k) => [d, with_.reduce((t, s) => t + s.guess.scores[k], 0) / with_.length]).filter(x => x[0] !== now).sort((a, b) => b[1] - a[1]).slice(0, 3);
+      return el('div', { className: 'maybe' }, el('span', {}, 'Or maybe'), ...best.map(([d]) => el('button', { onclick: () => { for (const s of list) { s.date = d; s.dateSet = true; } draw(); } }, Core.shortDate(d))));
+    };
     const yes = text => el('button', { className: 'main', id: 'datesRight', onclick: next }, text);
     if (one) box.replaceChildren(el('h2', {}, many ? 'What date is on these sheets?' : 'What date is on this sheet?'),
       el('p', {}, 'This is my best guess. Compare it with the handwriting and change it if it is wrong.'),
-      el('div', { className: 'one-date' }, el('label', {}, 'Date', input('sameDate', done[0].date, v => { for (const s of done) { s.date = v; s.dateSet = true; } })), yes('This Date Is Right')),
+      el('div', { className: 'one-date' }, el('label', {}, 'Date', input('sameDate', done[0].date, v => { for (const s of done) { s.date = v; s.dateSet = true; } })), yes('This Date Is Right')), others(done),
       el('div', { className: 'date-pics' }, ...done.map(pic)),
       many ? el('button', { onclick: () => { apart = true; draw(); } }, 'These Sheets Have Different Dates') : '');
     else box.replaceChildren(el('h2', {}, 'What date is on each sheet?'),
       el('p', {}, 'These are my best guesses. Compare each one with the handwriting and change any that are wrong.'),
-      ...done.map(s => el('div', { className: 'day' }, pic(s), el('label', {}, 'Date on this sheet', input('d' + s.id, s.date, v => { s.date = v; s.dateSet = true; })))),
+      ...done.map(s => el('div', { className: 'day' }, pic(s), el('label', {}, 'Date on this sheet', input('d' + s.id, s.date, v => { s.date = v; s.dateSet = true; })), others([s]))),
       el('div', { className: 'acts' }, yes('The Dates Are Right'), el('button', { onclick: () => { apart = false; for (const s of done) s.date = done[0].date; draw(); } }, 'They All Have the Same Date')));
   }
 
@@ -340,7 +349,7 @@
     if ($('card').open) $('card').close();
     waiting = [];
     if (worker) { worker.terminate(); worker = null; startWorker(); }
-    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw();
+    sheets = []; rows = []; view = 'all'; datesOk = apart = false; $('toast').hidden = $('problem').hidden = true; draw(); renew();
   }
 
   $('take').hidden = !matchMedia('(pointer: coarse)').matches;
@@ -359,5 +368,11 @@
   addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
 
   startWorker(); draw();
-  if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && isSecureContext) {
+    // When a newer version has arrived in the background, switch to it, but never while there is work on the screen.
+    const had = navigator.serviceWorker.controller; let newer = false;
+    renew = () => { if (newer && !sheets.length) location.reload(); };
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) { newer = true; renew(); } });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+  }
 }

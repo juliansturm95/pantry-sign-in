@@ -1,0 +1,4387 @@
+10th	st	70003:r;70053:2-b;70058:12-13;70062:g-r;70072:13-1f,1t-1u,1x-1y;70094:1-9;70123:1q-1u;70124:1-4
+11th	st	70002:12;70053:0-c;70058:2-h;70062:i-l;70072:11-18,1z,22-23;70094:1-9,f
+12th	st	70002:u-v,z;70053:3-4,7-b;70058:11;70062:i-m,o-q;70072:12-17,22-23;70094:1-4;70124:1-4
+13th	st	70058:10-13;70062:h-l,n-q;70072:13-1d,22-23;70094:1-2,e-f
+14th	st	70002:o-v,y-z;70058:n-q;70062:j-m;70072:13-1d,1u,22-23;70094:1-2;70124:1-4
+15th	st	70002:u,w-z;70053:4-9;70058:12-13;70062:k-q;70072:13-1d,1u;70094:1-2,a-e
+16 th	st	70072:1u
+16th	st	70002:u-z;70053:5,7-a;70058:b,o-r;70062:k-m;70072:1u;70124:1-4
+17th	st	70002:o-z,11-12;70053:1-a;70062:l
+18s		70094:1-3
+18th	st	70002:u-v,z-10;70053:4-a;70058:l-n;70062:g-l;70124:1-4
+19th	st	70002:u-v,z;70053:5-9;70072:1u
+1st	st,ave	70053:0-a;70058:4-c,e-g,k-l;70094:1-3;70113:h-t;70125:u-11;70130:4-g
+20th	st	70002:o-v,z;70053:4,7-a;70062:g-t,2g-2h;70072:1u;70124:1-4
+21st	st	70002:u-v,z;70003:2h;70053:4-d;70058:b;70062:g-u,2f-2h
+22nd	st	70002:p-v,z;70053:4,7-a;70062:1-3,g-s,2g-2h;70124:1-4
+23rd	st	70053:5-c;70058:b-c;70062:0-3,i-k
+24th	st	70003:2f;70053:5,7-a;70062:0,8-d,i-m,o-p
+25th	st	70002:w,12;70003:2f-2i;70053:3-c;70062:o
+26th	st	70002:t-w;70003:2f-2i;70053:6-7;70062:0,d-e,h-p;70124:1-4
+27th	st	70002:t-w,12;70003:a,2f-2h;70053:4-7,a-d;70062:0-f,j-p;70065:g
+28th	st	70002:t-u,y-z;70053:7;70124:1-4
+29th	st	70002:12;70062:0,6-8,e-f
+2nd	st,ave	70053:1-8;70058:4-9;70062:6;70067:1d-1f;70072:1p-1q;70094:1-5,1q;70113:h-t;70123:1,2k;70125:u-13;70130:4-g
+3046s		70001:s-v
+30th	st	70053:a;70065:6-7,m-u;70124:1-4
+31st	st,ct	70053:a;70065:4-m
+32nd	st	70003:t-u;70053:a;70065:7,e-t;70124:1-4
+33rd	st	70001:u,11-14;70003:t-v,20-2h;70053:a;70065:g-t;70124:3-4
+34th	st	70001:t-w;70053:a-b;70058:n;70065:g-v;70124:1-4
+35th	st	70001:u-w,y-z;70053:a;70124:3-4
+36th	st	70001:w;70058:n-r;70065:g-k,z;70124:1-4
+37th	st	70003:1j-1w;70065:0,f-k,s;70124:3-4
+38th	st	70001:u-w;70058:o-p;70065:d-m;70124:1-4
+39th	st	70001:u-w,z-13;70003:1q-1w;70065:d-k,p-q,1x;70124:3-4
+3rd	st,ave	70002:11-13;70053:3-a;70058:4-9,l;70062:0-m,o;70072:1p-1q;70094:1-5;70113:h-t;70123:3,1q,2k;70125:u-10,12-13;70130:4-g
+40th	st	70001:u-x;70065:g-i;70124:1-4
+41st	st	70001:t-w,y-z,12-13;70058:o
+42nd	st	70001:u-w,y-z;70065:e-l,16
+43rd	st	70001:t-w,y-z,11-13;70065:e-o,r
+44th	st	70001:u-w,y-z;70065:n,19
+45th	st	70001:t-w,y-12;70065:n
+46th	st	70001:u-w,y-11
+47th	st	70001:s-w,y-12
+48th	st	70001:u-w,y-z,9r
+49th	st	70001:u-w,y-z,11-12
+4th	st,ave	70002:y;70036:1j;70053:0-b,e-h,t-10,13-1d,1q;70058:c-13;70062:6,9,d-l,p-q,35;70072:14-24;70094:0-4,6-7,c-g,2u;70113:h-n,q-t;70121:16;70123:2j-2k;70125:u,x-13;70130:4-g
+5th	st,ave	70002:u-w,y-z,13;70053:0-b;70058:4-9,g,v-13;70062:e-h,k;70072:13-1d,1m-1q,1t-1u,24;70094:1-9;70123:2j-2l
+6th	st,ave	70002:o-z;70053:0-b;70058:g-i,l,o,v-12;70062:l,p;70072:12-1d,1p-1r,1t-1u,23-24;70094:1-a;70115:4-t;70123:1p-26
+7th	st,ave	70002:u-w,y-z,12-16;70053:0-b;70058:e,h-i,k-l,o,w-13;70062:k;70072:13-1d,1p-1q,1t-1u;70094:0-9;70115:4-r,t;70123:1q-1s,1u-26
+8th	st	70002:u-w,y-z;70053:1-b;70058:f-r,u-13;70072:14-18,1a-1j,1t-1u,1x;70094:1-9;70115:4-i;70123:1p-26
+9th	st	70002:o-v,y-z;70053:0-b;70058:d-h,k-l,o-p,w-10;70062:g-l;70072:14,1t-1u,1y,24;70094:1-3;70115:4-c;70123:1q-1y
+a		70005:1-3;70072:4-g;70094:1-c;70124:1s-1v
+a f pizani	st	70036:4,1d
+a j ting	st	70036:4,1d
+a p tureaud	ave	70116:i-k;70119:l-t
+abadie	ave,ln	70003:g-l;70358:1
+abalon	ct	70114:2-5
+abbey	dr,rd,way	70058:f,w;70131:1i-1m
+abbington	dr	70126:1s
+abbotswood	dr	70058:x-y
+abel	ln	70123:2n
+aberdeen	dr,rd,st	70058:b-c;70062:l-r;70126:29-2b;70127:2c-2f
+abundance	st,ct	70119:f-h;70122:i-r;70126:t-11
+acacia	st	70122:n-r
+academy	dr,rd	70003:x-1g;70118:1e;70124:3-5
+acadia	st,dr	70002:13-14;70065:0;70094:1-2
+acadian	ct	70072:13
+acadiana	trce,pl	70072:q-r;70129:0
+accacia	ln	70058:12-13
+access	rd	70062:0
+ackle	st	70003:1q-1r
+acorn	st	70072:q-r
+acre	rd	70072:1r-1u
+acron	st	70062:q-r;70065:u-v
+across	st	70127:0
+ada	pl	70124:1k
+adam	st,dr,ln	70072:g,1p-1q;70131:x,11;70358:1
+adams	st,ct	70053:b-e;70067:1f;70118:2-n;70125:o-p;70128:1b-1c,38
+addison	st	70121:1
+adee	ln	70056:6
+adele	st	70127:2i-2n;70130:5,7-8
+admiral	dr	70072:f
+admiral craik	dr	70358:1-4,1o
+admiralty	ct	70131:0
+adolph	st	70121:10
+adonis	way	70056:1-2
+adrian	st,ct	70094:0;70131:t-z,14
+adventure	ave	70129:22-24
+aero	st	70001:1d-1f;70003:1k-1m
+aetna	st	70003:28,2b-2c
+afton	dr,ln,cir	70058:0;70094:10;70127:23-24
+agate	st	70124:21
+agateway	dr	70058:11-12
+agriculture	st,pl	70119:f-j;70122:k-q;70126:0,x-11
+aimee	st	70058:n-r
+airlie	st	70058:0
+airline	dr,hwy	70001:1-2,4,7,a-l,r,x-1g;70003:1h-2i;70062:0-7,i,m-n,p;70118:2f-2n
+airline park	blvd	70003:1-l
+airport	rd	70062:q
+airway	st	70126:1n-1o
+airwood	st	70127:2t-2u
+akron	ave	70003:g-i
+al	st	70062:2
+al davis	rd	70123:5-9,c
+alabama	ave,st	70065:13-17;70126:21-28
+alabo	st	70117:2-q
+alamo	ave	70058:l-n
+alan	st	70002:z;70123:2w-2x
+alana	ln	70072:t
+alaska	st	70094:2-8
+alba	rd	70129:16-1a,5p
+albany	st,ct	70062:n-s;70065:u-v;70131:1k-1m
+albert	st,ct	70003:0;70121:l-n;70131:u-x
+albert savoy	way	70126:10
+alberta	st	70001:13-14
+albion	st	70062:o
+alcee fortier	blvd	70129:1a-1f
+alcide	dr	70072:n
+alden	pl	70119:1
+aleatha	st	70003:p-r
+alejo del sur		70058:k
+alex	ln	70058:0
+alex kornman	blvd	70058:l-v,12
+alex pitre	ln	70072:1c,22-24
+alexander	st,dr,ln	70003:18-1g;70056:g;70072:12;70119:1-7
+alexis	dr,st	70072:14-19,1b-1d;70123:1q
+alfred	st,pl	70121:12;70122:z-12,15-16,1l-1n
+algiers	pkwy	70114:w
+alhambra	st,ct	70117:1r;70123:2n
+alice	st,ct	70072:1,1e-1g;70117:0
+aline	st	70115:7-d,f
+alison	dr	70056:e-f
+alix	st	70114:1-g
+alja meyers	pl	70126:v-w
+allard	blvd	70119:0
+allen	st	70036:1d;70116:h-k;70119:l-t;70122:u-y,18-1c
+alliance	ave	70062:2-7
+allison	rd	70126:25-26
+allo	ave	70072:4-f,15-16
+allyson	ln	70072:p
+alma	st,ln	70094:26;70358:1
+almonaster	ave	70117:i-q;70126:3,r-s,x,z-12,1c-1e,22-2k,2v-30,33-35;70127:2l,2o,2r-2u;70129:30-33
+alonzo	st	70115:2-3
+alost	st	70126:1n
+alpaca	dr	70072:1h-1i
+alpha	st	70094:0
+alphonse	dr,ct	70006:18-1g
+alsace	st,ct	70072:x;70129:1c-1d
+alta	st	70001:a
+althea	ln	70005:0-1
+alton	st	70001:11-12;70062:4-5,9-a
+alura	ave	70001:a
+alvar	st	70117:6-r;70126:q,s-13
+alvin	dr	70056:5
+alvin callender	st	70118:1,22
+amanda	st	70003:1x-1z;70131:13
+amann	st	70114:1
+amapola	cir	70056:1-3
+amaris	blvd	70358:a,1y
+amazon	st	70114:n-w
+ambassador	dr	70094:2-3
+amber	st	70124:21
+amelia	st	70053:1-c;70115:7-t
+amelie	ave	70065:0
+america	st	70126:14-1d
+americus	st	70053:6-b;70114:t-v
+ames	blvd,walk,ct	70072:0,4-6,9-s,v-1g,1j,1l
+amethyst	st	70124:4-9
+amhurst	st	70003:1n-1r
+amigo	ave	70072:r-s
+amite	dr	70072:1j
+amy	ln	70056:7
+anchor	dr	70072:q;70358:3
+anchorage	dr	70072:0-1
+anderson	pl,ct	70001:10;70072:1m-1n
+andover	st,dr	70121:r-z;70127:2p-2q
+andrea	st,dr	70036:1d-1f;70123:0-2
+andree		70131:10-11
+andrew higgins	dr,st	70130:2-6
+andrews	ave	70005:5-c
+androus	ave	70065:0
+andry	st	70117:4-q
+angela	st	70094:25-26
+angus	dr	70058:c-e
+ani	st	70124:0
+anjou	dr	70065:0
+ann	ct	70123:2a
+ann louise	st	70058:0
+anna	st	70067:1,5,1f
+annandale	ct	70131:0
+anne	dr	70094:1
+anne marie	ct	70128:23-24
+annette	st,dr	70001:11;70067:1d;70072:r-s;70116:c-k;70119:l-s;70122:t-v,x-y,17-1c
+annunciation	st	70115:s-1n;70118:1o-1r;70130:9-r
+ansenan	ave	70119:1-9
+anson	st	70053:2,5-e;70114:11-14;70131:15-1h
+anthony	st,ln,ave	70001:16-17;70036:1c-1d;70119:1-4,1c;70123:2-3
+antigua	dr	70065:0
+antioch	st	70072:1e
+antoine wattigny	blvd	70065:w-z
+antonine	st	70115:7-f
+antonini	dr	70006:1b-1f
+apache	dr,st	70058:g;70126:10-11
+apollo	dr,ave,st	70003:y-18;70056:2;70058:p
+appian	dr	70065:w-x
+apple	st,ln	70001:d-j;70118:29-2l;70358:1-2
+appleby	ln	70058:g-h
+appletree	ln	70056:1-3
+apricot	st,ln	70001:1a;70118:29-2l;70358:1-2
+aquasport	dr	70358:0-1
+aquavit	st	70053:a
+arabella	st	70115:2-h
+arapahoe	dr	70058:y-z
+arbor	cir,dr,ln	70065:16;70123:2n;70126:20-24;70131:0
+arboreal	ct	70123:2m
+arbutus	ct,ln	70072:u-19,1g
+arcade	pl	70130:3
+arcadia	ln	70128:25-28
+argonne	blvd,st	70001:18-1f;70124:1l-1z
+argyll	dr	70058:m
+aris	ave	70005:1-f
+arizona	ave,st,dr	70065:y-14,16-17;70072:p-q;70114:v-x
+arkansas	ave	70065:v-14,16-17
+arlene	st	70003:1j-1n
+arlington	ave,dr	70001:1-5;70058:k-n;70121:s-v,y-z
+armagh	dr	70072:g-h
+armstrong	dr	70072:k,1s
+army	st	70001:1c
+arnold	ave	70123:0-8
+arnoult	rd	70001:1-o;70002:p-13;70121:1-7
+arrow	ln	70056:j
+art	st	70002:18
+artesa	dr	70072:9-d
+arthur	dr,st,ln	70003:1v-1w;70036:1c-1d;70094:f;70127:18-1d
+arts	st	70117:c-q;70122:r-s,u-v,18-1g,1i-1s
+ascension	ct	70072:r,1d
+ash	st	70005:1-3
+ashborne	st	70123:21-23
+ashburne	cir	70056:d
+ashbury	dr	70121:1b
+asher	st,ct	70003:1q-1z;70065:16
+ashland	pl,dr	70056:9-o;70128:3l-3m
+ashlawn	dr	70123:4-7
+ashley	dr,ct	70002:13;70056:n-o;70072:q
+ashton	st	70053:1
+ashton cox	dr	70053:0
+aspen	dr	70058:z-13
+asphodel	dr	70072:0;70128:34
+aspin	ct,dr	70058:u
+assumption	pl	70129:0
+aster	ln,st	70094:0-1;70122:16
+asterbrook	ct	70058:0
+athania	pkwy,ave	70001:1-p;70002:q-s
+athena	ave	70056:l
+athens	st	70062:d
+atherton	dr	70001:5-8;70005:1-5
+athis	st,ct	70122:e-f,m,o-r;70126:14
+atlanta	st	70003:1-i,m-q;70115:1f-1j
+atlantic	ave	70114:1-d
+atom	ave,st	70003:1p-1q
+atticus	st	70058:s
+aubrey	pl	70072:14-15
+aubry	st	70116:h-k;70119:l-t
+auburn	pl,ave	70003:g-i;70065:1-3
+audubon	st,trce,blvd	70062:3-4;70118:0-a,d-m,1y;70121:1-13,15;70125:0,2-5,m-p,r-z,66
+audubon oaks	dr	70072:1c-1d
+august	ave,ln	70067:6,1d;70072:1e-1h,1p-1q
+augusta	st	70001:13;70062:n-o,q-s;70065:u-v
+augustine	ln	70072:12
+aurora	dr,ave,ln	70005:2-c;70131:1-g,t,v,x;70358:1
+aurora oaks	dr	70131:4-7
+austerlitz	st	70115:4-c
+australis		70065:0
+autin	st,ln	70036:4,1d;70062:7
+avalon	way,ct,st	70001:1-3;70005:4-5;70114:2;70121:r;70127:23-24
+avant garde	cir	70065:0-2
+avenue		70005:0-6;70072:4-8,c-f;70094:5-c
+avery	dr	70072:1j
+aviators	st	70122:d-f
+avon park	blvd	70128:23-24
+avondale garden	rd	70094:1-6
+avoyelles	pl	70129:0
+avron	blvd	70003:1i-1p;70006:16-1h
+aymard	ct	70124:6
+azalea	dr,st,ct	70005:0;70053:0;70072:0;70094:2-7;70131:0
+azeeta	dr	70123:0
+aztec	ave	70005:d-f
+b	st	70001:l-m;70005:1-3;70072:4-8,a-f;70094:2-c;70121:1c;70124:1s-1u
+babylon	st	70126:1a-1c,1n
+bacchus	dr	70131:r-t,v,x-z
+baccich	st	70122:18-1t
+bailey	st	70036:4,1d;70123:0-4;70131:1z-26
+bainbridge	st	70062:n-s;70065:u-v
+bald eagle park		70072:14-1c
+baldwin wood	rd	70114:x,12-15
+balsam	ln	70124:0
+balter	st	70003:29-2f
+bamberry	st	70126:1u-1y
+bamboo	dr,ct,rd	70058:13-14;70123:2;70124:0
+bancroft	dr	70122:17-1m
+banks	st	70119:p-1d
+bannerwood	dr	70056:2-7
+bararataria	blvd	70072:2q
+barataria	blvd	70053:4-5;70072:3-1e,1i-1j,1y-29,2b,2f,2k-2p;70073:3
+barbara	pl,dr	70001:11;70002:11
+barbe	st	70094:6-9,b-c
+barbwood	dr	70058:v
+bark	st,dr,ave	70058:1-6;70072:p-r
+barkley	pl	70126:23
+barnard	st	70001:16-17
+barnes	st,ct	70056:1;70094:9-c
+barnett	st	70006:18-1b
+barocco	dr	70123:27-2a
+baron	ln	70065:6-7
+baroni	dr	70065:4
+baronne	st	70112:1-4;70113:5-r;70115:s-1f
+barracks	st	70116:4-d,j-l;70119:l-q
+barrataria	blvd	70072:1c,22-24
+barrett	st	70118:1q-1r
+barrington	ct,dr	70128:1x-1z,38-3a,3c-3d
+barron	st	70002:13
+barry	ave	70121:1-2
+bartholomew	st	70117:6-q
+bartlett	dr	70072:22
+barton	dr	70072:m
+baseball	dr	70124:0
+basie	dr	70072:k
+basin	st	70112:1-6,d;70116:e-g
+basinview	dr	70126:1e-1g
+bass	st	70128:26-28
+basse	st	70036:4,1d
+bastian	dr	70072:z
+bath	st	70001:3-8
+batiste	dr	70072:q,y
+baudelaire	dr	70072:14
+baudin	st	70119:r-1c
+bauman	st	70114:1
+bauvais	st	70001:w,y-13
+bay	st,ln	70122:o-p,r;70358:1
+bay adams	dr	70072:q
+bay view	dr	70072:18-19
+bayfront	dr	70358:0
+baylor	pl	70065:1-3
+bayonne		70065:0
+bayou	rd,ln	70058:p;70065:a-b,w-x;70116:h-l;70119:m-r;70358:1
+bayou adois	ct	70072:r
+bayou black	dr	70072:r
+bayou bleu	dr	70072:r
+bayou boeuf	dr	70072:r
+bayou cane	dr	70072:r
+bayou carencro	dr	70072:r
+bayou castine	ln	70065:15
+bayou cook	dr	70072:r
+bayou des cannes	dr	70072:r
+bayou des familles	dr	70072:18-1a
+bayou estates	blvd	70072:1l
+bayou gentilly	ln	70065:2
+bayou lours	ct	70072:r
+bayou oaks	dr,cir	70058:j-k,13-14,5k;70072:15-18
+bayou savage	dr	70065:15
+bayou teche	dr	70072:r-s,12
+bayou vista	dr	70072:r
+bayouview	ct	70126:1f
+baywood	dr	70056:t
+beach	dr	70126:26
+beaconfield	dr	70128:21
+bear creek	dr	70131:0
+beau	st	70126:21-23
+beau lac	ln	70002:19-1c
+beaucaire	st	70129:1e-1g
+beaujolais	dr	70065:15-16
+beaulieu	st	70001:u-v
+beaumont	pl	70072:r
+beaune	dr	70065:15-16
+beauregard	ave,dr	70053:0;70124:1r-1v
+beauvoir	ct	70128:1y-21
+beaver	dr	70128:1f-1g
+beck	st	70131:j-n
+becker	st	70072:1n-1o
+becky	dr	70094:1
+bedford	dr	70131:1-o
+beech	dr,st	70056:x;70072:14;70094:4
+beechcraft	st	70126:1n-1o
+beechgrove	blvd	70094:9
+beechwood	dr,ct	70058:1,a-b;70127:2c
+beekman	rd	70128:41-43
+beeson	dr	70123:2m
+behrman	hwy,ave,rd	70056:4-d;70114:7-h,j-14
+beinville	ln	70358:1
+belcrest	pl	70126:25
+belfast	st	70118:29-2l;70125:25-28
+belfort	ave	70119:0,u-z
+belgrade	st	70131:1u-1v
+bell	st	70003:7;70119:o-x
+bella	dr	70005:2-3
+bellaire	dr,ln	70058:m-n;70124:1-4,1h-1y
+bellanger	st	70058:4-7
+belle	dr,ct	70006:18-1f;70072:g
+belle chasse	hwy	70053:k-p,s,u;70056:g-l,n-u
+belle cherie	pl	70123:2m
+belle grove	dr	70072:0-1
+belle terre	rd	70072:1e-1r
+bellecastle	st	70115:4-c
+bellechasse	st	70119:r-s
+bellegrove	pl	70123:2f-2k
+bellemeade	blvd	70056:1-8
+belleview	pkwy	70001:b
+belleville	st,ct	70114:0-d
+bellgrove	pl	70123:2l
+bellina	dr,ln	70062:8;70072:5
+bellingham	pl	70003:1n
+bellingrath	dr	70058:0
+bellview	st	70002:13;70123:4-5
+belmont	pl	70001:9-q;70002:r-w;70115:r,t
+belvedere	st	70001:16-17
+ben michael	dr	70072:15-16
+bender	dr	70114:x-10,13-14
+bendler	dr	70123:2
+benedict	dr	70072:1t-1u
+benefit	st	70122:h-r;70126:t-13
+bengal	rd	70003:1-i,m-q;70123:1-6
+benjamin	st	70118:4,1n-1r,1y-25
+bennett	st	70131:r-10
+bennington	dr	70072:1e
+benoit	pl	70056:l
+benson	st,ct	70127:1z-28
+bent tree	blvd,dr	70072:p
+bentley	dr	70126:1j-1k
+benton	st	70117:d-q
+berclair	ave	70123:3-4
+beresford	dr	70001:0
+berg	rd	70128:23-28
+berger	rd	70072:4-6,e-f
+bergerac	pl	70129:1c-1d
+bergeron	ct	70072:0,n
+berkley	dr,ave	70123:0-1;70131:1a-1y,21
+bermuda	st	70114:1-5
+bern	st	70003:2b
+bernadotte	st	70119:1-6
+berne	st	70003:1j-1k
+beron	dr	70003:c-h
+berot	dr	70002:13-14
+bertha	dr	70122:1q-1s
+bertolino	dr	70065:3-4
+bertrand	st	70112:4-6
+bertucci	st	70072:4-6
+berwick	st	70121:a,r-u,w-z
+berwyn	ave	70001:11-12
+beryl	st	70124:20-21
+bessemer	st	70062:q-r
+bethaney	ct	70126:0
+betty	st,blvd,ln	70072:g-k;70094:1
+betty mae	st	70067:d,1e
+betty parker	way	70126:10
+betz	ave,pl	70005:2-5;70121:1-7
+beulah	st	70094:26
+beven	st	70123:1o-1p
+beverly	dr	70001:1-2,r;70072:q-r;70358:1
+beverly garden	dr	70001:0,3-5;70002:6-e
+beverly gardens	dr	70002:6
+beverly gate	st	70001:1
+bienvenue	st,ave	70072:1m;70117:1o-1r
+bienville	st,ln	70056:2-3;70112:8-l;70119:m-1e;70124:1f;70130:1-7;70358:1
+bill	st	70127:2d-2e
+billyday	ave	70065:0
+bimini	ave	70065:0-1
+birch	st,ln,ct	70072:u-v;70094:1;70118:g,1y-2h;70127:1w;70358:1-2
+birchfield	dr	70058:q-r,12-13
+birchwood	ct	70072:f-h
+biscay	st	70129:3m-3n
+bishop	dr	70094:1-2
+bison	st	70001:1d-1f
+bisson	st	70131:1y
+bissonet	dr	70003:x-1g
+bistineau	ct	70065:0
+bixler	st	70001:11
+black cherry	ln	70094:2n
+black oak	dr	70072:k
+blackard		70358:1
+blackberry	ln	70358:1
+blair	st,dr,ave	70001:1g;70003:1h;70062:1,7;70094:3;70131:t-12
+blanc	pl	70115:0
+blanca	ct	70072:1d
+blanchard	ln	70358:1
+blanchard seafood	rd	70358:1
+blanche	st,dr	70003:4-8;70072:r-s;70094:0-1
+blanke	st	70003:1q-20
+blessey	st	70123:1k-1n
+blithwood	dr	70056:t
+bloomfield	st	70121:1c-1e
+bloomingdale	ct	70125:w,y
+blossom	st,ct	70056:3-4;70094:3
+blue ash	dr	70128:1e
+blue bird	cir	70072:p
+blue heron	trce	70072:p-q,1c
+blue ridge	ct	70128:0
+blue teal	ct	70072:27
+bluebell	ln	70094:0
+blueberry	ct	70072:0
+bluebird	st	70124:0,a
+bluebonnet	st	70056:4
+blythe	rd	70131:u-y
+blythewood	dr	70056:t
+board of trade	pl	70130:3
+bocage	pl	70123:2f-2l
+bode	pkwy,ct	70001:10-11
+bodenger	blvd	70114:e-l
+boeing	st	70126:1n-1o
+boeuf	ct	70065:0
+boffone	dr	70036:4
+boimare	ave	70065:0
+boisdore	st	70002:14-15
+bolivar	st	70112:4-6;70123:2x-2y
+bolo	ct	70094:a-d
+bolton	st	70053:1
+bon homme richard	ct	70114:5
+bonita	dr	70126:19-1d
+bonita bay	dr,ct	70131:0
+bonn	st	70058:k
+bonnabel	blvd	70005:1-g
+bonner	st,dr	70062:0-1;70131:14
+bonnie	st	70001:g-k;70072:p
+bonnie ann	dr	70072:h-l
+bonnie lee		70094:6
+boone	st	70003:2b-2g
+bordeaux	st,dr	70005:1-2;70065:15-16;70115:5-k
+bordenave	st	70056:7
+bore	st	70001:u-10
+boston	dr	70127:1x-20
+botinelli	pl	70119:1
+boudreaux	ln	70358:0-1
+boulevard	way	70127:2t
+bouny	st	70114:1-6
+bourbon	st	70005:8;70112:1;70116:7-e;70130:1-6
+bourg	st,ct	70123:0,1y-1z
+bourgeois	ct,ln	70072:p-1d;70123:1
+boutall	st	70003:1k-1t
+boutte	st	70067:1f;70072:1p
+boutte stt		70067:1f
+bowdon	st	70072:1e-1f
+bowler	st	70123:4
+boyce	rd,st	70121:1-4
+boyd	st	70131:s-z
+bradberry oak		70358:1
+bradford	pl	70058:i-l
+bradish	aly	70119:o
+bradley	dr,pl	70065:0;70121:17-1c
+bragg	st	70124:1-9
+brainard	st	70113:i-m
+branch	dr	70128:23-28
+brandi	st	70072:1c
+brandywine	dr	70002:11
+breakwater	dr	70124:24-29
+breanon	st	70001:7-8,11
+breaux	ave	70058:m-s,y
+breckenridge	dr	70058:j-m
+breedlove	st	70125:1x
+brehm	pl	70121:7
+brennan	pl	70002:12
+brentwood	dr,ct	70001:o;70003:0;70072:9
+bretagne	ct	70072:x
+breton	dr	70072:q
+brett	st	70056:2-3
+brevard	ave	70127:21-28
+briant	dr,st	70056:1;70072:12-14
+briarfield	dr	70072:0
+briargrove	st	70056:3
+briarheath	dr,rd	70128:20-23
+briarmeade	st	70056:3
+briarwood	dr	70056:2-3;70128:23-26
+bridge city	ave	70094:1-m
+bridgehampton	dr	70126:1q-1s
+bridget	st	70003:1k-1p
+bridgewater	dr	70058:x-y
+bright	dr	70127:1a-1d
+brighton	pl,dr	70058:j-n;70123:1z-20;70131:1k-1o,1q-1r
+bringier	st	70114:k,v-x
+brinker	st	70058:o-q
+bristol	pl	70131:m-s
+britannica	st	70072:r-s
+britt	st	70094:26
+brittany	dr,ct	70065:0;70129:1c-1d
+broad	st,pl,ave	70001:p-t;70119:1-m;70122:n-o;70125:5,9-e,p-s,x-17,20-21
+broadway	st,ave,dr	70053:2;70058:j-n;70118:1-m;70125:n-10,12
+broas	dr	70072:m-n
+brockenbraugh	ct,st	70005:1-c,e-j
+bromeliad	cir	70123:2p
+brookfield	dr	70127:2t-2v
+brookhaven	ct	70058:0
+brookhollow	esplanade	70123:1
+brooklyn	ave	70058:m-o;70114:7-f;70121:1-6
+brookmeade	dr	70056:2-5
+brooks	st	70124:1-9
+brookwood	dr	70056:s-t
+brouilly	dr	70065:6
+brown	ave,st	70058:4-d,h-i;70121:1-5
+browning	ln	70056:j-l
+brownlee	ct	70128:0
+bruce	ave	70056:1,4
+bruin	dr	70003:l,2g
+bruno	st	70053:0
+brunswick	ct	70131:1-2,1l-1m,1q-1v
+brutus	st	70122:i-l;70126:1v-1w
+bruxelles	st	70119:p-v;70122:x-13
+bryant	dr	70003:s-t
+bryon	st	70121:1
+bryson	st	70131:w-y
+buccaneer	dr	70072:o-q
+buccola	ave	70072:g-i
+buchanan	st	70122:z-16
+buelah	st	70067:1f
+buffalo	rd	70128:26-28
+buick	st	70126:12-14
+bullard	ave	70003:c-j;70128:1d-1o,1y-28
+bundick	ct	70065:0
+bundy	rd	70127:18-1l,1v-20
+bungalow	ct	70119:8
+bunker hill	rd	70127:1x-20,2g-2j
+bunkerhill	dr	70002:11
+bunkhouse	rd	70358:1
+bunny friend	st	70117:y
+buras	ave	70003:29-2a
+burbank	dr	70122:d-l
+burdette	st	70118:3-n;70125:o-w
+burgander	dr	70065:5
+burgess	dr	70072:9-d
+burgundy	st	70005:8;70112:1-6;70116:7-l;70117:m-19,1b-1r
+burk	rd	70127:20
+burke	ave,dr	70003:18-1g;70127:21-28
+burleigh	ct	70072:0
+burmaster	st	70053:5-d
+burnell	ct	70001:l
+burnley	dr	70072:h-i
+burns	st	70121:r-10
+burntwood	ln	70058:11-12
+burthe	st	70118:1z-2c
+burton	rd	70129:19-1a
+butler	dr,st	70062:3-4;70094:1-4
+buttercup	dr	70094:3
+butterfield	rd	70126:25-26
+butterfly	cir	70056:4,l
+butternut	ave	70001:d-l
+butterworth	st	70121:1-3
+byrne	pl	70117:w
+byron	st	70001:x-z;70121:1
+bywater	st	70072:1r
+c		70072:4-a,c-f;70094:2-b
+cabernet	dr	70065:0
+cabildo	aly,ln	70094:2m;70116:6-7
+cabinet	dr	70094:2
+cabrini	ct	70122:e
+caddie	rd	70126:1c
+caddo	pl,ct	70065:0;70129:0
+caddy	dr	70072:l-n
+cadillac	st	70122:z-16
+cadiz	st	70115:5-t;70125:u-17
+caesar	dr	70114:y-z
+caffin	ave	70117:5-q
+cahors	ct	70072:u
+caillou	dr	70072:r
+caitlin	ct	70072:g-h
+cajuns	cv	70072:q
+cakebread	dr	70072:22
+caladium	ln,st	70114:v;70123:2o
+calais	st	70065:0;70129:3m-3n
+calcasieu	ct	70065:0
+calder	st	70053:e-i
+caldwell	dr,st	70001:16-17;70122:1q-1s
+calhoun	st	70001:o-u;70062:7-a;70118:3-u;70125:v-11
+california	ave	70062:j-l;70065:u-17
+calliope	st	70113:h;70125:15-1a,1c;70130:3-4,b-f
+calumet	st	70001:18-1a
+calvary	ct	70123:2m-2n
+calvert	st	70001:7-8
+calvin	ave	70123:28
+camardelle	ln	70358:1,i
+cambay	dr	70094:1
+camberley	dr,ct	70128:1x-22
+cambridge	ct	70131:1-2,1q-1r
+cambronne	st	70118:8-w,y-13
+camden	st	70123:0,1p-1q
+camel	st	70001:18-19
+camelia	st,trce,ln	70114:0-1;70124:0-1;70126:1a-1d
+camellia	ln	70094:0
+camelot	dr,ct	70001:o;70127:18-1d
+cameo	st,ln	70056:j;70124:20-23
+cameron	blvd,dr,ct	70056:1-2;70065:6-9;70122:1c-1f,1h,1j-1q
+camille	ct,dr	70067:0,k-l;70123:2h-2i
+caminada	dr,rd	70072:y-z;70358:1
+cammie	ave	70003:j-k
+camp	st,pl	70115:s-1n;70118:1o-1r,1y-1z;70130:1-f,i-r
+campbell	ln	70128:36
+camphor	st	70001:1e-1g;70003:1h-2b;70058:10-13;70072:14;70118:y-z
+campus	blvd	70126:1k-1r
+canal	st,blvd,roadway	70005:1-8,a-b;70067:1f;70072:1i;70094:4;70112:0-2,8-l;70119:g-h,k,m-1e;70124:7,1e-26;70130:0-9
+canard	rd	70065:w
+canary ansas	dr	70065:1h-1i
+canberra	ct	70003:0
+candlelight	dr	70072:9-b
+cane bayou	ln	70065:2
+caneel	ct	70056:1
+caney	ct	70065:0
+cannes	st,pl	70065:x;70129:1e-1h
+cannonbury	dr	70126:20
+canterbury	ln,st	70001:11-12,ab;70126:21
+canton	st	70121:7-8
+cantrelle	st	70072:7-8
+canyon	dr	70072:p-q
+capdeville	st	70130:5
+capital	ln	70358:1,5
+capitol	dr	70094:1-4
+cardenas	dr	70127:19-1f
+cardinal	dr,ave	70003:a-c;70072:p-t
+caribou	ct	70003:0
+carita	dr	70094:1,40
+carlisle	ct,pl,dr	70056:r;70131:1e-1q
+carlsbad	st	70065:0
+carlson	dr	70122:1q-1t
+carly	ln	70358:14
+carmadelle	st	70036:1a-1d;70072:4-b
+carmel	pl	70128:3f-3i
+carmelite	st	70072:1e-1g
+carmen	st,dr,ln	70003:1r-1v;70094:1;70358:1
+carmenere	dr	70065:0-7
+carmick	st	70114:1,7
+carnation	ave	70001:1-j
+carnot	st	70122:h-r;70126:1n
+carol	dr	70121:5-6
+carol sue	ave	70056:f-o
+carole	ln	70126:23-24
+caroline	st,ave	70067:a,1f;70114:3-4;70123:1
+carolyn	dr	70123:2-4
+carondelet	st	70112:3,5;70113:5,d;70115:s-1d;70130:1-r
+carondelete	ln	70358:1
+carrere	ct	70129:17,3m-3n
+carriage	ln,rd,pl	70058:g-h;70065:x;70114:0;70123:2e-2f
+carricox	st	70053:6-8
+carrie	ln	70072:2,o-q
+carroll	st	70062:d-f;70112:4
+carrollton	ave,way	70005:1-h;70117:15;70118:5-11;70119:1-a,12,14-1b;70121:s-v,y;70125:y,11-12
+carrollwood village	dr	70056:7
+carte	pl	70129:1e-1f
+carter	st	70127:2o-2s
+carthage	st,dr	70002:19-1d;70072:g-h;70123:2x-2y
+cartier	ave,dr	70122:17-1s
+cartwright	dr	70122:1r
+carver	dr,st	70072:k,1v;70131:r-u
+caryota	dr	70003:1h
+casa calvo	st	70114:a-k
+cascade	dr	70072:o-q
+casimire	st	70131:s-u
+castaing	st	70006:1d
+castiglione	st	70119:q-z
+castine	st	70119:v
+castle	dr,ct	70065:w-x;70127:2e
+castle pines	dr	70131:0
+castlewood	dr	70127:2u-2w
+caswell	ln	70001:l-p
+catahoula	ct	70065:0,x
+catalina	dr	70114:y-10
+catalpa	ct	70072:0
+catawba	dr,ct	70058:p-r,13
+catepillar	pt	70123:1k
+cathedral	dr	70094:3
+catherine	ave,ln,st	70001:11-15;70126:10;70358:1-2
+cathy	ave	70003:1-8
+catina	st	70124:1j-1z
+caton	st	70122:c-g,k-l,u
+cattle farm	rd	70065:x
+causeway	blvd	70001:1-n;70002:q-13;70121:1-h
+cavelier	dr	70129:25-26,3s-3t
+cavendish	ct	70058:0
+cecil	st	70118:y-10
+cedar	ln,ave,st	70001:7-8;70005:3;70053:0;70072:14-16;70094:1;70127:2c-2d;70358:1
+cedar creek	st,rd	70072:o-r;70123:1m
+cedar grove	dr	70003:r-s
+cedarlawn	dr	70072:p-r
+cedarwood	ave	70056:i-j
+cedre	dr	70094:8-a
+celeste	ave,st	70123:1-8;70130:4-6
+celestine	st	70072:7,23-24;70094:4
+celomar park		70094:4
+celotex park		70094:0-4
+celtic	dr	70072:g-h
+cemetary	st,ln	70067:1f;70358:1
+cemetery	st	70067:1f
+centanni	rd,ln	70062:1-8
+centaur	st	70058:q
+center	st	70001:16-17;70094:2-4;70124:1s-1u
+central	ave,st,dr	70001:9-b;70005:0-1,9;70053:8-9;70058:h-i;70067:c,1d,1f;70094:4-f;70121:1-8;70358:1-2,j,p
+central park	pl	70124:1
+ceoatex park		70094:0-4
+cerise	ave	70127:18-1d
+cernay	st	70129:1c-1d
+cerritas via		70058:q-r
+cessna	ct	70126:18
+chablis	dr	70065:6
+chadbourne	dr	70126:20-22
+chadwick	st	70123:2x-2z
+chadwood	dr	70058:11-12
+chagnard	dr	70129:19
+chaldron	st	70003:2e-2f
+chalet	ct	70065:0
+chalfant	dr,pl	70001:17-1a;70119:1
+chalmette	st,ln	70058:4-6;70358:1
+chalstrom	dr	70123:0
+chamberlain	dr	70122:1d-1o
+chambertin	dr	70065:6
+champagne	dr,st	70065:7-9;70072:n
+champs elysees		70065:4
+chanelle	ct	70128:3l
+chante	ct	70094:9,2i-2j
+chantilly	dr	70126:17-1d
+chapel	ln	70094:2
+chapelle	st	70124:1-9
+charbonnet	st	70117:6-q
+chardonnay		70002:11
+charlene	dr,ct	70065:0;70127:19-1d
+charles	st,pl	70062:5-6;70067:0,1f-1g;70124:1k
+charleston	dr	70072:j-k
+charleston park		70005:1
+charlie	dr	70056:8
+charllotte	ct	70094:0
+charlmark	dr	70127:1a-1b
+charlotte	dr,ct	70094:0;70122:0,1h-1k,1o-1p;70123:2o
+charlton	dr	70122:g
+charmes	ct	70129:1c-1e
+chartres	st	70005:8;70116:7-l;70117:m-17,1c,1e-1r;70130:1-6
+chas pizani	st	70036:1a-1d
+chase	st,dr	70122:g;70127:2d-2e
+chastant	st	70006:18-1b
+chateau	blvd,ct,dr	70002:19-1c;70065:w-10,15-17;70129:3m-3n
+chateau ausone	dr,ct	70065:0
+chateau du jardin		70065:0
+chateau du lac		70065:0
+chateau haut brion	dr	70065:0
+chateau la tour	dr	70065:1
+chateau lafitte	dr	70065:9-a,16
+chateau latour	dr	70065:0-1
+chateau magdelaine	dr	70065:0
+chateau margaux	ct,dr	70065:0
+chateau mouton	dr	70065:0-1
+chateau palmer	dr	70065:0-1
+chateau petrus	dr	70065:0
+chateau pontet canet	dr	70065:0
+chateau rothchild	dr	70065:0
+chateau rue du jardin	st	70065:0
+chateau st michel	dr	70065:0-1
+chateau talbot	dr	70065:0
+chateau trianon	dr	70065:0
+chatelain	dr,ct	70128:1,1y-21
+chatham	dr,st	70001:o-s;70122:0,1h-1p
+chaucer	st	70127:31-32
+cheechee	st	70358:1
+chef menteur	hwy,rd	70126:13-1d,1g-2b;70127:2c-35;70128:34-36;70129:2,36-3c,3j-43,48-4p,4r,4u,59-5k,5n,5q-5s,5v,5y,60-61,64-65,6d-6j,6m-6s,6w-76,78-7d,7g,7j,9w,ap,ff
+chef mentuer	hwy	70129:6x,6z
+chelsea	dr,rd	70058:f;70131:1-t
+chenault	st	70072:1t-1u
+chenet	st	70001:18
+chenevert	rd	70003:2t;70094:2t
+chenier	st	70072:r
+cheramie	rd	70358:1
+cherbourg	st	70129:3m-3n
+cherlyn	dr	70124:1j-1k
+cherokee	st,ave	70005:d-f;70118:1-b
+cherry	st,ln	70005:1-4;70094:1;70118:g,q-12;70358:1-2
+cherry blossom	ln	70056:3;70072:0
+cherrywood	dr	70056:2-4
+chester	st,ct	70001:o-s;70006:v
+chesterfield	st	70121:1
+chestershire	dr	70126:1r-1s,1w
+chestnut	st	70005:1-3;70072:14;70094:1;70115:a,s-1n;70118:1o-1z;70130:i-r
+chetta	dr	70003:w
+cheval	pl	70065:a
+chevy chase	dr	70127:2t-2v
+chi chi	ln	70358:1
+chickadee	ln	70358:1
+chickasaw	st,ave	70005:d-f;70126:s-t,w-10
+chicory	pl	70058:14
+chief menteur	hwy	70129:74-75
+chighizola	ln	70358:1-2
+chilo	st	70053:9-d
+chimney	ln	70058:w
+chimney wood	ln	70126:a-h
+chinkapin	ct,st	70058:r,12
+chipley	st	70094:5-9,b-d
+chippewa	st	70115:s-x;70130:f-r
+chipwood	dr,ct	70058:14
+choctaw	st,ave	70005:d-f;70117:g,j-q
+cholly	st	70072:a,1t
+chopin	ct	70003:1l
+chretien point	pl	70123:2f-2k
+chris	st	70062:2
+christana	pl	70056:8-9
+christen	st	70036:4,1d
+christian	ln	70126:1j-1k
+christiana	dr	70072:2-4
+christine	dr	70003:1w-1z
+christopher	ct,dr	70001:d;70056:3;70128:0
+christy	ct,ln	70072:q;70127:0
+chriswood	dr	70058:12
+chrysler	st	70127:1a-1d
+church	st	70001:1a-1c;70067:1f-1h;70094:1-3;70130:7;70358:1
+churchill	pkwy,dr	70094:7;70122:g
+cicero	st	70121:1
+ciena	dr	70056:1
+cimwood	dr	70058:11-12
+cindy	dr,pl	70094:7-8,2k-2l;70127:1v-1w
+circle	dr,ave	70094:1-3,2k;70358:1,i
+circle west	dr	70094:1-3,2k
+citrus	rd,blvd,dr	70123:1-3,1f-1m,2m;70127:19-1d
+city park	ave,st	70067:1d;70119:1-b
+civic	st	70001:7,10-14
+claiborne	ave,dr,pkwy	70001:v-z;70094:9,2k-2m;70112:1-6;70113:4,6-7,a;70116:1-3,6-l;70117:m-19,1b-1s;70118:29-2k;70121:1-5,7-e;70125:1-3,5-7,a-28
+claire	ave	70053:e-10
+clara	st,dr	70094:1;70112:5;70113:d-i,k-r;70115:s-1m;70118:1p-1r;70121:z-10
+clare	ct	70124:6
+claremont	dr,pl	70072:0,22
+claridge	ct	70127:20
+clark	st	70094:9,2m;70119:1-7,z;70125:9-c
+clarke	st	70006:1d
+claudius	st	70002:k-m;70005:b,e-k
+claunch	st	70003:2d-2f;70062:2f
+clay	st	70001:16-17;70062:3-i
+clayton	ave	70124:8
+clearlake	dr	70006:18-1d
+clearview	pkwy	70001:0-o;70006:t-1d;70121:8-g;70123:8-c
+cleary	ave	70001:1-q;70002:r-1c
+clematis	st	70122:x-16
+clementine	ln	70072:1g
+clements	dr	70126:1j-1k
+clemson	dr,pl	70065:1-3
+cleo	dr	70072:v
+clermont	dr,st	70121:r-t,z;70122:x-15
+cleveland	ave,pl,ct	70003:0,10-1g,1m-1o;70112:c-i;70119:c,g,p-1c
+clevner	dr	70065:0
+clifford	dr,ct	70002:t-15;70094:0-1,5
+clift	st	70121:3-5
+clifton	st	70123:20
+clinebrook	dr	70056:6,s
+clinton	st,dr	70123:2x-2z;70129:0,19;70130:0,2
+clio	st	70113:h-p,t-u;70125:u,13-18,1a-1d;70130:e-g
+clouet	st	70117:5-q;70126:r-y
+clover	st,ln	70058:11-12;70072:12;70122:o-r;70126:w
+cloverleaf	rd	70124:g
+club	dr	70003:x;70123:27
+clubhouse	dr	70131:0
+clyde	dr	70072:d
+clydesbank	dr	70058:b
+cobblestone	ln	70114:l-m
+cocodrie	ct	70065:0
+cocos		70065:0
+cocos plumosas	dr	70065:1h-1i
+codifer	blvd	70001:8-c;70005:0-7
+cody ryan		70067:h
+cognac	dr	70065:15
+cohen	st	70072:4-7,9-c
+cohn	st	70118:1y-2i
+colapissa	st	70001:e-m;70118:2b-2m;70125:1y-21,24-27
+colbert	st	70124:1m-1x
+colby	st	70001:1
+coleman	pl	70062:1-7
+colette		70131:z-11
+colgate	pl	70065:0
+coliseum	ln,st	70115:s-1n;70118:1o-1p,1r,1y-1z;70130:b-e,g-r
+college	ct,pkwy	70072:0;70125:t-w
+collette	dr	70072:r
+collin	st	70072:k-l
+collins	ln	70358:1,h
+collins diboll	cir	70124:0
+colombo	dr	70058:k-m
+colonial	ln	70123:0
+colonial club	dr	70123:0-a
+colonial heights	rd	70123:1
+colony	rd,pl,ct	70003:0-l;70056:0-1;70072:r,1f;70126:2a
+colorado	ave,dr	70062:j-m;70065:u-14,16-17;70072:p-q
+columbia	st	70126:1e
+columbus	st	70053:6-8;70094:3-4;70114:w;70116:b-k;70119:l-q;70123:1q
+comet	st	70131:k-l,n-r
+commander	ln	70065:w-x
+commerce	st,rd,pt	70053:1;70056:0-6;70094:b-f;70123:0,4-5,8-9;70130:5-8
+commercial	dr	70058:i-j
+common	st,pl	70112:8-a;70124:1k;70130:3-7,9-a
+community	dr,ln	70358:1
+compromise	st	70062:3-i
+compton	rd	70058:m-o
+comus	ct	70117:s
+concord	rd,ave,pl	70003:g-j;70056:i-j;70126:25
+condon	ave,st	70003:g-l,2g
+condor	st	70001:1a-1c
+conery	st	70115:c,f-g
+congress	st,dr	70094:2;70117:6-q;70126:18-1w
+conlin	st	70006:18-1b
+connaught	dr,ct	70072:20-22;70128:1x
+connecticut	ave	70062:j-m,o-p;70065:u-14,16-17
+conor	ct	70072:r-s
+conrad	st	70124:1-3,5-9
+constance	st	70115:s-1n;70118:1o-1r,1y;70130:4-6,8-h,j-r
+constantine	dr	70072:j-l
+constantinople	st	70115:4-j,14
+constanza	dr	70056:1-2
+constellation	st	70114:2
+constitution	pl,st	70114:0-1;70122:p-r
+conti	st	70112:8-l;70119:m-1e;70124:1f-1g;70130:1-7
+continental	dr	70065:w-y
+convention center	blvd	70130:5-d
+cook	st	70053:4-e
+coolidge	st,ct	70121:1-5;70125:25
+cooper	rd,st	70056:0,b-c,f-j;70062:1
+copernicus	st	70114:k-q,t-v,11-13,15-16;70131:m,16-1d
+coral	st,ave	70005:9-a;70056:3
+coralie	st	70118:1r
+corbin	st	70062:e
+coretta	dr	70094:1-3
+corinne	st,dr	70072:r-s;70127:1a-1e
+cornell	dr	70072:u
+cornwall	pl	70126:22
+coronado	st,ave	70065:0;70127:19-1e
+coronet	ct	70126:1w,25-26
+corporate	dr	70123:9
+corsica	pl	70129:1c-1d
+cortez	st	70003:28;70119:1-7;70125:9
+corwin	st	70062:2i,37;70123:37
+coscino	pl	70124:1k
+cott	ln	70358:1,4
+cottage ln		70058:g-h
+cottam	dr	70005:c-d
+cotton	st	70005:1-3
+cotton bayou	ln	70065:2
+cottonwood	dr	70056:1-3;70072:14
+coubra	dr	70072:1m
+couevas	st	70067:r,1f
+coulon	st	70067:1c
+coulon rigaud	ln	70358:1-2
+council	dr	70094:3
+counsel	dr	70094:3
+count	ln	70126:1l
+countess	ln	70126:1l
+country club	dr	70124:1-4
+couret	pl	70131:0-1
+courtland	dr	70002:12-18
+cousins	blvd	70072:17,1a
+cove	dr,ln	70072:v;70126:1x-20
+coventry	st,ct	70123:1;70126:1t-1y
+coveview	ct	70126:1t-1u
+cox	st	70122:12
+craig	ave	70003:12-1g;70065:1e-1j
+craigie	rd	70126:1o-1q
+cranberry	dr,ln	70056:4,j;70357:1;70358:1
+cranbrook	dr	70128:20-22
+crane	st	70124:0
+crape myrtle	ln	70058:b
+crawford	st	70003:n,2e-2f;70123:1k-1l
+creagan	ave	70053:0-1
+creighton	pl	70126:23
+creole	ct	70072:r-s
+crescent	st	70122:d-h
+cressionne	dr	70123:4
+cressna	ct	70126:18-19
+crest	dr	70062:8
+crestmont	st,rd	70005:d-i;70126:21-24
+creston	st	70062:38;70123:37
+crestridge	cir	70072:p
+crestview	st	70062:0,m-o,r
+crestway	rd	70072:q
+crestwood	dr	70072:p-q
+crete	st	70119:a-i
+cricket	ct	70056:f
+cris laur	ave	70123:0-1
+crislaur	ave	70123:0-1
+crochet	ave	70123:2e-2i
+crofton	rd	70062:0-3
+croftway	ct	70122:1a
+cromwell	pl	70118:0,1r
+cross	st	70072:9-e;70121:19-1b
+cross creek	dr	70072:1g-1h
+crossen	st	70123:2m
+crossman	st	70130:3
+crossmoor	dr	70072:g-h,12-14
+crowder	blvd	70127:18-1d,1g-1l,1u,1y-25,27-28
+crown point	dr,rd	70072:1,1f-1g
+croyden	ave	70131:19
+crozat	st	70112:1-2,5
+crystal	st	70094:8;70124:2-5,7-9
+cucullu	st	70115:1c-1m
+cuddihy	dr	70005:3
+culpepper	dr	70126:20-23
+cumberland	st,ct	70003:1-a,c-i,m-n;70123:1-6;70131:1-o
+cummins	st	70003:1q-1w
+cunningham	ct	70126:1f
+cupid	st	70131:q-t
+curie	st	70122:1q
+curley	st	70094:1v
+curralt	ln	70358:1
+curran	rd,blvd	70126:1m-2b;70127:2c-2h,2t-32;70128:33-3g,3j-3m,3o-3q,3s-3t,3v-46
+curry	ct	70003:0
+curtis	st,dr,ave	70058:a-f;70062:2-4,8-9;70126:0
+cushing	st	70001:18
+cutrera	ln	70123:1
+cycas		70065:0
+cynthia	st,dr	70003:7-8,1l-1m;70094:0;70126:27
+cypress	st,ln,dr	70001:w-15;70053:0;70072:14;70094:1-e;70358:1-2
+cypress acres	dr	70114:k-n
+cypress bayou	ln	70065:2
+cypress creek	rd	70123:j-k
+cypress grove	dr,ct	70114:k;70131:0-2
+cypress lawn	dr	70072:l,p-r
+cypress point	ln,cir	70128:0;70131:0
+cyprus bark	dr	70072:1x
+d	st	70072:4-f;70094:3-c;70123:1p
+d aquin	st	70121:u-v,y
+dabadie	st	70116:j;70119:j,l-t
+daffodil	ln	70094:0-1
+dahlia	walk,st	70005:1-3;70122:w-x
+daisy	ln	70094:0
+dakin	st	70121:0-c
+dale	st,ave,ct	70056:1-2;70072:1t;70124:b;70126:14-1d
+dalewood	rd	70126:21-24
+dalton	st	70003:27-29
+danbury	dr	70131:o-t
+dandelion	dr	70094:3-9
+daniel	st,dr	70062:2-d,i;70127:23-24
+daniels	rd,ct	70056:j-l;70072:q
+danneel	st	70113:k-l,n-r;70115:s-1l
+danny	dr	70131:1
+danny park		70001:l-q;70002:w
+danny pk		70002:r-v
+dante	st,ct	70118:7-w,y-11;70123:2m
+danube	rd	70126:27-28
+danville	st	70001:11;70062:d-f
+darbonne	ct	70065:0
+darby	ln,st,ct	70072:0;70123:2f-2k;70127:15-16
+darda	st	70067:1,1f
+darensburg	ct	70114:8
+darlene	ave,ct	70003:6-8;70128:26
+dart	st	70123:2p-2q,2w;70125:1a
+dartmoor	dr	70127:21-22
+dartmouth	pl,st	70056:k-l;70065:u-w
+daryl	ct	70094:0
+dauphine	st	70005:8;70112:1-6;70116:7-e,g-l;70117:m-18,1b-1s
+dauterive	ct	70065:0
+davenport	st	70094:0
+davey	st	70122:12-15
+david	dr,st,ln	70003:1-18;70065:18-1k;70067:5,1f;70119:1-3,5-7;70358:1
+davidson	pl	70065:x
+davis	blvd,dr	70003:1f-1g,1n-1p;70121:0
+dawson	st	70062:n-o,q-t;70065:u-v
+day	st	70058:11-12
+dayna	ct	70124:1i-1j
+de armas	st	70114:2-q,u-10
+de battista	pl	70131:e-g
+de beau		70056:k
+de la harbor		70065:4,18
+de la riviere		70065:4
+deacon	st	70094:1,3
+dealers	ave	70123:a-e
+deana	st	70072:1s-1t
+deanne	st	70126:1a-1c,1v-1z
+dearborn	ave,st	70003:2h-2k;70127:23
+deauville	ct	70129:3m-3n
+debbie	dr,st	70094:5
+deborah	st	70114:c-d
+deborah ann	dr	70036:1c-1d
+debore	dr,cir	70126:1d-1e,1i-1o,1r-1s
+debra	dr	70123:2q-2r
+decamp		70067:5-f,1c-1d
+decatur	st	70005:8;70062:2-5,q-r;70116:7-l,n-r;70117:m-r;70130:1-6
+deckbar	ave	70121:1-7
+dee	ln	70358:1
+deer	trl	70127:1m,2k-2w
+deer park	rd,blvd	70127:1l-1n,2u
+deercreek	ln	70058:12
+deercross	pl	70058:q
+deerfield	rd,dr	70056:5-7,l;70127:2t-2v
+deerglen	dr	70058:14
+deerlick	ln	70058:m-n,6h
+deerpark	dr	70058:13-14
+deerrun	ln	70058:12
+deers	st	70117:o-q;70122:u-w
+deerwood	dr,ct	70058:o,s-12
+defourneau	ln	70094:1-5
+delachaise	st	70115:7-q;70125:u-13
+delacroix	rd	70131:1-3,5-7,31
+delaronde	st	70114:1-6,9-c
+delaware	ave,st	70062:j-m,o-r;70065:u,w-17;70114:u-v
+delegate	dr	70094:3
+delery	st,dr	70072:13-14;70117:3-q
+delgado	dr,ave	70119:10-14
+delgrandile	st	70072:1c
+delhi	st	70001:13
+delia	ln	70056:8
+della	ln	70094:2
+dells	st,ct	70058:13-14
+delmar	st	70056:5
+delord	st	70118:1o-1r
+delphine		70131:z-11
+delta	st,ct	70128:3o;70130:8-9
+delta pointe	dr	70072:p-q
+dement	st	70126:14-15
+demontluzin	st	70122:0,18-1g
+demosthenes	st	70002:k-l;70005:b-k
+dena	dr	70072:12
+denet	st	70067:1d
+denice leblanc	ln	70036:9,1c-1d
+denise		70131:z-11
+denny	st	70126:1n
+derbes	dr,st	70053:0;70124:1y
+derbigny	st	70001:t-u,z-15;70053:1-c;70112:1-7;70116:7-l;70117:m-r,u-18,1c-1s;70125:c-e,k-s,14-1a,1d,1g
+derby	pl	70119:u-z
+derbyshire	dr	70126:1s
+desaix	blvd	70119:v-10
+desire	st,pkwy,dr	70117:5-q;70126:q-14,16,19-1f,1i
+deslonde	st	70117:5-q
+desoto	st	70003:24,28-29;70119:p-x
+destin	ln	70123:1
+destrehan	ave	70058:1-w,y,12,15,2d
+deutsch	rd	70072:p-q
+devereaux	ct,dr	70072:0;70094:10-11
+devine	ave	70127:21-28
+devon	rd	70058:i,w
+dewberry	ln,ct	70094:3;70358:1-2
+deweese	st	70094:1
+dexter	dr	70094:1
+dhemecourt	st	70119:v-1a
+dialita	dr	70094:0-1
+diamond	st	70130:2-3
+diana	st	70056:l;70114:3-a,d-l,u-x
+diane	ave,pl,dr	70002:11;70072:h;70123:1-3
+dickens	dr	70131:t-11
+dickory	ave	70123:6,b-l
+dierdorff	st	70072:l
+dijon		70065:0
+dillard	dr	70094:1
+dilton	st	70003:1-8,d-e;70123:2-c
+dimaggio	pl	70003:1l-1m
+dimarco	dr	70072:9-b
+dimitri	ave	70001:7-8
+dinkins	st	70127:2d-2n
+diplomat	st	70056:5-6
+disney	dr	70003:e-h
+distillery	ln	70058:1-3
+distributors	row	70123:6-e
+district	dr	70094:3
+ditcharo	st	70067:1d
+division	st	70001:1-p;70002:q-18;70011:l;70072:1w-20;70130:n
+dixieland	dr	70062:8
+dixon	st	70001:11;70118:29,2c-2k;70125:19-21
+dock	st	70123:i
+dodge	ave	70121:1-9
+dodt	ave	70126:17-1d
+doescher	dr	70123:0
+dogwood	dr,st	70058:d-i;70065:0-1;70094:4;70126:21-26
+doleac	st	70058:l
+dolhonde	st	70053:1-c
+dolly	st	70094:7,26
+dolores	dr,ave	70001:l-m;70005:k-m;70072:o-u;70094:0
+dolphin	st,ct	70056:5;70065:8
+dome	dr	70094:3
+dominic mai	dr	70129:3v
+dominican	st	70118:5,1y-27
+dominique	pl	70129:22-23
+dona	ave	70003:9-b
+donald	ct	70003:0
+donelon	dr	70123:0-1
+donna	dr	70056:8;70127:1a-1d
+donnaway	st	70003:2f
+donner	dr	70114:o-u
+doral	ct	70128:1m-1n
+dorchester	st	70126:1t-1y
+doreen	ln	70072:r-t
+dorgenois	st	70117:n-19,1c-1f,1i-1s;70119:0-l;70125:b-17
+dorian	st	70126:1t-1z
+dorothea	st	70126:1n-1r
+dorothy	dr	70094:1
+dorrington	blvd	70005:1-5
+dorsett	dr	70128:25-28
+dorsiere	st	70130:1
+dory	dr	70056:7
+douglas	st,dr,ln	70072:2-3;70117:1f-1k,1o-1r;70123:2
+dove	ave,st	70072:q-t;70124:0
+dover	pl,ln	70056:5;70131:1e-1f,1n-1r
+downey	st	70131:1s
+downman	rd	70126:11-1d,1n-28
+downs	st,blvd	70001:16-17;70003:u-v;70124:1-2
+doyle	ct	70126:25-26
+drake	ave,ln	70056:e;70094:8-a
+drange	st	70072:1v-1x
+dream	ct	70001:0
+dreax	ave	70126:20
+dreux	ave	70122:m-r;70126:15-1e,1m-1s,1u-1w,1y-23;70127:2t-2u,2z-32
+drexel	dr	70118:29,2c-2n;70125:19-21
+dreyfous	ave	70006:18-1e
+drifter	ln	70124:0
+driftwood	blvd,dr	70065:0,l;70126:28
+drolla	pkwy	70123:1
+drolla pk		70123:1
+drum	st	70126:27-28
+drury	st	70003:h,2c
+dryades	st	70113:n-r;70115:s-1h
+duane	rd	70128:41
+dublin	st	70062:d;70118:6-w,z-13
+dubreuil	st	70117:m-q
+duckhook	dr	70118:0-1
+duckhorn	dr	70072:22
+dueling oaks	ave	70072:1e-1f
+duels	st	70119:g-l
+duffy	st	70094:0
+dufossat	st	70115:2-i,k-m,1g
+dufrene	st	70067:1f,1h
+duke	dr,ct	70001:18;70065:1-3;70126:25-26
+dulaney	ln	70058:11-12
+dulcich	dr	70053:0
+dumaine	st	70005:6-a;70116:5-b,f-l;70119:m-17
+dumonde	dr	70094:5
+dumonte	st	70003:2d-2e
+dunbar	pl	70056:5
+duncan	st	70062:4-6,8-a,i;70065:u-19
+dundee	st	70126:21
+dune	dr	70128:23-24
+dunkirk	ave	70056:5
+dunleith	ct	70118:0
+dunlieth	ct	70072:0
+dunn	st	70003:3,2f
+dupas	st	70053:a-e
+duplessis	st	70005:1-6;70122:z-1b,1p
+dupont	dr	70056:k-l
+dupre	st	70119:1-i;70125:9-k
+durand	st	70001:14
+durbridge	dr	70131:p,1k-1n
+durham	dr	70131:1i-1n
+dwyer	rd,blvd	70126:1i,1m-1n,1q-1v,1y-25,28,2b;70127:2g-2k,2t-30;70128:39,bd;70129:3m-4b
+e	st	70001:14-15
+eads	st	70117:l-q;70122:r-w,1h-1t
+eagle	st	70001:1c;70118:b-j,o-17
+eagle trace	dr	70131:0
+earhart	blvd	70113:k-o,r-s;70118:13,16-17,29-2e,2k-2l;70125:r-1d,1y-28,2c
+earnest	ave	70065:0
+east	dr,st,ave	70094:2,8-f;70123:2-3
+easter	ln	70114:j-n
+easterlyn	cir	70128:1f,36
+eastern	st,expy	70122:17-1h;70126:1j-1m
+eastgate	ave	70128:3x
+eastmere	st	70058:m-n
+eastmore	rd	70126:21-24
+eastover	dr	70128:1,1i-1s
+eastview	dr	70058:p,12;70126:17-1d;70128:1
+ebbtide	dr,ct	70126:21-28
+echezeaux	dr	70065:0
+eddy	rd	70003:1i-1j
+eden	st	70125:14-19
+eden roc	dr	70072:1e-1g
+edenborn	ave	70001:5-o;70002:p-13
+edenboro	rd	70127:1g-1k
+edge	st,ct	70062:3;70122:r
+edgefield	dr	70128:1x-1z
+edgelake	ct	70126:27-28
+edgewater	ln	70126:1w
+edgewood	ct	70094:10-11
+edinburgh	st	70001:3,f-i;70118:2a-2m;70125:1y-28
+edison	ave	70058:k,m-n,s
+edith weston	pl	70126:t-w
+edna	st	70126:r-s
+edward	st	70126:21-28;70131:u
+edwards	ave	70123:1-f
+egania	st	70117:4-l,q
+egret	st	70124:0-1
+ehret	rd,pl	70072:1,1e-1j
+eighty arpent	rd	70072:1d-1f
+eiseman	ave	70072:4-7
+eisenhower	ave	70003:1-7,9-l
+el dorado	st	70006:16-17;70117:1o
+elaine	ave,dr	70094:0-1;70119:10;70123:0-1;70126:27-28
+elba	st	70125:i,13-19
+elder	st	70122:n-q;70126:w
+elderberry	ln	70357:1;70358:1
+eldorado	st	70006:15-19
+eleonore	st	70115:1-f
+elfer	ave	70123:1w
+elgin	st	70001:10-13
+eli	ct	70056:a
+elise	ave	70003:1-q
+eliza	st	70114:1-h
+elizabeth	st,ave	70003:f-q,s-v;70067:1f;70072:r-t;70123:1
+elizardi	blvd	70114:c-k
+elk	pl	70112:1
+ellen	st,dr,ct	70056:9;70072:13-14;70121:0,15-18
+ellen park	pl	70131:j-l
+ellington	dr	70072:k
+ellis	pkwy,st	70005:f-g;70117:1m-1n
+elm	ln,st,ct	70003:1-7,d-e;70053:0;70058:j-k;70094:1;70123:2q-2r;70127:1v;70358:1
+elm lawn	dr	70072:k,p-r
+elmdale	rd	70127:23
+elmeer	ave	70005:1-c
+elmira	ave	70114:1-f
+elmore	st	70036:1d
+elmwood	pkwy,st,ln	70003:12-1h;70114:o;70358:1
+elmwood park	blvd,dr	70114:n-o,t-w;70123:5-c
+elodie	st	70123:0-1,1r
+elsa	dr	70094:3
+elshor	ave	70005:k-l
+elsie	ln	70123:5
+elton	st	70067:1,1f
+elton court	rd	70058:7,g
+elvie	ct	70094:1
+elvis	ct	70001:0-1
+elysian fields	ave	70117:4-r,14;70119:n-o;70122:f,s-v,x-1v
+emerald	ave	70056:6;70124:4-5,7-9
+emerson	st,dr	70056:l;70065:1-3
+emile	dr,ave	70065:0;70094:5-7
+emilion		70002:11
+emily	st	70001:g-k
+emory	rd,st	70065:u;70128:42-46
+empire	pl	70056:l-m
+empress	st	70126:10
+encalade	st	70067:1c-1d
+encampment	st	70122:z-11,15-16
+enclade	st	70067:1d
+end	blvd	70124:1i-1k,1m-23
+endeavors	ct	70129:22-24
+endston	ct	70128:20
+englewood	st,pkwy	70001:16-17;70005:0
+english turn	dr,ct,ln	70131:0-7
+enterprise	dr	70056:1;70058:i-j
+eporia	st	70001:16-17
+era	st	70002:18
+erato	st	70113:h-l,n-t;70125:u-17,1a-1c;70130:5-b,e-g,j
+erickson	ave	70131:w,15,18-1a
+erie	st	70114:g-h
+erin	dr,ct	70072:r-s;70123:0;70126:1o-1q
+erlanger	rd	70065:1h-1k
+ernest	st	70006:1g;70131:q-u
+esatover s	dr	70128:1i-1j
+esher	pl	70072:j-k
+esplanade	ave,pl	70002:k-15;70003:1j-1l,1n-1p;70005:0-j;70006:16-1g;70056:l;70065:1-8,a,d-f,i-k,t,2h;70116:4-k;70119:l-y
+essex	ct	70131:1q-1r
+estalote	ave	70058:7-k
+estes	st	70001:1
+esther	st	70058:e-j
+ethel	ln,st	70067:1f;70124:2
+eton	st,ct	70056:7;70131:p-z
+etude	dr	70072:22
+euclid	st	70056:l
+eugenie	ct	70131:0
+eunice	st	70058:h-i;70127:1b-1d
+euphrosine	st	70125:11-1c
+eureka	st	70001:16
+euterpe	st	70113:h-l;70130:3-b,e-g,l
+evangeline	st,dr,ct	70001:12,1c-1d,1m;70056:2;70127:1a-1d
+evans	dr,rd	70072:1f-1h;70123:1-3
+eve	st	70125:14-19
+eve lynn	dr	70067:1d
+evelina	st	70072:1o-1q,1u;70114:3,5-h
+evelyn	ct,pl	70123:2o;70124:1k
+everard	st	70072:1c
+everett	pl	70115:0
+everglades	st,dr	70065:0;70131:0
+evergold	ln	70094:0-1
+evergreen	dr,ave	70053:5-b;70114:i-k
+evida	st	70067:1d
+exchange	pl	70130:1-3
+exeter	st	70126:25-26
+expedition	dr	70129:23-24
+explorers	ave	70129:3s-3y
+exposition	blvd	70118:1-f
+f	st	70001:14-15;70072:4-9,c-f;70094:4-9
+fabre	st	70036:1d
+factory	st	70067:5,1f
+fagot	ave,st	70001:m-t
+fairfax	dr,pl,ct	70003:g-j;70056:7-a;70072:0;70131:1-3,1q-1r
+fairfield	ave,st,dr	70001:0;70002:14-15;70006:17-1g;70056:0-8,r
+fairlane	dr	70003:0
+fairlawn	dr	70056:5-7,i
+fairmont	dr,st,ave	70005:c-h;70058:4-7;70122:z-15
+fairview	ct	70005:0-1
+fairway	st,dr	70062:9-i;70124:1-4
+fairway oaks	dr	70131:0
+faith	pl,dr	70056:i-j;70072:1i
+falcon	rd	70005:a-b
+falcone	st	70072:21-22
+falk	pl,st	70121:18,1b
+falmouth	dr	70131:t
+family	ct	70072:h-i
+farm	ave	70062:7
+farman	st	70094:1
+farmington	pl	70056:5-6,i-j
+farnham	pl	70005:0
+farragut	st	70114:a-l,n-o,v,y
+farrar	ave	70062:1-7
+farriday	ct	70123:6
+farrington	dr	70072:4-g
+farwood	dr	70126:1w-23
+faun	st	70003:4-8
+favalora	st	70123:1t-1u
+fawnwood	rd	70072:p-q
+faye	ave	70003:3-7
+fayette	st	70062:m-o,q-s
+federal	dr	70094:3-4
+felicia	dr	70094:1
+feliciana	st,dr,ct	70058:0;70117:b-q;70126:s-y,19-1f,1h-1j
+felicity	st	70113:h-s;70130:4-g
+felix	st	70062:3-4
+fern	st,dr	70094:4;70118:3-n;70125:o-r,u-y,11
+fernando	ct	70072:k-l
+fernley	dr	70128:34-35
+fernwood	st	70056:0-1
+feronia	st	70002:l-m;70005:a-k
+ferran	dr	70002:x-18
+ferrara	dr	70123:27-2a
+ferriday	ct	70123:6
+ferry	pl	70118:d
+field	ave,st	70001:b-h;70072:1o-1q
+fielding	ave	70056:5-7
+fields	st	70131:16-18
+fieldston	rd	70126:21-24
+fiesta	st	70131:15-19
+fig	st,ln	70001:f-l;70058:4,l;70118:29-2d,2f-2m;70125:1x-28;70358:1
+filmore	ave,st	70062:2-7;70122:c-r;70124:1-a;70126:1m-1n
+finch	st	70001:1c-1f;70124:0
+finchley	rd	70128:22
+finland	pl	70131:1-3
+fir	ct,st,ln	70072:4,14;70358:1
+firethorn	dr	70056:1-4
+fisher	st	70067:1h,1j-1l
+fisherman	blvd	70036:1g
+fisk	ct	70072:k
+fitzhenry	ct	70126:1s
+five oaks	dr	70131:0
+flagler	st	70003:1j-1q
+flake	ave	70127:18-1d
+flamingo	st,rd	70001:18;70056:e-f;70124:0
+flanders	st,dr	70001:a;70114:9-i
+flaubert	dr	70072:14
+fleming park	rd	70067:1,1f
+fleur de lis	dr	70124:1l-1y
+fleurie	dr	70065:6
+flo	ln	70036:c
+flood	st	70117:4-q
+floral	ln,dr	70072:d;70114:v-w
+florence	dr,st,ct	70058:o-q;70072:1k;70114:c-d,u-z;70123:2t
+florence park		70114:b
+florida	ave,blvd,st	70062:j-m,o-r;70065:w-12,15-17;70117:g-16,18-19,1b-1t;70119:b-l;70122:b-d,m-n;70123:1-a;70124:3-9,1l;70126:w-12,14-15
+florita	ct	70126:1z-20
+flossmoor	dr	70127:2s-2v
+flounder	st	70126:27-28
+flower	dr	70003:1l-1p
+flowerdale	ct	70119:0
+foch	rd	70126:1s-20
+focis	st	70005:1-f
+foliage	dr	70072:p-r
+folse	dr,st,ct	70006:17-1f;70123:2-5,8
+fontainebleau	dr	70125:0-1,3,15-18,1i-1j,1m,1q-1s,1y
+ford	st	70002:13-14;70062:2i;70126:12-13
+fordham	ct,pl	70056:j;70127:2d
+forest	ave	70005:0-1
+forest glen	rd	70127:23
+forest isle	dr,ct	70131:1e,1k-1n
+forest lawn	dr	70056:5,j
+forest oaks	dr	70131:0-2
+forest park	ln,ct,dr	70128:1e,33-34;70131:10-1h
+forrest	ct	70001:0
+forshey	st	70001:f-j;70002:g-i;70118:29-2m;70125:1y-28
+forstall	st,ave	70065:0;70117:5-q
+fort knox	ct	70123:2s-2t
+fort macomb	rd	70129:17-19
+fortier	ave,hts	70062:3;70094:1-2;70123:0,28-2b
+fortin	st	70119:s-w
+fortress	rd	70122:0
+forum	rd,blvd	70128:23-24
+fos	ave	70058:4-7
+foster	rd	70358:1
+foucher	st	70115:7-h,j-n
+founders	ct	70129:23-24
+foundry	rd	70094:0
+four oclock	ln	70094:0-1
+foxcroft	dr	70128:1l
+foy	st,pkwy	70122:c-g,k-l
+fran	st,ln	70001:3,11;70036:7,1c-1d
+france	st,rd	70117:6-r;70126:r-17,19-1d,1g,1j-1l,1q,1s
+france road	pkwy	70126:14,16-18
+francesco	ct	70129:18-19,5p
+francine	dr	70123:2m
+francis	st,ave,dr	70003:a-k;70056:0;70072:5-e;70126:18-1c
+francisco verrett	dr	70126:19-1d
+frankel	ave	70003:a-l
+frankfort	st	70122:d-h,o-r;70126:1d-1e
+franklin	ave,arc,ct	70053:2-l;70115:0,l;70117:4-q;70122:r-v,x-1y;70123:7-9
+fred	st	70005:6
+freddie washington	ave	70094:26
+freedom	ct	70072:5-6
+freemark	dr	70072:22
+fremont	st	70124:1-2
+french	st	70124:1-9
+french market	pl	70116:0,c
+frenchmen	st	70116:4-l;70119:l-r;70122:s-v,x-1g
+freret	st	70112:4-5;70113:b-c,e-i,k-r;70115:s-1n;70118:1o-2d
+frey	pl	70119:c,v-w,y
+friar tuck	dr	70128:1b-1d
+fried	st	70053:1-c
+friederichs	dr,ave	70124:0
+friedrica	st	70056:j
+friedrichs	rd,ave,st	70005:0-3;70053:9-e;70056:1-4
+friendship	dr	70058:m-n,p,r-s
+frisco	ave	70005:1-7,9
+frisella	st	70056:7
+front	st,blvd	70115:13,17,1b,1e-1g,1l-1n;70130:1,3
+frontage	pl	70124:1l
+frost	st	70123:1l
+fuchsia	st	70124:0
+fulton	st	70003:2f-2h;70062:d-e;70127:2i-2n;70130:5-a
+funston	rd	70123:2-3
+furman	dr,cir	70065:0,3-4
+furman cr		70065:0
+g	st	70001:14-15;70072:4-9,c-f;70094:5-9,c;70123:1l-1m
+gabriel	dr	70127:1a-1d
+gadsden	st	70062:q-r
+gaiennie	st	70130:3-7
+gail	ct	70123:2s-2t
+gaines	st	70126:1a
+gainswood	dr	70072:0
+galahad	dr	70127:1a-1d
+galan	dr	70065:x
+gallatin	st	70114:12-14;70131:14-1d
+galleria	dr	70001:0,k-p,u-v
+gallier	st,dr	70117:6-q;70126:19-1f
+gallinghouse	st	70131:q-r
+galvez	st	70116:7,b;70117:m-1a,1c-1s;70119:1-m;70125:b-1d,1i-1j,1m
+gambino	rd	70094:1,1n,1q
+gannon	rd	70128:1d,1s,24-28
+garden	rd,st,ln	70001:19-1c;70065:f-g,v;70072:4-e,1u;70123:0-3,6;70124:0
+garden oak	ln	70123:2o
+garden oaks	dr	70114:u-12
+gardena	dr	70122:c-f
+gardenia	ln,dr	70005:d-f;70094:0-2
+gardere	dr,ct	70058:0,4-6
+garfield	st	70115:1i-1n;70118:1o-1r,1y-23
+garnet	st	70124:23
+gary	ct	70056:g
+gary mikel	ave	70002:19-1b
+gasper	pl	70123:1y
+gatehouse	dr	70001:1-4
+gatt	dr	70072:v
+gaudet	dr	70072:4-f
+gaudin	st	70056:1
+gaulding	st	70121:1,b
+gawain	dr	70127:18-1d
+gay lynn	dr	70065:o-r
+gayoso	st	70119:1-d,g-j;70125:a-m
+gehring	dr	70053:r-s
+gelbke	dr	70053:0
+gelpi	ave	70065:0-1;70121:5-7
+gem	st	70124:20
+gemini	st	70058:q
+gen collins	ave	70114:c-x
+gen pershing	st	70115:5-t;70125:u-19
+general collins	ave	70114:c-x
+general degaulle	dr	70114:f-h,l-m,p-16;70131:15-1m,1o,1q-1t
+general diaz	st	70124:1g-1z
+general early	st	70126:19-1b
+general haig	st	70124:8,1k,1m-24
+general meyer	ave	70114:k-14;70131:14-1y
+general ogden	st	70118:b-j,o-11,13-17
+general pershing	st	70115:5-t;70125:u-19,1r
+general taylor	st	70115:5-t;70125:u-13
+generes	dr	70123:b-n
+geneva	st	70005:1-3;70062:0
+gennaro	pl	70001:1-2
+genoa	rd	70129:17
+genois	st	70119:1-8;70125:9-d
+gentilly	rd,blvd	70119:f-k;70122:m-12;70126:13-1f,1h,1k-2b;70127:2c-37,3o-3p,40-43;70129:34,38,3d,3f,3l,3n-3u,3x-3y,40,42,44
+gentry	rd	70072:1w-1x,1z-21
+george	st	70062:3-7;70067:5,1f;70094:1-6
+george nick cannor	dr	70119:s
+george nick connor	dr	70119:m-q,t-u;70122:v
+george nick conor	dr	70119:o
+georgetown	dr	70001:14;70065:0-4;70094:3
+georgia	ave,st,ct	70001:b;70005:1-5;70062:j-m,q-r;70065:u-w,15,17;70114:q-r,w-y
+geranium	st,dr	70005:2-7;70072:o,1b-1c
+gerard	ct	70053:0
+geri	ct	70121:0
+germain	st	70124:1-9
+gerrie	ct	70094:3-4
+gerry	dr	70062:6-8,2p
+gervais	st	70127:2d-2h
+giaise	st	70072:h-l
+gibson	st	70056:l;70119:w;70122:z-15
+gilbert	st,ln	70129:1c-1d;70358:1
+gillen	st	70003:1p-1z
+gilligan	st	70094:4-e
+ginette	st	70056:8
+girard	st	70001:16-17
+girod	st	70113:8-b;70130:2-7,b-e
+giuffrias	ave	70001:1-p
+glacier	ct,dr,st	70065:0;70131:0
+gladiola	ct	70072:0
+gladiolus	st	70122:o-r
+gladstone	dr	70056:7;70072:h-k
+gladys	st	70003:1q-1t
+glasco	dr	70072:1m
+glasgow	dr	70058:b,l-m
+glen	ct	70094:2
+glen abby	way	70131:0
+glen eagle	ln	70065:w
+glenbrook	dr	70056:n,s-t
+glencove	ln	70056:7-9,k-l
+glendale	st,dr	70001:1-5;70002:14-15;70003:1h-1z;70006:18-1g
+glendella	dr	70094:2-3
+glendora	pl	70094:3,a
+glengary	rd	70126:1w
+glenmeade	ct	70056:3-4
+glenmere	dr	70058:14-15
+glenmore	ave	70003:3-7
+glenn	st	70003:1w-1y;70005:1,3
+glenoak	dr	70058:11-12
+glenwood	dr,ave	70001:6-7;70005:1-2;70072:j-l;70123:0-1
+gloria	dr	70067:2,1c-1d
+glouster	st,rd	70056:7,l;70127:1g-1j
+gloxinia	cir	70123:2p
+gold	st	70058:o-s
+goldenrod	ln	70094:0
+goldie	ln	70094:7-8
+goldsmith	st	70121:1
+golf	dr	70124:0
+golf villa	dr	70131:0
+good	dr	70127:19-1e
+goodson	dr	70056:7
+gordon	st,ave	70117:6-q;70123:2-8
+gordon plaza	dr	70126:0
+gormley	ln	70358:1
+goucher	st	70056:7
+gov nicholls	st	70116:4-g
+governor hall	st	70053:1-2,6-a,d
+governor nicholls	st	70116:4-l;70119:m-q
+grace	dr	70036:1f
+grace king	pl	70002:15-17
+graham	dr	70056:l
+grambling	ct	70094:1
+grammar	ave	70001:1a-1d
+grammer	ave	70001:1a-1b
+granada	dr	70065:0;70122:c-e
+grand	dr,ave,st	70003:1-8;70122:j;70127:0,15
+grand bayou	dr	70072:1b-1d;70129:1i-1j
+grand canyon	dr,ct	70131:0
+grand cypress	ct	70131:0
+grand isle	pkwy	70358:1
+grand route st john		70119:s-x
+grand rte st john	st	70119:s-x
+grand terre	dr	70072:1b-1d
+grand teton	st	70131:0
+grandbay	ct	70065:0
+grandlake	blvd	70065:w-12
+grandwood	blvd	70065:x
+grant	st	70126:24-2b;70127:0,12,2d-2r;70129:0,12
+granville	st	70129:3p-3t
+grape	st,pl,ln	70056:l;70125:1a-1d;70358:1
+grass	ct	70123:0
+gravier	st	70112:8-l;70119:a-e,h-i,l-x,z-13;70130:3-7
+green	st	70001:a-k;70118:1y-21,25-2i
+green acres	rd,ct	70003:1-17,1a-1g
+green leaf	dr	70058:8-9
+green oaks	dr	70056:i-j
+greenbriar	dr	70058:12
+greenbrier	ct,dr	70128:1-2;70131:0
+greenmount	dr	70005:4
+greenspoint	dr	70114:a-y
+greentree	ave	70001:a
+greenwood	st	70062:l-s;70124:7-8
+grefer	ave,ln	70058:1-a
+greg	dr,ct	70114:16;70123:2l-2n;70131:15
+gregoire	st	70006:1d
+gregory	dr	70094:2u
+grenadine	st	70005:1-2
+grenoble	ct	70065:0;70072:1e
+gretna	blvd	70053:0-c;70058:d-i,l
+grey oaks	dr	70126:1z
+grilletta	ct	70072:12-13
+grinell	dr,pl	70056:7;70072:u
+grove	ave	70003:1-8;70123:4-8
+grover	ave	70123:26-28
+grovewood	dr	70056:4-6
+gruner	rd	70001:1-2
+guadalcanal	st	70114:4-6
+guadalupe	st	70065:0
+guardian	ave	70056:7-8,k-m
+guidry	st	70006:1d
+guilford	rd	70127:2z-32
+gulf	dr,st	70005:a;70053:6-a
+gulizo	dr	70072:g
+gull	st	70124:0
+gum bayou	ln	70065:2
+gus	st	70127:28
+gwen	st	70094:26
+h	st	70001:14-15;70072:4-5,7-9;70094:5-c
+hackberry	ave,dr	70001:e-h;70121:1b
+hackett	st	70003:2d-2g;70062:2g-2h
+haddon	st	70002:13
+hagan	ave	70119:5-c,x
+haik	dr	70122:1d
+hall	ave	70003:c-j
+halle	pl	70094:0
+halsey	ave,dr	70114:i-u;70123:2-3
+hamburg	st	70122:y-16,1p
+hamerick	dr	70072:1j
+hamilton	st,rd	70053:1-6;70056:1-4;70062:p;70118:i-j,o-18,2j
+hamlet	st	70062:0
+hamlin	st	70117:1m
+hammond	st,hwy	70005:0-4;70124:1-6;70126:1b,27-2b;70127:2c-2u
+hampson	st	70118:1z-2a
+hampton	dr	70058:g-n
+hancock	st	70053:4-m
+haney	dr	70128:25-28
+hanging moss	ln	70056:f
+hanover	rd,dr	70001:b;70127:1z-22
+hans	ave	70065:x-y
+hansbrough	ave	70127:21-25
+hanson	pl,ave	70062:1-7
+happy	st	70072:1p-1q
+harang	ave	70001:1-8
+harbor	cir	70126:1-2
+harbour	ct	70128:3o
+harbour town	ct	70131:0-1
+harbourview	dr	70126:1t-1u
+harcourt	dr	70122:f
+hardin	ct	70056:1
+harding	dr,st	70119:9-a;70121:1-4
+hardwick	pl	70058:x-y
+hardwood	dr	70072:r
+hardy	st	70127:1n,31-32
+harimaw	ct	70001:a
+haring	rd,ct	70001:1-q;70006:r-17,1a-1h
+harmony	st	70115:4-n
+harney	st	70124:2-3
+harold	st	70058:o
+harold roussell	dr	70094:8
+harold rutley	st	70036:1d
+haroleans	st	70123:0-1
+harper	dr	70058:m-n,s
+harris	ave,st	70006:1d;70123:27-2c
+harrison	ave,ct	70005:7-a;70122:a-f;70124:1-a,1q
+harrow	dr,rd	70127:2z-32
+hart	st	70131:u
+harvard	ave	70001:e-q;70006:o-p,r-17;70056:i-l
+harvey	blvd	70056:e;70058:h
+hastings	st,pl	70002:14-15;70003:1q-1z;70006:18-1e;70130:i
+hathaway	pl	70119:1
+hathorn	st	70121:12
+hatteras	dr	70358:0-1
+hatty	st	70067:1,1f
+hauck	dr	70127:19-1e
+havana	st,pl	70119:m-u;70122:v-13
+havenwood	dr	70058:v
+hawk	st	70124:0
+hawkins	st	70053:a;70056:1
+hawkston	st	70121:r-v,z
+hawthorne	pl,ave,st	70056:2-3;70123:2q-2r;70124:1g-1l
+hay	pl	70124:1-5
+haydel	st,dr	70072:f-g;70126:1a-1d
+hayne	blvd	70126:19-2c,2l,2r-2u,3g,3j;70127:1s,2c-32;70128:1e,33-45;70129:46-4m
+hazel	dr,pl	70056:7;70072:d;70123:1
+hearst	st	70001:18-19,1c-1g
+heaslip	ave	70001:15-16
+heather	st,ct	70094:26;70127:21
+heatherwood	dr,ct	70058:0,g-h,x-y
+heaton	st	70118:2f-2j
+hebert	st,ln	70072:22;70114:4;70358:1
+hector	ave,ln	70005:1-6;70056:1-3,i;70358:1
+hedwidge	ln	70124:2
+heebe	st	70123:1k-1l,1r-1s
+heebes	ln	70123:1r-1s
+helen	st,dr,ave	70056:2-3;70067:1c-1d;70094:1,7;70121:0
+helena	st	70062:n-o,q-s;70065:u-v;70119:2-3
+helios	ave	70005:1-f,37
+helis	dr	70094:0-6
+helmer	st	70036:1d
+hempstead	rd	70127:1k
+hendee	st	70114:2-f,h-n
+henderson	st	70130:1-4
+henfer	ave	70123:1
+henican	pl	70003:y-1d,1j
+henley	st	70126:25-26
+hennessey	st,ct	70119:1-9,1r;70123:0
+henri	dr	70129:1d-1e
+henriette delille	st	70116:i
+henry	pl,st	70006:1d;70058:x
+henry clay	ave	70118:1-f
+henry landry	ave	70003:3-8
+henry thomas	dr	70124:0
+herald	st	70131:6-7,z-11
+herbert	dr	70114:4
+heritage	ave,ln,dr	70056:3-8;70114:0;70127:2u-2w
+herman	st	70094:1
+hermes	st,pl	70056:7;70126:1o-1p,1t-1z
+hermitage	pl,dr	70072:0;70123:2f-2k
+hermosa	st	70114:d-j
+hero	dr,blvd	70053:l-10;70114:e-h
+heron	st,dr	70094:1;70124:0
+herrmann	st	70006:18-1b
+herschel	st	70114:11-14;70131:15-1a
+herwig	ln	70358:1
+hesiod	st	70005:e-f,i-j
+hesoid	st	70005:e-h
+hesper	ave	70005:0-f
+hess	dr	70072:22
+hesser	st	70126:10
+hessler	st,dr	70129:19
+hessmer	ave	70002:r-v,x-1c
+hester	ave	70123:5-6
+hewes	st	70125:1i-1k,1q-1r
+hiawatha	st	70126:s-v
+hibiscus	pl	70123:1
+hickerson	st	70127:19,1b-1d
+hickman	st,ave	70062:0,e-f;70127:21-28
+hickory	st,ave	70003:o-p;70056:7-8;70094:b-c;70118:1x-2i;70123:0-p
+hickory creek	rd	70123:1m
+hickorybrook	dr	70056:s
+hidalgo	st	70124:7-9
+hidden	ln	70094:1-2
+hidden cove	ct	70072:18
+higgins	blvd	70126:r-10
+high	ave	70001:a-j
+highland	ave,dr	70001:9-c,e-h;70056:p-r;70072:1e-1f
+highland meadows	dr	70072:o-q
+highway	dr	70121:1-4
+hill	st	70121:6-7
+hillary	st	70118:2-f,i
+hillcrest	dr	70072:12-14
+hillwood	st	70127:2t-2u
+hilton	dr	70001:p,19,1i
+hinyub	st	70056:7
+hnasko	ct	70072:1z
+hodges	dr	70072:k
+hodgewood	dr	70094:1
+hodgson	ave	70003:1o-1w
+holiday	dr,pl,ct	70065:8-x;70114:d-n,y-z;70131:o-x
+hollandey	st	70062:2-7
+holley	ln	70126:1j-1k
+holly	dr,st	70005:1;70053:0;70094:b-c
+holly grove	ln	70358:1
+hollygrove	st	70005:1-2;70118:g-j,o-10,12-18
+hollywood	dr	70005:0-2
+holmes	blvd	70056:0-6;70094:3
+holt	pl	70056:8
+holton	st	70001:16-17
+holy cross	pl	70065:0-4
+holy land	dr	70006:0
+holyoke	pl	70056:7-8
+home	ave	70001:g-j
+homedale	ave	70124:1-8,1k
+homer	st	70005:e-k;70114:2-a,e-j,u-w
+homer plessy	way	70117:0,6-a
+homestead	ave,dr	70005:0-f;70114:h-k,z-10
+homewood	pl	70094:5-6,e
+honeysuckle	ln,st	70056:8;70094:0-1;70128:0
+honore	dr	70121:5-6
+hooper	dr,st	70036:n;70065:4
+hooter	rd	70094:6-b
+hope	st,dr	70072:g;70119:h-l,o
+horace	st	70114:9-n
+hord	st	70123:1-3
+horizon	dr,ct	70129:22-24,3u
+horse shoe bend		70128:1
+hospital	rd	70129:1
+houma	blvd	70001:1-q;70006:r-13,16-17
+houston	pl	70065:0-1
+howard	ave,walk	70003:1-e;70053:0;70072:1r-1t;70113:7-a,y;70115:0;70125:w,12-1e;70130:2-7
+huber	st	70053:0
+huckleberry	ln	70056:7-8
+hudson	st,pl	70006:x-17;70062:6-7,9-i;70072:1j;70114:s-v;70131:l-u
+huey p long	ave	70053:1-9,b-c,e-v
+hugh	dr	70058:9,j
+hugo	dr	70072:14
+hullen	st	70001:3-n;70002:p-s,w-13
+humanity	st	70122:g-o;70126:u-y,10-11
+humble	rd	70358:k
+humphreys	st	70123:1p-1r
+hunley	ln	70114:7
+hunter	pl,st	70001:0;70036:1d
+hunterbrook	dr	70056:6
+huntington park	dr	70127:2b-2d
+huntlee	dr	70131:1-7,w-11
+huntly	ln	70123:29-2c
+huntsville	st	70062:p-r;70065:u-v
+huron	ave	70005:d-f
+hurst	st	70115:1j-1n;70118:3,1o-1r,1x-24
+huso	st	70118:4-5
+hwy 1		70358:2-4,6-7,9-c,g-15,18,29
+hwy 45		70067:1,3-6,8-t,x-1l,1n
+hwy 90		70094:b-f,k-l,r-w,y-z,11-1g,1n
+hyacinth	st	70005:1-2
+hyde	pl	70123:2s-2t
+hyde park	ave	70058:l,r-s
+hyman	pl,dr	70121:5-6;70131:k-z
+hymelia	ave	70003:c-e
+i	st	70001:14-15;70072:3-5,9;70094:7
+i 10	svc rd	70001:k-p,r-u,w-11,13,16-1b;70002:n,p,t-v,x-14;70005:3-k;70006:16-19;70065:h-n;70126:1t,24-25,27;70127:1v,26-2a,2c-2e,2g,2k-2l,2r-2x,31,3j-3l;70128:2v-2x,31,34,39-3j,3l,3n
+i- 510		70129:n-o
+i10 sve	rd	70001:1b
+iberia	st	70056:1
+iberville	st,ln	70112:8-l;70119:h,m-1e;70130:1-7;70358:1
+ibis	st	70124:0
+ida	st	70119:8
+idaho	ave,st	70062:j-s;70065:u-w,14-15,17;70114:u-13
+ideal	pl	70117:r
+idlewood	ct,pl	70123:2s-2t;70128:1g-1h,33-34
+illinois	ave	70062:j-q;70065:t-w,15-17
+imogene	st	70094:0
+imperial	dr	70122:0-1;70123:0-1,22
+imperial woods	dr	70123:0-1
+inca	dr,ct	70058:a-b
+incarnate word	dr	70065:0-4
+independence	st	70006:r-y;70117:6-p
+indiana	ave,st	70062:j-n,p-r;70065:t-y,15-17;70114:u-v,x-13
+indigo	ct	70058:14
+industrial	blvd,ct,pkwy	70058:i-j;70117:l,v;70121:1-4;70129:12-14,16
+industry	st,rd	70058:z-10;70062:8-b;70094:a-h;70119:f-j;70122:m-n,p-q,s;70126:u-x
+inez	dr	70123:2h-2i
+ingrid	ln	70003:n-t
+inlet	ln	70128:24
+interchange	roadway	70119:v
+international	ct	70123:2e
+intracoastal	dr	70129:43-47,4b
+intrepid	st	70129:3v-3z
+inwood	ave,dr	70058:s,11-12;70131:z-15
+iola	st	70001:16-17
+iona	st	70005:1-6
+iota	st	70001:14,1d
+iowa	ave,st	70062:j-q;70065:t-x,15-17;70114:u-w
+irby	st	70127:2n-2s
+irene	dr	70001:e-f
+iris	ave,st,ln	70094:0-1;70121:1-6;70122:12-17;70358:1
+irish bend	rd	70065:w-x
+irma	st	70072:h
+ironwood	dr	70072:1j
+iroquois	st	70126:12-18
+irving	st	70003:1h-1p;70006:1g;70121:1
+irwin kuntz	dr	70058:12
+isabel	st	70121:13-15
+isabelle	dr	70072:r-s
+isadore	st	70114:1t;70131:1s-1t
+isbell	st	70053:5-b
+isidore	st	70067:b,1e
+island	rd	70358:1,b
+island beach	ln	70358:1
+island club	dr	70131:0
+isle dunde	rd	70072:2f,2k-2l
+ithaca	st	70002:14-15,17;70003:1i-1z;70006:17-1g
+ivory	st	70131:1s-1t
+ivy	st,ln	70003:1z-24;70123:2o;70128:b,33-34
+j	st	70001:14-15;70072:4-5;70094:7
+j ruttley	st	70036:1d
+jack wyman	rd	70131:v-w
+jackie	ln,ct	70067:18,1d;70072:q
+jackson	ave,st,ln	70062:3-7;70067:1f;70094:1-3;70113:2,h-s;70116:i-l;70117:m-q;70125:t-y;70130:1-g;70358:1
+jackson barracks		70117:0-3
+jacobs	st,dr	70129:0,19;70130:0
+jacqueline	st,dr	70001:18;70058:0;70094:1
+jacquelyn	ct	70124:1j-1k
+jade	ave,st	70003:2-8;70124:21-22
+jahncke	rd	70128:23-29
+james	dr,st,ct	70003:y-1d;70053:2;70062:3;70072:j-m,1v-1y;70094:2;70121:k-m,16
+jamie	blvd	70094:0-7
+jamie lynn	dr	70072:12
+jamison	st	70126:1n
+jane	aly,ct	70119:2-3;70123:2s-2t
+jane yulman	way	70118:2
+janet	dr	70094:1
+janice	ave	70003:18-1a;70065:1a-1k
+janus	st	70058:z-10
+japonica	st	70117:b-f,j
+jared	ln	70072:p-s
+jarrot	dr	70072:p
+jarvis	st	70123:1l
+jasmine	st,ln	70094:0-1;70122:n-r
+jason	ln	70056:v-x
+jasper	st	70002:14-15;70006:18-1g;70062:p-s;70065:u-v
+jay	st,pl	70003:26-27;70094:0;70122:d,g-h,m-o;70124:0
+jean	st,pl	70002:11;70003:1n-1p;70094:2
+jean lafette	ln	70358:1
+jean laffite	blvd	70067:1j-1k
+jean lafitte	blvd,st	70067:1-6,8-t,x-1l,1n
+jeanette	dr	70003:1e-1h
+jeanne	st,ct,dr	70072:o-s;70094:1;70128:3l
+jeannee	ct	70128:3l
+jeannette	st,dr	70003:z,18-1h;70118:f,1y-2h;70121:2
+jeannie marie	pl	70122:17-19
+jeansonne	ct	70056:0
+jeffer	dr	70094:0-5
+jefferson	hwy,ave,st	70001:4-8;70005:0-4;70053:8-f;70058:m-r;70062:38;70115:5-t;70121:1-1f;70123:1d,1f-38;70125:u-y;70358:0-1,11-12
+jefferson davis	pkwy	70119:1-8;70125:8-i
+jefferson heights	ave	70121:7-9
+jefferson hts	ave	70121:1-8
+jefferson park	ave	70121:5-7,10
+jefferson pk		70121:7
+jeffery	st	70072:1i-1j
+jena	st	70115:5-q,s-t;70125:s-18
+jenic	ln	70036:1c-1d
+jennie	st	70058:o-r
+jennifer	ct,st	70072:w,1i;70131:13
+jensen	st	70123:1j-1k
+jerome	st	70072:g
+jesann		70072:o-q
+jessica	st	70003:t-v
+jessie	st	70072:3
+jessup	dr	70072:22
+jewel	st	70124:2-8
+jimmie dean	dr	70072:r-s
+jo ann	pl	70114:g-j
+joan	ave	70001:a
+joan marie	dr	70036:1c-1d
+jodie	st	70002:u-v
+joe yenni	blvd	70065:1-3,6-8,b-e,g-k
+joel	ave	70123:2q-2t
+john	st	70036:4,1d
+john churchill chase	st	70130:3-6,9-a
+john hopkins	dr	70065:0-5
+john l	ct	70053:0
+john paul	ct	70123:2s
+johns hopkins	dr	70065:0-3
+johnson	st	70001:t-u,w,y-13;70112:1-7;70116:7-l;70117:m-s,u-16,1c-1s;70118:1q-1r;70125:b-e,l-s,11-1a,1d-1m
+joliet	st	70001:11;70118:9-13
+jonlee	dr	70128:23-24
+jonquil	st	70122:o-r
+joplin	st	70123:2x-2z
+jordan	st,dr	70072:f,1j
+joseph	st,pl,ct	70058:m-p;70067:n;70094:3;70115:2-t,1j;70123:1y;70125:u-y
+josephine	st	70113:h-o,q-t;70125:u-v;70130:4-g
+jourdan	ave,rd	70117:6-q;70126:y-25,28
+joy	ave	70123:1
+joy ann	dr	70072:o-q
+joya loma	st	70058:0
+joyce	st,ave	70072:9-d;70121:0
+joycelyn	dr	70131:16-18
+judah	dr	70072:f-g,1q
+judiciary	dr	70094:3
+judith	st	70003:m-t;70094:0
+judy	dr	70123:a,2s
+jules	ave	70121:1-2
+julia	st,dr	70072:22;70094:1;70113:8-a,c,f,h,j;70119:n-p;70130:1-7,a,1c
+julie	st	70072:f-j
+julius	ave	70121:5-6
+jumonville	st	70122:10-11,13-16
+june	dr	70094:1
+jung	blvd	70072:4-d,22
+juniper	dr	70056:t
+jupiter	st	70058:l,q-r
+jurgen	st	70002:13-14
+jurgens	st	70002:x-z,13-14
+justice	ct	70072:4-7
+justin	rd,ln,pl	70001:a,f-h;70058:n;70123:2o
+jutland	dr	70058:i-j;70072:g-h
+k	st	70001:14-15;70072:4-5,9;70094:7
+k b	rd	70001:0
+kabel	dr	70131:b-i,s-t,w-z
+kane	st	70006:1g
+kansas	ave,st	70062:j-r;70065:0,t-w,15-16;70114:u-10
+karen	ave,st,ln	70003:28-29;70072:1e-1h;70121:0,16-1b;70126:23-24
+karla	st	70094:26
+kass	st	70056:1
+kathi	ln	70094:0,4
+kathleen	ave,st,dr	70003:b-d,1k;70072:m;70131:13
+kathlene	ave	70003:b-d
+kathy	st,ct,dr	70056:8;70131:1s
+katlan	st	70001:g-i,jg
+kawanee	ave,st	70002:13-15;70003:1h-1z;70006:17-1h
+kaye	st	70121:9
+kayla	ct	70072:1z
+kaylee	ln	70036:1d
+keats	st	70126:25-26
+keith way	dr	70058:s-v
+keller	ave	70094:4-9
+kelly	ln	70094:2t
+ken	ct	70131:1c
+kenal	rd	70067:1d-1f
+kendall	dr,ln	70123:2b-2c;70126:1a-1f
+kenilworth	st	70124:1-1m
+kenison	st	70124:1y
+kenmore	dr	70123:5,24-25
+kennedy	dr,st	70006:1d;70053:1
+kenner	ave	70062:3-p;70094:1-a,k
+kenneth	st	70002:u-v,z;70072:f
+kennon	ave	70122:17-18
+kenny	dr	70094:a-d
+kensington	blvd	70127:1l-1o
+kent	ave,dr	70001:1-p;70006:s-1d;70131:s-v,z-11
+kenta	dr	70072:l,v
+kentucky	ave,st	70062:j-q;70065:t-x;70117:8-i,l
+kentwood		70003:4
+kenwood	dr,ave	70003:4,2i;70056:4,t
+kenyon	rd	70127:22
+keplar	ct	70065:0
+kepler	st	70053:5-e
+kerlerec	st	70116:1,6-7,9-k;70119:m,o
+kerner	rd	70067:1e,1h
+kestrel	ln	70072:0
+kevin	dr	70003:1m
+khan	dr	70005:j
+kielman	st	70123:1u
+kilgore	pl	70065:0-3
+killdeer	st	70122:d-h,m-o;70124:0
+killington	dr	70058:j-m
+kim	dr,st,ct	70001:10-11;70129:1e-1g
+kimi o gray	ave	70126:10
+kinder	ln	70123:0
+king	dr,st	70001:18-19;70072:b-c;70122:g-h
+king henry	ct	70072:a-e
+king richard	dr	70128:34-35
+kingman	st	70006:r-y
+kings	rd	70058:f
+kings canyon	dr	70131:0
+kingsmill	ln	70131:0
+kingsport	blvd	70128:23-24
+kingston	st,ct	70062:m-o,q-u;70065:u;70131:1,1o-1r
+kingsway	dr	70056:8-a
+kingswood	dr	70094:b-c;70128:3w-3x
+kinneil	rd	70127:2z-32
+kinsley	st	70006:1d
+kirk	dr,ln	70072:s;70358:1o
+kirkwood	dr	70072:p-q
+kismet	st	70072:p-r
+klein	st	70094:1-4
+knight	dr,st	70053:0;70127:18-1d
+knightsbridge	pl,ct	70058:x-y
+knightway	dr	70056:o;70128:3x
+knox	rd	70121:0,6
+kori	ln	70094:0
+kraft	pl	70114:m-n
+krantz	ln	70358:1
+kratz	ln	70358:1
+krisma	st	70001:l,v
+kristen	ct	70128:0
+krueger	ln	70094:9
+krupp	dr	70072:c-d
+kuebel	st,dr	70123:e-f;70126:1o-1s
+kuepferle	ct	70123:2n
+l	st	70001:14-15;70072:3-4
+l and a	rd	70001:1-3,7-c,e-r
+l b landry	ave	70114:a-f,h-m
+la quinta via		70058:k-l
+la salle	st	70113:e
+labarre	rd,dr,pl	70001:1-6,9-b,q;70002:t-16;70121:0-8
+lac bienville	dr	70058:15-16
+lac couture	dr	70058:15-16
+lac du bay	dr	70058:15-16
+lac la belle	dr	70058:j-l,15-16
+lac st pierre	dr	70058:15-16
+lacey	ln	70056:8
+lacombe	st,ave	70072:1m;70127:23-28
+lacour monique	st	70131:1f-1k
+lady gray	st	70127:23-28
+lafaye	st,ave	70122:18-1t
+lafayette	st	70053:1-u;70058:m-o;70112:l;70113:8-b,j-k;70130:2-5,7
+lafitte	st	70094:1-4;70112:e-l;70119:i-j,m-x
+lafitte larose	hwy	70072:2-4,12,16,18,1d-1e,1m,1o-1q
+lafon	dr	70126:19-1d
+lafourche	st,ct	70065:0,w;70127:23-28;70358:3
+lafreniere	st	70001:1g;70003:1h-20;70122:e-h,j-n;70126:v-w
+lagrande bayou	ln	70065:2
+laharpe	st	70116:d-k;70119:l-r
+laine	ave	70126:17-1d
+lair	ave	70003:b-f
+laitram	st,ln	70123:1-2
+lake	ave,dr,st	70002:10-11;70005:0-h;70094:1-2
+lake arrowhead	dr	70058:y-14
+lake aspen	dr	70056:10-12
+lake barrington	dr	70128:1x-22
+lake bernard	ct	70058:0
+lake bonaparte	dr	70058:12
+lake borgne	dr,ave	70006:18-1b;70058:y
+lake breeze	ct,dr	70065:0,15;70129:0
+lake carmel	dr	70128:3f-3m
+lake catherine	dr	70058:z-12
+lake charles	dr	70056:11-12
+lake como	ave	70006:19-1d
+lake des allemands	dr	70058:y-13
+lake elizabeth	ct	70058:0
+lake erie	dr	70058:g
+lake forest	blvd	70126:25-2d;70127:25,2c-2l,2o-2t,2x,31-32;70128:33-35
+lake frances	dr	70056:a-d
+lake huron	dr	70058:12
+lake kenilworth	dr	70126:1w-1y,27
+lake kristin	dr	70056:c,z-11
+lake louise	ave	70006:18-1d;70056:b-d
+lake lynn	dr	70056:y-12;70058:0-1
+lake marina	ave	70124:1-3,5
+lake maurepas	dr	70058:g-h
+lake michel	ct	70056:f,10-11
+lake michigan	dr	70058:g-i
+lake oaks	pkwy	70122:m-o
+lake ontario	dr	70058:10-12
+lake orion	dr	70058:g
+lake palourde	dr	70058:z
+lake placid	dr	70058:g
+lake powell	ct	70058:0
+lake providence	dr	70058:10-13
+lake salvador	dr	70058:g-k
+lake superior	dr	70058:g-i,y
+lake tahoe	dr	70058:10
+lake terrace	dr	70122:g-h
+lake timberlane	dr	70056:z-11
+lake trail	dr	70003:v-y;70065:z-18
+lake verret	dr	70058:y
+lake villa	dr	70002:r-1c
+lake vista	dr	70006:18-1d
+lake willow	dr	70126:1u-20
+lake winnipeg	dr	70058:z-12
+lakeland	ct	70128:3b
+lakeport	dr	70002:v,12-15
+lakeshore	dr,pkwy,ave	70002:12;70005:d-f;70122:f-h,k,m,5k;70124:3-6,8,20-24,27-28;70126:1j,1o;70148:k
+lakeview	ct	70126:1f-1g
+lakeway	ct,dr	70002:12;70131:0
+lakewood	dr,pl,st	70002:18-1c;70127:2t-2u;70131:0
+lakewood estates	dr	70131:0-1
+lamanche	st	70117:4-q
+lamar	ave	70056:8-9
+lamarque	st	70114:2-i,k-l,s-t,v-x
+lamb	rd	70126:1t-1z,27
+lambert	st	70123:f,1j
+lancashire	dr	70123:20-21
+lancaster	st,dr	70072:f-g;70131:t-10
+lance	st	70121:b
+lancelot	dr	70127:18-1d
+lancer	ln	70065:6
+lander	st	70094:6-9
+landry	ave,st,ln	70056:1;70123:28-29;70358:1-2
+lane	st	70094:1;70124:1-9
+lang	st	70131:6-7,z-11
+lanyon	ln	70094:2t
+lapalco	blvd	70056:1-6;70058:e-i,k-q,y-17,1b;70072:4,17-1j,1n,1q-22;70094:c-d,14-16,2f,2u,32
+lapeyronnie	st	70053:0
+lapeyrouse	st	70116:f-k;70119:l-r
+laplace	st	70006:18-1b
+larande bayou	ln	70065:2
+larchmont	pl	70131:1
+lark	st,cir	70003:1o-1r;70122:d,h,m-o;70124:0-1
+larkspur	ln	70094:0
+laroussini	st	70094:1-6
+lasalle	st,pl,ave	70056:l;70112:1-4;70113:b,f-r;70115:s-1j;70118:0-3,1q-1r
+lassalle	dr	70123:2-5
+latigue	rd	70094:0-4
+laudun	st	70006:15,18-1b
+laura	st,ln	70121:g-h;70358:1
+lauradale	dr	70114:b-o
+laurel	st	70003:1-7,d-e;70056:k-l;70115:s-1n;70118:1o-1r;70130:i-r
+laurel oak	ln	70094:2n
+laurent		70002:1b-1c
+lauricella	ave	70121:5-6
+laurie	ln	70072:r-t
+lausat	st	70001:0,h,s-11
+laussat	pl	70117:s-v
+lauve	ln	70094:1-2
+laux manor	dr	70003:0
+laval	st	70129:3m-3n
+lavender	st	70122:o-r
+lavergne	st	70114:1-2
+laverne	st	70126:1p-1q,1t-1z,21-28
+lavoisier	st	70053:1-6
+law	st	70117:o-10,15,1b-1c,1e-1s;70119:h-l
+lawerence	st	70114:p-x
+lawrence	st,rd	70056:7-8;70114:3-9,d-f,h-o,r;70126:1x-1y
+layburn	ct	70056:1
+layman	st	70094:2-3
+lb landry	blvd,ave	70114:b-f,k-l
+leaf	pl,ln	70056:k-l;70072:q-s
+leake	ave	70118:1w-2g
+leboeuf	st,ct	70053:0-h,j-k;70114:2-g,i
+lebouef		70114:k-l
+lecompte	dr	70094:a-d
+leda	st	70119:e-f
+lee	st,pl,ct	70072:9-d,1f;70123:1;70358:1,b
+leeds	st	70126:27-2b
+lees	ln	70114:6-7
+leeward	ct	70131:0
+lefkoe	st	70006:18-1b
+legion	dr	70056:8-l
+legrande bayou	ln	70065:2
+lehigh	st	70127:23-28
+leigh	ln	70058:n
+leighton	st	70053:1
+leila	pl	70121:12
+lelong	dr	70124:0
+lem	ln	70358:1
+lemans	st,dr	70065:0;70072:14-17;70129:1e-1g,3l-3t,47
+lemon	st	70001:l-p;70005:1-2;70006:s-17
+lemoyne	st	70124:8
+lennox	blvd,ct	70131:1,12-1d
+lenora	st	70001:16-17
+leo	st	70072:19
+leo kernerlafitte	pkwy	70067:21;70072:4,12,16,18,1d-1e,1m,1o-1q
+leon c simon	dr	70122:g-p;70126:t,1j,1o
+leonard	ave	70003:25-27
+leonidas	st	70118:a-12,15-19
+leontine	st	70115:5-f
+lepage	st	70119:q-t
+lepine	st	70036:1,u,1d
+leroy johnson	dr	70122:1a-1d;70126:1d-1e
+lesan	dr	70062:8-d
+leslie	st,ln	70003:1q-1s;70056:l;70124:3-4
+leson	ct	70058:6
+lesseps	st	70117:6-m
+lester	ave,st,rd	70003:1-8,a,c-f;70058:o-q;70067:4-6
+levee view	dr	70123:1
+lewis	rd	70126:1k-1m
+lexington	st,ave	70002:r-t;70056:8-a,l;70062:n-t;70065:u-v
+liberal	st	70001:16-17
+liberty	st,ter,ct	70112:1-2;70113:7,b-r;70115:s-1j;70123:2m;70126:1-2
+liberty oak	dr	70072:1c-1d
+libra	ln	70065:8-9
+life center	dr	70114:0,o,r
+ligustrum	dr,st	70001:18-19;70126:21-26
+lil august	ln	70072:e
+lilac	st,ln	70001:11;70005:1-5
+lilevy	st	70053:6-9
+lillian	st	70001:a
+lillie	st	70072:u
+lime	st	70001:l-n;70006:s-17
+lincoln	ave,ct	70072:b-e,g-h;70119:p;70123:8,28-29
+lincolnshire	dr	70072:k-l
+linda	ct,st,ln	70053:1-2;70072:1s-1t;70094:2x
+linden	st,loop	70003:4-8;70094:2n;70128:3n,3u-3w
+linwood	ave	70003:a-f
+lions	st	70121:2-4
+lipsey	st	70126:14
+liro	ln	70058:11-12
+lisa	ave,st,dr	70003:w-y;70065:0-1;70067:a,1l;70072:g
+lisa ann	dr	70036:1c-1d
+lisbon	st	70122:g
+liska	st	70094:4
+litchwood	ln	70058:m-n
+little bayou	ln	70065:2
+little farms	ave	70003:7-8;70123:1-7
+little flower	ln	70072:m-n
+little john	dr	70128:1d
+little woods	dr	70128:28,44
+livaudais	st	70115:s
+live oak	st,pl,dr	70005:1-i;70118:t-11;70122:y;70358:1
+live oak manor	dr	70094:1
+livingston	pl,st	70005:0-3;70118:w-11
+lizabeth	dr	70072:17
+lizardi	st	70117:5-n,q
+lloyd price	ave	70062:e-l
+lloyd stearman	dr	70126:2a-2b
+ln		70094:1
+lo adam	st	70036:1d
+lochlomand	dr	70058:b-d
+locust	ct	70005:0-1
+loire	dr	70065:15-17
+lola	ln	70003:1r-1s
+lolan	ct	70072:12-13
+loma linda	ave	70358:1
+lombard	st	70122:i-r;70126:22-23
+lomond	rd	70126:29-2b;70127:2c,2f
+london	ave,dr	70005:1-3;70122:v,y,1q
+london cross	rd	70058:f
+lonely oak	dr	70126:17-1d
+long branch	dr	70072:p-r
+long bridge	dr	70072:g-h
+long leaf	ln	70058:11
+longbridge	dr	70072:g-h
+longfellow	dr,st	70003:1i;70006:1g-1i;70127:18-1d
+longview	dr	70128:36
+longwood	dr,ct	70003:p-s;70072:0
+lopez	st	70119:1-j,v;70125:a-m
+loraine	st	70003:1j,1n-1q
+lorene	dr	70058:f
+loring	dr	70072:1h-1i
+lorino	st	70006:18-1b
+lorraine	ct	70072:t
+lotus	st	70122:10-17;70124:0
+louis	ave	70121:0
+louis i	ave	70072:1l-1n
+louis phillippe		70072:1s-1v,1z-22
+louis prima	dr,ct	70128:1l-1m
+louis xiv	st	70124:1l-1z
+louisa	st	70117:5-q;70126:r-1f
+louise	st,ct	70056:2;70058:r-s,y
+louisiana	ave,st	70094:0-5,8;70115:5-t;70358:2,5
+louisiana avenue	pkwy	70125:u-13
+louisiana hwy 406		70131:1,x,2r-32,3n
+louisiana hwy 407		70131:32-3r,3w
+louisiana state	dr	70065:2-5,y-15
+louisville	st	70124:1m-1z
+loumor	ave	70001:h-r;70005:i
+louque	pl	70124:7-8
+lourdes	st	70129:3p-3t
+loveland	st	70002:14-15;70003:1q-1s;70006:16-1g
+lowerline	st	70118:2-n;70125:o-r,u-11
+loyola	ave,dr	70062:s-t;70065:2-5,u-16;70112:2-7,a;70113:5-a,n-r;70115:s-1o;70118:1o-1r
+lucaya	dr	70065:0
+lucerne	st	70006:16-17;70128:23-28
+lucille	st,ave,dr	70003:c-e;70072:1f-1g;70094:0
+lucrino	dr	70129:5o
+lucy	ct	70123:2t
+ludwig	ln	70358:1-2
+lufkin	st	70001:13-14
+luna	st	70114:w
+lurline	dr,st	70121:6-e;70127:18-1d
+luther	dr	70072:b,k,1s
+lydia	ct	70072:7
+lynhuber	dr,st	70126:19-1c
+lynnbrook	dr	70058:o
+lynnette	dr	70003:1-g
+lynnmeade	rd	70056:4-5
+lyons	st,ct	70072:1e;70115:4-d;70123:2x-2z
+m		70072:1e
+mac arthur	ave,blvd	70058:9-g;70131:1e
+macarthur	blvd,ave	70058:4-9;70114:10-14;70131:15-1m
+mackenzie	st	70128:23-28
+macomb	ct	70065:0
+macon	st,dr	70003:25-29;70065:16-17
+macque	dr	70123:1-2
+madeira	dr	70094:1
+madeline	ln	70067:1d
+madelon	st	70121:0
+madelyn	ln	70123:2-3
+madera	ct	70065:0
+madewood	dr	70003:1v-1w;70072:0
+madison	st,ave	70001:9-k;70053:2-f;70116:5
+madrid	st,ave,ct	70065:0-1;70122:d-e,m-r;70126:1d-1e,1o
+mae	dr	70056:2
+maestri	st	70130:6
+magazine	st	70115:s-1n;70118:1o-1t,1x-1z;70130:1-r
+magellan	st	70053:6-7;70114:5-7,j,t-x,10-14;70131:j
+maggiore	dr	70065:y
+magic	st	70119:i,m-o
+magnolia	st,dr,blvd	70003:1y;70005:0-3;70067:i-j,6e;70072:5,f,1e-1f;70094:a-b,e-f;70112:5;70113:b-r;70115:s-1m;70118:1p-1r;70123:1,1v;70127:1v;70358:1
+magnolia lawn	st	70072:r
+magnolia ridge	st	70072:l-x
+magnolia trace	dr	70058:0;70059:0
+maharry	dr	70072:k
+maid marion	dr	70128:1b-1d
+main	rd	70067:5,1d,1f
+maine	ave,st	70003:n-p;70062:9-g,k-m;70065:t-y;70114:u-x;70121:1-4
+maise	st	70067:5,1f
+majestic	pl	70072:g;70114:6-7
+majestic oaks	dr	70126:17-1c
+major	dr	70128:1b-1d
+malinda	ct	70062:3-7
+mallard	dr,st	70001:12-14;70056:w-x
+malvern	st,ln	70123:2;70126:21-24
+manasses	aly	70119:4
+manchester	st	70126:1t-1y
+mandarin	st	70005:2-4
+mandeville	st	70117:4-p;70122:r-z,17-1s
+mandolin	st	70122:c-f,i-m
+mandy	dr	70094:1
+manguno	dr	70123:1-2
+manhattan	blvd,st	70006:16-17;70058:4-13,15
+manley	ave	70001:6-7,r
+manor	ln	70094:0
+manor heights	dr	70072:h-k
+mansfield	ave,dr	70072:e-j;70131:s-12
+manson	ave,dr	70001:1-q;70072:9-c
+maple	st,ave,ln	70053:0;70058:4-7;70094:1,b-f;70118:1z-2b;70127:1w
+maple leaf	dr	70131:15-1b
+maple ridge	dr	70001:1-3;70129:1j-1k
+maple wood	dr	70129:v,3m-3o
+maplewood	dr	70058:9-g
+marais	st	70112:1-5,7;70116:a-l;70117:m-19,1b-1s
+marcel	st	70036:1a,1d;70056:6-7
+marchand	dr	70129:26
+marchese	st	70053:9-a
+marcia	ave	70124:1g-1k,1m
+marcie	st	70003:1l-1s
+marconi	dr	70124:1w-1z,22,26
+marcus christian	cir	70126:0
+mardi gras	blvd	70114:g-o
+marengo	st	70115:4-r
+margaret	pl	70130:b
+margaret ann	dr	70114:n-o
+margie	dr,st	70003:p-t;70094:3
+margot	ln	70358:1
+marguerite	rd	70003:1-8
+maria	st	70062:3-6,8-9,i
+marian	ave,st	70001:a;70058:n
+marie	dr,st,ct	70053:0-1;70067:x-y;70072:1b-1e;70094:0-1;70119:x
+marietta	st	70062:n-o,q-s;70065:u-v
+marigny	st	70117:4-n;70122:r-v,x-11,15-17,1a-1j,1l-1r,1t-1u
+marigold	ln,st	70094:0;70123:2o
+marilyn	ave	70121:0
+marine	st	70072:c,f-g
+mariners	cv	70124:0
+marion	st,ct	70002:11-12;70058:4-6;70123:2
+marisha	ct	70072:r
+maritime	st	70128:3n
+marjorie	ln	70122:1b
+mark	ln	70123:2m
+mark twain	dr	70123:1;70126:19-1b
+market	st	70003:a,f,1w-1x,23-25;70123:2n;70130:4-9
+markham	ave	70121:18
+marks	st	70118:2e-2i
+marlana		70358:1
+marlborough gate	pl	70115:0
+marlene	dr	70056:7-9
+marlin	ct,ln	70056:5-6;70358:1
+marmandie	ave	70123:1-3
+marque	dr,st	70117:1s;70127:19-1d
+marques	rd	70129:i
+marquette	pl,st,dr	70065:x;70118:1p-1r;70123:3,1w-1x
+marquis	st	70128:23-28
+marr	ave	70114:f-g,k,o-r
+marrero	rd,st	70072:2-5,1n;70094:1-3
+mars	pl,st	70058:l;70125:0
+marseille	st	70129:1c-1d
+marseilles	pl	70002:19-1c
+marsha	dr	70123:2o
+marshall	dr	70072:a-f;70123:28
+marshall foch	st	70124:1j-1z
+martha	ln	70123:2q-2r
+martin	dr,st	70072:b-c,y;70126:0,1x-25;70129:0,19
+martin behrman	ave,walk	70005:6-a
+martin luther king jr	blvd	70113:h-t;70125:u-16,19;70130:g
+martinique	ave,aly	70065:z-14;70117:a
+marvin	ct	70058:a,i
+mary	st,dr,ln	70072:v,1f,1v-1w;70123:6-8,23;70358:1
+mary ann	pl	70053:0
+mary jane	ln	70128:1
+mary ridge	ct,ln	70123:0
+maryland	ave,dr	70003:1-8,n-o;70062:9-l;70065:t-y;70124:0-1
+marywood	ct,dr	70058:12;70128:0
+masefield	st	70126:25-26
+mason	ave	70053:0-1
+mason smith	ave	70003:b-j
+massachusetts	ave	70003:m-r;70062:8-l;70065:v-y
+matador	st,dr	70056:7-8;70058:l
+mather	dr	70072:k,1v
+matherne	st,dr	70036:1d;70067:1c-1f
+mathis	ave	70058:i-k,n-o
+matthew	st	70067:4-5
+matthews	st	70067:5
+maucele	rd	70129:19
+maucle		70129:19
+mauldin	st	70126:12
+maumus	ave	70131:1-2,1s-1y
+maura	pl	70131:f-g
+maurepas	st,ln	70065:0;70119:s-w
+maurice duncan	dr	70126:u-v
+max	dr	70058:q-t,11
+maxie	st	70036:s,1d
+maxine	dr	70128:36
+maxwell	ln	70072:1
+mayan	ln	70005:h
+mayeaux	st	70006:1d
+mayfair	ln,pl	70065:6-9;70126:24
+mayfield	ave	70065:f-u
+mayflower	dr	70001:5-6
+mayhaw	dr	70058:14
+mayn	dr,st	70129:0-1,19
+mayne	st	70129:16,19
+mayo	blvd,ave	70123:2-3;70126:1w-28
+mazant	st	70117:6-q
+mc donough	st	70053:5-9
+mc kenna	st	70125:1i-1m
+mc shane	pl	70116:h-i
+mcalister	dr,pl	70118:0-1
+mcarthur	dr	70123:29
+mccoy	st	70127:15-16
+mcdermott	rd	70001:a
+mcfarland	st	70126:13-14
+mckain	st	70126:10
+mckendall	pl	70128:1f
+mckenna	st	70125:1q-1r
+mckinley	st	70065:0-1
+mcmurphy	st	70072:1e-1f
+mcmurtry	st	70072:1e-1f
+mcraven	ct	70128:3l
+meadow	st,ln	70003:1-5,c-e;70058:l
+meadow bank	dr	70128:1d
+meadow brook	ln	70358:1-2
+meadow lark	way	70072:p-q,1d
+meadow park	ln	70131:y-11
+meadowbrook	ln,st	70056:1;70358:1-2
+meadowcrest	st	70056:1-2
+meadowdale	st	70002:13-15;70003:1h-1p;70006:18-1h
+means	ave	70127:21-28
+mediamolle	dr	70114:j-l;70131:j
+medical	ave,ln	70358:0-2
+medical center	blvd	70072:9-b
+medlock	st	70131:1s
+medoc	dr	70065:15
+megehee	ct	70094:0,4-5
+mehurin	st	70121:1c-1d
+melanie	ave	70003:4-7,1u
+melba	pl	70072:j-k
+melbrook	st	70056:3-4
+melissa	dr	70058:11-12
+melodia	ct	70125:0
+melody	dr	70001:0-1,3-5;70002:6-f
+melon	ln,pl	70006:1g;70358:0-1,3
+melpomene	st	70130:9-b,e-f
+melrah	dr	70001:i-k
+melrose	ln,dr,st	70072:0;70117:1m-1n;70123:2e-2k
+melroy	ct	70003:1n
+melvil dewey	dr	70002:u-w
+melville dewey	dr	70002:z,11-12
+melvin	pl,st	70121:18;70128:1h-1i,36
+memorial park	dr	70114:n-u,w-y
+memory	ln	70358:1
+memphis	st	70124:1h,1k-1z
+mendez	st	70122:d,h,m-r;70126:16-1e,1m-1n
+mercedes	blvd,pl	70056:7;70114:i-u
+mercer	ln	70058:12
+mercier	st	70128:21-28
+mercurey	dr	70065:0
+mercury	ave	70003:a-c
+meridian	st	70056:m
+merle	st	70003:1t-1x
+merlin	ln	70072:0
+merrill	st	70114:9-c
+mesa	st,dr	70065:0;70072:p-q
+mesa via		70058:l
+metairie	ave,rd,ct	70001:0-1g;70002:p-16;70003:1h-2i;70005:0-m;70062:l,o-p;70124:7-8
+metairie heights	ave	70001:1-o;70002:p-16
+metairie lawn	dr	70001:1-7;70002:p-r
+metropolitan	st,dr	70126:r-15,19-1f,ei
+meursault	dr	70065:6
+meuse	st	70001:1c-1d
+mexico	st	70122:l-r;70126:u,1d-1e
+meyers	blvd	70072:4-6
+meyn	st	70127:23-26
+miami	pl	70065:0-1
+michael	st,ct,pl	70072:4-c;70114:a-e;70123:1y
+michelle	st	70056:7;70131:z-11
+michigan	ave,st	70003:n-p,v-w;70062:9-m;70128:23-28
+michoud	blvd	70129:16-1h
+midden	dr	70072:q-r
+middle pk	pl	70124:1
+middleboro	rd	70127:2g-2j
+middlebury	st	70072:k,1e
+midlothan	st	70126:5
+midpoint	dr	70128:34-35
+midway	dr	70123:1-3
+mignon		70131:z-11
+milan	st	70003:2b-2h;70062:2i;70115:4-t;70125:u-12
+mildred	ave	70005:j-k
+miles	dr	70122:1b-1d
+mill	st	70126:25-26
+mill grove	ln	70072:p-q,1c
+milladorn	ave	70072:1m
+millaudon	st	70118:1-5,22
+millender	dr	70072:1s-1t
+miller	ln	70002:0
+millie	dr,st	70003:p-r;70094:1
+millsaps	pl	70065:0-1
+millwood	ct	70072:0
+milne	blvd	70124:1i-1k,1m-1z
+milton	st	70053:7-c;70122:b-g,l-m
+mimitz	ct	70123:0
+mimosa	st,dr,ct	70056:1,x;70072:c-f;70094:4;70131:z-13
+minden	ave	70062:2,8-d
+mink	st	70056:m
+minnesota	ave	70003:n-p,v-w;70062:9-m
+minnich	ln	70358:1-3
+minor	st	70062:2-d,i
+mirabeau	ave	70122:b-r;70126:13-1f
+miradon	ave	70123:4-7
+miro	st	70116:h;70117:l-r,u-19,1c,1e-1s;70119:1-l;70125:d-e,n-s,z-1m,1q-1r
+missile	st	70058:l
+mission	ct	70094:2
+mississippi	ave,st	70003:n-r;70062:b-l;70094:5
+missouri	ave	70003:n-q;70062:g-i
+missy	st	70062:0
+mistletoe	st	70003:1y-25;70118:d,o-13
+misty meadows	dr	70072:p-q
+mitchell	ave,st	70003:1o-1u;70094:3
+mithra	st	70122:d-f,m-o,q-r;70126:13-1e
+mobile	st	70125:1z-23
+modern farms	rd	70094:1-5,9-d
+moisant	st	70062:9-i
+mole cottage	st	70121:y
+momus	ct	70125:y
+monett	st	70003:1x-28
+monica	ln	70072:t
+mono	ct	70094:a
+monplaiser	pl	70114:0
+monroe	st,ct	70053:2-j;70118:b-j,o-12,14-16,2f;70123:1z-20;70126:1n
+mont martre		70056:n-o
+montana	ave	70003:q-t;70062:e-h
+montbatten	dr	70072:h-i
+monte carlo	dr	70065:0
+montego	dr	70065:0
+montegut	st,dr	70117:5-e,g-q;70126:w-x,19-1f,1i-1j
+monterey	ct,st	70056:9-t;70122:m
+monterrey	dr	70065:0
+montespan		70072:1m
+montford	st	70121:r-u,z-10
+montgomery	ave,st	70003:3-8;70072:1r
+monticello	ave,st	70117:m-p;70118:0,d-j,o-u,y-z;70121:0-f
+montpelier	st	70122:n-o
+montrachet	dr	70065:15-16
+montreal	st	70122:m
+moore	dr	70122:1d
+morales	st	70006:18-1b
+morel	st	70128:23-24
+morey	st	70062:3-4,7
+morgan	st,ct	70094:1;70114:2-4
+morning dew	ln	70072:2
+morning glory	ln	70094:0-1
+morningside	dr	70056:5-8;70094:2u
+morrice duncan	dr	70126:u-x
+morris	pl,st	70003:25;70121:11-18
+morrison	rd,ct	70126:1i-2b;70127:0-1,2c-32;70128:33-3l,3u,3w,40,44
+morriswood	dr	70058:y,11-12
+morton	st	70003:1j-1s
+moselle	dr	70065:0
+moss	ln,st	70058:q;70094:1-2;70119:5-j;70122:1n;70123:1-e
+moss bayou	ln	70065:2
+mound	ave	70124:1-4
+mounes	st	70123:1f-1l
+mouton	st	70002:11-14;70124:1-9
+mt arbois	ct	70072:t
+mt blanc	dr	70072:t-u
+mt jura	ct	70072:1f
+mt kennedy	dr	70072:p,r-v
+mt laurel	dr	70056:r-s,v-y
+mt matterhorn	dr	70072:1f
+mt revarb	dr,ct	70072:1f
+mt rushmore	dr	70072:7-u,1e-1f
+mt shasta	dr,ln	70072:1f-1g
+mt whitney	dr	70072:1e-1f
+muirfield	pl,cir	70128:1p;70131:0
+mulberry	ln,dr	70005:1-2;70358:1-2
+muller	pkwy	70094:a
+mullet	st	70126:25-28
+murano	rd	70129:16-1a
+murat	st	70119:1-8
+murifield	cir	70128:1o-1p
+murl	st	70114:c-o
+murlesan		70123:2a-2b
+murphy	dr	70006:1b-1f
+music	st	70117:9-q;70122:t-v,18-1u
+my viet	dr	70129:3v
+myrtle	st	70003:1-3,d-e;70072:19;70122:p-r;70126:w
+mystery	st	70119:d-f
+mystic	ave	70056:7-9
+n scott	st	70119:1-8
+nadine		70131:10-11
+naomi		70036:1d
+napa	ln	70065:0
+naples	cir	70129:1a
+napoleon	ave	70001:p-1h;70002:r;70003:1h-1j,2d-2f;70062:m;70115:0-t;70125:u-13
+napoli	dr	70002:12-18
+narcissus	st	70005:1-4
+nash	st	70056:n
+nashville	ave	70115:0-t;70125:u-12
+nassau	dr,ave	70005:0;70065:0-1
+natalie	st	70124:1
+natchez	st	70130:3-5
+natchez trace	dr	70058:0-1
+nathan kornman	dr	70058:12-14
+national	ave	70056:6
+nature	dr	70072:v-w
+navarre	ave	70124:7-9
+navigation	ct	70131:0
+navy	st	70001:8
+nebraska	ave	70003:n-r
+neely	st	70121:k-n
+neil	ave	70131:1-3,1e
+nel	ct,pl	70056:2-6
+nelson	st,dr	70118:29-2k;70123:2-3;70125:1z-28
+nemours	st	70129:1f-1g,3q-3t
+neptune	ct,ln	70126:1x-1z;70358:1
+nero	st	70002:k-n;70005:b-c,e-k
+neron	pl	70118:0,m,2a
+nevada	st	70003:25-28;70114:x-12
+new	st	70002:17
+new basin	way	70124:0
+new england	dr,ct	70053:0;70129:1j-1l
+new hampshire	dr	70129:3m-3n
+new iberia	cir	70072:o-p
+new orleans	st,ave	70058:i,k-n;70116:g-j;70119:l-t;70122:u-z,19-1c
+new prieur	st	70116:h
+new york	st,cir,ave	70062:c;70122:d-e,g-i,k-s;70126:u,1e
+newbury	ct	70058:i,w
+newcastle	st	70126:21-26
+newcomb	pl,blvd	70118:0
+newlands	st	70002:14-15;70006:18-1f
+newman	ave	70001:a-b;70121:1-9
+newport	pl,st,cir	70056:6;70065:e-j
+newton	st	70001:14,16-17;70053:1-c,e-s;70114:2-j,v-x;70123:32-36
+neyrey	dr	70001:9-q;70002:r-v,x-1c
+niagara	cir,dr	70056:6;70072:1j
+nicarri	ln	70358:1-2
+nichole		70131:z-11
+nicholson	pl	70072:4
+nicolle	blvd	70094:0-1,2t,2x-2y,35
+nie	pkwy	70131:g-j
+nighthart	st	70127:1a-1d
+nile	st	70056:n
+nimitz	ct	70123:0
+nina	st	70117:1s
+nine mile point	rd	70094:f
+noel	dr	70094:1
+nogalera via		70058:r
+nolan	st	70131:u
+nora	st	70003:1p-1s
+norah	ln	70358:1
+norgate	rd	70127:1e-1k
+norland	ave	70131:1-2,1k-1m
+norman	st	70058:o-q
+norman mayer	ave	70122:12-15
+normandy	dr,ct,ave	70065:0;70072:x;70094:3-7,a,14;70123:1
+north	st	70094:0
+northbrook	dr	70056:l-m
+northgate	dr	70128:1y-22
+northline	st	70005:1-7;70118:29-2n
+northwestern	dr	70065:u-x
+norton	st,ave	70001:16-17;70094:0-1;70123:24-25
+norwood	dr,ct	70072:g-i;70126:1w
+notaway	ln	70128:34-35
+notre dame	st,pl	70056:o-p;70065:1,5;70130:2-4
+nottaway	pl	70123:2m
+nottingham	dr	70072:g-h;70127:19-1e
+nottoway	dr	70072:0
+nouveau	ln	70003:0
+nova	st	70056:n
+numa	st	70114:a-j
+nunez	st	70067:1f;70114:7-i
+nuns	st	70130:4-5
+nursery	ave,pl	70005:1-f
+nyanza	pl	70113:n
+o dwyer	pl	70121:9-b
+o hammond	hwy	70124:1-6
+o k	ave	70123:0-2
+o k line	st	70062:3
+o keefe	ave	70112:2-4;70113:5-8
+o neil	ct	70123:1y-1z
+o reilly	st	70116:i-j
+oak	st,ave,dr	70002:0;70053:0;70058:g-n,q-r;70067:1b-1d;70072:4-7,9-b,1e-1h,1m-1n;70094:1-c;70118:20-2h;70119:o;70123:0-9;70358:1-2
+oak alley	blvd,dr	70072:0,1d;70131:0
+oak bayou	ave	70072:1e-1f
+oak creek	rd	70123:j-k
+oak crest	dr	70072:p
+oak dale	dr	70056:2
+oak forest	blvd	70072:q-r
+oak glen	dr	70056:5
+oak grove	dr	70003:r-s
+oak haven	dr	70072:q
+oak hills	ln	70131:0
+oak leaf	dr	70072:r
+oak ridge	dr,ct	70128:0;70129:1j-1l
+oakland	st,dr,rd	70062:1;70065:0;70118:1s-1t;70123:0-1
+oaklawn	dr	70005:0-1,4-c
+oakley	dr	70072:0
+oakmere	dr	70058:l-q
+oakmont	dr	70128:1-2
+oakridge	ct,ave	70005:1;70128:0,23
+oakridge park		70005:1-2
+oaktree	dr	70124:1
+oakview	dr	70072:l
+oakwood	dr	70056:0,4-9
+obannon	st	70114:5
+oberlin	st	70072:t
+ocean	ave,st	70005:d-f;70053:1-5;70094:2;70128:3n
+oconnor	st	70053:9-k,m-o
+octavia	st	70115:2-t;70125:u-15
+odeon	ave	70114:8-j
+odin	st	70122:m-r;70126:13-15,1b-1c,1m-1n
+oesterly	st	70121:g,m
+oglethorpe	pl	70065:1,5
+ohio	st	70065:u-v
+ok	ave	70123:0-1
+oklahoma	dr	70072:o-q
+olde oaks	dr	70094:a-c
+ole miss	dr	70065:w-16
+oleander	st,ln	70001:3-g,i-k;70067:k-1d,5u;70094:6;70118:29-2k,2m;70125:1y-1z,25-28
+oled	dr	70129:1d
+olga	ave	70003:28,2d-2h;70119:8
+olive	st,ave,ln	70058:4-6;70118:1z,29-2l,2n;70125:1x-28;70358:1
+oliver	st,ln	70131:z-11;70358:1
+oliver white	ave	70126:t-x
+olivia	ln	70056:7
+olivier	st,blvd	70072:q;70114:1-6
+olney	st	70002:10-12
+olsin	st	70122:r-12
+olympia	st,cir	70114:7-9;70119:1-8
+olympic	dr,ct,st	70003:y-14;70065:0;70131:0
+oneida	st	70128:27-28
+oneil	dr	70123:20-21
+onyx	st	70124:20-23
+onzaga	st	70116:i-k;70119:l-s
+opal	st	70124:2-4
+opelousas	ave	70114:3-j
+orange	st,ave,ln	70067:9,1e-1f;70123:2u-2v;70130:3-c;70358:1
+orange blossom	ln	70058:a-b
+orbit	ct	70058:p-q
+orchard	rd	70123:0-3
+orchid	dr,st	70005:a;70058:a-h;70119:r-s
+oregon	st,dr	70072:p-q;70114:y,13-14
+oreilly	st	70119:o-u
+oretha c haley	blvd	70113:b-i,k-m
+oretha castle haley	blvd	70113:a-k
+orin	st	70117:1s
+oriole	st	70003:4-8;70122:d-h,m-o;70124:0-1
+orion	ave	70005:2-c
+orlando	dr	70003:1-4
+orleans	ave,blvd,way	70072:1a-1c,1f-1h;70112:d;70116:7-a,e-l;70119:m-1b;70121:18-1b;70124:1c-1z
+ormond	pl	70123:2h-2k
+orpheum	ave	70005:0-3,d-i
+orpheus	ct	70125:28
+orris	ln	70002:v
+ory	st	70003:21;70094:a
+osborne	ave,rd	70065:0;70072:3,2k-2n
+otis	st	70058:i-j
+ottawa	st	70001:16-17
+otto	st	70094:1
+over s	dr	70128:1i
+overton	dr	70122:1b
+owens	blvd	70122:c,f,19-1b
+oxford	pl,st	70003:q-r,2i-2j;70056:n-o;70131:1k-1o,1q-1r
+oxley	st	70062:3-9,c-f,i
+pace	blvd	70114:c-o
+pacific	ave	70114:1-d
+packard	st	70126:12-13
+page	dr,st	70003:y-1d;70072:1e-1g
+paige janette	dr	70058:o,14
+pailet	ave,dr	70058:1-2,4-n
+paine	dr	70072:k
+painters	st	70117:f-q;70122:r-v,18-1h,1k-1t
+palace	st	70129:1c-1e
+paladin	pl	70005:0,3
+palfrey	st	70053:9,d-l
+palisade	st	70062:1
+palm	st,ter,dr	70001:f-h;70067:1c;70115:0-1;70118:29-2i,2k-2o;70124:0;70125:1z-28
+palm vista	dr	70003:v;70065:t-u
+palmer	ave	70118:g-u
+palmetto	st	70065:0-1;70067:i-j,64;70118:29-2n;70125:19-21
+palmyra	st	70112:h-i;70119:2,p-1c
+pamela	blvd	70358:1y
+panama	st,ct	70062:p-s;70065:u-v;70125:12-15
+pandora	st	70126:1r
+panola	st	70118:1y-2d
+pansy	ct	70072:w-1i
+papania	dr	70127:19-1e
+papworth	ave	70005:0-f
+par 3	dr	70058:n
+par four	dr	70128:1e
+paradis	ln	70065:16
+paratus	pl	70358:0
+parc brittany	blvd	70126:1w
+parc fontaine		70131:u-y
+parc green	st,ln	70058:n,x-y
+parc helene	dr	70072:9-a,c
+paris	ave,rd	70005:2-4;70119:r-x;70122:x-1s;70126:l,o;70129:k-l,o,q,10,22,28-29
+park	pl,dr,blvd	70001:17-1d;70005:0,3-4;70056:n-p;70062:6;70114:4-7;70123:0-1,2u-2w;70124:0-1;70358:1
+park island	dr	70112:0;70122:0,c
+park manor	dr	70003:1r-1t
+park place	dr	70056:9,n-p
+park ridge	dr	70123:3-8
+park shore	dr	70072:18
+park timbers	dr	70131:0
+parkaire	dr	70003:1k-1m
+parker	st	70001:1c
+parkside	ct	70127:1z
+parkview	pl	70119:y
+parkway	ave	70121:7
+parkwood	ct	70128:1f,33-35
+parlange	ct	70128:3l-3m
+parry	st	70128:23,26-28
+partridge	ln	70128:3w
+pasadena	ave	70001:1-q,16,19
+pascal	dr	70072:s-u
+passera	ct	70119:5
+pasteur	blvd	70122:1g-1q
+pat	dr	70094:3-7
+path	st	70123:1p
+patio	way	70129:1i-1j
+pato	st	70094:9-a
+patricia	ln	70058:12
+patricia ann	st	70072:1w-1x
+patrick	pl	70058:6,13
+patriot	st	70058:v-13;70072:v-1d
+pats	pl	70001:0
+patterson	dr,rd,st	70094:3-5;70114:1-h,t-13,19;70131:13-25,2o,2r-3r,3w
+patton	st,ln	70094:9,2m-2n;70115:1k-1n;70118:1o-1r
+pauger	st	70116:e-r;70119:r-z;70122:z-1f
+paul	st	70131:x-11
+paul morphy	st	70119:f-i
+paula	dr,st,ln	70094:2k-2l;70122:f;70123:2p-2r
+paula ann	ln	70358:1
+pauline	st,dr	70067:1f;70117:6-p;70126:r,1b-1f,1h-1o,1r-1v
+pavo	st	70094:3,a
+paxton	st	70058:k
+paysee	st	70114:25;70131:24
+peace	ct	70117:p-q
+peach	st,ln	70001:f-h;70118:2a,2f-2j;70358:1-2
+peach tree	ct	70131:12-13
+peachtree	ct	70131:12-13
+pear	st	70118:2d-2i;70123:2w
+pearl	st,dr,ct	70065:0;70072:o-p;70118:22-27
+pebble	dr	70128:23-28
+pebble beach	ln	70131:0
+pecan	st,ave,ct	70001:d-e;70094:1,b-d;70123:0;70126:1a-1d
+pecan grove	ln	70121:7
+peggy	ave	70003:9-e
+pelham	ave	70005:0
+pelican	ave,dr	70114:1-g;70358:3
+pelican bay	blvd	70072:q
+pellerin	dr	70065:3-4
+pelopidas	st	70122:j-m
+peltier	dr,st	70129:e,3x-44
+pembroke	ln	70058:p-t
+pembrook	dr	70131:1k-1m
+penfold	pl	70123:2
+peniston	st	70115:5-r
+penn	st	70112:4
+penndale	ln	70058:n
+penny	st	70072:h
+pentland	dr	70128:1d
+penwood	dr	70056:t
+peony	st,ct	70053:2;70131:13-1u
+peoples	ave,st	70002:13;70122:t-1t;70126:1d-1h
+pepsi	st	70123:1i-1k
+perdido	st	70112:7-l;70119:m-x
+pere antoine	aly	70116:6
+peregrine	ln	70072:0
+perelli	dr	70127:1a-1d
+perkins	st	70001:18;70067:1,1f
+perlita	st,dr	70122:17-1s
+perrault	walk	70127:18-1d
+perrier	st	70115:11-1n,1q-1r;70118:1o-1r,1y-20,22
+perrin	st	70067:5,1j-1l;70131:20,23
+perry	st,dr	70006:1b-1c;70053:5-b
+persimmon	ave	70001:e-k
+perth	st	70126:21
+petal	dr	70058:r
+pete	st	70072:19
+peter	st	70056:q-r
+peters	st,rd	70058:4-w,11-1a;70116:9-c;70117:m-r,1i;70130:1-h
+peters tract		70001:5,f
+petes wharf	ln	70358:1
+petit	ln,st	70031:1;70094:1-2
+petit bayou	ln	70129:0
+petit berdot	dr	70065:6-7
+petunia	ct	70094:0
+pharr	st	70002:13
+phelps	st	70123:2x-2y
+phil	ln	70072:r,11
+philip	st,dr	70058:j,m;70113:h-t;70130:4-g
+phillip	st	70003:1u-1w
+phillip bros	dr	70094:1
+philox	st	70124:0
+phlox	ave,st	70001:1-a;70053:2
+phoenix	st	70062:p-r;70065:u-v
+phosphor	ave	70005:2-c
+phyllis	ct,dr	70094:5-6;70123:1-2
+picayune	pl	70130:3
+picheloup	pl	70119:9
+picone	dr,st	70006:1d;70123:4
+piedmont	st,dr	70062:m-o,q-s;70122:x-15
+pier	ave	70005:d-f
+pierce	st,ave,ct	70003:2-8;70119:1-7,13
+pierres	ct	70072:18;70129:3t-3u
+pietro	ct	70058:f
+piety	st,dr	70117:6-q;70126:r-10,19-1f,1i-1k
+pike	st,dr	70003:d,18-1g,1k;70053:2
+pilgrim	st	70003:1r-1u
+pin oak	ave,dr	70072:q-r;70131:z-14
+pine	st,dr,ln	70005:1-5;70058:g-n,q-r;70062:6-7;70072:4-6;70094:1-3,a-f;70118:2-m;70125:n-13;70358:1-2
+pine valley	dr	70131:1
+pinebrook	dr	70128:1x-20
+pinecrest	dr	70072:f-h
+pineda	st	70126:1a-1b
+pinehurst	dr,ct	70128:1;70131:0-1
+pineola	ct	70125:20
+pineridge	st	70128:23-24
+pines	blvd	70126:1n-1s
+pinewood	ct	70114:0-2
+pink	st	70005:1-6
+pintail	dr	70094:1
+pirate	aly	70116:6
+pirates	aly	70072:15
+pitre	dr	70072:3,x,1f-1h,1m
+pitt	st	70115:d,11-17,19-1n;70118:1o-1r,1y-22
+pittari	pl	70131:t-11
+pl pontchartrain		70065:18
+placid	st	70128:27-28
+plainfield	dr	70127:2s-2v
+plantation	rd,st,dr	70062:3;70067:i-j;70123:1-3
+plaquemine	st	70005:1-3
+platt	st,dr	70065:0,14-16
+plauche	ct,st,cir	70123:1-3,1l-1m;70126:1b
+plaza	dr,st	70072:g-i;70094:c;70127:1u-1w
+pleasant	st	70094:1;70115:3-f
+pleasure	st	70122:f-n;70126:u-11
+plover	st	70124:0-i
+plum	st,ln	70094:1;70118:d,1y-2h;70358:1
+plum orchard	st	70126:17-19
+plymouth	pl	70131:v-11
+pocahontas	st	70126:s-u
+poche	ct	70129:15-18
+poe	st	70094:4-6
+poeyfarre	st	70130:6-a
+poinsetta	dr	70005:d-f
+poinsettia	ln	70124:0
+point	ct	70128:1
+point coupee	pl	70129:0
+pointmere	dr	70058:o
+poitevent	ave	70127:21-25
+poland	ave	70117:6-m
+polk	ave,st	70124:1-9;70131:14-15
+pollock	pl	70062:2-4,7
+polymnia	st	70130:c-g,i
+pommard	dr	70065:4,15-16
+pomona	st	70002:l-m;70005:a-c,e-k
+pompano	st,ln	70126:27-28;70358:1
+ponce de leon	st	70119:r-w
+pond	st	70094:1-3
+pontalba	st	70124:7-9
+pontchartrain	blvd,rd	70118:1e;70121:1d-1e;70124:1o-2e
+pontiac	st	70002:11
+pope	st	70121:2
+poplar	st,ln,dr	70001:9;70002:k-n;70005:1-k;70094:1;70127:1v;70358:1
+porry	st	70128:26
+port	st	70117:4-q;70358:1
+port of new orleans	pl	70130:5-6,d
+portage	pl	70119:1
+porteous	st	70124:1-9
+porter	st	70053:6-c,e
+portland	st	70124:1-2
+portola via		70058:k-l
+posey	ave	70123:5-6
+post	dr,ln	70058:13-14;70358:1
+post oak	ave	70131:z-14
+potomac	st,dr	70072:l-n;70114:o,r-t,v-w,10
+powder	st	70114:4-6
+powell	st	70123:1i-1l
+power	blvd	70003:y,11-17
+powhatan	st	70126:s-u
+powhattan	st	70126:v-w
+powhatten	st	70126:v-w
+poydras	st	70112:8-b,d-l;70113:c-d;70119:m-q;70130:0-7,q;70139:7;70163:b
+prados	st	70123:2
+prairie	st	70001:18-19
+prairieview	ct	70094:1-2
+prancer	st	70131:n-r
+praro	st	70117:1s
+pratt	dr,st,pl	70001:16-17;70053:d-j,l;70122:0-i,1c-1t
+prentiss	ave	70122:c-r;70126:13-1e,1p-1r,1u-23;70127:2v-33;70128:34-36
+presidential	dr	70065:w
+press	st,dr,ct	70117:0,6-d,p-q;70126:t-x,16-1s,1w
+pressburg	st	70122:e-f,h,m-r;70126:14-15,1t-1x;70127:2t-33;70128:33-38
+preston	pl	70131:t-11
+price	dr	70058:a
+priest	st	70094:2
+prieur	st	70112:1-7,k;70113:7;70116:7-l;70117:m-x,z-18,1c-1s;70118:1q-1r;70125:d-e,l-s,w-x,11-1a,1d-1i
+primeaux	dr	70114:l-n
+primrose	ln,dr	70094:0-1;70126:21-26
+primwood	dr	70058:v
+prince	st,ln	70001:19-1a;70126:1l
+princess	ln	70126:1l
+princeton	pl,st	70003:g-i;70065:0
+pritchard	pl,rd,st	70072:2-u,1e-1i,22,2m;70118:29-2m;70125:14,1r-20
+privateer	blvd	70036:2,n-v,z-17,19-1h
+profit	st	70072:3
+promenade	blvd	70072:h,1d
+providence	pl,ln	70062:1-6;70126:0,15-19,1i-1r
+provincial	pl	70129:1i
+prytania	st	70115:s-1n;70118:3,1o-1r,1y-22;70130:b-r
+ptolemy	st	70114:3-6,d-f,i,k-l,r-w
+public	rd	70131:1,8-10
+puddle	st	70094:2
+purdue	dr,pl	70003:x-17,19-1i,1n;70065:1,5
+pygmalion	dr	70058:b
+pyramid	st	70128:25-26
+quail creek	ln	70128:3w
+quail run	ct	70128:1
+quaker	st	70128:25-26
+quebrada del sur		70058:e
+queen mary	dr	70129:3v
+queens	blvd	70058:l-n
+queensway	dr	70128:1x-20
+queisser	st	70127:2o-2s
+quince	st,ln	70118:2h-2j;70358:1
+quincy	st	70002:14;70003:1h-1i;70006:1a-1h
+rabbits	st	70122:u-w
+race	st	70130:3-c
+rachel	st	70067:1f;70072:21-22
+rachele		70002:14
+racine		70072:k-l
+radcliff	st	70072:1e
+radford	st,rd	70123:4-5
+radiance	ave,st	70001:2-8;70123:1z-20
+radley	st	70058:s
+rail	st	70124:0
+ramon via		70058:0,l
+rampart	st	70005:8;70112:1-8;70113:5-8,b-i;70116:7-f,h-l;70117:m-19,1b-1r
+ramsey	dr,st	70072:o-q,12;70131:n-s
+rancher	rd	70065:w-x
+randall	ct	70053:0-1
+randolph	st,ave	70072:1e-1m;70122:17-18;70123:5-8
+randy	st	70067:e,1f
+ranier	st	70065:0
+rankin	st	70114:20;70131:20
+ransom	st	70126:1o-1r,1u-1w,1y-23
+raphael semmes	st	70114:2-3
+rapides	dr	70122:d,h-l
+raspberry	st,ln	70005:1-4;70358:1
+rath	st	70123:1p
+ravan	ave	70123:0-1
+ravenna	st	70058:0
+ray	ave,st	70072:1p;70126:17-1d
+raymond	dr	70001:a
+raymond joseph	dr	70126:1b-1c
+rayne	dr,st,plz	70001:c-14;70122:15-17
+read	blvd,ln	70127:14,18-1e,1i-1n,1y-28,8d
+reality	dr	70056:4
+reaser	st	70006:1d
+rebecca	blvd,ln	70003:18-1b;70065:1b-1f,1h-1j;70358:k,u
+rebel	ave	70123:1,2u
+rebenstich	dr	70058:4-6
+reclanada	dr	70003:1h-1i
+red cedar	ln	70058:11-12
+red cypress	dr	70058:13-14;70131:11-12
+red maple	dr	70129:1j-1l
+red oak	dr,ct	70065:0;70072:1b;70131:z-12
+redbud	ln	70058:12
+redfish	st	70126:1y,25-28
+redgate	dr	70123:2o
+redwood	dr,st,ln	70058:d-i;70127:1a-1d,2c-2d
+reed	st	70072:1e
+reel	st	70126:1n
+reelfoot	st	70128:27-28
+regency	pl	70056:o
+regency mall	st	70126:1l
+regent	st	70124:1y-20
+regina coeli	ct	70072:14
+reich	st	70006:18-1c
+reindeer	st	70128:25
+religious	st	70130:f-i
+ren pass	ave	70123:0-1
+renaissance	ct	70128:1y-22
+renaud	st	70036:1d
+rencopas	ct	70121:1-3
+rendon	st	70119:1-d,i;70125:9-a,d-k
+rene	st	70094:5-6
+renee		70131:10-11
+rennes	dr	70072:1e
+reno	st	70003:2b
+rensu	dr	70123:2h-2i
+republic	st	70119:n-v;70122:x-11
+research	dr	70123:1-2
+resor	ave	70123:5-7
+restgate	rd	70127:1z-23
+rev john raphael jr	way	70113:b-c,e-n
+revel	st	70129:1e-1g
+revelry	rd	70001:0
+revere	ln	70056:a
+reverend richard wilson	dr	70062:0-k
+rex	pl,dr	70123:1;70125:n-o
+reynes	st	70117:5-q;70126:14-1d
+reynolds	st,dr	70094:2t
+rhine	dr	70065:0
+rhodes	dr,ave	70126:18-1d;70131:1-2,1i-1m,1q-1r
+rhone	dr	70065:15-16
+rice	pl	70065:0-1,5
+richard	st,ln	70003:24-27;70036:4,1d;70053:1-a;70056:8;70072:k-l;70123:5-7;70130:4-b
+richelle	st	70094:0
+richland	ave,st,rd	70001:b-q;70002:q-1d;70062:m-s;70072:1e-1h;70114:b-i
+richmond	dr,pl	70003:9-c;70115:0
+rickert	dr	70126:1j-1k
+rickey	st	70003:1k-1o;70056:2
+ricks	pl	70114:6
+ridge	dr	70072:1d
+ridgecrest	rd	70072:p-q
+ridgefield	dr,rd	70003:q-r;70056:r;70128:1x-20
+ridgelake	dr	70001:1-o;70002:p-16
+ridgelane	st	70072:l,15-16
+ridgeway	dr,blvd,pl	70001:0-7;70002:t-15;70124:1l;70129:q-y
+ridgewood	st,dr	70001:4-b;70005:1-2
+rienzi	dr,pl	70072:0;70123:e
+ring	st	70124:20
+ringold	st	70124:1-2
+rio vista	ave	70121:1-7
+ripple	rd	70123:2-3
+rita	dr	70001:f-g
+ritchey	dr	70072:p
+rivage	ct	70002:14
+river	rd,st,ln	70001:1;70058:z;70072:18,1a,1d-1e,1g,1k,1o,1u,1y,20;70094:5-7,9,c,g,j-1c,1e-1g,1i-1m,1p-2f,2i-39;70114:5-9;70121:0-1d,1h;70123:1e-1g,1i-1j,1l-1r,2l;70131:2i,2r-32,3n
+river bend	dr	70123:1
+river oaks	dr,rd	70123:e-f,1m;70131:2-7,g-j,w-10
+river park	rd	70094:e-f
+river ridge	dr	70123:2q-2r
+river tree	ct	70131:g-j
+riverdale	dr	70121:2-4
+riverside	dr	70003:1q-1u;70123:1s-27
+rivet	blvd	70094:1,4,8
+riviera	ave	70122:c-f
+riviere	ave	70003:c-l
+roadway	st	70124:0-5,21-22
+robeline	dr	70003:1h-1i
+robert	st,dr,ct	70056:0,8-9;70094:0;70115:4-t;70125:t-11
+robert c blakes	dr	70130:f
+robert c blakes sr	dr	70130:f-h
+robert davison	dr	70094:26
+robert e lee	blvd	70122:c-r;70124:1-b;70126:15
+roberta	st	70003:u-w
+robertson	st	70001:z-12;70112:1-4;70113:b-c,e-r;70115:s,x-1n;70116:7-l;70117:m-19,1b-1s;70118:1o-1r
+robin	st,ln	70001:1a;70072:h;70122:l;70123:2n-2p;70126:1m-1n
+robin hood	dr	70128:1b-1d
+robinson	ave	70072:2-5,9-c
+rocheblave	st,ave	70117:o-15,1c-1f,1i-1p,1r-1s;70119:1-l,5y;70125:b-e,o-s,11-1d,1h-1k,1q-1r
+rochelle	ave,st	70058:i,k-n
+rochester	dr	70072:1e
+rochon	dr	70128:23-24
+rockford	hts	70002:11
+rockford heights	dr	70002:11
+rockton	cir	70127:2p-2r
+roclay	st	70117:1s
+roddie	st	70123:1q
+roder	st	70117:1s
+rodney	st	70072:1t
+roffignac	st	70117:m-q
+roger	dr	70127:2z-32
+roger williams	st	70119:x-z
+rogers	st	70067:1,1f
+rojas	st	70067:1f
+romain	st	70053:3-e
+roman	st	70001:v-13;70112:1-7;70116:7-l;70117:g,m-18,1c-1s;70125:b-e,k-p,r-s,x,10-1a
+romes	ln	70358:1
+romig	dr	70072:o-p
+romulus	st	70119:i-j
+ronny	st	70123:33
+ronquille	st	70067:1f-1g
+ronson	dr	70065:6-9
+roosevelt	blvd,pl	70062:8-s;70065:t-y;70119:8
+rosa	ave,st	70005:1-b;70094:0
+rosa park		70115:0
+rosalia	dr	70127:1a-1d
+rosalie	ct,aly,dr	70003:1m-1s;70094:1;70117:a,x
+rosary	dr	70122:j
+rose	dr,st,ln	70005:2-6;70053:l-s;70114:v-w
+rose garden	dr	70005:d-f
+rosebank	dr	70003:1x-1y
+rosebud	st	70005:1-3,d
+rosecrest	ln	70123:2e-2k
+rosedale	dr	70001:19-1a;70124:7-8
+rosedown	ct,pl	70072:0;70123:2j-2l;70131:0
+roseland	pkwy,blvd	70123:2-8;70127:14
+roselawn	st	70001:a
+roselyn park	pl	70131:1-2
+rosemary	pl,dr	70058:r;70124:1j-1l
+rosemont	pl	70126:18-1d
+rosethorn	rd,ln	70067:2-6,o;70358:1-2
+rosewood	dr,pl	70001:5-8;70005:1-2;70058:f;70127:2t
+rosiere	st	70119:h-j
+roslyn	dr	70123:2m
+ross	ln	70072:1f
+rotunda	dr	70094:3
+rousseau	st	70062:2i;70130:i-r
+rousselin	dr	70119:f-i
+roux	ln	70094:1
+rouyer	st	70056:6
+roy	st	70124:1y
+royal	st	70005:8;70116:7-e,j-l;70117:m-17,1c-1r;70130:1-6
+royal palm	dr,blvd	70065:0
+royale		70002:0
+roystonea		70065:0
+rrichland	ct	70001:0
+ruby	st	70056:3;70124:23
+ruck	st	70114:o
+rue le ville	st	70124:0
+rufin	pl	70121:0
+rugby	ct	70126:1w
+runnymede	dr	70072:1z-22
+rupp	st	70053:6-b
+rural	st	70123:2-d
+rush	ln	70358:0-1
+russell	st,dr	70072:r;70123:2u,2z-30
+rusty	rd	70094:1
+rutgers	pl	70065:0
+ruth	dr,st	70003:1j-1s;70094:2-9
+rye	st	70002:14-15;70006:1a-1g
+s	svc rd	70001:13
+sabine	st,dr,ct	70065:0;70072:1j;70094:1;70114:o-p,r-t,v-w,10
+saddler	rd	70072:0,3-5,9
+sadie	ave	70003:3-8
+sage	st	70122:p-r
+saia	ln	70121:c,u
+saigon	dr	70129:3x-45
+sail	st	70128:26
+sailor	ln	70114:b-d
+saints	ave,dr	70003:1x
+sala	ave	70094:0-4
+salcedo	st	70119:1-a,i;70125:b-d,f-n
+salem	st,dr	70062:m-o,q-s;70123:2x-2y;70127:1x-20
+salesian	ln	70072:9-a
+sally	ct	70062:2f
+sallye ann	st	70058:0
+salmen	ave	70123:1k-1l
+salome	st	70072:1p-1q
+saltus	st	70119:i
+salvador	rd	70062:4-8
+samovar	dr	70126:19-1d,1j-1k
+sams	ave	70123:8-f
+san carlos	ave	70121:0
+san georgio		70129:16-19
+san jose	ave	70121:0,j
+san marco	rd	70129:18-1b
+san mateo	ave	70121:0
+san remo	dr	70129:16-18
+san rocco	st	70129:5m
+san trovaso	st	70129:15-16
+sanctuary	dr,ln	70006:0;70114:1
+sand	st	70128:26
+sand bar	ln	70072:q
+sandalwood	dr,st	70058:a-b;70127:1a-1d
+sandero del este		70058:r
+sandhurst	dr	70126:1f-1g
+sandollar	ct	70358:1
+sandoz	st	70058:d,o
+sandpiper	dr,cir	70072:p-q;70128:25-28
+sandra	ave,dr	70003:g-l;70114:0,o,r-u
+sandy	dr,ln	70036:1d;70058:11
+sandy cove	dr	70128:23-28
+sanford	st	70002:14-15;70003:1i;70006:k,19-1i
+santa ana	ave	70121:0
+santa maria	dr	70072:a-b
+santiny	ln	70358:1-2
+sapphire	st	70124:1-3
+sara	ct	70123:2m
+sarah	st,ln	70094:0;70358:k
+saratoga	st,dr	70002:11;70112:1-2;70113:c-h,k-r;70115:s-1e,1i-1j
+sardonyx	st	70124:20-24
+satsuma	ave	70001:f-k
+saturn	st	70058:q
+saulet	pl	70058:k-l
+sauvage	ave,st	70072:k-n;70119:f-g
+sauve	rd	70123:1-6
+sauve oak	ln	70123:a,2s
+saux	ln	70114:a-i
+savage	st	70114:3
+savanah	rdg	70001:0
+savannah	ln	70072:1e-1g
+savannah ridge	ln	70001:0
+savoie	ln,ct,pl	70094:9,2t;70129:1c-1e;70358:1,c
+sawmill	rd	70123:k-m
+saxon	st	70006:16
+saxony	ln	70065:6-7
+sayres	dr	70072:1w-1x
+schemkel	dr	70129:0-1,19
+schenkers	dr	70062:0
+schieffler	st	70067:1f
+schill	ave	70065:0
+schindler	dr	70127:19-1e
+schmaltz	dr	70129:19
+school	dr	70072:14
+schouest	st	70003:1q-20
+schwegmann	dr	70072:n-p
+scofield	st	70002:11
+scotsdale	dr	70058:9-c
+scott	st	70119:1-7;70121:q-w,z
+scottsdale	dr	70127:22-2f
+scottwood	dr	70128:23-26
+seagull	ln,dr	70072:q;70126:1w
+sear	dr	70065:r
+seattle	st	70124:3-4
+seaward	ct	70131:0
+seawood	st	70127:2t-2u
+second zion	ave,st	70072:1r,1t
+sedalia	st	70123:2x
+sedan	st	70001:18
+sedgefield	dr	70123:0-1
+segnette	dr,blvd	70072:1m;70094:j-k
+seguin	st	70114:1-6
+seine	st,ct	70114:0,q-z
+sells	st	70003:p-t
+selma	st,ave	70122:k-r;70126:1n-1p,1r,1t-1x,1z-23
+seminary	pl	70126:15-1a,1i-1j
+seminole	ave,pl	70005:d-f;70125:n
+semmes	st	70114:9,d-f
+semonia	st	70067:5
+sena	dr	70005:0-b
+senac	dr	70003:18-1g
+senate	st,dr	70094:2-3;70122:b-f,k-l
+senator tobey	st	70121:18
+sequoia	st	70065:0
+serantine	st	70119:s-u
+sere	st	70122:b-n
+sessions	ln	70065:6-9
+seth	st	70067:1f
+seven oaks	rd	70072:0;70128:22
+severn	ave	70001:1-o;70002:p-16
+seville	dr	70122:c-d,f
+sevres	st	70129:0,3m-3n
+shade tree	ln	70114:j
+shadow	ln	70005:0
+shadow lake	ct	70058:g-h
+shadowlawn	dr	70128:1y
+shadows	ct	70072:0
+shady oak	ln	70123:0
+shady park	dr	70072:2,1f-1h
+shalett	st	70114:j-k
+shalimar	dr	70126:18-1c
+shamrock	dr	70128:26-27
+shamrops	dr	70065:1h-1j
+shannon	ln,dr	70058:11-12;70123:2-3
+sharen	pl	70094:0
+sharla	dr	70123:2m
+sharon	st,dr	70062:o-s;70124:1-4
+sharpe	rd	70072:3,1f-1j
+shaw	ave,st	70001:18-19;70127:21-25
+shawn	dr	70072:14
+sheephead	st	70126:27-28
+sheffield	st	70126:20-23
+shelby	dr	70094:a
+sheldon	st,dr	70003:2b-2h;70123:6
+shell	rd	70067:1e;70129:17
+shellie	st	70002:z
+shelly	st	70126:25-26
+shelton	ln	70358:0-2
+shenandoah	st	70065:0
+shepard	st	70114:0,m
+shepherd	st	70114:h
+sherbrooke	ln,ct	70058:0,h,x-y
+sheree lyn	ct	70056:8
+sheridan	ave	70002:19-1d
+sheringham	dr	70123:20-23
+sherling	ave	70121:0
+sherly	st	70062:b-c
+sherry	ln	70094:8
+sherwood	dr	70128:1b-1d
+sherwood forest	dr	70119:1
+shetland	dr	70131:1o-1p
+shirley	dr,st	70001:a-d;70003:28-2b;70058:o;70114:b-i
+shirmaine	ln	70001:5
+shoal creek	dr	70131:0
+shores	dr	70006:18-1b
+shorewood	blvd	70128:23-24
+short	st	70062:4-8,i-k,p,38;70072:1v-1w;70094:1-2;70118:4-n;70125:o-r,u-13
+shrewsbury	rd,ct	70001:g-l;70121:0-f
+shubert	st	70126:25-27
+shubrick	st,ave	70127:21-26
+sibley	st	70003:1-i,m-r
+sidney	st	70005:1-3,5;70058:g,o-q
+sidney duplessis	dr	70126:10
+sidonia	st	70036:2,1d
+sieglinde	ct	70072:r-s
+sienna	dr	70058:u
+sierra	st,ct	70001:1-2;70072:14-16
+sierra madre	st	70127:19-1f
+sievers	dr	70072:r-s,y
+sigur	ave	70005:0,7,d-f
+silver	st	70036:1d
+silver lilly	ln	70072:4-6,9-f
+silver maple	ct	70131:z-11
+silver oak	ln	70123:3
+silver oaks	ln	70123:2-3
+silverado	dr	70072:22
+simmons	dr	70126:1-3
+simms	st	70131:10
+simon	st	70003:25-29
+simon bolivar	ave	70113:b-o
+simone garden	st	70002:11-13
+singleton	dr	70072:g,1p
+sinskey	dr	70072:c-d
+siren	st	70002:l-m
+sister	st	70117:8-c
+sizeler	ave	70121:5-6
+skidmore	st	70072:t
+skyview	dr	70126:18-19
+slidell	st,ave	70114:2-a,d-i
+smith	dr,st,ln	70005:5-6,8-c;70124:1-2;70358:0-2
+smithway	dr	70053:0
+snipe	st	70124:0
+snowbird	dr	70058:0-n
+socrates	st	70114:2-a,d-f,i-13
+soldier	st	70001:1d-1g;70003:1k-1l
+soldiers	st	70122:d-e,1n
+solomon	st,pl	70119:1-9
+solon	st	70053:5-e
+somerset	dr,pl	70072:f-g;70131:n-11
+sonctvovy	dr	70006:0
+sonfield	st	70006:18-1b
+sonia	pl	70121:0
+soniat	st,ave	70115:4-t,1e;70123:2-5
+sonora via		70058:p
+sophia	st,ln	70123:2-9
+sophie wright	pl	70130:i-j
+soraparu	st	70130:4-7
+sorbonne	dr	70072:u
+south	dr	70121:13-1b
+southampton	dr	70126:1s
+southdown	ln	70123:2e-2i
+southerland	pl	70058:m
+southern	rd,ct	70094:1;70123:2-3
+southern oak	dr	70058:j-l
+southlawn	blvd	70114:9-h
+southshore	dr	70002:19-1c
+southwood	dr	70056:1-6
+spain	st	70117:4-q;70122:b,r-v,x-y,17-1k,1n-1r
+spanish	trl	70127:33;70128:34-35;70129:5l-5s
+spanish fort	blvd	70124:0-1,1t-1u
+spanish fort shell	rd	70122:0
+spanish moss	ln	70072:1x
+spanish oaks	dr	70058:e-f,k-l
+spar	st	70001:1
+sparrow	ln	70123:0
+spartan	ln	70065:6-7;70094:8
+spencer	ave	70058:10-12;70124:1-4
+spinnaker	ln	70124:0
+sprig	dr	70072:p-s
+springbrook	ln	70114:l-m
+springlake	dr	70126:20-24
+springwood	st	70127:2m-2n,2t-2u
+spruce	st	70094:a-f;70118:1y-22,25-2g;70121:7,c
+spyglass	ct	70131:0
+squire	ct	70072:h-i
+squirewood	dr,ct	70058:0,i-j,x-z
+st andrew	st	70113:h-t;70130:4-g
+st andrews	cir	70128:1e,36
+st ann	st,dr	70005:2-5;70065:15-16;70072:4-6,9-d;70116:5-a,c-l;70119:7,m-x,15-19
+st anthony	ave,st	70036:1d;70072:23;70116:a-k;70119:l-s;70122:t-10,15-1q
+st bernard	ave,st	70116:b-k;70119:l-w;70122:f,z-1s
+st blaise	dr	70065:15
+st blase	dr	70065:14-15
+st bridget	dr	70065:0
+st charles	ave	70115:s-1n;70118:1o-2h;70130:1-r;70170:2
+st christopher	dr	70065:0
+st claude	ave,st	70116:a-l;70117:0,m-1s
+st cyr	st	70123:1
+st denis	st	70122:c-i,k-m
+st elizabeth	dr	70065:14-16
+st ferdinand	st,dr	70117:4-n,q;70126:u-12,14-15,19-1b,1e-1j
+st francis	st	70001:16-17
+st george	ave	70121:2-9
+st helena	pl	70129:1k,3o
+st honore		70056:o
+st james	st,dr	70056:1;70065:14-15;70130:4-7
+st john	st,ct,ave	70065:0;70072:1-3,1m;70119:0
+st joseph	st,ln	70058:4-7,h-i,l-o;70113:8;70123:2x-2y;70130:1-9
+st jude	st,pl	70072:1-3,p-q
+st julien	dr	70065:6-a
+st le thi thanh	st	70072:9,1w
+st louis	st	70065:0;70112:8-l,q;70119:m-t,13-1d;70130:5-7
+st louise xii		70056:2,o
+st marie	dr,ct	70129:3r
+st martin	st	70006:18-1c;70065:18
+st mary	st	70006:18-1j;70130:4-g
+st maurice	ave	70117:4-q
+st maxent	st	70129:3x-45
+st michael	st,dr	70056:5-7;70058:a-c
+st nick	st,dr	70131:j-s
+st patrick	st	70119:1-7
+st paul	ave,dr	70065:16;70123:2r-2t
+st peter	st	70005:2-5;70065:18;70116:4-a,f-g,j;70119:p-x,12,15-1b;70130:4
+st philip	st	70116:4-l;70119:m-x
+st rene	st	70001:u-v
+st rita	st	70072:21-22
+st roach	ave	70122:s
+st roch	ave	70117:6-q;70122:r-y,18-1s
+st thomas	st,dr	70065:0;70115:s-w;70130:b-c,f-r
+st vincent	st	70119:x;70122:n-o
+stable	dr	70003:1x
+stacy	ct	70123:2s-2t
+stadium	dr	70124:0
+stafford	st,pl	70053:f-o;70124:1-4
+stahl	dr	70065:r-s
+stall	dr	70058:g-n
+stanford	dr,ave	70003:g-i;70065:1
+stanton	rd	70131:9-a,c-h
+star	st	70128:26
+starboard	ln	70358:1
+starksville	dr	70072:1g
+starrett	rd	70003:1-i,m;70123:2-8
+state	st,ave,dr	70058:j-n;70118:1-s;70125:w
+state rte 1		70358:2-4,6-7,9-c,g-15,18,29
+state rte 1253		70126:1n-1s
+state rte 18		70053:4-h,t-10,13-1d,1q;70058:c-13;70072:4-6,14-24;70094:0-g,1e-1g,1i-1m,1p-2f,2i-39
+state rte 23		70053:0-4,a-p,s,u;70056:g-l,n-u
+state rte 301		70072:3,1y,2b,2f,2k-2q
+state rte 3017		70058:4-w,11-1a
+state rte 3018		70058:4-g
+state rte 3019		70124:0-1
+state rte 302		70036:1g
+state rte 3021		70117:g-r,14;70119:n-o;70122:f,s-v,x-14
+state rte 303		70067:2-6,o
+state rte 3046		70001:f-h;70121:f-h
+state rte 3134		70067:21;70072:2-4,12,16,18,1d-1e,1m,1o-1q
+state rte 3139		70118:13,2k-2l
+state rte 3150		70358:1-3
+state rte 3152		70001:0-8,b-d,h;70121:8,a-g
+state rte 3154		70123:1-8,b-l,p
+state rte 3155		70003:7-8
+state rte 3257		70036:2,n-v,z-17,19-1h
+state rte 3261		70001:g-l
+state rte 3262		70001:1-6,9-b
+state rte 39		70116:g-l;70117:m-19,1b-1s
+state rte 406		70131:1,x,2i
+state rte 407		70131:2-e,s,15-16,1o,1q-1t
+state rte 428		70053:2-d;70056:4-d;70114:7-14;70131:14-1m
+state rte 45		70067:1,3-6,8-t,x-1l,1n,21;70072:6-1e,1i-1j,1z-29
+state rte 46		70117:b-f,m-1s
+state rte 466		70053:0-7,9
+state rte 47		70126:l,o,1m-2c,2l,2r-2u,3g,3j;70127:1s,2c-32;70128:33-45;70129:k-l,n-o,q,10,22,28-29,46-4m
+state rte 48		70001:9-b;70062:0-m,o,38;70121:5-8,18-1f;70123:1d,1f-38
+state rte 49		70062:8-t;70065:u-19
+state rte 541		70058:1-3,z;70072:18,1a,1d-1e,1g,1k;70094:5-7,c,g,j-1c
+state rte 5601		70058:1-3
+state rte 5602		70072:3;70073:3
+state rte 5603		70072:4-6,18-1d
+state rte 5604		70072:3,1f-1j
+state rte 5741		70358:1-2,j,p
+state rte 5743		70358:1-2
+state rte 5744		70358:1-2
+state rte 5745		70358:1
+state rte 5746		70358:1-2
+state rte 5747		70358:1
+state rte 5748		70358:1-2
+state rte 5749		70358:1
+state rte 6111		70121:0-19
+state rte 6112		70121:1-4
+state rte 6113		70121:1-f
+state rte 6114		70121:1-8
+state rte 6115		70121:1-4
+state rte 6116		70121:1
+state rte 6118		70121:0-c
+state rte 6119		70001:1,l-y;70005:0-l;70124:7-8
+state rte 6131		70005:0-4
+state street	dr	70125:v-18
+steamboat	ln	70123:2e-2f
+steamship	cir	70123:s
+stebben	st	70072:w
+steele	st	70006:1d
+steeple chase	ln	70131:e-g
+stefano	st	70002:11
+stein	dr	70123:2x
+stella	st,pl	70005:1-3;70072:f
+stemway	dr	70126:17-1c
+stephen	dr,ct	70053:1-2;70123:2t
+stephen girard	ave	70122:i-n;70126:15-1e
+stephens	st,ct	70053:1-2,9-e
+stevens	pl	70123:1
+stewart	pl,ave,ct	70119:9-t,15;70123:1-7,2u-2x
+still meadows	ct	70072:17
+stillwater	dr	70128:1h-1k
+stillwell	ln	70094:9
+stilt	st	70124:0
+stockton	st	70001:16-17
+stonebridge	dr	70056:e-f
+stoneleigh	dr	70123:20-24
+stoneridge	pl,ln	70072:l;70126:24
+stonewood	st	70128:23-24
+stonia	rd	70003:1p
+stores	st	70058:o
+story	st	70115:1f-1j;70118:1p-1r;70123:1f-1g
+stoulig	dr	70065:y
+strand	ct	70117:e
+strasbourg	ct	70129:1c-1d
+stratford	pl,dr	70123:4-6;70131:1n-1r
+strathmore	dr	70128:21-22
+strawberry	ln	70358:1
+stroelitz	st	70001:f-h;70118:20-22,27-2h,2j-2n;70125:20-22,27-28
+stumpf	blvd	70053:0,8-b,d-f,h;70056:0,8,b,g-m
+sturgis	st	70001:18
+sturtz	st	70001:1a-1b
+stutz	st	70126:14
+sue ker	dr	70058:11-12
+suffolk	dr	70126:20
+sugar bowl	dr	70112:f
+sugar mill	rd	70065:w-y
+sugarberry	ln	70131:0
+sugarloaf	dr	70058:j-n
+sugarpine	dr	70056:1-4
+sullen	pl	70131:r-z,13-18
+sullivan	pl	70131:0
+summit	st	70003:l
+sumner	st	70114:7-g
+sumpter	st	70122:i-m
+sun	st	70128:26
+sundorn	st	70121:0-y
+sunflower	ln	70094:0
+sunny	pl	70006:1d
+sunny meade	dr,ct	70058:o-p
+sunrise	dr	70072:1-2
+sunset	blvd,ave,dr	70058:o;70065:5,9-b;70114:c;70358:1
+sunswept	ln	70058:h
+superior	dr	70128:28
+surekote	rd	70117:j-p
+surf	st	70128:23
+surfwood	dr	70056:t
+susie	st,ct	70072:q;70358:1
+susitna	dr	70123:1l
+sussex	st,pl	70058:k;70062:0;70126:22
+sustina	dr	70123:1l
+sutherland	pl	70058:k-m
+sutton	pl	70131:1i-1m
+suwanee	dr	70072:k-n
+suzanne	dr,pl	70003:1m;70123:2s-2t
+swallow	st	70124:0
+swan	st,ct,dr	70056:f;70072:j-k;70124:0
+swatmore	st	70072:1e
+sweet gum	dr	70058:v,11
+sweet oak	dr	70072:q
+sweet olive	ln	70094:6
+sweet pea	ln	70094:2
+sweetbay	ln	70094:2n
+swift	st	70126:25-26
+sybil	st,ct	70072:w;70122:17-18
+sycamore	st,dr,loop	70005:1-2;70094:1,a;70118:1y-2d;70127:1v
+sylvaner	dr	70065:0
+sylvia	ave,dr	70005:d-f;70124:1m
+symmes	ave	70127:21-27
+syracuse	st	70072:t
+tabony	st	70006:18-1c
+tacoma	st	70124:1-4
+taffy	dr	70065:m,o-q;70072:o-q
+taft	pkwy,pl	70001:7-k;70119:8-9
+taft park		70001:7-p
+taft pk		70001:7-8;70002:r-1c
+tahiti east	ln	70358:1
+tall oak	dr	70114:14-15;70131:13-17
+tall pines	dr	70131:11-14
+tall timbers	dr	70131:10-14,1k-1m
+tallow	ln	70358:1
+tallow tree	ln	70058:a-c
+tamarack	st	70056:3
+tamaron	blvd	70128:1y-20
+tambour	dr	70072:y
+tammy	dr	70065:m-p
+tanglewild	pl	70123:2f-2k
+tanglewood	dr	70094:b-e
+tanner s davis	dr	70128:36
+tapp	st	70067:1f
+tara	ln,pl,ct	70002:0;70072:0;70127:1v-1w
+taravella	rd	70072:1e-1g
+tarpon	st	70126:27-28
+tartan	dr	70003:x-17,19-1f
+tasha	ln,pl	70067:1d;70131:z-10
+tattersall	dr	70058:o
+tavel	dr	70065:9
+taylor	st	70005:6;70062:2-i;70131:14-15
+taylorbrook	dr	70056:6
+tchoupitoulas	st	70115:d,s-1n;70118:1o-1r;70130:1-s
+teak	ave	70131:12
+teakwood	dr	70058:a-b
+teal	st	70001:1c-1h
+teche	st,dr	70065:14;70114:7-g
+tecumseh	st	70126:s-t,w
+telemachus	st	70119:1-6;70125:9-d
+telestar	st	70058:m
+temple	st,pl	70001:18-19;70065:1,5
+tennessee	st,ave	70062:s;70065:t-w,y;70117:a-q
+tennyson	pl	70131:0
+tensas	dr,st	70058:a-b;70119:v
+tentou	st	70053:0
+tern	st	70124:0
+terpsichore	st	70113:h-p;70130:4,9-g
+terrace	st	70121:5-6,1p-1r
+terraza del este		70058:0
+terraza del oeste		70058:0
+terraza del sur		70058:0
+terrebonne	st	70072:23
+terrie	ct	70001:11-12
+terry	pkwy,st	70056:0-b;70114:a-d
+teton	st	70065:0;70072:14-16
+teuton	st	70006:16
+texaco	ln	70058:4
+texas	dr,ave,st	70065:t-y;70067:1,1f;70094:6-8;70114:v-12
+tezcuco	ln	70072:l
+thalia	st	70113:h-t;70119:18-1a;70125:u-17,19-1a,1c-1d;70130:1-4,6-g
+thames	st	70126:21
+thayer	st,ave	70114:0-g,i-l
+theard	st	70053:d-g
+theresa	ave	70065:0
+thirba	st	70003:3-a
+third emanuel	st	70094:1-3
+thomas	st	70053:e-h;70131:u-v
+thor	ct	70126:1x
+thoreau	st	70123:2
+thornhedge	dr	70072:p
+thornley	dr	70126:1z-20
+thrasher	st	70124:0
+thrush	st	70001:1c-1d;70124:0
+thunder	ln	70358:1
+tiffany	dr,ct	70094:9,2m-2n;70123:4,2s-2t
+tifton	st	70062:n,q-s;70065:u-v
+tiger	ln	70358:1
+tilbury	rd	70128:41
+tilford	rd	70127:2g-2k
+timbalier	dr	70072:q
+timber	ct	70131:10
+timber bluff	ln	70131:y-11
+timber crest	dr	70131:1f-1h
+timber forest	dr	70094:d
+timber haven	ln,dr	70131:z,1f-1h
+timber ridge	ct	70131:x-z
+timber wolf	ln	70131:y-11
+timberlane	dr,rd	70056:0-4
+timberlane estate	dr	70058:g-i
+timberlane way	dr	70058:h,w-x
+timbers	dr,ct	70058:m-o,12
+timberview	dr	70058:12
+timberwood	st	70056:3-4
+time saver	ave	70123:5-6
+timoleon	st	70122:k-l;70126:1n
+tina	st	70003:l-m
+tish	dr	70094:1-3
+tita	st	70114:c-i
+titan	st	70058:k-l
+titanic		70058:d,f
+toby	ln	70003:18-1d;70065:1e-1j
+todd	pl	70117:1p
+tokalon	pl	70001:0
+toledano	st	70003:2f-2g;70062:g-k,2g;70115:4-t;70125:t-13
+toledo	ct	70065:0
+toler	st	70123:1f-1i
+tolmas	dr	70002:t-14
+tonti	st	70117:m-s,u-15,1c-1s;70119:1-m;70125:b-e,n-s,z-1m,1q-1r
+topaz	st,dr	70072:1f;70124:0-5,7-9
+topeka	st	70001:17
+torrey pines	dr	70128:1
+touchard	ln	70067:1,1f
+touche		70129:19
+touchwood	dr	70058:l,v
+toulon	st	70129:1c-1h
+toulouse	st,ave	70005:6-9;70112:8-b,d-f;70119:q-x,z-1c;70130:5-7
+touro	st,ln	70116:7-k;70119:l-q;70122:s-v,x-11,13-1g;70358:1
+towering oaks	ave	70072:1e-1f
+townsend	pl,st	70006:1d;70126:21-22,24-28
+townshend		70056:a-d,w
+trade	ln	70358:1,b
+trade winds	ct	70128:0
+trafalgar	st	70119:u-12
+trafalger	st	70119:13
+trahan	st	70072:1e-1f,1n
+traminer	dr	70065:0
+transcontinental	dr	70001:1-q;70006:r-1e
+trapier	ave	70127:21-28
+trappers	ct	70129:3r
+travis	dr	70094:1-4
+treasure	st	70067:2;70119:f-h;70122:g,i-o,q-r;70126:u,w-y
+treasury	dr	70094:3
+tree haven	dr	70094:d
+trefny	ave	70003:1-3
+treme	st	70112:1-4;70116:a-d
+trenton	st	70002:14-15;70003:1y-1z;70006:15-1g;70123:2x-2z
+treves	st	70129:1c-1d
+trfle	ln	70358:1
+triangle	st	70130:2
+trianon	pl	70125:0
+tribune	st	70001:0-2,a-b
+tricia	ct	70094:7;70128:23-25
+tricou	st	70117:3-q
+trieste	st	70129:16-18
+trinidad	dr	70065:0
+trinity	dr	70065:u-x;70072:1j
+trojan	st	70358:1-2
+trolley	ln	70123:2e-2h
+tropic	dr	70131:f-g
+tropical	dr	70358:1
+trout	rd	70126:27-28
+troy	st	70001:16-17
+trudeau	dr	70003:1-d,2c
+trudy	ave	70121:18
+truxton	st	70053:9,b-c
+tucker	ave	70121:5-6
+tudo	dr	70129:3v
+tudor	ave,ln,ct	70123:0-4,2v;70126:1z
+tugie	dr	70003:s-t
+tulane	ave,dr	70065:w-16;70112:1,b-n;70119:m-16
+tulip	st,dr,ct	70053:0;70072:w,1h-1i;70126:1a-1d
+tulleries garden	ln	70058:0
+tullis	dr	70131:1g-1p,1x-1y
+tullulah	ave	70123:1-a
+tulsa	st	70126:26-2b;70127:2b,2d
+tunica	st,ct	70058:0;70119:v
+tupelo	st	70062:q-s;70065:u-v;70117:4-q
+turnberry	ln,dr	70058:i,x-y;70128:1
+turnbull	dr	70001:1-q;70002:r-1c
+turquoise	st	70124:4-9
+turtle bayou	dr	70065:14
+tusa	dr	70072:v-1j
+tuskegee	dr	70072:k
+tyla	ct	70058:v
+tyler	ave,st	70062:m-o;70123:8-a
+tynecastle	dr	70128:1d
+ulloa	st	70119:11-19
+union	st	70062:0-1;70112:8-a;70130:7
+unity	dr	70128:25-28
+university	pl	70112:1
+upland	ave	70003:2-h;70123:2-4,6-8
+upperline	st	70115:4-t;70125:u-15
+upstream	st	70123:3-6
+urania	st	70130:c-f
+urbandale	st	70072:4-9
+uri	st	70002:13
+urquhart	st	70116:g-l;70117:m-1s
+ursula	dr	70094:1
+ursula spencer	way	70126:t-w,y-12
+ursuline	st	70005:7-a
+ursulines	ave	70116:4-l;70119:m-w
+urville	st	70117:1s
+us hwy 11		70129:q-y
+us hwy 61		70001:1-2,4,7,a-l,r,x-1g;70003:1h-2i;70062:0-2,5,7,i,m-n,p;70118:2f-2n;70119:q-16
+us hwy 90		70072:1u-24;70094:6,8-9,b-f,k-l,r-w,y-z,11-1g,1n,25-28,2b-2i,2m-2r;70112:4,g-n;70118:29-2k;70119:1-q;70121:1-1f;70122:n-12;70125:3,5-6,e-28;70126:13-1d,1g-2b;70127:2c-35;70128:34-36;70129:36-3c,3j-43,48-4p,4r,4u,59-5k,5n,5q-5s,5v,5y,60-61,64-65,6d-6j,6m-6s,6w-76,78-7d,7g,7j,9w,ap,ff
+utah	st	70065:u-v;70114:w,10-14
+utah beach	dr	70094:e-f
+ute	dr	70058:g-j
+utica	ave,st	70002:15;70006:15-18,1a-1h
+utopia	dr	70001:19-1a
+v f w	blvd	70123:3-4
+val	ln	70058:k
+valence	st	70115:5-r
+valentine	ct,dr	70094:1;70114:j-o;70131:p-s
+valerie	ave,st	70123:1
+valjean	st	70117:1s
+vallette	st	70114:1-j
+valmont	st,ln	70065:w;70115:5-h,k-p
+van	ave	70122:16-17
+van buren	ave,st	70003:2f-2h;70131:13
+van trump	st	70053:7-d
+vanchu	dr	70129:1e-1g
+vanderbilt	ln	70065:6-9
+vanderkloot	ave	70127:21-28
+varden	ave	70001:r
+varnado	st	70072:r
+vassar	ct,st	70065:5;70072:t
+veeda	ct	70123:0
+vegas	dr	70003:c-h
+velie	st	70126:13-14
+velma	st	70001:a-h
+velva	ave	70058:m-n
+velvet	ln	70094:0
+vendome	pl	70125:14-16
+venice	blvd	70128:26-28
+ventura	ln	70072:v
+venus	st	70122:18-1h;70123:1s,2m
+vera	rd	70001:a-b;70003:a-b
+verbena	st	70122:n-r
+verde	st	70065:0
+verdin	st	70067:1d,1f
+verly	ln	70358:1
+vermillion	blvd,st,dr	70056:2;70072:q;70122:1c-1q
+verna	st	70003:t-v;70119:e-f
+vernon	st,dr	70001:12;70053:0;70056:2
+veronese	st	70129:18-19
+verret	st,ct	70065:0;70114:1-c
+versailles	st,blvd	70003:22-29;70125:0
+vespasian	blvd,st	70114:o-10
+vespasion	st	70114:h
+veterans	blvd,ln	70003:1u,1w-20;70009:1w-20;70124:0-1;70358:1
+veterans memorial	blvd,hwy	70002:k-15;70003:t,1h-1o,1q,1s-1u,1w-20,2g;70005:1-k,w;70006:10,16-1g,1j-1l;70009:1w-20;70062:0-t;70124:0-1
+vic	st	70094:6-9
+vic a pitre	dr	70094:1-8
+vicksburg	st,ct	70058:0;70124:1h-1z
+victor	st	70072:1t
+victoria	ave,st,dr	70036:1d,1f;70058:j-o;70072:r-s;70126:10
+victorian	dr	70072:1p
+victorie	st	70036:1d-1f
+victory	dr,rd	70094:5-d;70129:5k-5l
+victory park	dr	70114:g-n
+vidrine	ln	70358:1-2
+vienna	st,ct	70122:m-r;70126:1n;70127:2z-32
+vignaud	st	70119:d
+villa	dr	70072:s-t
+village	ct,rd,dr	70056:8,n;70065:7;70072:r
+village green	st,ln,ct	70058:j-n,x
+villanova	pl	70065:5
+ville platte	ct	70072:q
+villemar	pl	70056:2
+villemont	ct	70072:r,1f
+villemontbay		70072:1e-1f
+villere	st	70112:1-6,f;70116:7-l;70117:m-19,1b-1s
+vincennes	pl	70125:w-16
+vincent	rd,ave,ln	70005:1-4;70094:1-2;70128:23-28
+vine	st	70005:0-2;70094:4
+vineland	st	70001:1e-1g
+vinet	ave	70121:2-3
+vineyard	ln	70058:k-l
+vintage	dr	70065:4-d,g-k,n,r-s
+viola	st	70126:19-1d
+violet	st	70005:1-2
+virgil	st,blvd	70053:3-e;70122:z-15
+virgilian	st	70126:18-1d,1t-1z
+virginia	st,ct,dr	70002:y-11;70003:1m;70056:0;70062:r-s;70065:v,13;70124:0,3-4
+virginia lee	st,dr	70072:r-s
+virginia marie	st	70122:f
+vision	dr	70126:0
+vivian	st,ct	70001:p-s;70131:0
+vixen	st	70131:15-18
+voisin	st	70124:7-8
+voltaire		70072:1m
+von braun	ct	70058:m
+vonnie	dr	70058:10-11
+vorbush	st	70003:2c
+vouray	dr	70065:6-9
+voyageur	dr,ct	70129:20-21
+vulcan	st	70058:o-q,z
+w		70001:13
+wabash	st,dr	70001:18,1b-1i;70003:1h-1j;70072:1j-1k;70114:n-u
+waco	st	70003:2b
+wade	dr	70003:18-1g
+wadsworth	dr	70122:1q
+waggaman	dr	70094:1
+wagner	st,dr	70114:1-b,g-i,k-m;70123:1-3
+wainwright	dr	70122:1q;70123:2-3
+wake forest	pl,ct	70065:5
+wakefield	pl,dr	70072:f-g;70122:e-f
+walden	dr	70123:2s-2t
+waldo	st,dr	70003:1-8;70122:1q
+wales	st	70126:1m-28;70127:2z-32;70128:33-36,3a-3f,3n-3r,3u-3w
+walker	st	70124:1-9
+walkertown	way	70072:9,c
+wall	blvd,st	70056:1-6,w-x;70062:2i;70114:g-i,n,q-13
+wallace	st,dr	70072:1t-1z;70122:3-5
+walmsley	ave	70125:14-1d,1y-20,25-28
+walnut	st,ln	70005:1-3;70118:1-5;70358:1-2
+walnut creek	rd	70123:1m
+walter	rd,st	70123:2-3;70131:u-v
+walter scott	st	70121:1
+waltham	st	70001:7-d
+walton	dr	70094:5-6
+wanda lynn	dr	70002:y-14
+warbler	st	70124:0
+ware	ave	70121:18;70123:2w
+warfield	st	70126:1o-1p,1r-1v,1y-23
+warren	dr,st	70058:b;70062:3-7;70127:1a-1f
+warrington	dr	70122:1-5,1a-1q
+warsaw	st	70003:25-28
+warwick	dr,ct	70072:1e-1g;70131:1n-1p
+washington	ave,st	70053:a-c;70058:l-n;70065:u-v;70113:h-t;70125:u-21,26-28;70130:4-g
+washingtonian	dr	70003:1h-1i
+water oaks	dr	70094:8-9
+waterford	blvd	70127:1l-1m
+watergate	way	70072:q
+waters	dr	70072:k
+watling	dr	70072:h-k
+watters	ct	70123:0
+wave	dr	70128:23-28
+waverly	st,dr,pl	70003:0;70006:16-17;70128:34-35
+wavertree	ct	70005:0
+wayfarer	st	70129:22-23
+wayne	ave	70094:5-9
+wayside	dr	70128:1y-21
+weatherly	pl	70072:p
+weaver	ave,rd	70127:1z-27
+webb	st	70121:6-8
+webster	st	70062:3-i;70118:3-f
+wedgewood	ct	70058:0
+wedgwood	dr	70058:0,h-10
+wedmore	dr	70072:21-22
+weiblen	pl	70124:7-8
+weidman	st	70053:2-8
+weigel	dr	70072:g
+welland	st	70128:3p
+wellington	ave,dr	70072:h-i;70122:17-18
+wells	st	70130:1
+wendy	ln	70123:6-7;70127:2i
+wentworth	dr	70126:1f-1g
+werner	dr	70126:17-1d
+west	dr,ave	70094:5-f;70123:2-4
+westbank	expy	70053:0-b,q-r;70058:c-s,z-12;70072:14-24;70094:6,8-9,c,25-28,2b-2i,2m-2r
+westbend	pkwy	70114:j-m,o,q-s
+westbrook	dr	70122:e-g
+westbury	st	70121:l,r-x
+westchester	st,pl	70131:1-t
+westend	ave	70358:0
+western	st	70122:1a-1g
+westfield	ave	70127:0
+westgate	st	70003:3,2f-2i;70062:2i
+westgrove park		70131:1f-1g
+westhaven	dr	70126:1z-20
+westlake	dr	70126:1e-1g
+westmeade	dr	70056:3-4
+westmere	ct,st	70058:m-o
+westminster	blvd,dr	70072:f-j;70123:20-21
+weston	st	70003:27-29
+westpark	ct	70114:0-2
+westside	dr	70056:o,s-t
+westwego	ave	70094:2-6
+westwood	dr	70072:4-6,9-g,j
+weyer	st	70053:3-c,e-o,t-v
+wheat	dr	70002:13-14
+wheaton	cir	70127:2p-2r
+wheeler	dr	70003:1n
+whipple	st	70117:1m
+whippletree	dr	70058:p-r
+whisper	ln	70056:w-x
+whispering oaks	dr	70123:0
+white	st	70001:u-10,12;70053:0;70119:1-g,j;70125:9,c-i
+white oak	dr,ave	70072:1d;70131:z-10
+whiteside	rd	70128:33-34
+whitmore	pl	70128:1x-1z
+whitney	ave,pl	70002:p-s;70053:1-2,e-f;70056:1,3-f,j-q;70058:0,r;70114:2-f,h-m
+wichers	dr	70072:18-1d
+wichita	st	70001:16-17
+wickfield	dr	70122:j,1f-1o
+wiedman	st	70053:2-8
+wiegand	dr	70094:1-d
+wilber	ct	70056:a
+wilcox	blvd	70123:0
+wild oak	ln	70072:f-i
+wildair	dr	70122:j,1f-1o
+wildwood	dr,rd	70056:0;70123:2n-2o
+wilker neal	ave	70003:7-a;70123:1-6
+wilkerson	dr	70072:q
+wilkinson	st	70130:5
+will stutley	dr	70128:32-36
+willard	pl	70094:0
+willet	st	70124:0-1
+william	pl,ave,st	70058:12-13;70121:0,11-12;70131:w
+william adams	st	70067:1f
+william david	pkwy	70005:1-c
+william mary	pl	70065:0-1
+williams	blvd,ave	70062:2-t;70065:u-19,1e;70121:0
+willie mae	st	70067:2,1d
+willow	st,dr,ln	70053:0-2;70058:j,l;70094:1,5,a;70113:a,d-i,k-r;70115:s-t,w,y-1n;70118:e,1o-2h;70127:1w;70131:2r-3i;70358:1-2
+willow ridge	dr	70129:1j-1l
+willowbrae	dr	70127:20-22,2z-32
+willowbrook	dr	70056:1-7;70129:1e-1f,3o,3x
+willowtree	rd	70072:1e-1g
+wills	st	70006:1d
+willswood	ln	70094:1,o
+wilshire	pl,blvd	70005:6-8;70119:1
+wilson	st,ave,dr	70003:1-8,c-e,18-1g;70072:4-5;70119:8-a;70123:1q-26;70126:15-1d
+wilton	dr,st	70072:k-n,1h;70122:i-j,1e-1o
+wilty	st	70003:1q-1z
+wiltz	ln	70114:4-c
+wimbledon	ct	70131:1i-1k
+winchester	pl	70058:h
+winchester park	dr	70128:1m-1o,33
+windmere	st,ct	70058:13-14
+windsor	st,dr	70001:18-1b;70122:j;70123:20-23
+windward	ct	70128:25-28
+winfield	st	70001:16-17
+wingate	dr	70122:1h-1p
+winifred	st	70003:p-t;70094:0
+winners	cir	70128:0
+winnona	dr	70094:1
+winrock	dr	70128:34
+winston	st	70131:t
+winthrop	st,pl	70117:m-q;70119:1
+wirth	pl	70115:m-n
+wisner	blvd	70124:1a-1c,1i-1p
+wisteria	st,dr,ln	70005:d-e;70072:0,1e-1f;70122:n-r;70358:1
+wm adams	st	70067:1f
+wolfpak	ave,ln	70358:1-3
+wood	ave	70005:1
+wood forest	dr	70072:1c-1d
+woodberry	ln	70053:0
+woodbine	dr,st	70058:14;70126:21-26
+woodbriar	dr	70058:11-12
+woodcrest	dr	70072:1e-1f
+woodlake	blvd	70065:0-1
+woodland	dr,ave,hwy	70002:19-1c;70127:17;70131:1-e,s,15-1a,1e,1o,1r-1s
+woodlawn	ave,pl	70001:0-p;70006:x-17;70123:1;70124:1j-1l
+woodmeade	ct	70056:2-4
+woodmere	blvd	70058:k-r
+woodmont	st	70056:3
+woodrow	ave	70001:h-i
+woods	dr	70001:h-10
+woodstream	dr	70072:1g-1h
+woodvine	ave,ln	70005:3-6;70128:33-34
+woodward	ave,dr	70065:4;70123:5-7
+worchester	dr	70126:1s
+worth	st	70062:2-6
+wren	st	70124:0-1
+wright	rd,ave	70056:1-b;70128:19-1e,1l-1o,1x-22
+wuerpel	st	70124:1t-1z
+wyndham		70056:9-d,x
+wyoming	dr	70072:p-q
+wytchwood	dr	70003:p-v
+xavier	dr	70094:1
+yacht pen	ln	70067:f,1c-1d
+yale	st,dr,ave	70002:14-15;70003:g-i,19-1d,1g-1j;70006:18-1g;70065:5-x
+yardley	rd	70127:30-32
+yates	st	70001:16-17
+yellowstone	dr,ct,st	70065:0-1;70131:0
+yenni	dr	70065:3-4
+yetta	st	70058:4-6
+yew	dr	70094:4
+york	st,ave	70001:18-19,1b-1h;70003:p,1i-1s,20-21;70058:f,i-l;70125:1i-1j,1q-1r
+yorktown	dr	70127:1x-20
+yosemite	dr,st	70065:0;70131:0
+young	st	70006:18-1b
+yupon	st	70119:v
+yvonne	dr	70072:16-18;70094:1
+zachary taylor	dr	70124:0
+zalma	st	70123:2x
+zenith	st	70001:18-19,1c-1g;70127:2z-32;70128:32-36
+zeno	pl	70128:1h-1i,36
+zimpel	st	70118:1y-2e
+zimple	aly	70118:0
+zinnia	ave,ln	70001:1-a;70124:0-1
+zion	st	70065:0;70131:1u-1v
+zircon	st	70124:20
+zuma	ave	70003:c-e
